@@ -29,9 +29,9 @@ Matched comparisons show AI-assisted output requires as much human review/correc
 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
-Task-level productivity and quality gains are experimentally supported (EV-AI-001, EV-AI-002, EV-AI-003), and AI ad creative matched or beat human creative on click-through (EV-AI-006, EV-AI-009). Organization-level cost advantage is untested; the dominant cost is human review time, which is unmeasured (EV-AI-022 is a scenario). Errors outside the capability frontier and hallucination rates argue against autonomy (EV-AI-004, EV-AI-015).
+Task-level productivity and quality gains are experimentally supported (EV-AI-001, EV-AI-002, EV-AI-003), and AI ad creative matched or beat human creative on click-through in some settings (EV-AI-006; EV-AI-009 is a single-firm, low-confidence report), conditional on not looking AI-made (EV-AI-007, EV-AR-013). Organization-level cost advantage is untested; the dominant cost is human review time, which is unmeasured (EV-AI-022 is a scenario). Errors outside the capability frontier and hallucination rates argue against autonomy (EV-AI-004, EV-AI-015).
 
-Economics model output (EV-EC-006, EV-EC-024): AI-native beats traditional in 72–94% of draws with compute ≤2.6% of cash, but the advantage disappears if AI content loses more than ~21–39% of organic yield; both time saving and quality penalty are assumptions.
+Cost inference from list prices (EV-EC-006) and economics model output (EV-EC-024): AI-assisted production with equal hours and budget beats traditional in 72–94% of draws with compute ≤2.6% of cash, but the advantage disappears if AI content loses more than ~21–39% of organic yield; both time saving and quality penalty are assumptions.
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 

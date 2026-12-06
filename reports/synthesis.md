@@ -9,25 +9,34 @@ are never validation.
 ## Executive summary
 
 1. The strongest, most decision-relevant finding is negative and well established:
-   **attention, engagement and attribution dashboards systematically overstate
-   incremental demand** (literature; EV-BS-012, EV-BS-014, EV-BS-018, EV-CM-003). Any
-   engineered marketing practice must be built on incrementality measurement.
+   **attention, engagement and observational attribution are unreliable guides to
+   incremental demand** — in paid-media studies observational lift has often overstated
+   experimental lift several-fold, though it can also understate it (literature;
+   EV-BS-012, EV-BS-014, EV-BS-018, EV-CM-001, EV-CM-003). Evidence is concentrated on
+   paid media; organic engagement is untested. Engineered practice must rest on
+   incrementality measurement where affordable.
 2. **Per-campaign outcomes are only weakly predictable** (headline-winner prediction
    ~57%; winners flip on rerun 26–44% of the time; cascade size mostly unexplained;
-   EV-CE-002, EV-CE-003, EV-AR-005). What can be engineered is the *process and portfolio*
-   of attempts, decision quality and cost of learning — not individual hits.
-3. **BrainCandy is a distribution-access business, not a from-zero method.** Its reported
-   reach is ~92% partner pages, all on Instagram; Steppa was marketed on BrainCandy pages
-   with its own money (observation of company statements; EV-BC-013, EV-BC-019). Its
+   EV-CE-002, EV-CE-003, EV-AR-006; see also EV-AR-005). What can be engineered is the *process and portfolio*
+   of attempts, decision quality and cost of learning — not individual hits. The
+   strongest argument *for* the program is the same fact: when idea quality is
+   fat-tailed, many cheap tests beat a few expensive bets (EV-AR-011).
+3. **BrainCandy is a distribution-access business, not a from-zero method.** On its own
+   figures ~92% of its claimed follower reach is on partner pages and every listed sample
+   page is on Instagram; it states Steppa was marketed on BrainCandy pages with its own
+   money (source-reported company statements and inference; EV-BC-013, EV-BC-018, EV-BC-019). Its
    transferable tactics are cheap; its advantage is not.
 4. **Organic distribution does not replace spend in the famous cases**: Dropbox,
    Cloudflare and HubSpot filings show sales and marketing at ~28–62% of revenue alongside
-   referral, free-tier and content channels (observation; EV-CC-002, EV-CC-005).
+   referral, free-tier and content channels (observation of filings, EV-CC-002; cross-case
+   inference, EV-CC-005).
 5. **AI delivers measured task-level gains** (faster, often better drafts; EV-AI-001,
    EV-AI-002, EV-AI-003) but organization-level advantage is unmeasured; it hinges on
-   human review time and on any trust or quality penalty (model output; EV-EC-024).
+   human review time and on any trust or quality penalty (scenario and model output;
+   EV-AI-022, EV-EC-024).
 6. **At small budgets, experiments can detect attention differences but not conversion
-   differences within useful time** (model output and literature; EV-CM-025, EV-EC-023).
+   differences within useful time** (model output, EV-CM-025, EV-EC-023; consistent with the
+   literature on measurement noise, EV-BS-012).
    This pushes small teams toward proxy metrics — a Goodhart trap the method must guard
    against.
 7. The defensible novel contribution is narrow and untested: provenance-linked marketing
@@ -62,11 +71,11 @@ and operating discipline, not a new science; its value must be shown experimenta
 - Distribution access is a separable, sellable asset; BrainCandy sells it per thousand
   views and selectively for equity (source-reported; EV-BC-009, EV-BC-020).
 - Channel-native, same-idea-many-pages execution, money-forward hooks, per-view creator
-  programs and programmatic search pages are inexpensive and imitable (observation;
-  EV-BC-213, EV-BC-214).
+  programs and programmatic search pages are inexpensive and imitable (observation and
+  source-reported; EV-BC-021, EV-BC-201, EV-BC-213, EV-BC-214, EV-BC-217).
 - Headline figures (aggregate followers, downloads, "paid out") are not economics; in one
-  observed Steppa challenge company fees were ~4% of the headline pool (inference from
-  stated rules; EV-BC-212).
+  Steppa challenge company fees are estimated at ~4% of the headline pool (inference from
+  the stated fee rule, assuming the pool is stakes only; EV-BC-212).
 - Coordinated multi-page promotion creates disclosure and trust risk (attributed: Slate,
   EV-BC-016; EV-BC-022) and gambling-adjacent framing creates regulatory risk
   (EV-BC-200, EV-BC-203).
@@ -75,13 +84,13 @@ and operating discipline, not a new science; its value must be shown experimenta
 
 ### 4. Which capabilities can be economically reproduced?
 
-| Reproducible from zero (evidence) | Not reproducible without unusual circumstances |
+| Reproducible from zero (inference from cited cases; untested) | Not reproducible without unusual circumstances |
 |---|---|
 | Product-embedded referral and sharing loops (EV-CC-001, EV-DE-013) | Pre-existing large audiences / founder or creator fame (EV-BC-019, EV-CC-022, EV-CC-024) |
 | Owned email lists built on expert content; repeated launches to the same base (EV-CC-033) | Timing shocks and cultural moments (EV-CC-044, EV-BC-017) |
 | Partner webinars, affiliates, newsletter swaps (comparative cases) | Very large capital for brand media (Red Bull, Liquid Death, Quibi — `research/comparative-companies/cases.md`) |
 | Channel-native creative and structured creative testing | Reach that depends on platform policy (EV-DE-008, EV-CC-040) |
-| Holdout-based measurement on owned channels (EV-CM-001) | Statistically powered conversion experiments at tiny budgets (EV-CM-025) |
+| Holdout-based measurement on owned channels (EV-CM-001, EV-CM-014) | Statistically powered conversion experiments at tiny budgets (EV-CM-025) |
 | Agent-assisted research, drafting and analysis (EV-AI-001) | |
 
 ### 5. What should an organization starting from zero do first?
@@ -94,8 +103,8 @@ and operating discipline, not a new science; its value must be shown experimenta
 4. Read demand with the evidence ladder — opt-ins and costly commitments, not likes
    (`research/product-discovery/demand-evidence-ladder.md`).
 5. Price founder time explicitly: in the economics model, founder labor exceeds
-   contribution in 86–100% of draws for consumer and publication models at ≤$1k/month
-   (model output; EV-EC-021). Prefer high-value (B2B/professional) offers where possible.
+   contribution in 86–99.6% of draws for consumer app, DTC, consumer subscription and
+   research-publication models at $0–1k/month (model output; EV-EC-020). Prefer high-value (B2B/professional) offers where possible.
 6. Delay paid media until a holdout or lift design is affordable.
 
 ### 6. Where does AI provide a measurable advantage?
@@ -105,7 +114,7 @@ et al.), novice uplift in support work, ad-creative click-through parity or bett
 (EV-AI-001, EV-AI-002, EV-AI-003, EV-AI-006, EV-AI-009). Not measured: sales, retention or
 brand outcomes of AI-native marketing organizations. Measured disadvantages: errors outside
 the capability frontier (EV-AI-004), hallucination in document summarization 1.8–24.2%
-(EV-AI-015), homogenization (EV-AI-005), label/trust penalties (EV-AI-010, EV-BS-036).
+(EV-AI-015), homogenization (EV-AI-005), label/trust penalties for news headlines (EV-AI-010, EV-BS-037). Counter-evidence: a large live ad deployment found no average click-through penalty for AI images that do not look AI-made (EV-AR-013), and one small preprint found disclosure raised ad trust (EV-AI-013); the trust question is contested.
 Compute cost is negligible (≤2.6% of cash in the model, EV-EC-024); **human review time
 is the deciding cost and is unmeasured.**
 
@@ -191,35 +200,40 @@ any equity or creator contracts (ODR-10, deferred).
 
 ## Hypothesis status after this pass
 
-| HY | Short name | Status | Confidence | Basis |
-|---|---|---|---|---|
-| 001 | Marketing engineerable | active | low | Methods exist; no causal test of process |
-| 002 | Distribution compounds | active | low | Case support; decay offsets; model depends on assumed mechanisms |
-| 003 | Pre-product audience | active | low | Crowdfunding support; founder-network confound |
-| 004 | AI-native cost | active | low | Task-level gains; org-level untested |
-| 005 | Knowledge transfer | active | low | Untested predictively |
-| 006 | Non-standardizable core | supported | medium | Prediction ceilings; enumerated list adopted |
-| 007 | Luck and timing | supported | medium | Cumulative advantage; survivorship |
-| 008 | Small-org advantage | active | low | Niche support; power constraints |
-| 009 | Federated centralization | active | low | Mixed evidence |
-| 010 | Marketing as discovery | active | low | Indirect; selection threat |
-| 011 | BrainCandy audience confound | supported | medium | Direction only |
-| 012 | Owned vs rented | active | low | Risk half supported; value half untested |
-| 013 | Engagement ≠ demand | supported | medium | Established literature; not novel |
-| 014 | Content diminishing returns | active | low | Wear-out supported; volume untested |
-| 015 | AI content trust | active | low | Contested |
-| 016 | Research-artifact leverage | active | very-low | Untested |
+| HY | Short name | Status | Confidence | Adversarial verdict | Basis |
+|---|---|---|---|---|---|
+| 001 | Marketing engineerable | active | low | weakened | Methods exist; no causal test of process |
+| 002 | Distribution compounds | active | low | weakened | Case support; decay offsets; model depends on assumed mechanisms |
+| 003 | Pre-product audience | active | low | untestable as stated | Crowdfunding support; founder-network confound |
+| 004 | AI-native cost | active | low | survives (narrow) | Task-level gains; org-level untested |
+| 005 | Knowledge transfer | active | low | weakened | Untested predictively |
+| 006 | Non-standardizable core | supported | medium | untestable as stated | Prediction ceilings; enumerated list adopted |
+| 007 | Luck and timing | supported | medium | survives | Cumulative advantage; survivorship |
+| 008 | Small-org advantage | active | low | weakened/unresolved | Niche support; power constraints |
+| 009 | Federated centralization | active | low | untestable as stated | Mixed evidence |
+| 010 | Marketing as discovery | active | low | untested | Indirect; selection threat |
+| 011 | BrainCandy audience confound | supported | medium | survives (direction) | Direction only |
+| 012 | Owned vs rented | active | low | survives weakly | Risk half supported; value half untested |
+| 013 | Engagement ≠ demand | supported | medium | survives | Established literature; not novel |
+| 014 | Content diminishing returns | active | low | weakened | Wear-out supported; volume untested |
+| 015 | AI content trust | active | low | weakened/contested | Contested |
+| 016 | Research-artifact leverage | active | very-low | untestable as stated | Untested |
 
 "Supported" means consistent literature/observational evidence, not validation; every
-hypothesis has `validation: none`.
+hypothesis has `validation: none`. Where the synthesis status is milder than the adversarial
+verdict (e.g. `active` vs "weakened"), `active` means the operational form remains open to
+test, not that the adversarial evidence was rejected. HY-006 is `supported` only in its
+enumerated operational form.
 
 ## Unresolved disagreements (preserved)
 
 The adversarial review (`research/adversarial-review/unresolved-disagreements.md`) argues
 that (a) the program's measurement ambitions may be unaffordable at small scale,
 (b) "Marketing Engineering" largely renames existing practice, and (c) several
-hypotheses are untestable as originally worded. This synthesis accepts (c) and adopted
-sharper wordings; it treats (a) and (b) as open and testable rather than resolved.
+hypotheses are untestable as originally worded. This synthesis accepts (c): every
+hypothesis record now carries an adopted operational form, drawing on the adversarial
+rewordings. Only three of the ten recorded disagreements (D-01…D-10) are summarized
+here; all ten remain open in the adversarial file. The synthesis it treats (a) and (b) as open and testable rather than resolved.
 
 ## Workstream index
 

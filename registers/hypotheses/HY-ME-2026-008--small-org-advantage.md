@@ -31,7 +31,7 @@ Status `active`, confidence `low`, validation `none` (no Echelon experiment has 
 
 Supported for niche competition (EV-CC-045, EV-CC-025) and by the experimentation-adoption association (EV-AR-010). Qualified: small budgets can detect attention differences but not conversion differences (EV-CM-025), which pushes small teams toward proxies; incumbent scale advantages persist outside niches.
 
-Economics model output (EV-EC-021, EV-EC-023, EV-EC-027): at ≤$1k/month, detecting a 20% lift in first-purchase conversion takes 38 to 700+ months; modelled small-organization advantage comes from low cash burn and high-ACV models, not experimentation velocity.
+Economics model output (EV-EC-023, EV-EC-027; see `research/marketing-economics/results.md`): at ≤$1k/month, detecting a 20% lift in first-purchase conversion takes 38 to 700+ months; modelled small-organization advantage comes from low cash burn and high-ACV models, not experimentation velocity.
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 

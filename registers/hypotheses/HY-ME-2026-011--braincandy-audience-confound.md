@@ -29,7 +29,7 @@ Evidence shows BrainCandy-style results achieved by organizations starting witho
 
 Status `supported`, confidence `medium`, validation `none` (no Echelon experiment has run).
 
-Direction supported: BrainCandy reports ~60M owned and ~780M aggregate followers, ~92% on partner pages, and states that Steppa was marketed on BrainCandy pages with its own money (EV-BC-007, EV-BC-013, EV-BC-018, EV-BC-019); Slate reports coordinated posts on accounts the founder controlled (EV-BC-016). Magnitude ('primarily') cannot be determined externally: the scenario model spans 12–78% network share of acquisition inputs (EV-BC-227, a model output; EV-BC-228). Much of the visible tactics could be bought from zero (EV-BC-213, EV-BC-214).
+Direction supported: BrainCandy reports ~60M owned and ~780M aggregate followers, ~92% on partner pages, and states that Steppa was marketed on BrainCandy pages with its own money (EV-BC-007, EV-BC-013, EV-BC-018, EV-BC-019); Slate reports coordinated posts on accounts the founder controlled (EV-BC-016). Magnitude ('primarily') cannot be determined externally: the scenario model spans 12–78% network share of acquisition inputs (EV-BC-227, a model output; EV-BC-228). Some visible tactics, such as paid creator programmes, can be bought from zero (EV-BC-213, EV-BC-214); their effect without the owned network is unknown (EV-BC-228).
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 

@@ -29,7 +29,7 @@ Organizations that adopt explicit hypothesis-test-measure-decide loops for marke
 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
-Methods for disciplined test→measure→decide loops exist and are well documented (EV-CM-001, EV-CM-002), and A/B-testing adoption is associated with better start-up performance (observational; EV-AR-010). No study causally tests a marketing *process* (EV-AR-026). Per-campaign outcomes are poorly predictable (EV-CE-002, EV-CE-003, EV-AR-005) and measurement at small scale is expensive and noisy (EV-BS-012, EV-AR-007). The defensible form is about decision quality and cost of learning, not predictable outcomes.
+RCT/holdout methods for test→measure→decide loops exist but are expensive and noisy at small scale (EV-CM-001, EV-CM-002), and A/B-testing adoption is associated with better start-up performance (observational; EV-AR-010). No study causally tests a marketing *process* (EV-AR-026). Per-campaign outcomes are poorly predictable (EV-CE-002, EV-CE-003, EV-AR-005) and measurement at small scale is expensive and noisy (EV-BS-012, EV-AR-007). The defensible form is about decision quality and cost of learning, not predictable outcomes.
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 

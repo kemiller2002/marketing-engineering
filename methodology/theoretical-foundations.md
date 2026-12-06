@@ -33,7 +33,7 @@ Marketing is modelled as a set of **stocks** that change through **flows**:
 | Owned audience (permission-based) | opt-ins, referrals, migrations from rented reach | unsubscribes, inactivity, deliverability loss | ~0.22% unsubscribe per send ≈ ~10%/yr at weekly cadence; vendor total decay estimates 23–28%/yr (EV-DE-004, EV-DE-005, EV-DE-018); gatekeeper risk (EV-DE-006) |
 | Rented audience (platform followers) | follows, network effects | algorithm change, policy shock, bans | publisher engagement fell ~64–85% after a platform news block (EV-DE-008); legal ban risk (EV-DE-009); zero-click search (EV-DE-001, EV-DE-002) |
 | Partner/creator relationships | outreach, reciprocity, payment | churn, conflict, reputational events | BrainCandy reach ~92% partner pages (EV-BC-019); paid per view/video (EV-BC-213, EV-BC-214) |
-| Trust / reputation | demonstrated competence, disclosure, consistency | over-commercialization, deception, AI-label penalties, scandal spillover | ad load reduced listening with long-run effect ~3× short-run (EV-DE-010); spillover (EV-PM-003); AI labels (EV-BS-036, EV-AI-010) |
+| Trust / reputation | demonstrated competence, disclosure, consistency | over-commercialization, deception, AI-label penalties, scandal spillover | ad load reduced listening with long-run effect ~3× short-run (EV-DE-010); spillover (EV-PM-003); AI labels (EV-BS-037, EV-AI-010) |
 | Content library | production, repurposing | obsolescence, saturation, wear-out | wear-out heterogeneous (EV-CE-011, EV-CE-012) |
 | Validated pattern library | replicated experiments | non-replication, context drift | small-test winners overstate effects ~2.4× (EV-CM-010); headline winners flip on rerun 26–44% (EV-CE-003) |
 
@@ -70,7 +70,7 @@ From strongest to weakest for *causal* claims (detail in
    several-fold; EV-BS-014)
 7. Self-reported attribution (useful prior; uncalibrated)
 8. Engagement and attention metrics (weak predictors of sales; EV-BS-018)
-9. Case studies and founder narratives (survivorship; EV-AR-006, EV-CC-044)
+9. Case studies and founder narratives (survivorship; EV-BC-030, EV-CC-044)
 
 Attention, memory, trust and purchase are distinct outcomes with distinct measures
 (`research/behavioral-science/outcome-distinctions.md`). The demand-evidence ladder
@@ -113,5 +113,5 @@ validated.
 The model is expected to work least well where: outcomes are dominated by cumulative
 advantage and timing (EV-BS-020, EV-AR-005); sample sizes are too small to detect
 conversion effects (EV-CM-025); platforms control delivery and confound A/B comparisons
-(EV-AR-012); or the decisive asset is pre-existing fame or capital (comparative cases,
+(EV-AR-003); or the decisive asset is pre-existing fame or capital (comparative cases,
 `research/comparative-companies/taxonomy.md`).

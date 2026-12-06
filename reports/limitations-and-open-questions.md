@@ -7,7 +7,7 @@ Status: 2026-12-06, end of first research pass.
 | Limitation | Effect | Mitigation |
 |---|---|---|
 | **No real-world experiment has been run.** All 12 protocols are proposed. | No hypothesis has `validation` beyond `none`; Marketing Engineering is **not** a validated discipline. | ODR-02 |
-| ~31% of sources are `partially-verified` (search summaries or abstracts rather than full texts); 12 are `unverified-recall` or `unavailable`. | Specific figures from journalism and vendor reports may be misstated. | Re-verification is the top continuation task. |
+| ~32% of sources are `partially-verified` (search summaries or abstracts rather than full texts); 12 are `unverified-recall` or `unavailable`. | Specific figures from journalism and vendor reports may be misstated. | Re-verification is the top continuation task. |
 | Shared web-search budget was exhausted during the pass; several agents stopped before planned retrievals. | Gaps listed in each workstream README. | Next session. |
 | Social platforms blocked post-level retrieval (TikTok, Instagram, Threads); ad libraries, Wayback and LinkedIn not accessed. | Steppa artifact sample (31) lacks dates/metrics for many network posts; paid activity unobserved. | Company data or paid tools (ODR-05). |
 | No company-internal data for any case. | All case economics beyond filings are reconstructions or scenarios. | Labelled throughout. |
@@ -46,7 +46,7 @@ Status: 2026-12-06, end of first research pass.
 
 | Supported by literature/observational evidence (not validated here) | Theoretical (plausible, untested) | Contradicted or weakened |
 |---|---|---|
-| Engagement and attribution metrics overstate incremental demand (HY-ME-2026-013) | Marketing as a repeatable engineered capability (HY-ME-2026-001) | "More predictable outcomes" from process — per-campaign predictability has a low ceiling (EV-CE-002, EV-AR-005) |
+| Engagement and attribution metrics overstate incremental demand (HY-ME-2026-013) | Marketing as a repeatable engineered capability (HY-ME-2026-001) | "More predictable outcomes" from process — per-campaign predictability has a low ceiling (EV-CE-002, EV-CE-003, EV-AR-005) |
 | Luck, timing and cumulative advantage drive outliers (HY-ME-2026-007) | Distribution compounds as an asset (HY-ME-2026-002) | "Organic replaces paid" — audited filings show high S&M spend alongside organic channels (EV-CC-002, EV-CC-005) |
 | A creative/taste/timing core resists standardization (HY-ME-2026-006) | Pre-product audiences reduce CAC (HY-ME-2026-003) | Content volume "eventually negative" — unsupported (HY-ME-2026-014) |
 | Platform-controlled reach carries high dependency risk (HY-ME-2026-012a) | Organization-level AI cost advantage (HY-ME-2026-004) | Choice overload, ego depletion, behavioral priming as marketing levers (folklore register) |

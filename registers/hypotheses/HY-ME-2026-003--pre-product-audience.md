@@ -29,7 +29,7 @@ Pre-launch audiences convert at rates indistinguishable from cold audiences, or 
 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
-Crowdfunding evidence supports audiences before product completion, but founder-network size is a large confound (success 9%→40%) and delivery risk is high (EV-PD-002, EV-PD-003, EV-PD-008). Pre-launch interest correlates with outcomes (EV-DE-016) but no evidence was found that it lowers acquisition cost (EV-DE-021).
+Crowdfunding evidence supports audiences before product completion, but founder-network size is a large confound (success 9%→40%) and delivery risk is high (EV-PD-002, EV-PD-003, EV-PD-008). Pre-launch founder network size correlates with crowdfunding outcomes (EV-DE-016, EV-PD-002) but no evidence was found that it lowers acquisition cost (EV-DE-021).
 
 Economics model output (EV-EC-026): pre-launch marketing yields more customers in ≥94% of draws but a better 36-month net in only 0–55% (≤16% for consumer models).
 

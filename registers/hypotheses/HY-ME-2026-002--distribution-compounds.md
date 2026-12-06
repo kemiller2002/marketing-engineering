@@ -29,7 +29,7 @@ Cost per incremental qualified outcome rises or stays flat as an owned audience 
 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
-Supported for product-embedded distribution (referral, free tiers) and owned lists in case evidence (EV-CC-001, EV-CC-033, EV-DE-013), but audited filings show sales-and-marketing spend stays high (28–62% of revenue) alongside famous organic channels (EV-CC-002, EV-CC-005). List decay (~10%/yr from unsubscribes at weekly cadence; vendor estimates 23–28% total) and ad-load fatigue (EV-DE-005, EV-DE-010, EV-DE-018) offset growth. Steppa re-buys reach per view and per video (EV-BC-230). No marginal-cost-by-audience-size data was found.
+Supported for product-embedded distribution (referral, free tiers) and repeated launches to an existing base in case evidence (EV-CC-001, EV-CC-033, EV-DE-013), but audited filings show sales-and-marketing spend stays high (28–62% of revenue) alongside famous organic channels (EV-CC-002, EV-CC-005). List decay (~10%/yr from unsubscribes at weekly cadence; vendor estimates 23–28% total) and ad-load fatigue (EV-DE-005, EV-DE-010, EV-DE-018) offset growth. Steppa re-buys reach per view and per video (EV-BC-230). No marginal-cost-by-audience-size data was found.
 
 Economics model output (EV-EC-025): marginal audience cost falls in 96–100% of draws only while assumed referral/evergreen mechanisms are on, and in 0% when they are off — the compounding claim rests on unmeasured mechanisms.
 

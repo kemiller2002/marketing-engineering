@@ -29,7 +29,7 @@ Either (a) creative/relationship outcomes become predictable from codified proce
 
 Status `supported`, confidence `medium`, validation `none` (no Echelon experiment has run).
 
-Literature-supported: winner prediction for headlines tops out near 57% and repeated tests flip winners in 26–44% of cases (EV-CE-002, EV-CE-003); recall/persuasion scores fail to predict sales (EV-BS-018); social influence makes success unpredictable (EV-BS-020); AI outputs homogenize (EV-AI-005). Operations around creative work (briefing, testing, measurement, governance) are standardizable. Untestable as originally worded; the activity list is now enumerated.
+Literature-supported: winner prediction for headlines tops out near 57% and repeated tests flip winners in 26–44% of cases (EV-CE-002, EV-CE-003); recall/persuasion scores fail to predict sales (EV-BS-018); social influence makes success unpredictable (EV-BS-020); AI outputs homogenize (EV-AI-005). Operations around creative work (briefing, testing, measurement, governance) are standardizable. Untestable as originally worded (adversarial verdict); status `supported` applies to the enumerated operational form below, on literature evidence only.
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 

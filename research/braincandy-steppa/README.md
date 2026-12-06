@@ -33,15 +33,16 @@ that BrainCandy describes as the founder's own app marketed on BrainCandy pages 
 own money (EV-BC-013, EV-BC-014, EV-BC-200). Company-reported: 250K+ downloads, peak
 #7 (unspecified category/date), 215k+ players, $5.4M+ paid out (EV-BC-207, EV-BC-208).
 "Paid out" and "challenge volume" overstate company revenue by more than an order of
-magnitude: in one observed challenge Steppa's fees were ~4% of the headline pool
-(EV-BC-212). A third-party estimate puts store revenue at ~$90K for September 2026,
+magnitude: in one challenge Steppa's fees are estimated at ~4% of the headline pool
+(inference from the published fee rule, assuming the pool is stakes only; EV-BC-212). A third-party estimate puts store revenue at ~$90K for September 2026,
 likely Pro subscriptions only (EV-BC-220, EV-BC-221).
 
 **Creative system.** Money leads ("Get PAID to Move"); owned assets use a mascot and
 pun-named challenges with prize-pool social proof; network posts are news-style memes
 ("walkmaxxing", "six-figure competition") often without the product; creators are paid
 per view (~$0.82 per 1K effective in one program), per video, through in-app Post Rewards
-and referral credits; search content is programmatic (EV-BC-213, EV-BC-214, EV-BC-215).
+and referral credits; search content is programmatic (EV-BC-201, EV-BC-226, EV-BC-213, EV-BC-214,
+EV-BC-215, EV-BC-230, EV-BC-217).
 Creative uses wagering vocabulary that the company's legal framing and creator brief
 avoid, and the App Store carries a Gambling advisory (EV-BC-200, EV-BC-202, EV-BC-203).
 
@@ -58,7 +59,7 @@ EV-BC-022). These are attributed claims, not findings of this research.
    be built from zero.
 2. **Transferable tactics are cheap and visible:** channel-native formats, same-idea
    multi-page variants, money-forward hooks, paid-per-view creator programs and
-   programmatic search pages can be bought from zero (EV-BC-213, EV-BC-214). Their
+   programmatic search pages can be bought from zero (EV-BC-213, EV-BC-214, EV-BC-217). Their
    incremental effect is unknown.
 3. **Reach is rented, not compounding.** Steppa re-buys reach per view, video and referral
    (EV-BC-230); the network is concentrated on one platform (EV-BC-019).

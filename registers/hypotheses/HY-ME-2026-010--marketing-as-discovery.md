@@ -29,7 +29,7 @@ Insights from audience development fail to predict purchase behavior better than
 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
-Indirect support from customer-development and experimentation evidence (EV-PD-009, EV-PD-010, EV-PD-011); stated willingness to pay requires calibration against revealed behavior (EV-PD-005, EV-PD-006). Selection threat: content audiences may differ from buyers (EV-AR-008).
+Indirect support from customer-development and experimentation evidence (EV-PD-009, EV-PD-010, EV-PD-011); stated willingness to pay requires calibration against revealed behavior (EV-PD-005, EV-PD-006). Selection threat: signals from an existing audience are confounded by its provenance (EV-PD-002); by analogy with search ads, the most reachable users can be the least incremental (EV-AR-008).
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 
