@@ -19,6 +19,7 @@ from typing import Iterable, Mapping, Sequence
 import yaml
 
 HERE = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True  # keep the repository free of __pycache__
 sys.path.insert(0, str(HERE))
 
 from analyses import (base_case, draws, failure_regions, hy002_compounding, hy003_pre_launch,  # noqa: E402

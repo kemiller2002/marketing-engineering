@@ -10,6 +10,7 @@ import numpy as np
 import yaml
 
 HERE = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True  # keep the repository free of __pycache__
 sys.path.insert(0, str(HERE))
 
 from analyses import draws, run_metrics  # noqa: E402
