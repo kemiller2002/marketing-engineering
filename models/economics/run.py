@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from analyses import (base_case, draws, failure_regions, hy002_compounding, hy003_pre_launch,  # noqa: E402
-                      hy004_ai_vs_traditional, monte_carlo, payback_grid, tornado)
+                      hy004_ai_vs_traditional, monte_carlo, paid_unit_economics, payback_grid, tornado)
 from econ_model import config_from_dict  # noqa: E402
 
 OUT = HERE / "output"
@@ -106,7 +106,7 @@ def tornado_md(rows, top: int = 6) -> str:
 
 def failure_md(mc_rows, regions, grid) -> str:
     fail = md_table(({"type": r["type"], "tier": r["tier"],
-                      "nc": pct(1 - r["p_cash_payback_36"]) if r["tier"] > 0 else "n/a",
+                      "nc": pct(1 - r["p_cash_payback_36"]),
                       "ne": pct(1 - r["p_economic_payback_36"]),
                       "lab": pct(r["p_labour_exceeds_contribution"])} for r in mc_rows),
                     ("type", "tier", "nc", "ne", "lab"),
@@ -194,7 +194,15 @@ def main() -> int:
     h4 = hy004_ai_vs_traditional(cfg, samples, (0, 1000, 10000))
     h2 = hy002_compounding(cfg, samples, (0, 1000, 10000))
     h3 = hy003_pre_launch(cfg, samples, (0, 1000, 10000))
+    ue = paid_unit_economics(cfg)
     files = {
+        "paid_unit_economics.csv": csv_text(ue),
+        "paid_unit_economics.md": ("# Paid-channel unit economics (closed form)\n\n" + HEADER
+            + "CAC = CPC / (capture rate x conversion). LTV = (price / churn + first-order value) x gross margin, "
+              "undiscounted, no horizon cap. 'Optimistic'/'pessimistic' put every input at its favourable / "
+              "unfavourable bound simultaneously — an extreme envelope, not a confidence interval. For "
+              "stock-converting types (publication, open-core) the steady-state paid share is used as conversion.\n\n"
+            + md_table(ue, tuple(ue[0].keys()))),
         "base_case.csv": csv_text(base), "base_case.md": base_md(base),
         "monte_carlo_summary.csv": csv_text(mc), "monte_carlo_summary.md": mc_md(mc),
         "tornado.csv": csv_text(tor), "tornado.md": tornado_md(tor),

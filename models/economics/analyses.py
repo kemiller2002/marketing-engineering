@@ -110,10 +110,11 @@ def monte_carlo(cfg: Config, samples: Mapping) -> tuple[dict, ...]:
     def row(key: str, tier: int) -> dict:
         m = run_metrics(cfg, samples[key], tier)
         cp = nan_inf(m["cash_payback_month"])
+        rev, na = cfg.types[key].revenue, float("nan")
         r = {"type": key, "tier": tier, "draws": cfg.mc_draws,
-             "p_cash_payback_36": float(np.mean(np.isfinite(cp))) if tier > 0 else float("nan"),
-             "p_economic_payback_36": float(np.mean(np.isfinite(m["economic_payback_month"]))),
-             "p_labour_exceeds_contribution": float(np.mean(m["labour_exceeds_contribution"])),
+             "p_cash_payback_36": float(np.mean(np.isfinite(cp))) if tier > 0 and rev else na,
+             "p_economic_payback_36": float(np.mean(np.isfinite(m["economic_payback_month"]))) if rev else na,
+             "p_labour_exceeds_contribution": float(np.mean(m["labour_exceeds_contribution"])) if rev else na,
              "p_net_economic_positive": float(np.mean(m["net_economic"] > 0))}
         for f in MC_FIELDS:
             x = nan_inf(m[f]) if "month" in f else m[f]
@@ -241,3 +242,26 @@ def hy003_pre_launch(cfg: Config, samples: Mapping, tiers: Sequence[int]) -> tup
                     p_early_better_net_economic=float(np.mean(em["net_economic"] > lm["net_economic"])),
                     p_early_more_customers=float(np.mean(em["customers_active_end"] > lm["customers_active_end"])))
     return tuple(row(k, t) for k in sorted(cfg.types) for t in tiers)
+
+
+# ---------------------------------------------------------------- paid-channel unit economics
+
+def paid_unit_economics(cfg: Config) -> tuple[dict, ...]:
+    """Closed-form paid-channel CAC vs contribution LTV at base and at the tornado bounds
+    most favourable / least favourable to the business (one draw of each, not a CI)."""
+    def calc(p: Mapping) -> tuple[float, float]:
+        conv = p["new_audience_conversion"] + p["stock_paid_share"] * (p["capture_rate"] > 0)
+        cac = p["cpc"] / (p["capture_rate"] * conv) if conv > 0 else math.inf
+        ltv = (p["price_monthly"] / p["churn_monthly"] + p["upfront_revenue"]) * p["gross_margin"] \
+            if p["churn_monthly"] > 0 else 0.0
+        return cac, ltv
+
+    def row(bt: BusinessType) -> dict:
+        base = base_params(bt)
+        good = {k: (d.low if k in ("cpc", "churn_monthly") else d.high) for k, d in bt.dists.items()}
+        bad = {k: (d.high if k in ("cpc", "churn_monthly") else d.low) for k, d in bt.dists.items()}
+        (c0, l0), (c1, l1), (c2, l2) = calc(base), calc(good), calc(bad)
+        return dict(type=bt.key, paid_cac_base=c0, ltv_base=l0, ltv_to_cac_base=l0 / c0,
+                    paid_cac_optimistic=c1, ltv_optimistic=l1, ltv_to_cac_optimistic=l1 / c1,
+                    paid_cac_pessimistic=c2, ltv_pessimistic=l2, ltv_to_cac_pessimistic=l2 / c2)
+    return tuple(row(bt) for bt in cfg.types.values() if bt.revenue)
