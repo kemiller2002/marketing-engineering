@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kemiller2002/marketing-engineering/schemas/evidence.schema.json",
+  "title": "Marketing Engineering evidence / claim record",
+  "description": "One entry of a data/evidence/<ws>.yaml list. A claim with its epistemic kind and links. Links are authored on the evidence side (supports/contradicts/qualifies); hypothesis-side lists are derived (EKS relationship model). Reference existence and the unverified-recall overclaim rule are corpus checks performed by tools/validate.py, not by this schema. Praxis evidence_type is derived from 'kind' (see methodology/knowledge-specification.md), not stored.",
+  "type": "object",
+  "required": ["id", "claim", "kind", "sources", "confidence"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"},
+    "claim": {"type": "string", "minLength": 1, "description": "The claim exactly as supported; paraphrase rather than long quotation."},
+    "kind": {"enum": ["observation", "source-reported-claim", "inference", "model-output", "literature-finding"]},
+    "sources": {"type": "array", "items": {"type": "string", "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"}, "minItems": 1, "uniqueItems": true},
+    "derived_from": {"type": "array", "items": {"type": "string", "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"}, "uniqueItems": true, "description": "Optional: evidence an inference or model output was derived from."},
+    "supports": {"$ref": "#/$defs/hypothesisRefs"},
+    "contradicts": {"$ref": "#/$defs/hypothesisRefs"},
+    "qualifies": {"$ref": "#/$defs/hypothesisRefs"},
+    "counterclaims": {"type": "array", "items": {"type": "string", "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"}, "uniqueItems": true, "description": "Optional: evidence records asserting an incompatible claim. Both stay recorded; neither is deleted."},
+    "confidence": {"enum": ["very-low", "low", "medium", "high"], "description": "Confidence that the claim as worded is true; not source quality."},
+    "limitations": {"type": "string"},
+    "date_observed": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "valid_until": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "Optional freshness horizon for time-sensitive claims (follower counts, prices, platform rules)."},
+    "subjects": {"type": "array", "items": {"type": "string"}, "description": "Optional typed subject references, e.g. company:<slug>, audience:<slug>, channel:<slug>, ART-/DA-/EA- ids."}
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"const": "model-output"}}, "required": ["kind"]},
+     "then": {"properties": {"supports": {"maxItems": 0}}},
+     "description": "No simulation or model output is real-world validation: model outputs may qualify but not support hypotheses."}
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "hypothesisRefs": {"type": "array", "items": {"type": "string", "pattern": "^HY-ME-2026-[0-9]{3,4}$"}, "uniqueItems": true}
+  }
+}

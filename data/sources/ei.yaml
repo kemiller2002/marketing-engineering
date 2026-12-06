@@ -1,0 +1,876 @@
+# Workstream EI (Echelon integration) sources. Public Echelon repositories read locally at the
+# commit in each URL on 2026-12-06. See methodology/record-conventions.md.
+- id: SRC-EI-001
+  title: Mercatus README (purpose, core loop, requirements index)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-002
+  title: Mercatus project charter (intended users, first slice, exclusions)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/PROJECT-CHARTER.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-003
+  title: Mercatus product requirements PRD-01..PRD-32
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/PRODUCT-REQUIREMENTS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-004
+  title: Mercatus domain state model DSM-01..DSM-23
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/DOMAIN-STATE-MODEL.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-005
+  title: Mercatus portfolio commercial requirements PCR-01..PCR-34
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/PORTFOLIO-COMMERCIAL-REQUIREMENTS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-006
+  title: Mercatus integration requirements INT-01..INT-22
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/INTEGRATION-REQUIREMENTS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-007
+  title: Mercatus commercial experiments and falsification plan CEX-01..CEX-10
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/COMMERCIAL-EXPERIMENTS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-008
+  title: Mercatus commercial learning state model CLS-01..CLS-10
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/COMMERCIAL-LEARNING-STATE.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-009
+  title: Mercatus current state (implementation status)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/context/CURRENT-STATE.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date. Point-in-time
+    status statement; may lag the code.'
+  workstreams:
+  - EI
+- id: SRC-EI-010
+  title: Mercatus F# domain core (Core, Evidence, Hypotheses, Commercial, Obligations)
+  url: https://github.com/kemiller2002/mercatus/tree/52665453892b7174e07dadfc1c20ddbeb29577d6/src/domain
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date. Read
+    module and type declarations only; tests not executed in this session.'
+  workstreams:
+  - EI
+- id: SRC-EI-011
+  title: Mercatus legacy Marketing OS requirements LEG-01..LEG-12
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/LEGACY-MARKETING-OS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-012
+  title: Mercatus implementation plan (IMP-03 knowledge graph, IMP-04 signal engine, IMP-05 commercial memory)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/IMPLEMENTATION-PLAN.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-013
+  title: Mercatus efficiency and scale requirements EFF-01..
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/EFFICIENCY-AND-SCALE.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-014
+  title: Echelon Registry README (architectural invariant, integration boundary)
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-015
+  title: Echelon Registry systems.json (echelon.system/v1)
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/registry/systems.json
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-016
+  title: Echelon Registry systems-v2.json (canonical identities, provides, plannedCapabilities)
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/registry/systems-v2.json
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-017
+  title: Echelon Integration Standard v1
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/spec/echelon-integration-standard.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-018
+  title: Registry system responsibility and capability ownership matrices (PF-ANL-001, provisional)
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/portfolio/analysis/responsibility-and-capability-matrix.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date. Self-declared
+    provisional analysis built from repository documentation, not verified operation.'
+  workstreams:
+  - EI
+- id: SRC-EI-019
+  title: Registry portfolio repositories inventory
+  url: https://github.com/kemiller2002/echelon-registry/blob/f26c9b7ce8da71989213e50bcc59192516e853ec/portfolio/repositories.json
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-registry
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (f26c9b7), not the original authoring date. Descriptive
+    inventory; purposes are summaries of each repository''s own documents.'
+  workstreams:
+  - EI
+- id: SRC-EI-020
+  title: EDF README (source of truth, evidence maturity)
+  url: https://github.com/kemiller2002/echelon-diagnostic-framework/blob/2ec513eea083ffcba24141e093331c9272d35180/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-diagnostic-framework
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (2ec513e), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-021
+  title: EDF framework orientation and evidence boundary
+  url: https://github.com/kemiller2002/echelon-diagnostic-framework/blob/2ec513eea083ffcba24141e093331c9272d35180/docs/edf/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-diagnostic-framework
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (2ec513e), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-022
+  title: EDF specification v0.3
+  url: https://github.com/kemiller2002/echelon-diagnostic-framework/blob/2ec513eea083ffcba24141e093331c9272d35180/docs/edf/specification.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-diagnostic-framework
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (2ec513e), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-023
+  title: Echelon Signal project charter
+  url: https://github.com/kemiller2002/signal/blob/20afb0f699539168b24405bf3ea0c8a2ffc30ada/PROJECT-CHARTER.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/signal
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (20afb0f), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-024
+  title: Echelon Signal current state (requirement coverage)
+  url: https://github.com/kemiller2002/signal/blob/20afb0f699539168b24405bf3ea0c8a2ffc30ada/context/CURRENT-STATE.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/signal
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (20afb0f), not the original authoring date. Point-in-time
+    status statement.'
+  workstreams:
+  - EI
+- id: SRC-EI-025
+  title: Praxis README (work protocol, research records, provenance)
+  url: https://github.com/kemiller2002/praxis/blob/1ddcb55229a5e8d1901186640eaf254a34ed2a3a/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/praxis
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (1ddcb55), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-026
+  title: Praxis record schemas (artifact-metadata, hypothesis, evidence, experiment, theory)
+  url: https://github.com/kemiller2002/praxis/tree/1ddcb55229a5e8d1901186640eaf254a34ed2a3a/schemas
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/praxis
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (1ddcb55), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-027
+  title: Praxis evidence record using evidence_type outside the schema enum
+  url: https://github.com/kemiller2002/praxis/blob/1ddcb55229a5e8d1901186640eaf254a34ed2a3a/research/evidence/EV-FE-2026-B003--framework-engineering-current-maturity.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/praxis
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (1ddcb55), not the original authoring date. Single
+    example of corpus drift; counts were obtained by grep in this session.'
+  workstreams:
+  - EI
+- id: SRC-EI-028
+  title: Praxis execution orchestration requirements
+  url: https://github.com/kemiller2002/praxis/blob/1ddcb55229a5e8d1901186640eaf254a34ed2a3a/requirements/EXECUTION-ORCHESTRATION.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/praxis
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (1ddcb55), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-029
+  title: Praxis execution telemetry schema
+  url: https://github.com/kemiller2002/praxis/blob/1ddcb55229a5e8d1901186640eaf254a34ed2a3a/schemas/execution-telemetry.schema.json
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/praxis
+  published: '2026-12-04'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (1ddcb55), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-030
+  title: Ordo (SDE) architecture and executable Ordo
+  url: https://github.com/kemiller2002/ordo/blob/ced30e37b7cf8b5df1a9083f4d3a1d37bbdb5910/context/ARCHITECTURE.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/ordo
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (ced30e3), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-031
+  title: Ordo (State Directed Engineering) project charter
+  url: https://github.com/kemiller2002/ordo/blob/ced30e37b7cf8b5df1a9083f4d3a1d37bbdb5910/PROJECT-CHARTER.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/ordo
+  published: '2026-12-03'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (ced30e3), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-032
+  title: Dokimos README (code-quality evidence)
+  url: https://github.com/kemiller2002/dokimos/blob/3cbb1dfa7cfdb609b9dab7292251e965901ae081/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/dokimos
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (3cbb1df), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-033
+  title: Echelon Knowledge Store README
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-034
+  title: EKS-RESEARCH-2026-001 executive report
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/strategy/executive-report.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date. Single
+    model family; short Q&A tasks; self-assessed PARTIALLY COMPLETE.'
+  workstreams:
+  - EI
+- id: SRC-EI-035
+  title: EKS recommended architecture (compiler-first, Markdown canonical)
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/strategy/recommended-architecture.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date. Experimental,
+    staged recommendation.'
+  workstreams:
+  - EI
+- id: SRC-EI-036
+  title: EKS accepted ideas
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/findings/accepted-ideas.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-037
+  title: EKS rejected ideas
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/findings/rejected-ideas.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-038
+  title: EKS epistemic model (claims vs evidence, derived standing)
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/architecture/epistemic-model.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-039
+  title: EKS relationship model (typed relations, propagation direction)
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/architecture/relationship-model.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-040
+  title: EKS cross-repository model (repo:ID, federation)
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/architecture/cross-repository-model.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-041
+  title: EKS evaluation of F# records as knowledge format
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/formats/fsharp-records.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-042
+  title: EKS portfolio integration requirements (KSI, proposed)
+  url: https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/portfolio-integration/requirements.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-knowledge-store
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (8305b8b), not the original authoring date. Proposed
+    requirements; nothing measured.'
+  workstreams:
+  - EI
+- id: SRC-EI-043
+  title: Echelon Foundry repository README
+  url: https://github.com/kemiller2002/echelon-foundry/blob/6391ae48c5510f37eb9f1a1a8f9929593b5d53d6/README.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-foundry
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (6391ae4), not the original authoring date. README
+    describes only Praxis scaffolding; site purpose taken from Registry inventory.'
+  workstreams:
+  - EI
+- id: SRC-EI-044
+  title: Echelon Foundry site page describing the Clarity reasoning model
+  url: https://github.com/kemiller2002/echelon-foundry/blob/6391ae48c5510f37eb9f1a1a8f9929593b5d53d6/src/pages/helixnote.html
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-foundry
+  published: '2026-11-26'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (6391ae4), not the original authoring date. Marketing
+    page; describes intent, not verified capability.'
+  workstreams:
+  - EI
+- id: SRC-EI-045
+  title: Mercatus portfolio go-to-market scenarios (describes Clarity's role)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/requirements/PORTFOLIO-GTM-SCENARIOS.md
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-046
+  title: Mercatus evidence schema (byte-identical to Praxis)
+  url: https://github.com/kemiller2002/mercatus/blob/52665453892b7174e07dadfc1c20ddbeb29577d6/schemas/evidence.schema.json
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/mercatus
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Repository documents describe the maintainer's own system; authoritative for stated scope
+    and requirements, weak for claims of effectiveness.
+  limitations: '''published'' is the date of the HEAD commit read (5266545), not the original authoring date.'
+  workstreams:
+  - EI
+- id: SRC-EI-047
+  title: Clarity repository (kemiller2002/clarity)
+  url: https://github.com/kemiller2002/clarity
+  author: unknown
+  publisher: GitHub kemiller2002/clarity
+  published: unknown
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: unavailable
+  confidence: very-low
+  conflicts_of_interest: n/a
+  limitations: Not accessible to this session; contents not read. The Registry names 'clarity-service' and 'clarity-framework'
+    repositories instead; whether kemiller2002/clarity exists or is private is unknown. Nothing about Clarity may
+    rest on this record.
+  workstreams:
+  - EI
+- id: SRC-EI-048
+  title: EDF comparative program benchmark corpus (synthetic cases, transcripts)
+  url: https://github.com/kemiller2002/echelon-diagnostic-framework/tree/2ec513eea083ffcba24141e093331c9272d35180/research/2026-comparative-program
+  author: Echelon Foundry (repository maintainers)
+  publisher: GitHub kemiller2002/echelon-diagnostic-framework
+  published: '2026-11-30'
+  accessed: '2026-12-06'
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: Maintainer's own benchmark of its own framework.
+  limitations: "Only searched by keyword in this session (grep for marketing/commercial terms); REPORT.md not read in full. 'published' is the HEAD commit date."
+  workstreams: [EI]

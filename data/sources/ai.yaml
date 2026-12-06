@@ -1,0 +1,445 @@
+# Workstream F (AI) — AI-native operations & organizational design. Sources.
+# All entries retrieved 2026-12-06 unless stated. "partially-verified" = abstract or
+# publisher summary read, full text not read. Numbers recorded only as retrieved.
+
+- id: SRC-AI-001
+  title: "Experimental evidence on the productivity effects of generative artificial intelligence"
+  url: https://doi.org/10.1126/science.adh2586
+  author: "Noy, Shakked; Zhang, Whitney"
+  publisher: Science
+  published: 2023-07-13
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract read via Europe PMC (publisher page returned 403). Online, short, incentivized mid-level writing tasks (n=453); not marketing campaigns; quality is grader-rated, not market outcome."
+  workstreams: [AI]
+
+- id: SRC-AI-002
+  title: "Generative AI at Work (NBER Working Paper 31161)"
+  url: https://www.nber.org/papers/w31161
+  author: "Brynjolfsson, Erik; Li, Danielle; Raymond, Lindsey R."
+  publisher: National Bureau of Economic Research
+  published: 2023-04
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified on page."
+  limitations: "NBER abstract page read; NBER page states later publication in Quarterly Journal of Economics (2025), journal version not read. Single firm, single tool, customer-support setting (5,179 agents)."
+  workstreams: [AI]
+
+- id: SRC-AI-003
+  title: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality (HBS Working Paper 24-013)"
+  url: https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf
+  author: "Dell'Acqua, F.; McFowland III, E.; Mollick, E.; Lifshitz-Assaf, H.; Kellogg, K. C.; Rajendran, S.; Krayer, L.; Candelon, F.; Lakhani, K. R."
+  publisher: Harvard Business School (working paper)
+  published: 2023-09-22
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Conducted with Boston Consulting Group; three BCG co-authors; Lakhani discloses advisory role to BCG."
+  limitations: "Working-paper version read (abstract, PDF). A later journal version (Organization Science) was reported by search results but not retrieved. Pre-registered; 758 consultants; consulting tasks, not marketing execution."
+  workstreams: [AI]
+
+- id: SRC-AI-004
+  title: "Generative AI enhances individual creativity but reduces the collective diversity of novel content"
+  url: https://doi.org/10.1126/sciadv.adn5290
+  author: "Doshi, Anil R.; Hauser, Oliver P."
+  publisher: Science Advances
+  published: 2024-07-12
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract read via Europe PMC. Online experiment on short stories, not advertising; effect sizes not recorded here because only the abstract was read."
+  workstreams: [AI, CE]
+
+- id: SRC-AI-005
+  title: "AI models collapse when trained on recursively generated data"
+  url: https://doi.org/10.1038/s41586-024-07566-y
+  author: "Shumailov, I.; Shumaylov, Z.; Zhao, Y.; Papernot, N.; Anderson, R.; Gal, Y."
+  publisher: Nature
+  published: 2024-07-24
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract read via Europe PMC. Concerns model training on synthetic data, not marketing; relevance to marketing knowledge bases is by analogy (inference)."
+  workstreams: [AI]
+
+- id: SRC-AI-006
+  title: "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation"
+  url: https://doi.org/10.1093/pnasnexus/pgae403
+  author: "Altay, Sacha; Gilardi, Fabrizio"
+  publisher: PNAS Nexus
+  published: 2024-10-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract read via Europe PMC. News headlines, not ads; perceived accuracy and sharing intention, not purchase. Two preregistered experiments, N=4,976 (US/UK)."
+  workstreams: [AI, BS]
+
+- id: SRC-AI-007
+  title: "AI in disguise – How AI-generated ads' visual cues shape consumer perception and performance (working paper)"
+  url: https://www.columbia.edu/~on2110/Papers/AI_in_disguise.pdf
+  author: "Exner, Yannick; Hartmann, Jochen; Netzer, Oded; Zhang, Shunyuan"
+  publisher: "Working paper (TUM / Columbia / HBS)"
+  published: 2025-01-14
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Data from a partner ad platform that offers the GenAI tool studied (platform not named in abstract)."
+  limitations: "Abstract and introduction read. Quasi-experimental (advertiser opt-in to tool; selection possible). Display ads only; CTR, not sales."
+  workstreams: [AI, CE]
+
+- id: SRC-AI-008
+  title: "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance (arXiv:2503.18238)"
+  url: https://arxiv.org/abs/2503.18238
+  author: "Ju, Harang; Aral, Sinan"
+  publisher: arXiv
+  published: 2025-03-23
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "arXiv abstract page read (v4 revised 2026-10-15 per page). Not peer-reviewed as read. Ads on X; ~5M impressions; CTR/CPC outcomes, not sales."
+  workstreams: [AI, CE]
+
+- id: SRC-AI-009
+  title: "The AI Advertising Paradox (NYU Stern faculty research summary of Ghose, Lee, Todri, Adamopoulos, 'The Impact of Visual Generative AI on Advertising Effectiveness')"
+  url: https://www.stern.nyu.edu/experience-stern/faculty-research/ai-advertising-paradox.md
+  author: NYU Stern School of Business
+  publisher: NYU Stern
+  published: 2025-11-06
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Institutional summary promoting own faculty research."
+  limitations: "Summary only; study design and sample size not stated on page; underlying paper not retrieved."
+  workstreams: [AI]
+
+- id: SRC-AI-010
+  title: "AI-Generated Ads Outperform Human Designers in Live Campaign, Advantage Holds 18 Months Later (INFORMS press release on Daviet & Nishimura, Marketing Science)"
+  url: https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Generated-Ads-Outperform-Human-Designers-in-Live-Campaign-Advantage-Holds-18-Months-Later
+  author: INFORMS
+  publisher: INFORMS
+  published: 2026-08-04
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Publisher press release promoting its journal article."
+  limitations: "Press release; sample sizes/impressions not stated; single firm, one platform, one human designer benchmark. Search results showed a second INFORMS release with differently framed figures; not reconciled."
+  workstreams: [AI]
+
+- id: SRC-AI-011
+  title: "Signal competition in AI-generated retail advertising: Credibility, eeriness, and trust formation"
+  url: https://doi.org/10.1016/j.actpsy.2026.107561
+  author: "Phan, K. D.; Truong-Dinh, B. Q."
+  publisher: Acta Psychologica
+  published: 2026-08-03
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract only. Cross-sectional PLS-SEM survey (N=412, US quota sample); associative, not causal."
+  workstreams: [AI, BS]
+
+- id: SRC-AI-012
+  title: "AI-Generated Content Disclosure and Prolonged Short-Video Engagement: A Heuristic-Systematic Risk-Trust Model Among Late-Adolescent and Emerging-Adult TikTok Users"
+  url: https://doi.org/10.3390/bs16071179
+  author: "Xiao, Y.; Du, J.; Ding, Y.; Zhang, M.; Jiang, Y.; Yang, Y.; Liu, J."
+  publisher: Behavioral Sciences (MDPI)
+  published: 2026-07-13
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract only. Online experiment, N=720 aged 18-24; intentions, not behavior."
+  workstreams: [AI, BS]
+
+- id: SRC-AI-013
+  title: "Trust and Deception in AI-Generated Advertising: The Double-Edged Role of AI Realism, Disclosure, and Consumer AI Literacy (preprint)"
+  url: https://doi.org/10.21203/rs.3.rs-10571464/v1
+  author: "Park, H.; Jeon, J."
+  publisher: Research Square
+  published: 2026-11-09
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Unreviewed preprint, abstract only. 2x2 experiment, N=224; fictitious supplement ad; key three-way interaction not significant."
+  workstreams: [AI, BS]
+
+- id: SRC-AI-014
+  title: "Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials"
+  url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
+  author: Federal Trade Commission
+  publisher: Federal Trade Commission
+  published: 2024-08-14
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Regulator describing its own rule."
+  limitations: "Press release, not the Federal Register text; effective date stated as 60 days after FR publication (date not on page). Subsequent amendments or litigation not checked."
+  workstreams: [AI]
+
+- id: SRC-AI-015
+  title: "FTC Announces Crackdown on Deceptive AI Claims and Schemes (Operation AI Comply)"
+  url: https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes
+  author: Federal Trade Commission
+  publisher: Federal Trade Commission
+  published: 2024-09-25
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Regulator describing its own enforcement; allegations, not adjudicated findings (Rytr vote 3-2)."
+  limitations: "Later disposition of each matter not checked."
+  workstreams: [AI]
+
+- id: SRC-AI-016
+  title: "EU AI Act Article 50: Transparency Obligations for Providers and Deployers of Certain AI Systems (consolidated text, AI Act Explorer)"
+  url: https://artificialintelligenceact.eu/article/50/
+  author: Future of Life Institute (site operator)
+  publisher: artificialintelligenceact.eu
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Unofficial reproduction of the Regulation (EU) 2024/1689 text."
+  limitations: "Not EUR-Lex. Page states application from 2 August 2026; whether any 'digital omnibus' amendment changed Article 50 timing or scope was NOT checked (search budget exhausted). Verify against EUR-Lex before relying on it."
+  workstreams: [AI]
+
+- id: SRC-AI-017
+  title: "YouTube Help: Disclosing use of altered or synthetic content"
+  url: https://support.google.com/youtube/answer/14328491
+  author: YouTube
+  publisher: Google
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Platform policy."
+  limitations: "Read via automated page extraction; policies change frequently."
+  workstreams: [AI, DE]
+
+- id: SRC-AI-018
+  title: "TikTok Community Guidelines: Integrity and Authenticity (Edited Media and AI-Generated Content)"
+  url: https://www.tiktok.com/community-guidelines/en/integrity-authenticity
+  author: TikTok
+  publisher: TikTok
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Platform policy."
+  limitations: "TikTok support article on AIGC labeling failed to load; community-guidelines text read instead. Ad-specific policies not read."
+  workstreams: [AI, DE]
+
+- id: SRC-AI-019
+  title: "Meta: Our Approach to Labeling AI-Generated Content and Manipulated Media (with updates through 2026-12-02)"
+  url: https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
+  author: Meta
+  publisher: Meta
+  published: 2024-04-05
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Platform policy statement."
+  limitations: "Original post date inferred from URL path/page (April 2024); key update read is dated 2026-12-02. Ads-specific AI disclosure rules not read."
+  workstreams: [AI, DE]
+
+- id: SRC-AI-020
+  title: "Claude API pricing (Anthropic documentation)"
+  url: https://platform.claude.com/docs/en/about-claude/pricing
+  author: Anthropic
+  publisher: Anthropic
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Vendor price list; this research agent runs on an Anthropic model."
+  limitations: "One vendor only; other vendors' current prices not retrieved. Prices change; valid as of access date."
+  workstreams: [AI, EC]
+
+- id: SRC-AI-021
+  title: "BLS Occupational Outlook Handbook: Advertising, Promotions, and Marketing Managers (pay, May 2025)"
+  url: https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm
+  author: U.S. Bureau of Labor Statistics
+  publisher: U.S. Bureau of Labor Statistics
+  published: unknown
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Read via automated page summarization (direct OES table pages blocked bots). Wages only, no benefits/taxes; US national; values should be re-checked against OEWS tables."
+  workstreams: [AI, EC]
+
+- id: SRC-AI-022
+  title: "BLS Occupational Outlook Handbook: Market Research Analysts (pay, May 2025)"
+  url: https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm
+  author: U.S. Bureau of Labor Statistics
+  publisher: U.S. Bureau of Labor Statistics
+  published: unknown
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Read via automated page summarization. OEWS occupation 13-1161 covers market research analysts and marketing specialists jointly (category definition from recall; not re-verified this session)."
+  workstreams: [AI, EC]
+
+- id: SRC-AI-023
+  title: "Vectara Hallucination Leaderboard (HHEM), README, last updated 2026-11-30"
+  url: https://github.com/vectara/hallucination-leaderboard
+  author: Vectara
+  publisher: GitHub
+  published: 2026-11-30
+  accessed: 2026-12-06
+  source_type: repository
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor-run benchmark using its own hallucination-evaluation model."
+  limitations: "Measures hallucination in document summarization judged by an automated model (HHEM), not open-ended marketing claims; ~120 models listed."
+  workstreams: [AI]
+
+- id: SRC-AI-024
+  title: "Air Canada found liable for chatbot's bad advice on plane tickets (CBC News)"
+  url: https://www.cbc.ca/amp/1.7116416
+  author: "Proctor, Jason"
+  publisher: CBC News
+  published: 2024-02-15
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "AMP version of the article retrieved; tribunal decision itself (Moffatt v. Air Canada, BC CRT) returned 403. Small-claims decision; not binding precedent."
+  workstreams: [AI]
+
+- id: SRC-AI-025
+  title: "McDonald's Pulls AI Christmas Ad After Mockery Over 'Creepy' Holiday Scenes (eWeek)"
+  url: https://www.eweek.com/news/mcdonalds-pulls-ai-christmas-ad/
+  author: "Abdullahi, Aminu"
+  publisher: eWeek
+  published: 2025-12-10
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Trade press; relies on social-media reactions and a company statement to Newsweek; no measured commercial impact."
+  workstreams: [AI]
+
+- id: SRC-AI-026
+  title: "Why a McDonald's holiday ad in the Netherlands sparked backlash (Deseret News)"
+  url: https://www.deseret.com/business/2025/12/15/mcdonalds-faced-backlash-for-ai-advert/
+  author: "Neff, Emma"
+  publisher: Deseret News
+  published: 2025-12-15
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Corroborates SRC-AI-025; cites a McDonald's Netherlands statement to BBC News (not retrieved)."
+  workstreams: [AI]

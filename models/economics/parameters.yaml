@@ -1,0 +1,307 @@
+# Parameters for the Workstream G (EC) marketing-economics models.
+#
+# Every entry carries `source`: either one or more SRC-EC-… IDs (see data/sources/ec.yaml)
+# or the literal string "assumption". Where a range is "informed by" a source but the
+# exact numbers are our own choice, source reads "assumption (informed by SRC-…)".
+#
+# Distribution kinds:
+#   triangular: {low, mode, high}        base case = mode; tornado = low/high
+#   lognormal:  {median, sigma}          base case = median; tornado = p10/p90
+#   fixed:      {value}                  not varied
+#
+# All money in USD per month unless stated. "Visitors" are people reaching an owned
+# surface (site, store page, repo). "Audience" is the owned/retained pool (email list,
+# free users, leads, adopters). "Customers" are paying accounts.
+
+global:
+  months: 36
+  mc_draws: 10000
+  seed: 20261206
+  tiers: [0, 100, 500, 1000, 5000, 10000, 50000]
+  # Software cost by cash tier (email/newsletter platform, analytics, design, CRM).
+  software_cost_by_tier:
+    values: {0: 0, 100: 40, 500: 100, 1000: 150, 5000: 400, 10000: 800, 50000: 2500}
+    source: "assumption (informed by SRC-EC-027: newsletter platforms ~$39-49/mo entry, free tiers to 2.5k-10k subscribers)"
+  experiment:
+    mde_relative: 0.20       # detect a 20% relative lift
+    alpha: 0.05              # two-sided
+    power: 0.80
+    source: "assumption (conventional settings; formula is the standard normal-approximation two-proportion test)"
+  pre_launch:
+    launch_month: 7          # product becomes sellable in month 7 (HY-003 scenario)
+    source: assumption
+  parameters:
+    founder_hours_month: {dist: triangular, low: 20, mode: 40, high: 80, source: assumption,
+      note: "Founder/operator hours per month on marketing (content + selling)."}
+    founder_wage: {dist: triangular, low: 30, mode: 79.70, high: 120,
+      source: "SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption",
+      note: "Opportunity cost per founder hour. Valued separately from cash."}
+    content_hours_share: {dist: fixed, value: 0.6, source: assumption,
+      note: "Share of founder marketing hours on content; remainder on selling/onboarding."}
+    hours_per_unit_manual: {dist: triangular, low: 2, mode: 4, high: 8, source: assumption,
+      note: "Founder hours per content unit (~1,200-word article or equivalent) without AI."}
+    ai_time_multiplier: {dist: triangular, low: 0.3, mode: 0.5, high: 0.9, source: assumption,
+      note: "Hours with AI / hours without. No retrieved source; central to HY-ME-2026-004."}
+    ai_cost_per_unit: {dist: triangular, low: 0.05, mode: 0.5, high: 3.0,
+      source: "assumption (informed by SRC-EC-004: Sonnet 5 $2/$10, Opus 5.5 $4/$20, Haiku 5.5 $0.10/$0.50 per MTok in/out; ~100k in + 20k out tokens per unit assumed)",
+      note: "API compute per content unit."}
+    ai_baseline_monthly: {dist: fixed, value: 20, source: assumption,
+      note: "Minimum monthly AI spend (subscription/API floor) when AI is funded."}
+    free_ai_fraction: {dist: fixed, value: 0.5, source: assumption,
+      note: "Share of the AI time saving available from free tiers when AI cannot be funded from cash ($0 tier)."}
+    freelance_per_word: {dist: triangular, low: 0.05, mode: 0.15, high: 0.40,
+      source: "SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"}
+    words_per_unit: {dist: fixed, value: 1200, source: assumption}
+    ai_quality_penalty: {dist: triangular, low: 0.0, mode: 0.05, high: 0.25, source: assumption,
+      note: "Fractional reduction of organic yield for AI-assisted content (trust/quality). Only applied when AI-native."}
+    creator_cost_per_1k: {dist: triangular, low: 2, mode: 10, high: 40,
+      source: "assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)",
+      note: "Creator fee per 1,000 followers per sponsored post."}
+    creator_follower_to_visit: {dist: triangular, low: 0.0005, mode: 0.002, high: 0.01, source: assumption,
+      note: "Visitors generated per follower per sponsored post."}
+
+types:
+  consumer_app:
+    label: "Consumer subscription app"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 5, mode: 8, high: 15,
+        source: "SRC-EC-001 (median monthly price $8; weekly $5-5.90; yearly $34.80)"}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.70, mode: 0.80, high: 0.85, source: assumption,
+        note: "App-store fees and hosting; store fee schedule not retrieved."}
+      churn_monthly: {dist: triangular, low: 0.08, mode: 0.15, high: 0.30,
+        source: "assumption (informed by SRC-EC-001: year-1 realized LTV per payer median $23 vs $8/mo median price)"}
+      cpc: {dist: triangular, low: 0.70, mode: 1.09, high: 1.92,
+        source: "SRC-EC-008, SRC-EC-030 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92)"}
+      capture_rate: {dist: triangular, low: 0.20, mode: 0.35, high: 0.60, source: assumption,
+        note: "Click -> install."}
+      new_audience_conversion: {dist: triangular, low: 0.01, mode: 0.02, high: 0.107,
+        source: "SRC-EC-001 (download-to-paid D35: overall median 2.0%, freemium 2.1%, hard paywall 10.7%)"}
+      stock_conversion: {dist: fixed, value: 0.0, source: assumption,
+        note: "Most trials start on install day (SRC-EC-001), so late conversion of the free pool is set to zero."}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.10, mode: 0.20, high: 0.35,
+        source: "assumption (informed by SRC-EC-012: AppsFlyer D30 retention 2-4%)",
+        note: "Monthly loss of free users who could refer others."}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.005, high: 0.03, source: assumption}
+      customer_referral: {dist: triangular, low: 0.0, mode: 0.05, high: 0.20, source: assumption}
+      organic_yield: {dist: lognormal, median: 40, sigma: 1.0, source: assumption,
+        note: "Visitors in the month a content unit (post/video) is published."}
+      evergreen_yield: {dist: lognormal, median: 2, sigma: 1.0, source: assumption,
+        note: "Visitors per month per unit already published (search/recommendation tail)."}
+      sales_delay: {dist: fixed, value: 0, source: assumption}
+      hours_per_customer: {dist: fixed, value: 0, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.60, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.25, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.15, source: assumption}
+
+  consumer_dtc:
+    label: "DTC physical product"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 4, mode: 8, high: 15, source: assumption,
+        note: "Repeat-purchase revenue per active customer per month."}
+      upfront_revenue: {dist: triangular, low: 40, mode: 60, high: 100, source: assumption,
+        note: "First-order value."}
+      gross_margin: {dist: triangular, low: 0.40, mode: 0.55, high: 0.70, source: assumption,
+        note: "After COGS, fulfilment, payment fees."}
+      churn_monthly: {dist: triangular, low: 0.10, mode: 0.20, high: 0.35, source: assumption,
+        note: "Monthly lapse of repeat buyers."}
+      cpc: {dist: triangular, low: 0.70, mode: 1.09, high: 1.92, source: "SRC-EC-008, SRC-EC-030"}
+      capture_rate: {dist: triangular, low: 0.03, mode: 0.06, high: 0.12, source: assumption,
+        note: "Visitor -> email/SMS capture or purchase."}
+      new_audience_conversion: {dist: triangular, low: 0.15, mode: 0.30, high: 0.50, source: assumption,
+        note: "Captured -> first purchase (implies ~1-6% visitor purchase rate)."}
+      stock_conversion: {dist: triangular, low: 0.002, mode: 0.005, high: 0.01, source: assumption}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.012, mode: 0.02, high: 0.03,
+        source: "assumption (informed by SRC-EC-016: ~23%/yr database decay, ~2%/mo)"}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.002, high: 0.01, source: assumption}
+      customer_referral: {dist: triangular, low: 0.0, mode: 0.05, high: 0.20, source: assumption}
+      organic_yield: {dist: lognormal, median: 40, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 2, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 0, source: assumption}
+      hours_per_customer: {dist: fixed, value: 0, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.55, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.30, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.15, source: assumption}
+
+  b2b_saas:
+    label: "Enterprise / B2B SaaS (sales-assisted)"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 200, mode: 500, high: 2000, source: assumption,
+        note: "ARPA; ACV $2.4k-24k."}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.70, mode: 0.78, high: 0.85, source: assumption}
+      churn_monthly: {dist: triangular, low: 0.007, mode: 0.012, high: 0.04,
+        source: "assumption (informed by SRC-EC-023: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22)"}
+      cpc: {dist: triangular, low: 5.26, mode: 9.39, high: 11.02,
+        source: "SRC-EC-002, SRC-EC-006 (Google Ads avg $5.26; B2B LinkedIn median $9.39, Google $9.76 in B2B sample); high is assumption"}
+      capture_rate: {dist: triangular, low: 0.007, mode: 0.014, high: 0.022,
+        source: "SRC-EC-007 (visitor->lead 0.7% PPC to 2.2% LinkedIn/2.1% SEO)"}
+      new_audience_conversion: {dist: triangular, low: 0.015, mode: 0.03, high: 0.05,
+        source: "SRC-EC-007 (product of stage rates: LinkedIn ~1.8%, email ~3.0%, SEO ~3.7%); high is assumption"}
+      stock_conversion: {dist: triangular, low: 0.0005, mode: 0.002, high: 0.005, source: assumption,
+        note: "Nurtured leads converting later."}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.015, mode: 0.022, high: 0.03,
+        source: "assumption (informed by SRC-EC-016)"}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.001, high: 0.005, source: assumption}
+      customer_referral: {dist: triangular, low: 0.0, mode: 0.02, high: 0.10, source: assumption}
+      organic_yield: {dist: lognormal, median: 60, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 8, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 3,
+        source: "assumption (informed by SRC-EC-028: ~95-day average SQL->closed-won, via secondary citation of Dreamdata)"}
+      hours_per_customer: {dist: triangular, low: 5, mode: 15, high: 40, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.70, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.05, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.25, source: assumption}
+
+  professional_services:
+    label: "Professional services (founder-delivered retainer)"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 2000, mode: 5000, high: 10000, source: assumption}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.30, mode: 0.45, high: 0.60, source: assumption,
+        note: "After delivery labour (contractors). Founder delivery time not separately valued."}
+      churn_monthly: {dist: triangular, low: 0.04, mode: 0.08, high: 0.15, source: assumption}
+      cpc: {dist: triangular, low: 5.0, mode: 8.58, high: 15.25,
+        source: "assumption (informed by SRC-EC-002: legal-services CPC $8.58; secondary report of $15.25 LinkedIn CPC for professional services)"}
+      capture_rate: {dist: triangular, low: 0.01, mode: 0.02, high: 0.04, source: assumption,
+        note: "Visitor -> inquiry/lead."}
+      new_audience_conversion: {dist: triangular, low: 0.05, mode: 0.12, high: 0.25, source: assumption}
+      stock_conversion: {dist: triangular, low: 0.0005, mode: 0.002, high: 0.006, source: assumption}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.015, mode: 0.022, high: 0.03, source: "assumption (informed by SRC-EC-016)"}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.001, high: 0.005, source: assumption}
+      customer_referral: {dist: triangular, low: 0.05, mode: 0.15, high: 0.40,
+        source: "assumption (informed by SRC-EC-026: referrals + direct outreach ~2/3 of new business)",
+        note: "Referred inquiries per active client per month."}
+      organic_yield: {dist: lognormal, median: 30, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 4, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 1, source: assumption}
+      hours_per_customer: {dist: triangular, low: 5, mode: 10, high: 25, source: assumption}
+      capacity: {dist: fixed, value: 6, source: assumption,
+        note: "Max concurrent clients a founder-led firm can deliver."}
+      alloc_paid: {dist: fixed, value: 0.50, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.0, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.50, source: assumption}
+
+  subscription:
+    label: "Consumer subscription / membership (non-app)"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 8, mode: 15, high: 30, source: assumption}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.40, mode: 0.60, high: 0.80, source: assumption}
+      churn_monthly: {dist: triangular, low: 0.04, mode: 0.068, high: 0.12,
+        source: "SRC-EC-014 (Recurly B2C average monthly churn 6.77%, 2021-22); range is assumption"}
+      cpc: {dist: triangular, low: 0.70, mode: 1.09, high: 1.92, source: "SRC-EC-008, SRC-EC-030"}
+      capture_rate: {dist: triangular, low: 0.05, mode: 0.10, high: 0.20, source: assumption}
+      new_audience_conversion: {dist: triangular, low: 0.03, mode: 0.08, high: 0.15, source: assumption}
+      stock_conversion: {dist: triangular, low: 0.002, mode: 0.005, high: 0.01, source: assumption}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.012, mode: 0.02, high: 0.03, source: "assumption (informed by SRC-EC-016)"}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.002, high: 0.01, source: assumption}
+      customer_referral: {dist: triangular, low: 0.0, mode: 0.03, high: 0.10, source: assumption}
+      organic_yield: {dist: lognormal, median: 40, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 3, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 0, source: assumption}
+      hours_per_customer: {dist: fixed, value: 0, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.60, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.20, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.20, source: assumption}
+
+  research_publication:
+    label: "Research publication (free newsletter + paid tier)"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 7, mode: 10, high: 27,
+        source: "SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27)"}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.85, mode: 0.90, high: 0.95, source: assumption,
+        note: "Platform + payment fees; fee schedules not retrieved."}
+      churn_monthly: {dist: triangular, low: 0.05, mode: 0.08, high: 0.133,
+        source: "SRC-EC-019 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI)"}
+      cpc: {dist: triangular, low: 0.70, mode: 1.09, high: 1.92, source: "SRC-EC-008, SRC-EC-030"}
+      capture_rate: {dist: triangular, low: 0.10, mode: 0.25, high: 0.45, source: assumption,
+        note: "Visitor -> free subscriber."}
+      new_audience_conversion: {dist: triangular, low: 0.0, mode: 0.002, high: 0.01, source: assumption}
+      stock_conversion: {dist: fixed, value: 0.0, source: assumption}
+      stock_paid_share: {dist: triangular, low: 0.003, mode: 0.0062, high: 0.0285,
+        source: "SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%)",
+        note: "Steady-state paid/free ratio; monthly free->paid rate = share x churn."}
+      audience_decay: {dist: triangular, low: 0.012, mode: 0.02, high: 0.03,
+        source: "assumption (informed by SRC-EC-016, SRC-EC-005: unsubscribe 0.22%/send)"}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.005, high: 0.02, source: assumption}
+      customer_referral: {dist: fixed, value: 0.0, source: assumption}
+      organic_yield: {dist: lognormal, median: 50, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 4, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 0, source: assumption}
+      hours_per_customer: {dist: fixed, value: 0, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.30, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.30, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.40, source: assumption}
+
+  open_source:
+    label: "Open-source initiative (adoption is the outcome)"
+    revenue: false
+    parameters:
+      price_monthly: {dist: fixed, value: 0, source: assumption}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: fixed, value: 0, source: assumption}
+      churn_monthly: {dist: fixed, value: 0, source: assumption}
+      cpc: {dist: triangular, low: 1.0, mode: 3.0, high: 9.39,
+        source: "assumption (informed by SRC-EC-006: B2B LinkedIn CPC $9.39 as upper bound)"}
+      capture_rate: {dist: triangular, low: 0.02, mode: 0.05, high: 0.15, source: assumption,
+        note: "Visitor -> active adopter (installs and keeps using)."}
+      new_audience_conversion: {dist: fixed, value: 0.0, source: assumption}
+      stock_conversion: {dist: fixed, value: 0.0, source: assumption}
+      stock_paid_share: {dist: fixed, value: 0.0, source: assumption}
+      audience_decay: {dist: triangular, low: 0.02, mode: 0.04, high: 0.08, source: assumption,
+        note: "Monthly loss of active adopters."}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.01, high: 0.04, source: assumption}
+      customer_referral: {dist: fixed, value: 0.0, source: assumption}
+      organic_yield: {dist: lognormal, median: 80, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 10, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 0, source: assumption}
+      hours_per_customer: {dist: fixed, value: 0, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.10, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.20, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.70, source: assumption}
+
+  open_core:
+    label: "Commercial open-core (adoption -> paid organizations)"
+    revenue: true
+    parameters:
+      price_monthly: {dist: triangular, low: 500, mode: 1000, high: 3000, source: assumption}
+      upfront_revenue: {dist: fixed, value: 0, source: assumption}
+      gross_margin: {dist: triangular, low: 0.70, mode: 0.78, high: 0.85, source: assumption}
+      churn_monthly: {dist: triangular, low: 0.007, mode: 0.015, high: 0.03, source: "assumption (informed by SRC-EC-023)"}
+      cpc: {dist: triangular, low: 1.0, mode: 3.0, high: 9.39, source: "assumption (informed by SRC-EC-006)"}
+      capture_rate: {dist: triangular, low: 0.02, mode: 0.05, high: 0.15, source: assumption}
+      new_audience_conversion: {dist: fixed, value: 0.0, source: assumption}
+      stock_conversion: {dist: fixed, value: 0.0, source: assumption}
+      stock_paid_share: {dist: triangular, low: 0.005, mode: 0.01, high: 0.03,
+        source: "assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good')",
+        note: "Steady-state paying orgs / active adopters."}
+      audience_decay: {dist: triangular, low: 0.02, mode: 0.04, high: 0.08, source: assumption}
+      audience_referral: {dist: triangular, low: 0.0, mode: 0.01, high: 0.04, source: assumption}
+      customer_referral: {dist: triangular, low: 0.0, mode: 0.02, high: 0.10, source: assumption}
+      organic_yield: {dist: lognormal, median: 80, sigma: 1.0, source: assumption}
+      evergreen_yield: {dist: lognormal, median: 10, sigma: 1.0, source: assumption}
+      sales_delay: {dist: fixed, value: 3, source: "assumption (informed by SRC-EC-028)"}
+      hours_per_customer: {dist: triangular, low: 5, mode: 20, high: 40, source: assumption}
+      capacity: {dist: fixed, value: .inf, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.20, source: assumption}
+      alloc_creator: {dist: fixed, value: 0.15, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.65, source: assumption}

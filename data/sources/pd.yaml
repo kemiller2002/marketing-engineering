@@ -1,0 +1,289 @@
+# Workstream PD (product discovery through marketing) sources. Accessed 2026-12-06.
+- id: SRC-PD-001
+  title: "The dynamics of crowdfunding: An exploratory study"
+  url: https://leeds-faculty.colorado.edu/bhagat/Dynamics-of-Crowdfunding.pdf
+  author: "Ethan Mollick"
+  publisher: Journal of Business Venturing 29(1):1-16
+  published: 2014-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None identified."
+  limitations: "Kickstarter 2009-2012; delivery analysis on Technology/Design subsample (and a second sample); Facebook-friends model on ~1/3 of projects with linked accounts; observational."
+  workstreams: [PD, CC]
+- id: SRC-PD-002
+  title: "Delivery Rates on Kickstarter"
+  url: https://repository.upenn.edu/mgmt_papers/210
+  author: "Ethan Mollick"
+  publisher: University of Pennsylvania (with Kickstarter cooperation); reported by CNBC 2015-12-10
+  published: 2015-12
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Conducted with Kickstarter's assistance."
+  limitations: "Figures from repository listing and press coverage; backer self-report; funded projects only."
+  workstreams: [PD]
+- id: SRC-PD-003
+  title: "A Meta-analysis of Hypothetical Bias in Stated Preference Valuation"
+  url: https://ideas.repec.org/a/kap/enreec/v30y2005i3p313-325.html
+  author: "James J. Murphy; P. Geoffrey Allen; Thomas H. Stevens; Darryl Weatherhead"
+  publisher: Environmental & Resource Economics 30(3):313-325
+  published: 2005
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level; 28 studies/83 observations, mostly environmental/public goods valuation; authors note sensitivity to model specification."
+  workstreams: [PD, EC]
+- id: SRC-PD-004
+  title: "Accurately measuring willingness to pay for consumer goods: a meta-analysis of the hypothetical bias"
+  url: https://ideas.repec.org/a/spr/joamsc/v48y2020i3d10.1007_s11747-019-00666-6.html
+  author: "Jonas Schmidt; Tammo H. A. Bijmolt"
+  publisher: Journal of the Academy of Marketing Science 48(3):499-518
+  published: 2020
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level retrieval; 77 studies/47 papers/115 effect sizes; consumer goods."
+  workstreams: [PD, EC]
+- id: SRC-PD-005
+  title: "How Should Consumers' Willingness to Pay Be Measured? An Empirical Comparison of State-of-the-Art Approaches"
+  url: https://boris.unibe.ch/68450
+  author: "Klaus M. Miller; Reto Hofstetter; Harley Krohmer; Z. John Zhang"
+  publisher: Journal of Marketing Research 48(1):172-184
+  published: 2011
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level; single product category field comparison."
+  workstreams: [PD, EC]
+- id: SRC-PD-006
+  title: "Toward a better understanding of crowdfunding, openness and the consequences for innovation"
+  url: https://news.ncsu.edu/2017/03/crowdfunding-backers-success-2017/
+  author: "Michael A. Stanko; David H. Henard"
+  publisher: Research Policy (via NC State news release)
+  published: 2017-03
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Read via university press release; successful campaigns >=$10k only; 173 complete + 51 partial survey responses; market success self-reported; observational."
+  workstreams: [PD]
+- id: SRC-PD-007
+  title: "A Scientific Approach to Entrepreneurial Decision Making: Evidence from a Randomized Control Trial"
+  url: https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2018.3249
+  author: "Arnaldo Camuffo; Alessandro Cordova; Alfonso Gambardella; Chiara Spina"
+  publisher: Management Science
+  published: 2020
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Authors designed and delivered the training."
+  limitations: "Abstract/press-level; ~116 Italian early-stage startups; sample counts differ across versions; pivot figures from 2017 working paper."
+  workstreams: [PD, CM]
+- id: SRC-PD-008
+  title: "Experimentation and Start-up Performance: Evidence from A/B Testing"
+  url: https://www.nber.org/papers/w26278
+  author: "Rembrand Koning; Sharique Hasan; Aaron Chatterji"
+  publisher: Management Science 68(9):6434-6453
+  published: 2022
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level; observational panel of ~35k tech startups with quasi-experimental identification; web-traffic-type performance measures."
+  workstreams: [PD, CM]
+- id: SRC-PD-009
+  title: "The Four Steps to the Epiphany (customer development model)"
+  url: https://www.cs.princeton.edu/courses/archive/spring17/cos448/four_steps_chapter_2.pdf
+  author: "Steve Blank"
+  publisher: self-published / Wiley (later editions)
+  published: 2005
+  accessed: 2026-12-06
+  source_type: book
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Practitioner framework; author sells courses/books."
+  limitations: "Framework, not empirical test; summarized from search results of chapter excerpts."
+  workstreams: [PD]
+- id: SRC-PD-010
+  title: "The Mom Test"
+  url: https://mtlynch.io/book-reports/the-mom-test/
+  author: "Rob Fitzpatrick"
+  publisher: self-published
+  published: 2013
+  accessed: 2026-12-06
+  source_type: book
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Practitioner book."
+  limitations: "Rules taken from secondary summaries; prescriptive, not empirically tested."
+  workstreams: [PD]
+- id: SRC-PD-011
+  title: "Know Your Customers' 'Jobs to Be Done'"
+  url: https://www.innosight.com/?p=19201
+  author: "Clayton M. Christensen; Taddy Hall; Karen Dillon; David S. Duncan"
+  publisher: Harvard Business Review (Sept 2016)
+  published: 2016-09
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Innosight, co-founded by Christensen, sells JTBD consulting."
+  limitations: "Conceptual article with case anecdotes; full text not read."
+  workstreams: [PD]
+- id: SRC-PD-012
+  title: "Exclusive: Insider Inc. buys majority stake in Morning Brew in all-cash deal"
+  url: https://www.axios.com/2020/10/29/insider-inc-buys-majority-stake-morning-brew
+  author: Axios
+  publisher: Axios
+  published: 2020-10-29
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Valuation (~$75M) and subscriber count (2.5M) from anonymous sources; read via search summary."
+  workstreams: [PD, CC]
+- id: SRC-PD-013
+  title: "HubSpot signs agreement to acquire The Hustle"
+  url: https://www.hubspot.com/company-news/hubspot-signs-agreement-to-acquire-the-hustle-adding-content-to-help-scaling-companies-grow-better
+  author: HubSpot
+  publisher: HubSpot
+  published: 2021-02
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Acquirer's own announcement."
+  limitations: "Price undisclosed by HubSpot; ~$27M figure is Axios-reported and disputed; read via search summaries."
+  workstreams: [PD, CC]
+- id: SRC-PD-014
+  title: "Fake door / painted door testing practitioner guidance (Amplitude, QuestionPro, ProdPad)"
+  url: https://amplitude.com/explore/experiment/fake-door-testing
+  author: "Amplitude; QuestionPro; ProdPad"
+  publisher: vendor blogs
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Experimentation/survey vendors."
+  limitations: "Practitioner opinion; no empirical study or regulatory position found."
+  workstreams: [PD]
+- id: SRC-PD-015
+  title: "When do purchase intentions predict sales?"
+  url: https://ideas.repec.org/a/eee/intfor/v23y2007i3p347-364.html
+  author: "Vicki G. Morwitz; Joel H. Steckel; Alok Gupta"
+  publisher: International Journal of Forecasting 23(3):347-364
+  published: 2007
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Citation verified; abstract not available on retrieved pages; findings recorded from recall only."
+  workstreams: [PD]
+- id: SRC-PD-016
+  title: "How crowdfunding became a credible way to sound out your market (Chemla & Tinn)"
+  url: https://imperial.ac.uk/business-school/ib-knowledge/finance/how-crowdfunding-became-credible-way-sound-out-your-market
+  author: "Gilles Chemla; Katrin Tinn"
+  publisher: Imperial College Business School
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Popular summary of a theoretical model (real-option value of learning demand before investing); not an empirical test."
+  workstreams: [PD]
+- id: SRC-PD-017
+  title: "Intention-behavior relations: A conceptual and empirical review"
+  url: https://www.scinapse.io/papers/2070257463
+  author: "Paschal Sheeran"
+  publisher: European Review of Social Psychology (journal not confirmed this session)
+  published: 2002
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: medium
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Meta-analysis of 10 meta-analyses (422 studies) per a later review; secondary sources give intentions explaining ~20-30% of behaviour variance; exact figure not verified."
+  workstreams: [PD, BS]
+- id: SRC-PD-018
+  title: "Small changes with big impact / scientific approach replication (four RCTs, 759 firms)"
+  url: https://iris.unibocconi.it/handle/11565/4013977
+  author: "Arnaldo Camuffo; Alfonso Gambardella; et al."
+  publisher: Strategic Management Journal (2024), per search summary
+  published: 2024
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Same research group as SRC-PD-007."
+  limitations: "Only a one-line search summary was seen; journal/title mapping not confirmed."
+  workstreams: [PD]

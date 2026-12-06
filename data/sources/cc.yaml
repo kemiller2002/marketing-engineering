@@ -1,0 +1,940 @@
+# Workstream CC (comparative companies) sources. Accessed 2026-12-06.
+# verification conventions used in this file:
+#   verified-primary   = the document itself was retrieved and the cited passages read this session.
+#   partially-verified = located and summarized via a web-search result this session; the full text was
+#                        not read. Figures should be re-checked before being relied on above low/medium.
+
+- id: SRC-CC-001
+  title: "Dropbox, Inc. Form S-1 registration statement"
+  url: https://www.sec.gov/Archives/edgar/data/1467623/000119312518055809/d451946ds1.htm
+  author: Dropbox, Inc.
+  publisher: U.S. SEC EDGAR
+  published: 2018-02-23
+  accessed: 2026-12-06
+  source_type: company-filing
+  independence: self-reported
+  quality: A
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Issuer describing its own business ahead of IPO; financial statements audited, narrative is not."
+  limitations: "Narrative claims (viral growth, low-cost acquisition) are management characterization; no channel-level CAC disclosed."
+  workstreams: [CC]
+
+- id: SRC-CC-002
+  title: "Cloudflare, Inc. Form S-1 registration statement"
+  url: https://sec.gov/Archives/edgar/data/1477333/000119312519222176/0001193125-19-222176.txt
+  author: Cloudflare, Inc.
+  publisher: U.S. SEC EDGAR
+  published: 2019-08
+  accessed: 2026-12-06
+  source_type: company-filing
+  independence: self-reported
+  quality: A
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Issuer self-description."
+  limitations: "Value of free customers as 'brand marketing' is asserted, not quantified."
+  workstreams: [CC]
+
+- id: SRC-CC-003
+  title: "HubSpot, Inc. Annual Report on Form 10-K for fiscal year 2015"
+  url: https://www.sec.gov/Archives/edgar/data/1404655/000156459016013204/hubs-10k_20151231.htm
+  author: HubSpot, Inc.
+  publisher: U.S. SEC EDGAR
+  published: 2016
+  accessed: 2026-12-06
+  source_type: company-filing
+  independence: self-reported
+  quality: A
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Issuer self-description."
+  limitations: "Blog traffic figure is unaudited; no attribution of customers to inbound vs sales-led channels."
+  workstreams: [CC]
+
+- id: SRC-CC-004
+  title: "Duolingo investor relations materials (FY2025 shareholder letter / 10-K, as summarized in search results)"
+  url: https://investors.duolingo.com/static-files/f19d76fb-dee4-4f13-96ae-138ebfd0f2d3
+  author: Duolingo, Inc.
+  publisher: Duolingo, Inc.
+  published: 2026-02
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Company describing own growth drivers to investors."
+  limitations: "Direct fetch returned HTTP 403; content known only via search summary. S&M ratio is our calculation from summarized figures."
+  workstreams: [CC]
+
+- id: SRC-CC-005
+  title: "The backlash against Duolingo going 'AI-first' didn't even matter"
+  url: https://techcrunch.com/2025/08/07/the-backlash-against-duolingo-going-ai-first-didnt-even-matter/
+  author: unknown
+  publisher: TechCrunch
+  published: 2025-08-07
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Read via search summary only."
+  workstreams: [CC]
+
+- id: SRC-CC-006
+  title: "Duolingo Slides After It Says Profits to Slow for User Growth"
+  url: https://www.bloomberg.com/news/articles/2026-02-26/duolingo-slides-after-it-says-profits-to-slow-for-user-growth
+  author: unknown
+  publisher: Bloomberg
+  published: 2026-02-26
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Paywalled; DAU deceleration figures (>=40% to 30% in Q4 2025; ~20% guided for 2026) came via search summary aggregating several reports incl. analyst estimates (Morgan Stanley ~10% US DAU impact)."
+  workstreams: [CC]
+
+- id: SRC-CC-007
+  title: "Exclusive: Insider Inc. buys majority stake in Morning Brew in all-cash deal"
+  url: https://www.axios.com/2020/10/29/insider-inc-buys-majority-stake-morning-brew
+  author: unknown
+  publisher: Axios
+  published: 2020-10-29
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Valuation (~$75M) is from unnamed sources; subscriber and revenue figures are company-reported."
+  workstreams: [CC]
+
+- id: SRC-CC-008
+  title: "How publishers use free swag and perks to keep email acquisition costs lower"
+  url: https://digiday.com/media/publishers-use-free-swag-perks-keep-email-acquisition-costs-lower
+  author: unknown
+  publisher: Digiday
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "Referral share (35% of list growth) is a company statement relayed by trade press; date of statement unknown."
+  workstreams: [CC]
+
+- id: SRC-CC-009
+  title: "Guinness World Records: Most concurrent views for a live event on YouTube (Red Bull Stratos)"
+  url: https://www.guinnessworldrecords.com/world-records/105276-most-concurrent-views-for-a-live-event-on-youtube
+  author: Guinness World Records
+  publisher: Guinness World Records
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Reach metric only; Red Bull's own recap claims 9.5M; no sales attribution or cost disclosed."
+  workstreams: [CC]
+
+- id: SRC-CC-010
+  title: "Liquid Death Is Valued at $1.4 Billion in New Financing Round"
+  url: https://www.bloomberg.com/news/articles/2024-03-11/liquid-death-is-valued-at-1-4-billion-in-new-financing-round
+  author: unknown
+  publisher: Bloomberg
+  published: 2024-03-11
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Private company; profitability and marketing spend undisclosed."
+  workstreams: [CC]
+
+- id: SRC-CC-011
+  title: "Sacra company profile: Liquid Death (revenue estimates)"
+  url: https://sacra.com/c/liquid-death/
+  author: Sacra
+  publisher: Sacra
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Commercial research vendor."
+  limitations: "Estimates, methodology not disclosed; a separate $263M 2023 figure could not be sourced."
+  workstreams: [CC]
+
+- id: SRC-CC-012
+  title: "Gymshark hits record revenue in FY24, yet profit continues to fall"
+  url: https://fashionunited.com/news/business/gymshark-hits-record-revenue-in-fy24-yet-profit-continues-to-fall/2025042965715
+  author: unknown
+  publisher: FashionUnited
+  published: 2025-04-29
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Reports Companies House accounts secondhand; outlets differ by GBP 0.1m on pre-tax profit; no influencer spend disclosed."
+  workstreams: [CC]
+
+- id: SRC-CC-013
+  title: "YouTube's biggest star MrBeast makes more money from chocolate than videos (reporting Bloomberg's review of investor documents)"
+  url: https://gulfnews.com/technology/media/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube-1.500057111
+  author: unknown
+  publisher: Gulf News
+  published: unknown
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Underlying documents were prepared by Beast Industries for prospective investors."
+  limitations: "Secondary relay of Bloomberg; Q4 2024 figures were estimates in the documents."
+  workstreams: [CC]
+
+- id: SRC-CC-014
+  title: "MrBeast sues food partner over 'disgusting' burgers"
+  url: https://fortune.com/2023/07/31/youtube-mrbeast-lawsuit-food-partner-disgusting-burgers/
+  author: unknown
+  publisher: Fortune
+  published: 2023-07-31
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Reports one litigant's allegations."
+  limitations: "Allegations, not findings; outcome of litigation not retrieved."
+  workstreams: [CC]
+
+- id: SRC-CC-015
+  title: "MrBeast Is Getting Sued for $100 Million by Burger Delivery Partner"
+  url: https://www.bloomberg.com/news/articles/2023-08-07/mrbeast-s-partner-in-burnt-burger-deal-sues-for-100-million
+  author: unknown
+  publisher: Bloomberg
+  published: 2023-08-07
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Reports the counter-party's allegations."
+  limitations: "Allegations only; resolution unknown."
+  workstreams: [CC]
+
+- id: SRC-CC-016
+  title: "How Notion does marketing: a deep dive into its community, influencers and growth playbooks"
+  url: https://review.firstround.com/how-notion-does-marketing-a-deep-dive-into-its-community-influencers-growth-playbooks/
+  author: First Round Review
+  publisher: First Round Capital
+  published: unknown
+  accessed: 2026-12-06
+  source_type: founder-interview
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Published by a venture firm; practitioner-interview format; promotional tendency."
+  limitations: "No audited outcomes; only located, not read in full."
+  workstreams: [CC]
+
+- id: SRC-CC-017
+  title: "Notion: Become a creator (template marketplace)"
+  url: https://www.notion.com/become-a-creator
+  author: Notion Labs
+  publisher: Notion Labs
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Company recruiting creators."
+  limitations: "Describes the programme, not its effect on growth."
+  workstreams: [CC]
+
+- id: SRC-CC-018
+  title: "Canva gets to $4B in revenue as LLM referral traffic rises"
+  url: https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/
+  author: unknown
+  publisher: TechCrunch
+  published: 2026-02-18
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Figures supplied by the company."
+  limitations: "Annualized revenue vs recognized revenue differ (company recap reportedly $3.5B revenue for 2025); private, unaudited."
+  workstreams: [CC]
+
+- id: SRC-CC-019
+  title: "PostHog handbook: Paid ads"
+  url: https://posthog.com/handbook/marketing/paid
+  author: PostHog
+  publisher: PostHog
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Company handbook is itself a marketing artifact."
+  limitations: "Undated living document; earlier versions (seen in search snippets) said PostHog did not buy awareness ads, so the policy has changed over time."
+  workstreams: [CC]
+
+- id: SRC-CC-020
+  title: "PostHog handbook: Marketing overview"
+  url: https://posthog.com/handbook/marketing
+  author: PostHog
+  publisher: PostHog
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Self-description."
+  limitations: "Known via search summary; version/date unclear and may predate the current paid-ads page."
+  workstreams: [CC]
+
+- id: SRC-CC-021
+  title: "Supabase nabs $5B valuation, four months after hitting $2B"
+  url: https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b/
+  author: unknown
+  publisher: TechCrunch
+  published: 2025-10-03
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Developer counts are company claims."
+  workstreams: [CC]
+
+- id: SRC-CC-022
+  title: "Vibe coding helps Supabase nab $200M at $2B valuation just seven months after its last raise"
+  url: https://techcrunch.com/2025/04/22/vibe-coding-helps-supabase-nab-200m-at-2b-valuation-just-seven-months-after-its-last-raise
+  author: unknown
+  publisher: TechCrunch
+  published: 2025-04-22
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "1.8M developers / 3.5M databases are company claims."
+  workstreams: [CC]
+
+- id: SRC-CC-023
+  title: "Payments company Stripe is getting into book publishing"
+  url: https://www.axios.com/2018/07/17/payments-company-stripe-is-getting-into-book-publishing
+  author: unknown
+  publisher: Axios
+  published: 2018-07-17
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: low
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Describes intent, not outcomes. No source found linking Stripe Press or docs to measured acquisition."
+  workstreams: [CC]
+
+- id: SRC-CC-024
+  title: "Ben Thompson's Stratechery is doing $200,000 a year in revenue"
+  url: https://www.niemanlab.org/reading/ben-thompsons-stratechery-is-doing-200000-a-year-in-revenue/
+  author: unknown
+  publisher: Nieman Lab
+  published: 2015
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Early-period figure; later figures are unofficial estimates."
+  workstreams: [CC]
+
+- id: SRC-CC-025
+  title: "Fortune Creator 25 (2021): Ben Thompson / Stratechery"
+  url: https://fortune.com/ranking/creator-25/2021/ben-thompson-stratechery
+  author: unknown
+  publisher: Fortune
+  published: 2021
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "Fortune labels its >$3M 2020 revenue figure an unofficial estimate."
+  workstreams: [CC]
+
+- id: SRC-CC-026
+  title: "The Information's Jessica Lessin built a newsroom she wanted to work in"
+  url: https://niemanlab.org/2021/02/the-informations-jessica-lessin-built-a-newsroom-she-wanted-to-work-in-and-coaches-other-journalists-turned-founders-on-doing-the-same
+  author: unknown
+  publisher: Nieman Lab
+  published: 2021-02
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Profitability is the founder's own claim."
+  limitations: "No subscriber count ever disclosed precisely; >90% subscription revenue share is from a 2019 Digiday report seen in the same search."
+  workstreams: [CC]
+
+- id: SRC-CC-027
+  title: "Basecamp's Rebel Recipe for Success: 5 Ways the Software Maverick Made Millions by Being Different"
+  url: https://www.entrepreneur.com/science-technology/basecamps-rebel-recipe-for-success-5-ways-the-software/236771
+  author: unknown
+  publisher: Entrepreneur
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Largely founder-sourced."
+  limitations: "No financial figures; 'very profitable' is founder claim; a Hacker News commenter notes a Jeff Bezos personal investment, complicating 'no outside money'."
+  workstreams: [CC]
+
+- id: SRC-CC-028
+  title: "How we bootstrapped our SaaS (Plausible Analytics blog)"
+  url: https://plausible.io/blog/bootstrapping-saas
+  author: Marko Saric
+  publisher: Plausible Analytics
+  published: 2021-10-25
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Founder content that is itself marketing for the product."
+  limitations: "Self-reported MRR; unaudited; the post itself is part of the content strategy it describes. Page title paraphrased."
+  workstreams: [CC]
+
+- id: SRC-CC-029
+  title: "15 lessons from building a $15 million business (Nathan Barry)"
+  url: https://nathanbarry.com/15-lessons-15-million/
+  author: Nathan Barry
+  publisher: nathanbarry.com
+  published: 2019-03-04
+  accessed: 2026-12-06
+  source_type: founder-interview
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Founder of ConvertKit/Kit writing about his own company."
+  limitations: "Self-reported ARR; page title paraphrased."
+  workstreams: [CC]
+
+- id: SRC-CC-030
+  title: "ConvertKit (now Kit) growth story - how Nathan Barry bootstrapped to $36.4M recurring revenue"
+  url: https://startupgtm.substack.com/p/convertkit-now-kit-growth-story-how
+  author: unknown
+  publisher: Startup GTM (Substack)
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Unknown."
+  limitations: "Secondary compilation; affiliate terms (30% recurring) and webinar-driven MRR growth ($98k to $625k in a year) not independently verified."
+  workstreams: [CC]
+
+- id: SRC-CC-031
+  title: "Exploding Kittens Kickstarter (Time coverage of record campaign)"
+  url: https://time.com/3716342/exploding-kittens-kickstarter
+  author: unknown
+  publisher: Time
+  published: 2015-02
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Pledges, not fulfilled revenue or margin."
+  workstreams: [CC]
+
+- id: SRC-CC-032
+  title: "OGL mis-step shakes up RPG market (ICv2)"
+  url: https://icv2.com/articles/markets/view/54819/ogl-mis-step-shakes-up-r
+  author: unknown
+  publisher: ICv2
+  published: 2023
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Inventory sell-through, not revenue; persistence of share gain not measured."
+  workstreams: [CC]
+
+- id: SRC-CC-033
+  title: "Kicktraq: The Lazy DM's Companion (Sly Flourish)"
+  url: https://www.kicktraq.com/projects/slyflourish/the-lazy-dms-companion/
+  author: Kicktraq
+  publisher: Kicktraq
+  published: 2021
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Pledge totals; BackerKit figures differ by a few dollars/backers."
+  workstreams: [CC]
+
+- id: SRC-CC-034
+  title: "The RPG Worlds Without Number smashes through the $100,000 mark on Kickstarter (and free version)"
+  url: https://geeknative.com/98044/the-rpg-worlds-without-number-smashes-through-the-100000-mark-on-kickstarter
+  author: unknown
+  publisher: Geek Native
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Final totals (> $220k, > 4,500 backers) relayed via search summary."
+  workstreams: [CC]
+
+- id: SRC-CC-035
+  title: "Kicktraq: Ashes Without Number (Sine Nomine)"
+  url: https://www.kicktraq.com/projects/sinenomineinc/ashes-without-number/
+  author: Kicktraq
+  publisher: Kicktraq
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Pledges only; Cities Without Number backer count (5,825) from the sibling Kicktraq page seen in same search."
+  workstreams: [CC]
+
+- id: SRC-CC-036
+  title: "OpenTF forks Terraform code (The Register)"
+  url: https://www.theregister.com/2023/08/28/opentf_forks_terraform_code/
+  author: unknown
+  publisher: The Register
+  published: 2023-08-28
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Business impact on HashiCorp not quantified; one analyst quoted saw no significant toll."
+  workstreams: [CC]
+
+- id: SRC-CC-037
+  title: "Quibi is shutting down (Crunchbase News)"
+  url: https://news.crunchbase.com/startups/quibi-shutting-down/
+  author: unknown
+  publisher: Crunchbase News
+  published: 2020-10-21
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Return of ~$350M to investors per contemporaneous reports."
+  workstreams: [CC]
+
+- id: SRC-CC-038
+  title: "SEC litigation release: Theodore J. Farnsworth, J. Mitchell Lowe, and Khalid Itum (MoviePass / Helios and Matheson)"
+  url: https://www.sec.gov/litigation/litreleases/2022/lr25525.htm
+  author: U.S. Securities and Exchange Commission
+  publisher: U.S. SEC
+  published: 2022-09
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Enforcement agency allegations."
+  limitations: "Allegations; Farnsworth guilty plea (Jan 2025) reported by DOJ case page; Lowe's status not confirmed."
+  workstreams: [CC]
+
+- id: SRC-CC-039
+  title: "FTC complaint in the matter of MoviePass, Inc."
+  url: https://www.ftc.gov/system/files/documents/cases/192_3000_-_moviepass_complaint.pdf
+  author: U.S. Federal Trade Commission
+  publisher: U.S. FTC
+  published: 2021
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Regulator allegations."
+  limitations: "Read via search summary."
+  workstreams: [CC]
+
+- id: SRC-CC-040
+  title: "The pandemic drove Clubhouse to a $4 billion valuation that never looked sustainable"
+  url: https://www.cnbc.com/2023/04/27/clubhouse-layoffs-app-reached-4-billion-valuation-during-pandemic.html
+  author: unknown
+  publisher: CNBC
+  published: 2023-04-27
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Usage figures are estimates."
+  workstreams: [CC]
+
+- id: SRC-CC-041
+  title: "Who's listening? Once-buzzy Clubhouse lays off half its employees"
+  url: https://sfstandard.com/2023/04/27/whos-listening-once-buzzy-clubhouse-lays-off-half-its-employees
+  author: unknown
+  publisher: The San Francisco Standard
+  published: 2023-04-27
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "80% YoY download decline is secondhand citation of Protocol (defunct); ~10M weekly actives at peak is reported."
+  workstreams: [CC]
+
+- id: SRC-CC-042
+  title: "Juicero is shutting down"
+  url: https://fortune.com/2017/09/01/juicero-is-shutting-down/
+  author: unknown
+  publisher: Fortune
+  published: 2017-09-01
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Funding ~$118-120M per various reports."
+  workstreams: [CC]
+
+- id: SRC-CC-043
+  title: "Glossier just laid off one-third of its corporate employees, mostly in tech"
+  url: https://techcrunch.com/2022/01/26/glossier-just-laid-off-one-third-of-its-corporate-employees-mostly-in-tech
+  author: unknown
+  publisher: TechCrunch
+  published: 2022-01-26
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Based on internal email obtained by Modern Retail."
+  workstreams: [CC]
+
+- id: SRC-CC-044
+  title: "Glossier founder Emily Weiss to step down as CEO of beauty brand"
+  url: https://www.bnnbloomberg.ca/glossier-founder-emily-weiss-to-step-down-as-ceo-of-beauty-brand-1.1770025
+  author: unknown
+  publisher: BNN Bloomberg
+  published: 2022-05
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: low
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Search summary only."
+  workstreams: [CC]
+
+- id: SRC-CC-045
+  title: "Fyre Festival co-founder Billy McFarland sentenced to 6 years in prison"
+  url: https://www.npr.org/2018/10/11/656480640/fyre-festival-co-founder-billy-mcfarland-sentenced-in-manhattan
+  author: unknown
+  publisher: NPR
+  published: 2018-10-11
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Search summary only."
+  workstreams: [CC]
+
+- id: SRC-CC-046
+  title: "Kendall Jenner to pay $90K for her involvement with Fyre Festival"
+  url: https://www.goodmorningamerica.com/culture/story/kendall-jenner-pay-90k-involvement-fyre-festival-70798715
+  author: unknown
+  publisher: ABC News / Good Morning America
+  published: 2020-05
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Original fee reported as $250,000-$275,000 depending on source; settlement was with the bankruptcy trustee, not the FTC."
+  workstreams: [CC]
+
+- id: SRC-CC-047
+  title: "Live by the algorithm, die by the algorithm: How LittleThings went from social publishing darling to shutting down"
+  url: https://digiday.com/media/live-algorithm-die-algorithm-littlethings-went-social-publishing-darling-shutting
+  author: unknown
+  publisher: Digiday
+  published: 2018-03
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "75% organic traffic loss is the company's claim; Comscore traffic 58M to 40M cited."
+  workstreams: [CC]
+
+- id: SRC-CC-048
+  title: "For social publisher LittleThings, Facebook's prioritization of friends & family content over publishers was the last straw"
+  url: https://niemanlab.org/2018/02/for-social-publisher-littlethings-facebooks-prioritization-of-friends-family-content-over-publishers-was-the-last-straw
+  author: unknown
+  publisher: Nieman Lab
+  published: 2018-02
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "NewsWhip found other publishers' declines less severe: LittleThings was unusually dependent."
+  workstreams: [CC]
+
+- id: SRC-CC-049
+  title: "Mic lays off almost everyone and aims for a last-ditch sale to Bustle"
+  url: https://www.niemanlab.org/2018/11/mic-lays-off-almost-everyone-and-aims-for-a-last-ditch-sale-to-bustle/
+  author: unknown
+  publisher: Nieman Lab
+  published: 2018-11
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Sale price reported as ~$5M or less; ~$60M raised per reports."
+  workstreams: [CC]
+
+- id: SRC-CC-050
+  title: "Pivoting to nowhere: How Mic ran out of radical makeovers"
+  url: https://digiday.com/media/mic-transformations-pivoting-nowhere/
+  author: unknown
+  publisher: Digiday
+  published: 2018-11
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Argues platform blame obscures strategic errors - a competing explanation."
+  workstreams: [CC]
+
+- id: SRC-CC-051
+  title: "BuzzFeed News to shut down, as CEO cites missteps"
+  url: https://www.axios.com/2023/04/20/buzzfeed-news-shut-down-layoffs
+  author: unknown
+  publisher: Axios
+  published: 2023-04-20
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Relays CEO memo."
+  limitations: "Search summary only."
+  workstreams: [CC]
+
+- id: SRC-CC-052
+  title: "Logan Paul's Prime: rise and fall, sales, lawsuits"
+  url: https://fortune.com/2024/04/27/logan-paul-prime-energy-drink-ksi-gen-alpha-rise-fall-sales-lawsuits/
+  author: unknown
+  publisher: Fortune
+  published: 2024-04-27
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "Sales-decline percentages differ by market and report (~50%, >70% UK, 42% YoY); no audited totals."
+  workstreams: [CC]
+
+- id: SRC-CC-053
+  title: "Logan Paul's Prime sports drink sued by bottler for $68 million"
+  url: https://news.bloomberglaw.com/litigation/logan-pauls-prime-sports-drink-sued-by-bottler-for-68-million
+  author: unknown
+  publisher: Bloomberg Law
+  published: 2024-08
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Relays plaintiff allegations."
+  limitations: "Case reportedly later dismissed on jurisdictional grounds."
+  workstreams: [CC]
+
+- id: SRC-CC-054
+  title: "Facebook will shut down Bulletin, its newsletter service, by early 2023"
+  url: https://www.niemanlab.org/2022/10/facebook-will-shut-down-bulletin-its-newsletter-service-by-early-2023/
+  author: unknown
+  publisher: Nieman Lab
+  published: 2022-10
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Search summary only."
+  workstreams: [CC]
+
+- id: SRC-CC-055
+  title: "We just reached the $1M ARR milestone (Plausible, Indie Hackers)"
+  url: https://www.indiehackers.com/post/we-just-reached-the-1m-arr-milestone-32722fc93e
+  author: Plausible Analytics founders
+  publisher: Indie Hackers
+  published: 2022-06
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Founder self-report."
+  limitations: "Unaudited."
+  workstreams: [CC]

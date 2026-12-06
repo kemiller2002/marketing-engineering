@@ -1,0 +1,306 @@
+# Workstream CE (content engineering) sources. Accessed 2026-12-06 unless noted.
+# verification reflects what was actually retrieved in this session.
+- id: SRC-CE-001
+  title: "The Upworthy Research Archive, a time series of 32,487 experiments in U.S. media"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8329003
+  author: "J. Nathan Matias; Kevin Munger; Marianne Aubin Le Quere; Charles Ebersole"
+  publisher: Scientific Data (Nature)
+  published: 2021-08
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None identified; data donated by Upworthy."
+  limitations: "Jan 2013-Apr 2015 only; one publisher with click-bait style; partial randomization problems Jun 2013-Jan 2014 (flagged); no control groups or power analysis; 'significance' column is not a statistical test; outcome is click, not downstream behaviour; images not included."
+  workstreams: [CE]
+- id: SRC-CE-002
+  title: "Anticipating Attention: On the Predictability of News Headline Tests"
+  url: https://doi.org/10.1080/21670811.2021.1984266
+  author: "Nick Hagar; Nicholas Diakopoulos; Burton DeWilde"
+  publisher: Digital Journalism (Taylor & Francis); author manuscript via par.nsf.gov/servlets/purl/10301845
+  published: 2021
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Co-author DeWilde employed by Chartbeat, the headline-testing vendor that supplied the data."
+  limitations: "Click-through only; news publishers only; content features limited to text; replication-rate ceiling derived from 4,698 repeated tests that may differ on unobserved dimensions."
+  workstreams: [CE]
+- id: SRC-CE-003
+  title: "How A/B testing can (and can't) improve your headline writing"
+  url: https://www.niemanlab.org/2021/10/how-a-b-testing-can-and-cant-improve-your-headline-writing/
+  author: "Nick Hagar; Nicholas Diakopoulos"
+  publisher: Nieman Lab
+  published: 2021-10
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Authors summarizing their own paper."
+  limitations: "Popular summary of SRC-CE-002; use the paper for numbers."
+  workstreams: [CE]
+- id: SRC-CE-004
+  title: "Negativity drives online news consumption"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10202797/
+  author: "Claire E. Robertson et al."
+  publisher: Nature Human Behaviour
+  published: 2023-05
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None identified."
+  limitations: "Registered report on Upworthy archive (SRC-CE-001); story-level not individual-level; click-bait publisher 2013-2015; anger result inconclusive and fear opposite to prediction; no R-squared reported."
+  workstreams: [CE, BS]
+- id: SRC-CE-005
+  title: "Linguistic effects on news headline success: Evidence from thousands of online field experiments (Registered Report)"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10038272/
+  author: "Kristina Gligoric; George Lifchits; Robert West; Ashton Anderson"
+  publisher: PLOS ONE
+  published: 2023-03
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None identified."
+  limitations: "Upworthy archive only; text features only; predictive accuracy reported on pairwise comparisons."
+  workstreams: [CE]
+- id: SRC-CE-006
+  title: "The Language That Drives Engagement: A Systematic Large-scale Analysis of Headline Experiments"
+  url: https://ideas.repec.org/a/inm/ormksc/v44y2025i3p566-592.html
+  author: "Akshina Banerjee; Oleg Urminsky"
+  publisher: Marketing Science 44(3):566-592
+  published: 2025
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Only the abstract was read; specific effect sizes not retrieved."
+  workstreams: [CE]
+- id: SRC-CE-007
+  title: "Experimental study of inequality and unpredictability in an artificial cultural market"
+  url: https://pdodds.w3.uvm.edu/research/papers/salganik2006a
+  author: "Matthew J. Salganik; Peter Sheridan Dodds; Duncan J. Watts"
+  publisher: Science 311:854-856
+  published: 2006-02-10
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level retrieval only; music downloads by web participants, not marketing content."
+  workstreams: [CE, CC]
+- id: SRC-CE-008
+  title: "What Makes Online Content Viral?"
+  url: https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
+  author: "Jonah Berger; Katherine L. Milkman"
+  publisher: Journal of Marketing Research 49(2):192-205
+  published: 2012-04
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level retrieval; observational NYT most-emailed data; sharing, not purchase."
+  workstreams: [CE, BS]
+- id: SRC-CE-009
+  title: "A meta-analysis of humor in advertising"
+  url: https://link.springer.com/article/10.1007/s11747-008-0096-y
+  author: "Martin Eisend"
+  publisher: Journal of the Academy of Marketing Science 37:191-203
+  published: 2009
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract only; 369 correlations mostly from lab/ad-pretest settings; author notes some publication bias."
+  workstreams: [CE, BS]
+- id: SRC-CE-010
+  title: "Advertising repetition: A critical review of wearin and wearout"
+  url: https://www.msi.org/working-papers/advertising-repetition-a-critical-review-of-wearin-and-wearout/
+  author: "Cornelia Pechmann; David W. Stewart"
+  publisher: Current Issues and Research in Advertising 11(1-2):285-329 (MSI working paper version)
+  published: 1988
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Full text not retrieved; summary from MSI abstract and later citing papers. Pre-digital media."
+  workstreams: [CE, CM]
+- id: SRC-CE-011
+  title: "Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising"
+  url: https://doi.org/10.1080/00913367.2015.1018460
+  author: "Susanne Schmidt; Martin Eisend"
+  publisher: Journal of Advertising
+  published: 2015
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Existence and topic confirmed via citing papers; findings NOT retrieved this session. Later work (Kronrod & Huber 2019) describes it as distinguishing memory (rises with repetition) from attitude responses."
+  workstreams: [CE]
+- id: SRC-CE-012
+  title: "Measuring the effects of online advertising on human behavior using natural and field experiments (PhD thesis)"
+  url: https://dspace.mit.edu/handle/1721.1/62403
+  author: "Randall A. Lewis"
+  publisher: MIT Department of Economics
+  published: 2010
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Data from Yahoo!, where the author worked/collaborated."
+  limitations: "Abstract read, not full chapter; doctoral thesis; display ads on one portal; clicks and sign-ups."
+  workstreams: [CE, CM]
+- id: SRC-CE-013
+  title: "Cultural Value Adaptation in Advertising is Effective, But Not Dependable: A Meta-Analysis of 25 Years of Experimental Research"
+  url: https://doi.org/10.1177/23294884231199088
+  author: unknown
+  publisher: International Journal of Business Communication (SAGE)
+  published: 2023
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Publisher page blocked; abstract excerpts via search index only; author list not confirmed (updates Hornikx & O'Keefe 2009). ~120 comparisons 1994-2018; experimental (mostly lab) persuasion and ad-liking outcomes."
+  workstreams: [CE, PM]
+- id: SRC-CE-014
+  title: "F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant (Even on Mobile)"
+  url: https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/
+  author: Nielsen Norman Group
+  publisher: Nielsen Norman Group
+  published: 2017
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Consultancy that sells UX training."
+  limitations: "Proprietary eyetracking studies, not peer-reviewed; F is a default when strong formatting cues are absent, not a law. Page title and year inferred from search results, page not fetched."
+  workstreams: [CE]
+- id: SRC-CE-015
+  title: "Concise, SCANNABLE, and Objective: How to Write for the Web"
+  url: https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/
+  author: "John Morkes; Jakob Nielsen"
+  publisher: Nielsen Norman Group
+  published: 1997
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Consultancy."
+  limitations: "Single study on one sample tourism page; small usability-lab samples; 1997 web."
+  workstreams: [CE]
+- id: SRC-CE-016
+  title: "Uniting the tribes of fluency to form a metacognitive nation"
+  url: https://web-docs.stern.nyu.edu/marketing/DOppenheimerCV.pdf
+  author: "Adam L. Alter; Daniel M. Oppenheimer"
+  publisher: Personality and Social Psychology Review 13:219-235
+  published: 2009
+  accessed: 2026-12-06
+  source_type: systematic-review
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: "None identified."
+  limitations: "Citation verified from CV listings; content not retrieved. Several fluency/disfluency effects have had replication problems (not checked this session)."
+  workstreams: [CE, BS]
+- id: SRC-CE-017
+  title: "2024 Edelman-LinkedIn B2B Thought Leadership Impact Report"
+  url: https://www.edelman.com/expertise/business-marketing/2024-b2b-thought-leadership-report
+  author: "Edelman; LinkedIn"
+  publisher: Edelman
+  published: 2024-02
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Co-produced by a PR agency that sells thought-leadership services and the platform that sells B2B distribution for it."
+  limitations: "Report page and PDF returned HTTP 403; figures from search-engine summaries of the report. Self-reported attitudes of ~3,484 executives in seven markets; no behavioural validation."
+  workstreams: [CE]
+- id: SRC-CE-018
+  title: "Controlled experiment finds no detectable citation bump from Twitter promotion"
+  url: https://doi.org/10.1371/journal.pone.0292201
+  author: "Trevor A. Branch et al."
+  publisher: PLOS ONE
+  published: 2024
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract-level details via search summaries; 110 tweeted articles in 11 ecology/marine journals; three-year horizon."
+  workstreams: [CE]
+- id: SRC-CE-019
+  title: "Does repurposing content work? (NP Digital internal analysis, as reported)"
+  url: https://neilpatel.com/blog/repurposing-content/
+  author: "Neil Patel / NP Digital"
+  publisher: neilpatel.com
+  published: 2025-02
+  accessed: 2026-12-06
+  source_type: agency-case-study
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Agency selling content services."
+  limitations: "Figures seen in search summary only; 258 brands; correlational; repurposing brands may simply post more."
+  workstreams: [CE]
