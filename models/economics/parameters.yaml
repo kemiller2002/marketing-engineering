@@ -54,6 +54,8 @@ global:
     words_per_unit: {dist: fixed, value: 1200, source: assumption}
     ai_quality_penalty: {dist: triangular, low: 0.0, mode: 0.05, high: 0.25, source: assumption,
       note: "Fractional reduction of organic yield for AI-assisted content (trust/quality). Only applied when AI-native."}
+    content_returns_exponent: {dist: triangular, low: 0.5, mode: 0.8, high: 1.0, source: assumption,
+      note: "Organic visitors scale as units^e (monthly output and published stock). e<1 = diminishing returns to volume (cf. HY-ME-2026-014)."}
     sales_hour_cost: {dist: triangular, low: 40, mode: 60, high: 100, source: assumption,
       note: "Cost per bought hour of contract sales/onboarding capacity (only types with alloc_sales > 0)."}
     creator_cost_per_1k: {dist: triangular, low: 2, mode: 10, high: 40,
@@ -95,6 +97,8 @@ types:
       sales_delay: {dist: fixed, value: 0, source: assumption}
       hours_per_customer: {dist: fixed, value: 0, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 1000000, sigma: 1.0, source: assumption,
+        note: "Reachable prospective users. Captured audience saturates as cumulative reach approaches this."}
       alloc_paid: {dist: fixed, value: 0.60, source: assumption}
       alloc_creator: {dist: fixed, value: 0.25, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.15, source: assumption}
@@ -127,6 +131,7 @@ types:
       sales_delay: {dist: fixed, value: 0, source: assumption}
       hours_per_customer: {dist: fixed, value: 0, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 500000, sigma: 1.0, source: assumption}
       alloc_paid: {dist: fixed, value: 0.55, source: assumption}
       alloc_creator: {dist: fixed, value: 0.30, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.15, source: assumption}
@@ -160,6 +165,8 @@ types:
         source: "assumption (informed by SRC-EC-028: ~95-day average SQL->closed-won, via secondary citation of Dreamdata)"}
       hours_per_customer: {dist: triangular, low: 5, mode: 15, high: 40, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 20000, sigma: 1.0, source: assumption,
+        note: "Reachable prospective buyers (people) in the niche. Captured audience saturates as cumulative reach approaches this."}
       alloc_paid: {dist: fixed, value: 0.50, source: assumption}
       alloc_creator: {dist: fixed, value: 0.05, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.20, source: assumption}
@@ -193,6 +200,7 @@ types:
       hours_per_customer: {dist: triangular, low: 5, mode: 10, high: 25, source: assumption}
       capacity: {dist: fixed, value: 6, source: assumption,
         note: "Max concurrent clients a founder-led firm can deliver."}
+      market_size: {dist: lognormal, median: 10000, sigma: 1.0, source: assumption}
       alloc_paid: {dist: fixed, value: 0.50, source: assumption}
       alloc_creator: {dist: fixed, value: 0.0, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.50, source: assumption}
@@ -219,6 +227,7 @@ types:
       sales_delay: {dist: fixed, value: 0, source: assumption}
       hours_per_customer: {dist: fixed, value: 0, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 500000, sigma: 1.0, source: assumption}
       alloc_paid: {dist: fixed, value: 0.60, source: assumption}
       alloc_creator: {dist: fixed, value: 0.20, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.20, source: assumption}
@@ -251,6 +260,7 @@ types:
       sales_delay: {dist: fixed, value: 0, source: assumption}
       hours_per_customer: {dist: fixed, value: 0, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 200000, sigma: 1.0, source: assumption}
       alloc_paid: {dist: fixed, value: 0.30, source: assumption}
       alloc_creator: {dist: fixed, value: 0.30, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.40, source: assumption}
@@ -279,6 +289,8 @@ types:
       sales_delay: {dist: fixed, value: 0, source: assumption}
       hours_per_customer: {dist: fixed, value: 0, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 200000, sigma: 1.0, source: assumption,
+        note: "Reachable prospective adopters (developers). Captured audience saturates as cumulative reach approaches this."}
       alloc_paid: {dist: fixed, value: 0.10, source: assumption}
       alloc_creator: {dist: fixed, value: 0.20, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.70, source: assumption}
@@ -306,6 +318,7 @@ types:
       sales_delay: {dist: fixed, value: 3, source: "assumption (informed by SRC-EC-028)"}
       hours_per_customer: {dist: triangular, low: 5, mode: 20, high: 40, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
+      market_size: {dist: lognormal, median: 200000, sigma: 1.0, source: assumption}
       alloc_paid: {dist: fixed, value: 0.20, source: assumption}
       alloc_creator: {dist: fixed, value: 0.15, source: assumption}
       alloc_freelance: {dist: fixed, value: 0.50, source: assumption}

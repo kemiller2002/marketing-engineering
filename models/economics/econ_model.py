@@ -195,11 +195,14 @@ def simulate(p: Mapping, budget: float, software: float, months: int,
     evergreen = a("evergreen_yield") * m["quality"]
 
     def step(state: tuple, t: int) -> tuple:
-        stock, aud, active, pipeline = state
+        stock, aud, active, pipeline, reached = state
         on, sell = t >= scen.marketing_start, t >= scen.launch_month
         units = m["units"] * on + z
-        visitors = (m["paid_visits"] + m["creator_visits"] + units * organic_unit) * on + stock * evergreen
-        a_new = visitors * a("capture_rate") + aud * a("audience_referral") + active * a("customer_referral")
+        e = a("content_returns_exponent")
+        visitors = (m["paid_visits"] + m["creator_visits"] + units ** e * organic_unit) * on + stock ** e * evergreen
+        saturation = np.maximum(1.0 - reached / a("market_size"), 0.0)
+        a_new = (visitors * a("capture_rate") + aud * a("audience_referral")
+                 + active * a("customer_referral")) * saturation
         raw = (a_new * a("new_audience_conversion") + aud * m_stock) * sell
         won = np.minimum(np.minimum(raw, hours_cap), np.maximum(capacity - active, 0.0))
         pipeline = pipeline + (won,)
@@ -209,9 +212,9 @@ def simulate(p: Mapping, budget: float, software: float, months: int,
         revenue = active_next * a("price_monthly") + added * a("upfront_revenue")
         row = (visitors, a_new, aud_next, added, active_next, revenue * a("gross_margin"),
                (budget + z) * on, m["labour"] * on + z, m["ai_cost"] * on + z, units)
-        return (stock + units, aud_next, active_next, pipeline), row
+        return (stock + units, aud_next, active_next, pipeline, reached + a_new), row
 
-    state, rows = (z, z, z, ()), []
+    state, rows = (z, z, z, (), z), []
     for t in range(1, months + 1):
         state, row = step(state, t)
         rows.append(row)
