@@ -11,7 +11,7 @@ import numpy as np
 
 from econ_model import (BusinessType, Config, Scenario, base_params, marginal_cost_ratio,
                         metrics, sample_params, simulate, tornado_values, with_overrides)
-from power import months_to_evidence
+from power import detectable_lift, months_to_evidence
 
 QS = (0.10, 0.50, 0.90)
 
@@ -36,7 +36,10 @@ def evidence_tests(cfg: Config, p: Mapping, m: Mapping) -> dict:
     f = lambda base, units: months_to_evidence(base, units, cfg.mde_relative, cfg.alpha, cfg.power)
     return dict(top_baseline=top_p, top_units_per_month=top_units, top_months=f(top_p, top_units),
                 bottom_baseline=bottom_p, bottom_units_per_month=bottom_units,
-                bottom_months=f(bottom_p, bottom_units) if bottom_p > 0 else math.inf)
+                bottom_months=f(bottom_p, bottom_units) if bottom_p > 0 else math.inf,
+                top_lift_detectable_3mo=detectable_lift(top_p, top_units, 3, cfg.alpha, cfg.power),
+                bottom_lift_detectable_3mo=(detectable_lift(bottom_p, bottom_units, 3, cfg.alpha, cfg.power)
+                                            if bottom_p > 0 else math.inf))
 
 
 # ---------------------------------------------------------------- (a) base case

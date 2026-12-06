@@ -159,10 +159,12 @@ def hyp_md(h4, h2, h3, base) -> str:
                   ("type", "cash/mo", "net (marketing from m1)", "net (marketing from launch)",
                    "customers m36 early", "customers m36 late", "econ payback early", "econ payback late",
                    "P(early better net)", "P(early more customers)"))
-    s8 = md_table(base, ("type", "tier", "top_units_per_month", "top_months", "bottom_units_per_month",
-                         "bottom_months"),
-                  ("type", "cash/mo", "visitors/mo (m6)", "months to detect +20% (top)",
-                   "new audience/mo (m6)", "months to detect +20% (bottom)"))
+    s8 = md_table(base, ("type", "tier", "top_baseline", "top_units_per_month", "top_months",
+                         "top_lift_detectable_3mo", "bottom_baseline", "bottom_units_per_month",
+                         "bottom_months", "bottom_lift_detectable_3mo"),
+                  ("type", "cash/mo", "top baseline rate", "visitors/mo (m6)", "months to detect +20% (top)",
+                   "relative lift detectable in 3 mo (top)", "bottom baseline rate", "new audience/mo (m6)",
+                   "months to detect +20% (bottom)", "relative lift detectable in 3 mo (bottom)"))
     return ("# Hypothesis scenarios\n\n" + HEADER
             + "## HY-ME-2026-004 — AI-native vs traditional production\n\nSame budget and founder hours; "
               "traditional = no AI time saving, no AI cost, no quality penalty. Break-even quality penalty = "
@@ -176,6 +178,31 @@ def hyp_md(h4, h2, h3, base) -> str:
               f"{h3[0]['launch_month']}. Early = marketing (cash + labour) from month 1; late = marketing "
               "starts at launch. 36-month horizon for both.\n\n" + s3
             + "\n## HY-ME-2026-008 — Experiment velocity by budget (time to evidence)\n\n" + s8)
+
+
+def assumptions_md(cfg) -> str:
+    def val(d):
+        if d.kind == "fixed":
+            return fmt(d.mode), "fixed"
+        if d.kind == "lognormal":
+            return fmt(d.mode), f"lognormal sigma {d.sigma:g} (p10 {fmt(d.low)}, p90 {fmt(d.high)})"
+        return fmt(d.mode), f"triangular {fmt(d.low)} - {fmt(d.high)}"
+    glob = next(iter(cfg.types.values())).dists
+    gnames = [k for k in glob if all(k in bt.dists and bt.dists[k] == glob[k] for bt in cfg.types.values())
+              and k not in {n for bt in cfg.types.values() for n in bt.dists if n in ("price_monthly",)}]
+    def rows(names, dists):
+        return [{"parameter": n, "value": val(dists[n])[0], "range": val(dists[n])[1],
+                 "source": dists[n].source.replace("|", "/"), "note": dists[n].note} for n in names]
+    parts = ["# Assumption table (generated from parameters.yaml)\n\n" + HEADER
+             + "`source` is a SRC-EC ID from `data/sources/ec.yaml` or 'assumption'. Value = base case "
+               "(triangular mode / lognormal median).\n\n## Global\n\n"
+             + md_table(rows(gnames, glob), ("parameter", "value", "range", "source", "note"))
+             + f"\n| software_cost_by_tier | {dict(cfg.software_cost)} | fixed | {cfg.software_source} | |\n"]
+    for bt in cfg.types.values():
+        names = [k for k in bt.dists if k not in gnames]
+        parts.append(f"\n## {bt.key} — {bt.label}\n\n"
+                     + md_table(rows(names, bt.dists), ("parameter", "value", "range", "source", "note")))
+    return "".join(parts)
 
 
 # ---------------------------------------------------------------- main (edge)
@@ -196,6 +223,7 @@ def main() -> int:
     h3 = hy003_pre_launch(cfg, samples, (0, 1000, 10000))
     ue = paid_unit_economics(cfg)
     files = {
+        "assumption_table.md": assumptions_md(cfg),
         "paid_unit_economics.csv": csv_text(ue),
         "paid_unit_economics.md": ("# Paid-channel unit economics (closed form)\n\n" + HEADER
             + "CAC = CPC / (capture rate x conversion). LTV = (price / churn + first-order value) x gross margin, "

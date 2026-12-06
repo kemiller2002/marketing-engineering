@@ -1,0 +1,657 @@
+# Content artifacts, workstream BC (Steppa marketing reconstruction). Collected 2026-12-06.
+# Fields: id, source_id, url, published, platform, account, format, headline, opening_hook,
+# narrative_structure, emotional_appeal, target_audience, product_visibility, cta,
+# sponsorship_disclosure, views, engagement, conversion_evidence, distribution_type, notes.
+# "unknown" = not observable in what was retrieved. Audience entries are our inference.
+# Metrics are as displayed at retrieval and are not evidence of effectiveness.
+
+- id: ART-BC-001
+  source_id: SRC-BC-200
+  url: https://apps.apple.com/us/app/steppa-step-challenges/id6755126064
+  published: 2025-12-08
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store listing (name, subtitle, description)
+  headline: "Steppa - Step Challenges / Fitness Goals, Walk, Win Money"
+  opening_hook: "Steppa helps you stay active through fun, motivating step challenges with real rewards."
+  narrative_structure: "benefit -> how it works (fixed entry fee, daily goals, shared prize pool, Apple Health) -> features -> 'why it works: turns movement into a commitment' -> safety -> legal disclaimers"
+  emotional_appeal: [accountability, reward, fairness/safety reassurance]
+  target_audience: "adult iPhone users who already track steps (inference)"
+  product_visibility: full
+  cta: "Get (download)"
+  sponsorship_disclosure: "n/a (owned); Apple non-sponsorship disclaimer present"
+  views: unknown
+  engagement: "4.6 average from 2,172 US ratings at retrieval"
+  conversion_evidence: none public
+  distribution_type: organic (store)
+  notes: "Copy avoids 'bet/wager'; uses 'entry fee', 'commitment', 'qualify'. Footnote: no penalties for missing goals; you simply don't qualify."
+
+- id: ART-BC-002
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/4f/60/e64f6017-bea7-0387-24ff-f9d161b0fd35/v2base2-1.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 1 of 7
+  headline: "Get PAID to Move"
+  opening_hook: "Get PAID to Move"
+  narrative_structure: "single claim + mascot running with coins + 'Works with your Favorite Trackers'"
+  emotional_appeal: [money, fun/cartoon]
+  target_audience: unknown
+  product_visibility: "mascot only, no UI"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Kangaroo mascot (headband, sunglasses, bum bag) recurs across all owned assets."
+
+- id: ART-BC-003
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/27/2f/07272f87-292d-8bf0-9222-d79b48522da7/v2base2-2.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 2 of 7
+  headline: "Walk & Earn Real Money"
+  opening_hook: "Discover feed with 'High Stakes Wakeup' ($10,650 pool) and 'Health & Wealth' ($56,800 pool, 211 joined)"
+  narrative_structure: "UI proof of large pools + cash-filled handbag"
+  emotional_appeal: [money, social proof (joined counts), status]
+  target_audience: unknown
+  product_visibility: "app UI"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Mockup figures; challenge names use stakes/wealth vocabulary ('High Stakes')."
+
+- id: ART-BC-004
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/61/39/bf613916-8aef-e9a8-d2c0-a251e03b48d7/v2base2-3.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 3 of 7
+  headline: "Put Your Steps to Work"
+  opening_hook: "'Legs Miserables - No parole for quitters', $35,910 pool, $70 commitment, 513 participants, 10k daily steps, 15 days"
+  narrative_structure: "pun-titled challenge -> pool -> 'how it works' steps"
+  emotional_appeal: [humor (pun), money, commitment]
+  target_audience: unknown
+  product_visibility: "app UI"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Dated Sep 15-29, 2026 in mockup; 513 x $70 = $35,910 (internally consistent)."
+
+- id: ART-BC-005
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/e2/d1/98e2d1bb-d0d7-31c6-00cf-7881bbebdb3f/v2base2-4.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 4 of 7
+  headline: "Show Up Every Single Day"
+  opening_hook: "daily step bar chart and 3/7 days progress"
+  narrative_structure: "habit/progress tracking"
+  emotional_appeal: [consistency, self-improvement]
+  target_audience: unknown
+  product_visibility: "app UI + Apple Watch"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Only screenshot without money imagery."
+
+- id: ART-BC-006
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/91/3e/f9913e6a-d547-65aa-fcf2-7dc42f291cd3/v2base2-5.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 5 of 7
+  headline: "Your Steps -> Your Money"
+  opening_hook: "'YOU WON +$145', 58 participants, 8 winners, $1,160 pool, entry -$20, net profit +$125"
+  narrative_structure: "outcome card: win, rank, earnings, net profit"
+  emotional_appeal: [money, winning, competition]
+  target_audience: unknown
+  product_visibility: "app UI"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Mockup shows 14% completion (8/58), an atypically high payout ratio vs the 89% completion observed in EV-BC-211."
+
+- id: ART-BC-007
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/74/68/7f7468fa-bbd3-fb46-f012-3f4704f538aa/v2base2-6.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 6 of 7
+  headline: "Never Miss any Challenge"
+  opening_hook: "calendar (July 2026) with 'Summer Shape-Up' $12K pool and community challenge 'Morning Mile Club' by @marcus_k"
+  narrative_structure: "calendar of official + community challenges + cash stacks"
+  emotional_appeal: [FOMO, money, community]
+  target_audience: unknown
+  product_visibility: "app UI"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: "Shows user-created (creator) challenges as a product feature."
+
+- id: ART-BC-008
+  source_id: SRC-BC-201
+  url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/5c/13/e95c1345-6c8e-9785-aabf-0ae25bf804d5/v2base2-7.png/320x480bb.jpg
+  published: unknown
+  platform: Apple App Store
+  account: Steppa, LLC
+  format: store screenshot 7 of 7
+  headline: "Stay Sporty and Rich"
+  opening_hook: "leaderboard podium with mascot holding trophy"
+  narrative_structure: "status/leaderboard"
+  emotional_appeal: [status, competition, wealth]
+  target_audience: unknown
+  product_visibility: "mascot + leaderboard"
+  cta: none
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: organic (store)
+  notes: ""
+
+- id: ART-BC-009
+  source_id: SRC-BC-206
+  url: https://media.adapty.io/paywall-library/paywalls/steppa-screen-bda27faf.webp
+  published: "captured 2026-10-13"
+  platform: iOS app (in-app paywall)
+  account: Steppa
+  format: paywall screen
+  headline: "Best value for serious challengers"
+  opening_hook: "Steppa Pro badge, mascot with trophy and crown shield"
+  narrative_structure: "status framing -> yearly $119.99 '50% OFF' with 7-day free trial vs monthly $19.99 -> 'Start 7-Day Free Trial'"
+  emotional_appeal: [status, value/anchoring]
+  target_audience: "engaged paying challengers (inference)"
+  product_visibility: full
+  cta: "Start 7-Day Free Trial"
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (in-app)
+  notes: "Pro waives the per-entry service fee (SRC-BC-208)."
+
+- id: ART-BC-010
+  source_id: SRC-BC-202
+  url: https://playsteppa.com/
+  published: unknown
+  platform: website
+  account: Steppa LLC
+  format: homepage title/meta/OG copy
+  headline: "Steppa — Win Real Cash by Walking · Step Challenge App"
+  opening_hook: "Win real cash by walking."
+  narrative_structure: "join -> hit daily goal -> split pool -> 'Fast PayPal cash-outs, free.'"
+  emotional_appeal: [money, speed, ease]
+  target_audience: unknown
+  product_visibility: full
+  cta: "Get Steppa on the App Store"
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned
+  notes: "Includes an attribution script asset; OG video (og.mp4) and mascot-on-summit OG image. Source comment documents a past overstated rating (EV-BC-218)."
+
+- id: ART-BC-011
+  source_id: SRC-BC-203
+  url: https://playsteppa.com/partners/
+  published: unknown
+  platform: website
+  account: Steppa LLC
+  format: B2B landing page
+  headline: "Put your brand in the challenge people finish"
+  opening_hook: "215k+ players signed up / 85k+ challenges finished / $5.4M+ paid out / 16B+ steps walked"
+  narrative_structure: "scale stats -> 'Not an ad they scroll past' -> three brand moments -> build options -> who funds prize -> process -> FAQ ('Is it a game of chance? No')"
+  emotional_appeal: [scale social proof, measurability]
+  target_audience: brand sponsors
+  product_visibility: full
+  cta: "Tell us about your brand (form / support email)"
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned
+  notes: "Steppa positions its own challenge feed as attention inventory."
+
+- id: ART-BC-012
+  source_id: SRC-BC-204
+  url: https://playsteppa.com/reviews/
+  published: 2026-12-06
+  platform: website
+  account: Steppa LLC
+  format: curated review page + FAQ
+  headline: "Steppa reviews: 4.6 out of 5 from 2,876 App Store ratings"
+  opening_hook: "disclosure that only 4-5 star reviews are shown"
+  narrative_structure: "transparency statement -> FAQ (legit? pays out? gambling? how we make money) -> 216 reviews"
+  emotional_appeal: [trust, social proof]
+  target_audience: "prospective players searching 'is Steppa legit' (inference)"
+  product_visibility: full
+  cta: implicit download
+  sponsorship_disclosure: "self-published, disclosed"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (SEO)
+  notes: "States fee 'currently $0.99 plus 5% of your stake'."
+
+- id: ART-BC-013
+  source_id: SRC-BC-205
+  url: https://playsteppa.com/blog/is-steppa-legit/
+  published: 2026-10-21
+  platform: website (blog)
+  account: The Steppa Team
+  format: article
+  headline: "Is Steppa Legit? How the Step Challenge App Works and Pays Out"
+  opening_hook: "'We're not a neutral reviewer ... it's upfront about how you can lose money.'"
+  narrative_structure: "self-disclosure -> how money works table -> what you can check -> how you can lose -> errors/refunds -> 'Is Steppa gambling?' -> phishing advice -> FAQ"
+  emotional_appeal: [trust via candour, risk acknowledgement]
+  target_audience: "skeptical prospects (inference)"
+  product_visibility: full
+  cta: "Ready to get paid? How to cash out"
+  sponsorship_disclosure: "self-published, disclosed"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (SEO)
+  notes: "Mentions joinsteppa.com used to contact brands and creators."
+
+- id: ART-BC-014
+  source_id: SRC-BC-207
+  url: https://playsteppa.com/blog/
+  published: "2026-08-03 to 2026-12-04"
+  platform: website (blog, 13 locales)
+  account: Steppa LLC
+  format: SEO article corpus (94 English posts + localized copies)
+  headline: "e.g. 'Apps That Pay You to Walk in 2026', 'Steppa vs StepBet', 'Loss Aversion: Why You'll Walk to Avoid Losing $5', 'The Hot Girl Walk'"
+  opening_hook: "search-intent questions (how many steps is a mile; get paid to walk)"
+  narrative_structure: "answer-first explainer; comparison tables; research citations; product mention near end"
+  emotional_appeal: [curiosity, money, health, behavioural-science authority]
+  target_audience: "searchers for walking, weight loss, earning apps and competitor names (inference)"
+  product_visibility: "partial to full"
+  cta: "download / internal links"
+  sponsorship_disclosure: "self-published"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (organic search, LLM-oriented llms.txt)
+  notes: "38 posts dated 2026-10-20; comparison pages against ~20 competitors."
+
+- id: ART-BC-015
+  source_id: SRC-BC-210
+  url: https://braincandy.xyz/work/steppa/
+  published: unknown
+  platform: website
+  account: BrainCandy
+  format: agency case-study page
+  headline: "John's app: The same playbook, on our own product."
+  opening_hook: "250K+ downloads / #7 peak on the App Store / Millions in challenge volume"
+  narrative_structure: "metrics -> 'not an outside client' disclaimer -> playbook sentence -> caveat that meme figures are creative"
+  emotional_appeal: [credibility, skin in the game]
+  target_audience: "BrainCandy prospective clients/founders"
+  product_visibility: "three creative frames"
+  cta: "let's talk"
+  sponsorship_disclosure: "affiliation disclosed (co-founder's app)"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: "self-reported downloads only"
+  distribution_type: owned (agency)
+  notes: ""
+
+- id: ART-BC-016
+  source_id: SRC-BC-211
+  url: https://braincandy.xyz/
+  published: unknown
+  platform: website
+  account: BrainCandy
+  format: homepage tile
+  headline: "john's app: we trust this with our own money."
+  opening_hook: "steppa is our co-founder john's own app"
+  narrative_structure: "trust claim -> metrics -> link"
+  emotional_appeal: [credibility]
+  target_audience: "BrainCandy prospects"
+  product_visibility: "name only"
+  cta: "steppa ↗"
+  sponsorship_disclosure: "affiliation disclosed"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (agency)
+  notes: ""
+
+- id: ART-BC-017
+  source_id: SRC-BC-212
+  url: https://braincandy.xyz/media/steppa/walk-1.webp
+  published: unknown
+  platform: "unknown (Instagram-format 4:5 image)"
+  account: unknown
+  format: static meme image
+  headline: "WHY GEN Z IS OBSESSED WITH \"WALKMAXXING\""
+  opening_hook: "split image: anxious girl with headphones vs man walking through a field, with brain-scan heatmaps"
+  narrative_structure: "trend explainer headline (news-page format); no product"
+  emotional_appeal: [curiosity, identity (Gen Z), mental-health contrast]
+  target_audience: "Gen Z meme-page followers (inference)"
+  product_visibility: none in image
+  cta: none visible
+  sponsorship_disclosure: unknown (caption not available)
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: unknown (likely BrainCandy owned/partner page; unverified)
+  notes: "Category-seeding: sells walking, not the app."
+
+- id: ART-BC-018
+  source_id: SRC-BC-212
+  url: https://braincandy.xyz/media/steppa/six-1.webp
+  published: unknown
+  platform: "unknown (4:5 image)"
+  account: unknown
+  format: static meme image
+  headline: "WALKING 10,000 STEPS A DAY HAS NOW BECOME A SIX-FIGURE COMPETITION"
+  opening_hook: "TV-drama-style bald man in glasses standing over cash stacks + inset of woman walking"
+  narrative_structure: "news-style headline + pop-culture money image; product absent from image"
+  emotional_appeal: [surprise, money, humor/pop-culture]
+  target_audience: "general meme audiences (inference)"
+  product_visibility: none in image
+  cta: none visible
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: unknown
+  notes: "Same headline appears in a Threads post (ART-BC-020). Image appears to evoke a well-known TV character; rights status unknown."
+
+- id: ART-BC-019
+  source_id: SRC-BC-212
+  url: https://braincandy.xyz/media/steppa/walk-3.webp
+  published: unknown
+  platform: "unknown (4:5 image)"
+  account: unknown
+  format: static meme image
+  headline: "WALKING IS BECOMING A SIDE HUSTLE"
+  opening_hook: "hand holding phone with Steppa splash ('EARN AND BURN'), dog on lead, overlay 'CHALLENGE WON +$39.28, $64.28 payout, 157% ROI, Winners 98/236'"
+  narrative_structure: "news headline + sub-deck: 'Apps like Steppa let you bet on yourself to hit your daily step goals ... giving you a chance to earn real cash for habits you already have'"
+  emotional_appeal: [money/side hustle, accountability]
+  target_audience: "side-hustle-curious young adults (inference)"
+  product_visibility: "named and shown"
+  cta: none visible
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: unknown
+  notes: "'Apps like Steppa' native-news framing; 'chance' wording."
+
+- id: ART-BC-020
+  source_id: SRC-BC-214
+  url: https://www.threads.com/@mjmaryott/post/DdDQRdtnMj_
+  published: unknown
+  platform: Threads
+  account: "@mjmaryott"
+  format: social post (text; media unknown)
+  headline: "Walking 10,000 steps a day has now become a six-figure competition"
+  opening_hook: "same as headline"
+  narrative_structure: "headline + 'Steppa's latest challenge has a record $170K+ prize pool for people betting they can hit that step goal every day'"
+  emotional_appeal: [surprise, money]
+  target_audience: unknown
+  product_visibility: "named"
+  cta: unknown
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: unknown
+  notes: "Text from search-result title only (partially verified)."
+
+- id: ART-BC-021
+  source_id: SRC-BC-213
+  url: https://x.com/DailyLoud/status/2094541401312702651
+  published: 2026-08-31
+  platform: X
+  account: "@DailyLoud (~6.85M followers)"
+  format: text + image (in-app result card) + GIF
+  headline: "Nearly 1 in 9 people couldn't make it through a two week challenge to walk 10k steps a day."
+  opening_hook: "failure-rate stat"
+  narrative_structure: "stat -> '$160k prize pool' -> 'Steppa says 10k steps is a lot harder than it sounds'; image: 'Big Spenders / For the Ballers', 1,017 participants, 903 winners, $159K pool, earnings $176.57"
+  emotional_appeal: [challenge/self-efficacy, money, surprise]
+  target_audience: "general news/entertainment followers"
+  product_visibility: "named; app UI in image"
+  cta: none
+  sponsorship_disclosure: "none visible in text"
+  views: "~1,597,153 (at retrieval)"
+  engagement: "1,453 likes; 171 reposts; 117 replies"
+  conversion_evidence: none
+  distribution_type: unknown (paid placement or organic not determinable)
+  notes: "Casino-chip imagery in the challenge art."
+
+- id: ART-BC-022
+  source_id: SRC-BC-215
+  url: https://www.tiktok.com/@playsteppa
+  published: unknown
+  platform: TikTok
+  account: "@playsteppa (presumed official)"
+  format: profile (107 videos)
+  headline: "Wager on your steps / Compete with others & win"
+  opening_hook: "bio"
+  narrative_structure: n/a
+  emotional_appeal: [competition, money]
+  target_audience: unknown
+  product_visibility: full
+  cta: "\"Steppa\" on the App Store (bio link)"
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: "428 followers; 4,537 total likes"
+  conversion_evidence: none
+  distribution_type: owned
+  notes: "Individual videos not retrievable."
+
+- id: ART-BC-023
+  source_id: SRC-BC-216
+  url: https://www.youtube.com/@playsteppa
+  published: unknown
+  platform: YouTube
+  account: "@PlaySteppa"
+  format: channel
+  headline: "Walk together, stay accountable, and challenge friends."
+  opening_hook: "channel description"
+  narrative_structure: n/a
+  emotional_appeal: [social accountability]
+  target_audience: unknown
+  product_visibility: full
+  cta: "App Store link"
+  sponsorship_disclosure: n/a
+  views: unknown
+  engagement: "32 subscribers"
+  conversion_evidence: none
+  distribution_type: owned
+  notes: "Description omits money entirely, unlike store copy."
+
+- id: ART-BC-024
+  source_id: SRC-BC-217
+  url: https://contentrewards.com/discover/3e9e8e4c-a1c7-41a2-b64b-3be8362d2032
+  published: "approx. 2026-08 (listing says 'launched 4 months ago')"
+  platform: Content Rewards (Whop)
+  account: "Playsteppa X Syndicate"
+  format: creator campaign brief (clipping/slideshow)
+  headline: "Make easy money posting slideshow content for Steppa, the app that pays you real cash just for walking."
+  opening_hook: "faceless photo slideshows that take minutes, no camera needed"
+  narrative_structure: "creator offer -> rates -> brief rules (no gambling language; only 'Bet on yourself'; no health claims; iOS only; 40%+ US audience)"
+  emotional_appeal: [easy money (for creators)]
+  target_audience: "clippers/faceless content creators"
+  product_visibility: n/a
+  cta: "Join Campaign"
+  sponsorship_disclosure: "brief does not mention disclosure requirements in visible text"
+  views: "596.1K approved views across clips"
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: sponsored (pay-per-view UGC)
+  notes: "$1/1K views, $600 max; $489 budget exhausted; 52 clippers; average $7.54 each."
+
+- id: ART-BC-025
+  source_id: SRC-BC-218
+  url: https://trybeinsider.com/trybe-brands/steppa
+  published: "listed on Trybe 2026-10-21"
+  platform: Trybe (via Trybe Insider)
+  account: Steppa
+  format: creator marketplace listing
+  headline: "$100 per submission (videos only); 7% of sales (videos only)"
+  opening_hook: n/a
+  narrative_structure: n/a
+  emotional_appeal: n/a
+  target_audience: "UGC creators, US"
+  product_visibility: n/a
+  cta: n/a
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: "257 submissions in last 30 days; 300+ creators; $5K+ paid"
+  conversion_evidence: none
+  distribution_type: "sponsored (UGC, likely used in paid ads; tracker score 70/100)"
+  notes: "Rating shown on Trybe 2.8 from 14 creator reviews."
+
+- id: ART-BC-026
+  source_id: SRC-BC-208
+  url: https://legal.playsteppa.com/terms.html
+  published: 2026-11-19
+  platform: in-app program (documented in Terms)
+  account: Steppa LLC
+  format: "Post Rewards creator program terms"
+  headline: "Post Rewards"
+  opening_hook: "claim a reward for a public video about Steppa ... on your own TikTok, Instagram or YouTube"
+  narrative_structure: "eligibility -> per-1K-view rate by listed countries -> caps/bonus -> review -> licence -> fraud clawback"
+  emotional_appeal: [earning]
+  target_audience: "existing players"
+  product_visibility: n/a
+  cta: "claim in app"
+  sponsorship_disclosure: "terms require compliance with platform rules and law; no explicit #ad instruction"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: "invite code required in post (enables referral attribution)"
+  distribution_type: sponsored (user-generated)
+  notes: "Monthly budget cap; rates vary by account."
+
+- id: ART-BC-027
+  source_id: SRC-BC-208
+  url: https://legal.playsteppa.com/terms.html
+  published: 2026-11-19
+  platform: in-app program (documented in Terms)
+  account: Steppa LLC
+  format: "referral, streak and starter-task rewards"
+  headline: "Referral Rewards and Free Challenge Entries; Rewards; Getting started"
+  opening_hook: n/a
+  narrative_structure: "referral credit -> free entry up to $15 -> streak $1/$2/$3 -> starter tasks -> personalised offers with holdouts"
+  emotional_appeal: [reward, streak/loss aversion]
+  target_audience: "new and existing players"
+  product_visibility: n/a
+  cta: n/a
+  sponsorship_disclosure: n/a
+  views: n/a
+  engagement: n/a
+  conversion_evidence: "referral rewarded only after referee's first paid entry"
+  distribution_type: owned (referral)
+  notes: ""
+
+- id: ART-BC-028
+  source_id: SRC-BC-222
+  url: https://thetrek.co/this-fitness-app-lets-you-bet-cash-on-your-own-steps-are-we-all-about-to-be-rich/
+  published: 2026-08-05
+  platform: The Trek (web)
+  account: Kelly Floro
+  format: article (earned media)
+  headline: "Steppa Lets You Bet Cash on Your Own Steps. Are We All About to Be Rich?"
+  opening_hook: "thru-hikers 'rejoicing' at a fitness app that forces cash on the line (ironic)"
+  narrative_structure: "how it works -> catch (fees vs profit) -> leaderboard payouts $30-60 -> is it legit"
+  emotional_appeal: [humor, skepticism]
+  target_audience: "hikers"
+  product_visibility: named
+  cta: none
+  sponsorship_disclosure: "none indicated"
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: earned (organic)
+  notes: ""
+
+- id: ART-BC-029
+  source_id: SRC-BC-219
+  url: https://www.tiktok.com/@walkingntoking
+  published: unknown
+  platform: TikTok
+  account: "@walkingntoking"
+  format: creator profile (step/fitness reviews)
+  headline: "Prediabetic at 40. Changed my habits. Lost 40 lbs. Steps, fitness & real reviews"
+  opening_hook: "bio"
+  narrative_structure: "personal transformation + app reviews (Steppa payout posts reported but not retrieved)"
+  emotional_appeal: [authenticity, self-improvement]
+  target_audience: "middle-aged walkers (inference)"
+  product_visibility: unknown
+  cta: unknown
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: "497 followers; 17.9K likes; 728 videos"
+  conversion_evidence: none
+  distribution_type: unknown (possibly Post Rewards; unverified)
+  notes: "Small creator; example of the long-tail creator pattern."
+
+- id: ART-BC-030
+  source_id: SRC-BC-220
+  url: https://www.youtube.com/watch?v=DwIG7kM1WSI
+  published: unknown
+  platform: YouTube
+  account: Scamadviser
+  format: review video
+  headline: "Steppa App Honest Review After 15-Day Step Challenge - How Much Does Steppa Pay For Walking?"
+  opening_hook: unknown
+  narrative_structure: unknown
+  emotional_appeal: [trust verification]
+  target_audience: "skeptical prospects"
+  product_visibility: named
+  cta: unknown
+  sponsorship_disclosure: unknown
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: unknown
+  notes: "Only title/channel retrieved."
+
+- id: ART-BC-031
+  source_id: SRC-BC-209
+  url: https://playsteppa.com/blog/steppa-vs-stepbet/
+  published: unknown
+  platform: website (blog)
+  account: The Steppa Team
+  format: competitor comparison article
+  headline: "Steppa vs StepBet: Fees, Payouts and Which Step Game Fits You"
+  opening_hook: "'StepBet keeps 15% of the pot; Steppa pays the whole pool to finishers' (llms.txt summary)"
+  narrative_structure: "comparison table -> fit recommendation"
+  emotional_appeal: [value, fairness]
+  target_audience: "competitor-brand searchers"
+  product_visibility: full
+  cta: download
+  sponsorship_disclosure: self-published
+  views: unknown
+  engagement: unknown
+  conversion_evidence: none
+  distribution_type: owned (SEO)
+  notes: "'Whole pool to finishers' messaging became possible only after the 2026-06-18 fee-model change."
