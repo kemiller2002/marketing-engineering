@@ -1,0 +1,262 @@
+# Adversarial review (AR) evidence. "supports" on an adversarial-flavoured hypothesis
+# (e.g. -007, -011, -013) means the evidence strengthens a threat to the program premise.
+- id: EV-AR-001
+  claim: "Across 288 established CPG brands, TV advertising elasticities are much smaller than prior literature, many are insignificant or negative, marginal ROI is negative for >80% of brands and overall ROI positive for only about one third."
+  kind: literature-finding
+  sources: [SRC-AR-001]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-002, HY-ME-2026-005]
+  confidence: high
+  limitations: "Mature brands, TV only. Shows widespread over-investment that existing marketing-science practice did not prevent; does not test engineered processes directly."
+  date_observed: 2026-12-06
+- id: EV-AR-002
+  claim: "Meta-analysis: average short-term brand advertising elasticity is small (~0.12 in the working-paper version) with only about half of estimates significantly >0, and elasticities vary systematically by product type, life-cycle stage, medium and data interval."
+  kind: literature-finding
+  sources: [SRC-AR-002]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005, HY-ME-2026-001]
+  confidence: medium
+  limitations: "Heterogeneity is partly explained by moderators, which cuts both ways: context dependence is real but partly structured and therefore partly predictable."
+  date_observed: 2026-12-06
+- id: EV-AR-003
+  claim: "Ad-platform A/B tools deliver each variant to algorithmically different audiences ('divergent delivery'), which can confound the magnitude and even the sign of creative comparisons; such tests identify which ad wins on that platform, not why or for whom."
+  kind: literature-finding
+  sources: [SRC-AR-003, SRC-AR-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-005]
+  confidence: medium
+  limitations: "Platform-specific; holdout ('Lift') designs avoid it."
+  date_observed: 2026-12-06
+- id: EV-AR-004
+  claim: "Across 181,890 Meta A/B tests audience imbalance between arms is clear, while 3,204 Lift (holdout) tests show no meaningful imbalance; configuration choices reduce but do not eliminate A/B divergence."
+  kind: literature-finding
+  sources: [SRC-AR-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Platform-affiliated preprint. Rebuts the strong form of A5: valid platform experimentation exists, but only via holdout designs that small advertisers may not be able to power."
+  date_observed: 2026-12-06
+- id: EV-AR-005
+  claim: "In an artificial music market (n=14,341), social influence increased both inequality and unpredictability of success; quality bounded extremes (best rarely failed, worst rarely succeeded) but any intermediate outcome was possible."
+  kind: literature-finding
+  sources: [SRC-AR-005]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-006]
+  confidence: high
+  limitations: "Artificial setting; later work shows unpredictability depends on how social signals are presented."
+  date_observed: 2026-12-06
+- id: EV-AR-006
+  claim: "Best models with rich user/content/history data explain less than half of variance in Twitter cascade size, and simulations suggest realistic predictability ceilings are close to that."
+  kind: literature-finding
+  sources: [SRC-AR-006]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-005]
+  confidence: high
+  limitations: "Predicts single-item reach, not the expected value of a portfolio of many items (which can be far more predictable)."
+  date_observed: 2026-12-06
+- id: EV-AR-007
+  claim: "In 25 large display-ad field experiments (~$2.8M spend), the median ROI confidence interval was over 100 percentage points wide: measuring advertising returns precisely requires very large samples relative to effect sizes."
+  kind: literature-finding
+  sources: [SRC-AR-007]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: high
+  limitations: "Display ads, large advertisers. Inference: small organisations with smaller samples face worse power, so 'measure incremental outcomes' is often infeasible at their scale."
+  date_observed: 2026-12-06
+- id: EV-AR-008
+  claim: "eBay experiments: brand-keyword search ads produced no measurable short-term benefit; for non-brand keywords, frequent loyal users (most of the spend) were largely unaffected, so average returns were negative, contrary to non-experimental estimates."
+  kind: literature-finding
+  sources: [SRC-AR-008]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-010]
+  confidence: high
+  limitations: "One famous brand. Inference for HY-002: reaching an already-loyal owned audience may produce little incremental demand even when reach is cheap."
+  date_observed: 2026-12-06
+- id: EV-AR-009
+  claim: "Across 15 large Facebook experiments, common observational measurement methods often failed to recover the experimental effect even with extensive covariates."
+  kind: literature-finding
+  sources: [SRC-AR-009]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: high
+  limitations: "Facebook-affiliated co-authors; large advertisers."
+  date_observed: 2026-12-06
+- id: EV-AR-010
+  claim: "Start-ups that adopted A/B testing improved on several performance dimensions (page views, new product features), with outcomes more extreme (faster failure for young firms, more scaling for older ones); adoption was rare and benefits larger with experienced managers."
+  kind: literature-finding
+  sources: [SRC-AR-010]
+  supports: [HY-ME-2026-001, HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Observational; adoption self-selected. Strongest pro-program evidence found by this review; outcome is product/web performance, not marketing-specific."
+  date_observed: 2026-12-06
+- id: EV-AR-011
+  claim: "In Bing experiments the distribution of idea quality is fat-tailed (second moment may not exist), favouring many cheap, low-powered tests over few large ones; most returns come from rare large wins."
+  kind: literature-finding
+  sources: [SRC-AR-011]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-014]
+  confidence: medium
+  limitations: "Product experiments at a search engine. Implies a process can be rational yet produce unpredictable per-period outcomes."
+  date_observed: 2026-12-06
+- id: EV-AR-012
+  claim: "Generative-AI story ideas raised individual creativity ratings but made outputs more similar to each other, reducing collective novelty."
+  kind: literature-finding
+  sources: [SRC-AR-012]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004, HY-ME-2026-015]
+  confidence: medium
+  limitations: "Creative-writing task; inference that AI-assisted marketing converges toward undifferentiated content if competitors use similar models."
+  date_observed: 2026-12-06
+- id: EV-AR-013
+  claim: "In a large live deployment of AI-generated display ads, there was no detectable average CTR disadvantage versus human-made siblings; AI ads did better when they did not look AI-made and worse when they did."
+  kind: literature-finding
+  sources: [SRC-AR-013]
+  supports: [HY-ME-2026-004]
+  contradicts: [HY-ME-2026-015]
+  qualifies: []
+  confidence: medium
+  limitations: "CTR only; quasi-experimental; platform-sourced data. Contradicts HY-015 only for undetected AI content."
+  date_observed: 2026-12-06
+- id: EV-AR-014
+  claim: "Small online experiments find AI-disclosure labels lower ad attitudes, credibility or trust, though at least one study also finds a positive (transparency) path; the literature is described as inconsistent."
+  kind: literature-finding
+  sources: [SRC-AR-014]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Small N, stated-attitude outcomes, details from summaries only."
+  date_observed: 2026-12-06
+- id: EV-AR-015
+  claim: "A vendor reports merchant loss per new customer rose from $9 (2013) to $29 (2022) and repeats an unattributed 'industry estimate' that CAC rose ~60% in five years."
+  kind: source-reported-claim
+  sources: [SRC-AR-015]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "Undisclosed methodology, vendor interest. The commonly cited '60%' figure has no traceable primary source in this review. Not sufficient to support A8 above low confidence."
+  date_observed: 2026-12-06
+- id: EV-AR-016
+  claim: "After Apple's ATT, conversion-optimised Meta advertisers saw lower click-through and reduced revenue growth relative to diversified advertisers, with losses concentrated in smaller firms that relied more heavily on that one channel."
+  kind: literature-finding
+  sources: [SRC-AR-016]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: [HY-ME-2026-008, HY-ME-2026-002]
+  confidence: medium
+  limitations: "Version figures differ; shows rented-channel risk, not that owned lists outperform."
+  date_observed: 2026-12-06
+- id: EV-AR-017
+  claim: "Brand extensions inconsistent with family-brand attributes can dilute beliefs about the parent brand."
+  kind: literature-finding
+  sources: [SRC-AR-017]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Lab study; applies to shared brand identity, only by analogy to shared audiences/channels (A7)."
+  date_observed: 2026-12-06
+- id: EV-AR-018
+  claim: "Among ~48,500 Kickstarter projects, founders' social-network size was positively associated with funding success, alongside quality signals."
+  kind: literature-finding
+  sources: [SRC-AR-018]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: medium
+  limitations: "Correlational; pre-existing personal networks, not deliberately built pre-product audiences. Supports the general 'starting audience confounds outcome' concern."
+  date_observed: 2026-12-06
+- id: EV-AR-019
+  claim: "Vendor posting-frequency analyses disagree: some report plateauing per-post engagement with frequency/consistency, while a 2M+ post LinkedIn analysis reports higher per-post engagement at higher frequency even controlling for account size."
+  kind: source-reported-claim
+  sources: [SRC-AR-019]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: low
+  limitations: "Observational, vendor, engagement not conversion. Weak evidence against the 'eventually negative' clause of HY-014; not evidence about incremental demand."
+  date_observed: 2026-12-06
+- id: EV-AR-020
+  claim: "'Marketing engineering' is an established term (Lilien & Rangaswamy, from 1998) for model-supported, data-driven marketing decision making, with textbooks through a 2017 edition."
+  kind: literature-finding
+  sources: [SRC-AR-020]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Secondary description. Program must distinguish itself from, or explicitly build on, this prior field."
+  date_observed: 2026-12-06
+- id: EV-AR-021
+  claim: "Growth hacking (term attributed to Sean Ellis, 2010) already defines growth as rapid, cross-functional experimentation across the full customer journey."
+  kind: literature-finding
+  sources: [SRC-AR-021]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Practitioner discipline with thin rigorous evidence of its own."
+  date_observed: 2026-12-06
+- id: EV-AR-022
+  claim: "Ehrenberg-Bass empirical generalisations (e.g. double jeopardy) are claimed to hold across B2B, luxury and online categories; critics argue the evidence is concentrated within the institute and describes static share rather than growth."
+  kind: source-reported-claim
+  sources: [SRC-AR-022, SRC-AR-023]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: low
+  limitations: "Partisan sources on both sides; no independent replication retrieved. If true, structural regularities transfer even where tactical learnings do not."
+  date_observed: 2026-12-06
+- id: EV-AR-023
+  claim: "BrainCandy states ~60M followers on in-house accounts (part of ~780M aggregate with partners), that its co-founder grew Instagram networks from 0 to 60M+ and created @Wasted (20M+), that brands are placed in feeds on owned and partner pages, and that Steppa is a founder's app marketed with BrainCandy's playbook and own money."
+  kind: observation
+  sources: [SRC-AR-024]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Observation of what the company says; figures unaudited; no dates for network growth relative to Steppa; no channel attribution for Steppa downloads, so 'primarily' remains unestablished."
+  date_observed: 2026-12-06
+- id: EV-AR-024
+  claim: "Published direct replications in marketing journals are rare (reported ~1.2% of articles in one content analysis), so most marketing findings used in playbooks have not been independently re-tested."
+  kind: literature-finding
+  sources: [SRC-AR-025]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: low
+  limitations: "Partially verified; rate of replication publishing, not replication success."
+  date_observed: 2026-12-06
+- id: EV-AR-025
+  claim: "Of 30 conceptual replications published in IJRM's Replication Corner, most replicated the original findings, sometimes identifying moderators."
+  kind: literature-finding
+  sources: [SRC-AR-026]
+  supports: [HY-ME-2026-005]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Editorial self-report; journal-selected; conceptual not direct replications. Counter-evidence to the strong form of A1."
+  date_observed: 2026-12-06
+- id: EV-AR-026
+  claim: "Inference: no evidence located in this review measures whether an organisation's marketing process (as opposed to its spend, data or audience) causally improves incremental outcomes per unit cost; the only adjacent quasi-causal evidence is EV-AR-010 (A/B testing adoption) and it is observational."
+  kind: inference
+  sources: [SRC-AR-010, SRC-AR-001, SRC-AR-007]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Absence-of-evidence inference bounded by a one-session search."
+  date_observed: 2026-12-06

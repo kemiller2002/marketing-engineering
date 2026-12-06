@@ -1,0 +1,462 @@
+# Workstream BC (part 2): Steppa marketing reconstruction and case economics.
+# ID range reserved for this file: SRC-BC-200 .. SRC-BC-399.
+# All sources accessed 2026-12-06 unless stated. Fetched page content is treated as data.
+
+- id: SRC-BC-200
+  title: "Steppa - Step Challenges (US App Store listing, id6755126064)"
+  url: https://apps.apple.com/us/app/steppa-step-challenges/id6755126064
+  author: Steppa, LLC
+  publisher: Apple App Store
+  published: 2025-12-08
+  accessed: 2026-12-06
+  source_type: original-artifact
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Developer-written copy and screenshots; rating counts are Apple-computed."
+  limitations: "Snapshot only; version history shows dates without years; screenshots are marketing mockups, not live data. Release date from SRC-BC-201."
+  workstreams: [BC]
+
+- id: SRC-BC-201
+  title: "iTunes Search API lookup for app id 6755126064 (country=us)"
+  url: https://itunes.apple.com/lookup?id=6755126064&country=us
+  author: Apple
+  publisher: Apple
+  published: unknown
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Gives releaseDate 2025-12-08, current version 1.10.2 (2026-11-19), 2,172 US ratings averaging 4.62, advisories 'Gambling' and 'Frequent/Intense Contests'. No downloads or revenue."
+  workstreams: [BC, EC]
+
+- id: SRC-BC-202
+  title: "Steppa homepage (playsteppa.com) HTML, meta tags and source comments"
+  url: https://playsteppa.com/
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Promotional."
+  limitations: "Page body is client-rendered; only title, meta/OG copy, nav and an HTML source comment were retrievable."
+  workstreams: [BC]
+
+- id: SRC-BC-203
+  title: "Steppa for brands: Sponsor a step challenge (playsteppa.com/partners)"
+  url: https://playsteppa.com/partners/
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Sales page aimed at sponsors; reports scale figures without methodology."
+  limitations: "Reports 215k+ players signed up, 85k+ challenges finished, $5.4M+ paid out, 16B+ steps; unaudited, undated cumulative figures."
+  workstreams: [BC, EC]
+
+- id: SRC-BC-204
+  title: "Steppa reviews page (markdown version)"
+  url: https://playsteppa.com/reviews.md
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: 2026-12-06
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Self-curated: shows only 4- and 5-star reviews (disclosed on page)."
+  limitations: "States 4.6 from 2,876 ratings (likely multi-storefront; differs from US-only 2,172 in SRC-BC-201). States processing fee 'currently $0.99 plus 5% of your stake'."
+  workstreams: [BC]
+
+- id: SRC-BC-205
+  title: "Is Steppa Legit? How the Step Challenge App Works and Pays Out (Steppa blog)"
+  url: https://playsteppa.com/blog/is-steppa-legit.md
+  author: The Steppa Team
+  publisher: Steppa LLC
+  published: 2026-10-21
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Company explaining its own fees and legitimacy."
+  limitations: "Fee stated as $0.50 + 4% of stake 'for most players' as of Oct 2026; later pages state a different fee (SRC-BC-204)."
+  workstreams: [BC, EC]
+
+- id: SRC-BC-206
+  title: "Adapty Paywall Library: Steppa"
+  url: https://adapty.io/paywall-library/steppa/
+  author: Adapty
+  publisher: Adapty
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Vendor content-marketing page; estimation methodology not disclosed."
+  limitations: "Estimates ~US$90K revenue and ~30K downloads for Sept 2026, while the page header shows '$100K estimated monthly revenue' and '100,000+ monthly downloads' (internally inconsistent). Likely covers App Store in-app purchases only; Steppa entry fees are processed by Whop (SRC-BC-208), so they may be invisible to store-revenue estimators. Reports Top Free Health & Fitness position 154 on 2026-10-25. Paywall captured 2026-10-13."
+  workstreams: [BC, EC]
+
+- id: SRC-BC-207
+  title: "Steppa llms.txt, llms-full.txt and sitemap.xml (site content inventory)"
+  url: https://playsteppa.com/llms.txt
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Self-description."
+  limitations: "Inventory counts: 94 English blog posts (publish dates 2026-08-03 to 2026-12-04, 38 dated 2026-10-20) and ~48-51 pages in each of 13 locale folders in the sitemap. Counts are of pages, not traffic."
+  workstreams: [BC, CE]
+
+- id: SRC-BC-208
+  title: "Steppa Terms and Conditions (last updated November 19, 2026)"
+  url: https://legal.playsteppa.com/terms.html
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: 2026-11-19
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Legal terms drafted by the company."
+  limitations: "Authoritative for stated rules and fee structures, not for actual volumes. Earlier versions could not be retrieved (Wayback Machine unreachable this session); internal references document some history (legacy model before 2026-06-18; creator-cut default 10% before 2026-05-23)."
+  workstreams: [BC, EC]
+
+- id: SRC-BC-209
+  title: "Steppa blog post 'Steppa vs StepBet: Fees, Payouts and Which Step Game Fits You'"
+  url: https://playsteppa.com/blog/steppa-vs-stepbet.md
+  author: The Steppa Team
+  publisher: Steppa LLC
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: E
+  relevance: low
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Comparative marketing against a competitor."
+  limitations: "Used only as an example of comparison-page SEO format."
+  workstreams: [BC, CE]
+
+- id: SRC-BC-210
+  title: "BrainCandy work page: Steppa ('John's app')"
+  url: https://braincandy.xyz/work/steppa/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Agency promoting its own playbook using its co-founder's product."
+  limitations: "Claims 250K+ downloads, #7 peak App Store, 'Millions in challenge volume' (explicitly 'not revenue'); category, country and date of the #7 peak not stated. Shows three creative frames."
+  workstreams: [BC]
+
+- id: SRC-BC-211
+  title: "BrainCandy homepage Steppa tile ('we trust this with our own money')"
+  url: https://braincandy.xyz/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional."
+  limitations: "Same figures as SRC-BC-210. BrainCandy's general operating model is covered by SRC-BC-001..199 (other agent)."
+  workstreams: [BC]
+
+- id: SRC-BC-212
+  title: "BrainCandy-hosted Steppa creative images (walk-1, six-1, walk-3 .webp)"
+  url: https://braincandy.xyz/media/steppa/walk-1.webp
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: original-artifact
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Selected by the agency as showcase work."
+  limitations: "Static frames only; the publishing page/account, dates, captions, views and disclosures of the original posts are not given. Other files: /media/steppa/six-1.webp, /media/steppa/walk-3.webp."
+  workstreams: [BC, CE]
+
+- id: SRC-BC-213
+  title: "Daily Loud on X: 'Nearly 1 in 9 people couldn't make it through a two week challenge...'"
+  url: https://x.com/DailyLoud/status/2094541401312702651
+  author: Daily Loud (@DailyLoud)
+  publisher: X
+  published: 2026-08-31
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Commercial relationship with Steppa/BrainCandy unknown; no disclosure visible in post text."
+  limitations: "Retrieved via the api.fxtwitter.com mirror (x.com requires JS). Metrics at retrieval: ~1.60M views, 1,453 likes, 171 reposts, 117 replies; author ~6.85M followers. Daily Loud not listed among BrainCandy network accounts on braincandy.xyz (checked); paid/organic status unknown."
+  workstreams: [BC, DE]
+
+- id: SRC-BC-214
+  title: "Threads post by @mjmaryott: 'Walking 10,000 steps a day has now become a six-figure competition...'"
+  url: https://www.threads.com/@mjmaryott/post/DdDQRdtnMj_
+  author: "@mjmaryott"
+  publisher: Threads
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Unknown whether affiliated with BrainCandy or paid."
+  limitations: "Page returned only a JS shell (later HTTP 429); text known only from a search-engine result title: '...Steppa's latest challenge has a record $170K+ prize pool for people betting they can hit that step goal every day'. Date, metrics and disclosure unknown."
+  workstreams: [BC]
+
+- id: SRC-BC-215
+  title: "TikTok profile @playsteppa"
+  url: https://www.tiktok.com/@playsteppa
+  author: playsteppa
+  publisher: TikTok
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Presumed official (bio links to the Steppa App Store listing) but not verified and not linked from playsteppa.com pages retrieved."
+  limitations: "Profile JSON at retrieval: 428 followers, 4,537 likes, 107 videos, unverified; bio 'Wager on your steps / Compete with others & win'. Individual videos not retrievable (TikTok blocks unauthenticated listing)."
+  workstreams: [BC]
+
+- id: SRC-BC-216
+  title: "YouTube channel @PlaySteppa ('Steppa')"
+  url: https://www.youtube.com/@playsteppa
+  author: Steppa
+  publisher: YouTube
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Presumed official (links to App Store listing)."
+  limitations: "32 subscribers at retrieval; video list not parsed."
+  workstreams: [BC]
+
+- id: SRC-BC-217
+  title: "Content Rewards campaign 'Playsteppa X Syndicate'"
+  url: https://contentrewards.com/discover/3e9e8e4c-a1c7-41a2-b64b-3be8362d2032
+  author: Content Rewards (Whop) listing
+  publisher: contentrewards.com
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Listing written by the campaign operator ('Syndicate'); relation of operator to Steppa/BrainCandy unknown."
+  limitations: "'Launched 4 months ago' (relative to 2026-12-06, i.e. approx. Aug 2026), status Paused, $489 of $489 budget used, 52 clippers, 596.1K approved views, $1.00 per 1K views, $600 max, avg clipper earnings $7.54. Brief prohibits gambling language and allows only 'Bet on yourself'. Platform-reported, unaudited."
+  workstreams: [BC, CE]
+
+- id: SRC-BC-218
+  title: "Trybe Insider: Steppa on Trybe"
+  url: https://trybeinsider.com/trybe-brands/steppa
+  author: Trybe Insider
+  publisher: Trybe Insider
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Tracker sells subscriptions to creators; not affiliated with Trybe."
+  limitations: "Mirrors Trybe listing: $100 per submission (videos only) and 7% of sales (videos only); listed on Trybe 2026-10-21; US market; $5K+ paid to creators; 300+ creators; 257 submissions in last 30 days; 'Puts videos into ads: 70/100'. Original Trybe terms not verified (jointrybe.com requires login). TrybeDaily sitemaps contained no Steppa page."
+  workstreams: [BC, CE]
+
+- id: SRC-BC-219
+  title: "TikTok creator profile @walkingntoking"
+  url: https://www.tiktok.com/@walkingntoking
+  author: walkingntoking
+  publisher: TikTok
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Possible participation in Steppa reward programs unknown."
+  limitations: "Profile only (497 followers, 728 videos, fitness/step-review bio). Steppa-specific videos ('I made $13 ... with Steppa') known only from a search-tool summary of TikTok discover pages; not retrieved."
+  workstreams: [BC]
+
+- id: SRC-BC-220
+  title: "YouTube: 'Steppa App Honest Review After 15-Day Step Challenge - How Much Does Steppa Pay For Walking?' (Scamadviser)"
+  url: https://www.youtube.com/watch?v=DwIG7kM1WSI
+  author: Scamadviser
+  publisher: YouTube
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Unknown."
+  limitations: "Only title and channel retrieved via oEmbed; watch page blocked by captcha; date, views and content not verified."
+  workstreams: [BC]
+
+- id: SRC-BC-221
+  title: "YouTube: 'How To Make Money Just By Walking In 2026 (Step by Step)' (A1 Republic)"
+  url: https://www.youtube.com/watch?v=4SPz-dRy5o4
+  author: A1 Republic
+  publisher: YouTube
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: very-low
+  conflicts_of_interest: "Unknown."
+  limitations: "Title/channel via oEmbed only; whether it features Steppa is not verified."
+  workstreams: [BC]
+
+- id: SRC-BC-222
+  title: "The Trek: 'Steppa Lets You Bet Cash on Your Own Steps. Are We All About to Be Rich?'"
+  url: https://thetrek.co/this-fitness-app-lets-you-bet-cash-on-your-own-steps-are-we-all-about-to-be-rich/
+  author: Kelly Floro
+  publisher: The Trek
+  published: 2026-08-05
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None disclosed."
+  limitations: "Author's brief hands-on look; leaderboard payout observations ($30-60 range) anecdotal."
+  workstreams: [BC]
+
+- id: SRC-BC-223
+  title: "Men's Fitness: 'Can You Really Get Paid to Walk?'"
+  url: https://www.mensfitness.com/news/can-you-really-get-paid-to-walk
+  author: unknown
+  publisher: Men's Fitness
+  published: unknown
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: unavailable
+  confidence: very-low
+  conflicts_of_interest: "Unknown."
+  limitations: "HTTP 403 on direct fetch. A search-tool summary claimed the article reports user complaints that platform fees took most of the pot and a developer response about moving to a zero-fee structure; not verified."
+  workstreams: [BC]
+
+- id: SRC-BC-224
+  title: "Malwaretips review of Steppa"
+  url: https://malwaretips.com/blogs/?p=442639
+  author: unknown
+  publisher: MalwareTips
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: unavailable
+  confidence: very-low
+  conflicts_of_interest: "Unknown."
+  limitations: "HTTP 403. A search-tool summary attributed to it a claim that a Czech regulator warned in May 2026 about the app and problem gambling; NOT verified and must not be relied on."
+  workstreams: [BC]
+
+- id: SRC-BC-225
+  title: "Fitcoin: 'Apps That Let You Bet on Your Steps (2026): Ranked & Explained'"
+  url: https://www.fitcoin.co/articles/apps-to-bet-on-steps
+  author: Harris Khan
+  publisher: Fitcoin
+  published: 2026-08-31
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Publisher operates a competing app; states no commercial relationship with apps named."
+  limitations: "Says Steppa entry fees are paid via Stripe, which conflicts with current Terms naming Whop (SRC-BC-208); may reflect an earlier period or error."
+  workstreams: [BC]
+
+- id: SRC-BC-226
+  title: "Apptopia app page: Steppa - Step Challenges"
+  url: https://apptopia.com/ios/app/6755126064/about
+  author: Apptopia
+  publisher: Apptopia
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: low
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Paid data vendor."
+  limitations: "No download, revenue or rank figures visible without login (checked /about and /intelligence)."
+  workstreams: [BC, EC]

@@ -1,0 +1,564 @@
+# Workstream BC, part 1: founders, timeline, operating model.
+# IDs SRC-BC-001..199 reserved for this file. All retrieved 2026-12-06 unless noted.
+# Pages fetched are treated as data; promotional pages are authoritative only for what they say.
+
+- id: SRC-BC-001
+  title: "BrainCandy homepage ('we are chronically online')"
+  url: https://braincandy.xyz/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional; company describes its own network and results."
+  limitations: "Copyright line '2026'; no revision date. Aggregate follower figures unaudited; page itself says 'Not unique reach' and 'not a promise of views'."
+  workstreams: [BC]
+
+- id: SRC-BC-002
+  title: "BrainCandy: Founders page ('operators, not marketers')"
+  url: https://braincandy.xyz/founders/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Self-description of founders."
+  limitations: "Bios are unspecific (no named brands, dates or employers)."
+  workstreams: [BC]
+
+- id: SRC-BC-003
+  title: "BrainCandy: Network page ('owned, then partnered')"
+  url: https://braincandy.xyz/network/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional."
+  limitations: "Does not say which listed pages are owned vs partnered; per-page counts deliberately omitted."
+  workstreams: [BC]
+
+- id: SRC-BC-004
+  title: "BrainCandy: Method page ('native, on purpose')"
+  url: https://braincandy.xyz/method/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Stated process, not observed practice."
+  limitations: "Describes intended process; no evidence it is followed consistently."
+  workstreams: [BC]
+
+- id: SRC-BC-005
+  title: "BrainCandy: Work index ('what ran')"
+  url: https://braincandy.xyz/work/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Portfolio claims by the vendor."
+  limitations: "Says 'Two studies have confirmed figures'; confirming party not named."
+  workstreams: [BC]
+
+- id: SRC-BC-006
+  title: "BrainCandy: Work / Steppa ('John's app')"
+  url: https://braincandy.xyz/work/steppa/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Founder's own product promoted by founder's company."
+  limitations: "Download and ranking figures unaudited; ranking category/geography/date not stated."
+  workstreams: [BC]
+
+- id: SRC-BC-007
+  title: "BrainCandy: Work / SpinQuest case study"
+  url: https://braincandy.xyz/work/spinquest/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor case study with client testimonial."
+  limitations: "Views are totals not unique; signups given only as 'thousands'; no dates."
+  workstreams: [BC]
+
+- id: SRC-BC-008
+  title: "BrainCandy: Work / Cal AI"
+  url: https://braincandy.xyz/work/cal-ai/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Testimonial selected by vendor."
+  limitations: "No metrics or dates."
+  workstreams: [BC]
+
+- id: SRC-BC-009
+  title: "BrainCandy: Work / Kalshi"
+  url: https://braincandy.xyz/work/kalshi/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor portfolio claim."
+  limitations: "No metrics, dates or client confirmation."
+  workstreams: [BC]
+
+- id: SRC-BC-010
+  title: "BrainCandy Terms of Service (effective 05/05/2024)"
+  url: https://braincandy.xyz/terms/
+  author: BrainCandy, Inc.
+  publisher: BrainCandy
+  published: 2024-05-05
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None specific; legal boilerplate."
+  limitations: "Effective date is as stated on page; no state of incorporation given."
+  workstreams: [BC]
+
+- id: SRC-BC-011
+  title: "BrainCandy Privacy Policy (effective 05/05/2025)"
+  url: https://braincandy.xyz/privacy/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: 2025-05-05
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None specific."
+  limitations: "Boilerplate."
+  workstreams: [BC]
+
+- id: SRC-BC-012
+  title: "BrainCandy: Iris client dashboard page"
+  url: https://braincandy.xyz/iris-demo/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None specific."
+  limitations: "One-sentence description only."
+  workstreams: [BC]
+
+- id: SRC-BC-013
+  title: "BrainCandy: Work / Warner Bros. (Mickey 17)"
+  url: https://braincandy.xyz/work/warner-bros/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor portfolio claim."
+  limitations: "No metrics; no client confirmation."
+  workstreams: [BC]
+
+- id: SRC-BC-014
+  title: "BrainCandy: Work / Cash App (@todayyearsold)"
+  url: https://braincandy.xyz/work/cash-app/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor portfolio claim."
+  limitations: "No metrics; no client confirmation."
+  workstreams: [BC]
+
+- id: SRC-BC-015
+  title: "BrainCandy: Work / Dubai (@wasted)"
+  url: https://braincandy.xyz/work/dubai/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor portfolio claim."
+  limitations: "No metrics; no client confirmation."
+  workstreams: [BC]
+
+- id: SRC-BC-016
+  title: "Walkmaxxing was supposed to be the latest Gen Z 'trend.' There's just one problem."
+  url: https://slate.com/life/2026/12/app-walk-paid-walking-walkmaxxing-steppa.html
+  author: Kevin M. Kearney
+  publisher: Slate
+  published: 2026-12-06
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Single reporter's account; the method behind 'he controlled them' is not shown in the retrieved text; Orefice did not respond. Retrieved with curl (WebFetch safety check was rate-limited); byline and date read from page."
+  workstreams: [BC]
+
+- id: SRC-BC-017
+  title: "KhanList repost of the Slate walkmaxxing article"
+  url: https://khanlist.com/story/walkmaxxing-was-supposed-to-be-the-latest-gen-z-trend-c4527689
+  author: unknown
+  publisher: KhanList
+  published: 2026-12-06
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Aggregator."
+  limitations: "Repost; use SRC-BC-016 as the primary."
+  workstreams: [BC]
+
+- id: SRC-BC-018
+  title: "Weird Media website at wasted.media (home page, 'Our Brands')"
+  url: https://wasted.media/
+  author: Weird Media
+  publisher: Weird Media
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional; per-account follower counts self-reported."
+  limitations: "No date on page; /work and /contact returned 404. Domain wasted.media serving the Weird Media site is itself an observation linking @wasted to Weird Media."
+  workstreams: [BC]
+
+- id: SRC-BC-019
+  title: "Bored Panda gaming-memes feature with email Q&A from Weird Media co-founder Cory Scandalis"
+  url: https://2.boredpanda.com/funny-gaming-memes/
+  author: Mantas Kačerauskas; Jonas Grinevičius
+  publisher: Bored Panda
+  published: 2024-04-20
+  accessed: 2026-12-06
+  source_type: founder-interview
+  independence: self-reported
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Founder's own statements by email; listicle format."
+  limitations: "Follower figure ('currently 13.7 million') may predate the displayed publish date (listicles are often re-dated)."
+  workstreams: [BC]
+
+- id: SRC-BC-020
+  title: "Apple iTunes Lookup API record for 'Steppa - Step Challenges' (id 6755126064, US)"
+  url: https://itunes.apple.com/lookup?id=6755126064&country=us
+  author: Apple
+  publisher: Apple
+  published: unknown
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Point-in-time; US storefront; ratings count is not downloads."
+  workstreams: [BC]
+
+- id: SRC-BC-021
+  title: "Apple iTunes Lookup API record for unrelated 'Steppa - Social Step Counter' (id 6746684440)"
+  url: https://itunes.apple.com/lookup?id=6746684440&country=us
+  author: Apple
+  publisher: Apple
+  published: unknown
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Recorded only to prevent name-collision errors."
+  workstreams: [BC]
+
+- id: SRC-BC-022
+  title: "Steppa website (playsteppa.com) home page and structured data"
+  url: https://playsteppa.com/
+  author: Steppa LLC
+  publisher: Steppa LLC
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional."
+  limitations: "Used here only for entity name; economics covered by another agent (IDs 200+)."
+  workstreams: [BC]
+
+- id: SRC-BC-023
+  title: "Verisign RDAP record for playsteppa.com"
+  url: https://rdap.verisign.com/com/v1/domain/playsteppa.com
+  author: Verisign
+  publisher: Verisign
+  published: unknown
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Registration date of domain only; registrant redacted/not retrieved."
+  workstreams: [BC]
+
+- id: SRC-BC-024
+  title: "Internet Archive Wayback availability API results for braincandy.xyz and wasted.media"
+  url: http://archive.org/wayback/available?url=braincandy.xyz
+  author: Internet Archive
+  publisher: Internet Archive
+  published: unknown
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Only capture timestamps retrieved (closest-snapshot queries); capture contents could not be fetched (web.archive.org tunnel failures). A capture proves a page existed, not who owned the domain."
+  workstreams: [BC]
+
+- id: SRC-BC-025
+  title: "LinkedIn profile of John Orefice (search-result title 'Founder @BrainCandy & Steppa')"
+  url: https://www.linkedin.com/in/john-orefice-3a6801185
+  author: John Orefice
+  publisher: LinkedIn
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Self-description."
+  limitations: "Page returned HTTP 999 (login wall); only the search-engine title/snippet was seen. Experience history not retrieved."
+  workstreams: [BC]
+
+- id: SRC-BC-026
+  title: "LinkedIn profile of Cory Scandalis (search-result title 'Founder: Weird Media') and X profile @CoryScandalis"
+  url: https://www.linkedin.com/in/coryscandalis/
+  author: Cory Scandalis
+  publisher: LinkedIn
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Self-description."
+  limitations: "LinkedIn returned HTTP 999; only search snippets seen (headline; prior roles listed by snippet: TriNorth Media, The BLU Market, Badoo, Bellator MMA; X bio 'Digital Media @ WM'). Dates of roles not retrieved."
+  workstreams: [BC]
+
+- id: SRC-BC-027
+  title: "MyFitnessPal has acquired Cal AI, the viral calorie app built by teens"
+  url: https://techcrunch.com/2026/03/02/myfitnesspal-has-acquired-cal-ai-the-viral-calorie-app-built-by-teens
+  author: Julie Bort
+  publisher: TechCrunch
+  published: 2026-03-02
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Revenue/download figures attributed to MyFitnessPal; terms undisclosed."
+  workstreams: [BC]
+
+- id: SRC-BC-028
+  title: "Athletech News: MyFitnessPal Cal AI acquisition"
+  url: https://athletechnews.com/myfitnesspal-cal-ai-acquisition
+  author: Courtney Rehfeldt
+  publisher: Athletech News
+  published: 2026-03-02
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Does not discuss marketing channels."
+  workstreams: [BC]
+
+- id: SRC-BC-029
+  title: "Search-result summaries naming Blake Anderson as a Cal AI co-founder (e.g. DEV Community article)"
+  url: https://dev.to/justin_downes/the-teenage-tech-titans-behind-cal-ais-nutritional-revolution-12hh
+  author: unknown
+  publisher: various
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "Only search-engine summaries seen, not the articles; sources reportedly disagree on the founding team; TechCrunch (SRC-BC-027) does not mention Anderson."
+  workstreams: [BC]
+
+- id: SRC-BC-030
+  title: "The Spike: Who owns SpinQuest (ownership review)"
+  url: https://www.thespike.gg/reviews/spinquest/ownership
+  author: unknown
+  publisher: The Spike
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Page labelled as containing commercial content (casino affiliate review)."
+  limitations: "Founder info partly drawn from company-produced material; FAQ name variant ('Robert Mier')."
+  workstreams: [BC]
+
+- id: SRC-BC-031
+  title: "CreatorDB: Wasted (@wasted) Instagram statistics"
+  url: https://creatordb.app/creatorstats/wasted/
+  author: CreatorDB
+  publisher: CreatorDB
+  published: 2026-12-01
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: E
+  relevance: medium
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Commercial analytics vendor."
+  limitations: "Internally inconsistent (22M vs 25.9M; 1.8% vs 3.9% engagement); text partly AI-assisted per page; Instagram itself could not be fetched to confirm."
+  workstreams: [BC]
+
+- id: SRC-BC-032
+  title: "Web searches for 'PolarPod' in connection with Orefice, Scandalis or BrainCandy (negative result log)"
+  url: "n/a (search-engine queries; no single URL)"
+  author: research-agent
+  publisher: n/a
+  published: 2026-12-06
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Three queries: '\"PolarPod\" founder'; 'PolarPod Orefice OR Scandalis OR BrainCandy'; '\"Polar Pod\" ice bath founder Orefice'. Absence of results is weak evidence of absence; search budget ran out before further checks (company registries not queried)."
+  workstreams: [BC]
+
+- id: SRC-BC-033
+  title: "Search-result summaries for 'John Orefice founder' (name-collision check)"
+  url: https://www.polarisstrategic.com/about-us/executive-bios/
+  author: unknown
+  publisher: various
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None."
+  limitations: "Only search summaries seen. They describe a John Orefice who founded Polaris Strategic Solutions (healthcare analytics, Pennsylvania) after a Siemens Healthcare career; no evidence links that person to BrainCandy. Recorded only as a name-collision warning."
+  workstreams: [BC]

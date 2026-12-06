@@ -1,0 +1,111 @@
+# Portfolio marketing evidence. date_observed 2026-12-06.
+
+- id: EV-PM-001
+  claim: "Rao, Agarwal and Dahlhoff (113 US firms, five years) report corporate branding associated with higher Tobin's q and house-of-brands / mixed strategies with lower q; advertising raised q for corporate-branded firms and lowered it for house-of-brands firms."
+  kind: literature-finding
+  sources: [SRC-PM-001]
+  supports: []
+  contradicts: [HY-ME-2026-009]
+  qualifies: []
+  confidence: low
+  limitations: "Partially verified; cross-sectional, self-selected strategies, large consumer firms. Contradicts only the strong reading that centralizing brand identity destroys value; it says nothing about small portfolios of unrelated businesses with incompatible audiences."
+  date_observed: 2026-12-06
+
+- id: EV-PM-002
+  claim: "Morgan and Rego (72 large US consumer firms, 1994-2003) find that number of brands, number of segments, intra-portfolio competition, and perceived quality and price of brands each explain significant variance in five or more of seven marketing-efficiency, effectiveness and financial outcomes."
+  kind: literature-finding
+  sources: [SRC-PM-002]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-009]
+  confidence: medium
+  limitations: "Abstract-level; directions of individual effects not extracted here; observational."
+  date_observed: 2026-12-06
+
+- id: EV-PM-003
+  claim: "Borah and Tellis find 'perverse halo' spillover of negative online chatter after auto recalls, within the same brand across segments and across brands within segments, stronger between brands from the same country and from dominant to less dominant brands; 67-74% of negative chatter's effect is shared with one or more other brands."
+  kind: literature-finding
+  sources: [SRC-PM-003]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Automotive recalls; via press releases and summaries. Supports the reputation-contagion cost of tightly linked brand identities."
+  date_observed: 2026-12-06
+
+- id: EV-PM-004
+  claim: "Lei, Dawar and Lemmink report that negative spillover between brands in a portfolio depends on both the strength and the directionality of the association between them, which is shaped by the number and salience of associations linked to each brand."
+  kind: literature-finding
+  sources: [SRC-PM-004]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Experimental; abstract-level. Implies contagion is a design variable (how visibly brands are linked), not a fixed cost of common ownership."
+  date_observed: 2026-12-06
+
+- id: EV-PM-005
+  claim: "GDPR Recital 48 recognizes a possible legitimate interest in transmitting personal data within a group of undertakings only for internal administrative purposes; it does not by its terms cover cross-entity marketing use of audience data, which needs its own lawful basis (and, for electronic marketing, ePrivacy rules may require consent)."
+  kind: inference
+  sources: [SRC-PM-005]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: medium
+  limitations: "Recital text via summaries; ePrivacy point not verified this session; not legal advice."
+  date_observed: 2026-12-06
+
+- id: EV-PM-006
+  claim: "Under CCPA/CPRA, an entity that controls or is controlled by a covered business and shares common branding with it, and with which the business shares consumers' personal information, is itself treated as a 'business'; branding and data-sharing choices therefore change the compliance perimeter of a portfolio."
+  kind: source-reported-claim
+  sources: [SRC-PM-006]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-009]
+  confidence: medium
+  limitations: "Via summaries; numbering varies; not legal advice."
+  date_observed: 2026-12-06
+
+- id: EV-PM-007
+  claim: "The OECD simplified approach for low value-adding intra-group services pools costs, allocates them with allocation keys and applies a 5% mark-up; R&D and services core to the business or involving significant risk are excluded, and a June 2026 OECD consultation proposed revisions to Chapter VII."
+  kind: source-reported-claim
+  sources: [SRC-PM-007]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-009]
+  confidence: medium
+  limitations: "Advisor summaries only; whether shared marketing research/creative qualifies as 'low value-adding' is fact-specific and probably not for core creative or audience services; not tax advice."
+  date_observed: 2026-12-06
+
+- id: EV-PM-008
+  claim: "In January 2023 CNET paused AI-generated personal-finance articles after published errors and plagiarism; the model was built by parent Red Ventures and was reported to have also been used for sister sites (Bankrate, CreditCards.com)."
+  kind: source-reported-claim
+  sources: [SRC-PM-008]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-009]
+  confidence: medium
+  limitations: "Shows that centralized methods/infrastructure (not only shared audiences) can propagate a failure across portfolio brands; impact on sister-site outcomes not measured."
+  date_observed: 2026-12-06
+
+- id: EV-PM-009
+  claim: "Insider Inc. (Axel Springer) bought a majority stake in Morning Brew in October 2020 at a reported ~$75M valuation, leaving the founders a minority stake with an earn-out; Axel Springer later (2025) became sole owner. Morning Brew continued as a separately branded newsletter business."
+  kind: source-reported-claim
+  sources: [SRC-PM-009]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Search summaries; 'separately branded' is our observation of public branding, not evidence of performance; one case."
+  date_observed: 2026-12-06
+
+- id: EV-PM-010
+  claim: "Inference: the evidence supports a contingent (not universal) version of HY-ME-2026-009. Shared identity has measurable upside in large firms (EV-PM-001) and measurable contagion cost (EV-PM-003, EV-PM-004); legal and consent constraints (EV-PM-005, EV-PM-006) raise the cost of sharing audiences more than of sharing methods; but shared methods also carry correlated-failure risk (EV-PM-008). A federated model with explicit sharing rules and per-asset consent scope is the best-supported default, and no retrieved study tests it directly against centralized or decentralized alternatives."
+  kind: inference
+  sources: [SRC-PM-001, SRC-PM-003, SRC-PM-004, SRC-PM-005, SRC-PM-008]
+  supports: [HY-ME-2026-009]
+  contradicts: []
+  qualifies: [HY-ME-2026-009]
+  confidence: low
+  limitations: "Synthesis across contexts (large CPG firms, autos, media) far from small heterogeneous portfolios."
+  date_observed: 2026-12-06

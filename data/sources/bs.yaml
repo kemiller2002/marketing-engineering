@@ -1,0 +1,1367 @@
+# Workstream D (behavioral science) sources. Accessed 2026-12-06 via OpenAlex/Crossref metadata+abstracts unless noted.
+# 'verified-secondary' here = abstract and bibliographic record retrieved from an index; full text not read.
+- id: SRC-BS-001
+  title: Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload
+  url: https://doi.org/10.1086/651235
+  author: Scheibehenne, B.; Greifeneder, R.; Todd, P. M.
+  publisher: Journal of Consumer Research
+  published: '2010'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract and metadata retrieved via OpenAlex; full text not read. 63 conditions, 50 experiments,
+    N=5,036.
+  workstreams:
+  - BS
+- id: SRC-BS-002
+  title: 'Choice overload: A conceptual review and meta-analysis'
+  url: https://doi.org/10.1016/j.jcps.2014.08.002
+  author: Chernev, A.; Böckenholt, U.; Goodman, J. K.
+  publisher: Journal of Consumer Psychology
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; a published corrigendum exists (doi 10.1016/j.jcps.2015.07.001). Lab-dominated
+    sample (99 observations, N=7,202).
+  workstreams:
+  - BS
+- id: SRC-BS-003
+  title: 'When choice is demotivating: Can one desire too much of a good thing?'
+  url: https://doi.org/10.1037/0022-3514.79.6.995
+  author: Iyengar, S. S.; Lepper, M. R.
+  publisher: Journal of Personality and Social Psychology
+  published: '2000'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Original 'jam study'; abstract retrieved. Subsequent meta-analyses (SRC-BS-001, SRC-BS-002) show
+    the average effect is near zero/conditional.
+  workstreams:
+  - BS
+- id: SRC-BS-004
+  title: A Multilab Preregistered Replication of the Ego-Depletion Effect
+  url: https://doi.org/10.1177/1745691616652873
+  author: Hagger, M. S.; Chatzisarantis, N. L. D.; et al.
+  publisher: Perspectives on Psychological Science
+  published: '2016'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 23 labs, N=2,141, d=0.04 [-0.07, 0.15]. Tests one sequential-task protocol.
+  workstreams:
+  - BS
+- id: SRC-BS-005
+  title: A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect
+  url: https://doi.org/10.1177/0956797621989733
+  author: Vohs, K. D.; Schmeichel, B. J.; et al.
+  publisher: Psychological Science
+  published: '2021'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 36 labs, N=3,531, confirmatory d=0.06 (ns). Led by proponents of the original
+    theory.
+  workstreams:
+  - BS
+- id: SRC-BS-006
+  title: 'Ego depletion and the strength model of self-control: A meta-analysis'
+  url: https://doi.org/10.1037/a0019486
+  author: Hagger, M. S.; Wood, C.; Stiff, C.; Chatzisarantis, N. L. D.
+  publisher: Psychological Bulletin
+  published: '2010'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; found a significant effect across 83 studies but later work (SRC-BS-007, SRC-BS-004)
+    attributes much of it to publication bias. Retained as superseded evidence.
+  workstreams:
+  - BS
+- id: SRC-BS-007
+  title: 'A series of meta-analytic tests of the depletion effect: Self-control does not seem to rely on a limited
+    resource'
+  url: https://doi.org/10.1037/xge0000083
+  author: Carter, E. C.; Kofler, L.; Forster, D. E.; McCullough, M. E.
+  publisher: 'Journal of Experimental Psychology: General'
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; bias-corrected meta-analytic tests.
+  workstreams:
+  - BS
+- id: SRC-BS-008
+  title: 'How are habits formed: Modelling habit formation in the real world'
+  url: https://doi.org/10.1002/ejsp.674
+  author: Lally, P.; van Jaarsveld, C. H. M.; Potts, H. W. W.; Wardle, J.
+  publisher: European Journal of Social Psychology
+  published: '2010'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved (OpenAlex lists online year 2009). Small sample (96 volunteers, 82 analysable,
+    39 good fits); self-chosen health behaviours, self-report automaticity.
+  workstreams:
+  - BS
+- id: SRC-BS-009
+  title: A new look at habits and the habit-goal interface
+  url: https://doi.org/10.1037/0033-295x.114.4.843
+  author: Wood, W.; Neal, D. T.
+  publisher: Psychological Review
+  published: '2007'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata (title, authors, venue, DOI) retrieved via Crossref; abstract/full text not read this session.
+    Theoretical review.
+  workstreams:
+  - BS
+- id: SRC-BS-010
+  title: Psychology of Habit
+  url: https://doi.org/10.1146/annurev-psych-122414-033417
+  author: Wood, W.; Rünger, D.
+  publisher: Annual Review of Psychology
+  published: '2016'
+  accessed: '2026-12-06'
+  source_type: systematic-review
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; narrative (not quantitative) review. OpenAlex lists online year 2015.
+  workstreams:
+  - BS
+- id: SRC-BS-011
+  title: 'Exposure and affect: Overview and meta-analysis of research, 1968-1987'
+  url: https://doi.org/10.1037/0033-2909.106.2.265
+  author: Bornstein, R. F.
+  publisher: Psychological Bulletin
+  published: '1989'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved; the indexed abstract is a non-informative French summary, so effect sizes were
+    NOT retrieved this session.
+  workstreams:
+  - BS
+- id: SRC-BS-012
+  title: 'A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity,
+    and liking'
+  url: https://doi.org/10.1037/bul0000085
+  author: Montoya, R. M.; Horton, R. S.; Vevea, J. L.; Citkowicz, M.; Lauber, E. A.
+  publisher: Psychological Bulletin
+  published: '2017'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 268 curve estimates from 81 articles. Lab stimuli, not brands in cluttered media.
+  workstreams:
+  - BS
+- id: SRC-BS-013
+  title: Attitudinal effects of mere exposure
+  url: https://doi.org/10.1037/h0025848
+  author: Zajonc, R. B.
+  publisher: Journal of Personality and Social Psychology
+  published: '1968'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; foundational, pre-dates modern replication standards.
+  workstreams:
+  - BS
+- id: SRC-BS-014
+  title: 'The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers''
+    Narrative Transportation'
+  url: https://doi.org/10.1086/673383
+  author: van Laer, T.; de Ruyter, K.; Visconti, L. M.; Wetzels, M.
+  publisher: Journal of Consumer Research
+  published: '2014'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved (132 effect sizes, 76 articles); pooled effect sizes not in abstract and NOT retrieved.
+  workstreams:
+  - BS
+- id: SRC-BS-015
+  title: The role of transportation in the persuasiveness of public narratives
+  url: https://doi.org/10.1037/0022-3514.79.5.701
+  author: Green, M. C.; Brock, T. C.
+  publisher: Journal of Personality and Social Psychology
+  published: '2000'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved via Crossref; content not read this session.
+  workstreams:
+  - BS
+- id: SRC-BS-016
+  title: Meta-analytic evidence for the persuasive effect of narratives on beliefs, attitudes, intentions, and behaviors
+  url: https://doi.org/10.1080/03637751.2015.1128555
+  author: Braddock, K.; Dillard, J. P.
+  publisher: Communication Monographs
+  published: '2016'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; r=.17-.23 across outcomes; behaviour estimate rests on only k=5 studies. Author/venue
+    metadata from DOI registry title match; author names from prior knowledge consistent with DOI record title.
+  workstreams:
+  - BS
+- id: SRC-BS-017
+  title: The Unfavorable Economics of Measuring the Returns to Advertising
+  url: https://doi.org/10.1093/qje/qjv023
+  author: Lewis, R. A.; Rao, J. M.
+  publisher: Quarterly Journal of Economics
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 25 field experiments with large US retailers/brokerages; digital display ads.
+  workstreams:
+  - BS
+- id: SRC-BS-018
+  title: 'Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment'
+  url: https://doi.org/10.3982/ecta12423
+  author: Blake, T.; Nosko, C.; Tadelis, S.
+  publisher: Econometrica
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; single firm (eBay), a very well-known brand where brand-keyword ads are most
+    likely redundant.
+  workstreams:
+  - BS
+- id: SRC-BS-019
+  title: 'A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook'
+  url: https://doi.org/10.1287/mksc.2018.1135
+  author: Gordon, B. R.; Zettelmeyer, F.; Bhargava, N.; Chapsky, D.
+  publisher: Marketing Science
+  published: '2019'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: Two authors affiliated with Facebook at time of study; data from Facebook.
+  limitations: Abstract retrieved (one sentence); details via SRC-BS-020. Two authors were Facebook employees (affiliation
+    noted as potential conflict).
+  workstreams:
+  - BS
+- id: SRC-BS-020
+  title: Is Your Digital-Advertising Campaign Working? (Kellogg Insight summary of Gordon et al.)
+  url: https://insight.kellogg.northwestern.edu/article/is-your-digital-advertising-campaign-working/
+  author: Kellogg School of Management
+  publisher: Kellogg Insight
+  published: unknown
+  accessed: '2026-12-06'
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: University research summary of an earlier version (12 campaigns); example figures 416% vs ~77% lift.
+  workstreams:
+  - BS
+- id: SRC-BS-021
+  title: 'Ghost Ads: Improving the Economics of Measuring Online Ad Effectiveness'
+  url: https://doi.org/10.1509/jmr.15.0297
+  author: Johnson, G. A.; Lewis, R. A.; Nubbemeyer, E.
+  publisher: Journal of Marketing Research
+  published: '2017'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: None identified; author affiliations not checked this session.
+  limitations: Abstract retrieved; one retailer's retargeting campaign as demonstration (visits +17.2%, purchases
+    +10.5%).
+  workstreams:
+  - BS
+- id: SRC-BS-022
+  title: 'TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands'
+  url: https://doi.org/10.3982/ecta17674
+  author: Shapiro, B. T.; Hitsch, G. J.; Tuchman, A. E.
+  publisher: Econometrica
+  published: '2021'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; observational (quasi-experimental) estimates for US CPG TV advertising; marginal
+    ROI negative for >80% of brands.
+  workstreams:
+  - BS
+- id: SRC-BS-023
+  title: 'How T.V. Advertising Works: A Meta-Analysis of 389 Real World Split Cable T.V. Advertising Experiments'
+  url: https://doi.org/10.1177/002224379503200201
+  author: Lodish, L. M.; Abraham, M. M.; et al.
+  publisher: Journal of Marketing Research
+  published: '1995'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; packaged-goods, US, 1980s-90s BehaviorScan data.
+  workstreams:
+  - BS
+- id: SRC-BS-024
+  title: How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities
+  url: https://doi.org/10.1509/jmkr.48.3.457
+  author: Sethuraman, R.; Tellis, G. J.; Briesch, R. A.
+  publisher: Journal of Marketing Research
+  published: '2011'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 751 short-term and 402 long-term elasticities from 56 mostly observational studies.
+  workstreams:
+  - BS
+- id: SRC-BS-025
+  title: 'Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising'
+  url: https://doi.org/10.1080/00913367.2015.1018460
+  author: Schmidt, S.; Eisend, M.
+  publisher: Journal of Advertising
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; experimental (forced-exposure) settings; attitude/recall, not sales.
+  workstreams:
+  - BS
+- id: SRC-BS-026
+  title: A Meta-Analysis of When and How Advertising Creativity Works
+  url: https://doi.org/10.1177/0022242920929288
+  author: Rosengren, S.; Eisend, M.; Koslow, S.; Dahlén, M.
+  publisher: Journal of Marketing
+  published: '2020'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 878 effect sizes; outcomes are mostly ad/brand reactions, not sales.
+  workstreams:
+  - BS
+- id: SRC-BS-027
+  title: Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market
+  url: https://doi.org/10.1126/science.1121066
+  author: Salganik, M. J.; Dodds, P. S.; Watts, D. J.
+  publisher: Science
+  published: '2006'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; N=14,341 web participants; artificial music market.
+  workstreams:
+  - BS
+- id: SRC-BS-028
+  title: 'Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites'
+  url: https://doi.org/10.1145/3359183
+  author: Mathur, A.; Acar, G.; Friedman, M. J.; Lucherini, E.; Mayer, J. R.
+  publisher: Proceedings of the ACM on Human-Computer Interaction (CSCW)
+  published: '2019'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; automated crawl detects only text-based patterns, so counts are lower bounds.
+  workstreams:
+  - BS
+- id: SRC-BS-029
+  title: What Makes a Dark Pattern... Dark? Design Attributes, Normative Considerations, and Measurement Methods
+  url: https://doi.org/10.1145/3411764.3445610
+  author: Mathur, A.; Kshirsagar, M.; Mayer, J. R.
+  publisher: CHI Conference on Human Factors in Computing Systems
+  published: '2021'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; conceptual/normative.
+  workstreams:
+  - BS
+- id: SRC-BS-030
+  title: Shining a Light on Dark Patterns
+  url: https://doi.org/10.1093/jla/laaa006
+  author: Luguri, J.; Strahilevitz, L. J.
+  publisher: Journal of Legal Analysis
+  published: '2021'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; online experiments on US samples with a hypothetical data-protection service.
+  workstreams:
+  - BS
+- id: SRC-BS-031
+  title: FTC Report Shows Rise in Sophisticated Dark Patterns Designed to Trick and Trap Consumers (press release
+    for 'Bringing Dark Patterns to Light')
+  url: https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers
+  author: US Federal Trade Commission
+  publisher: US Federal Trade Commission
+  published: '2022-09-15'
+  accessed: '2026-12-06'
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: Regulator/legislator; normative not empirical.
+  limitations: Press release read; the full staff report PDF was not retrieved (download failed). US jurisdiction;
+    staff report is not itself law.
+  workstreams:
+  - BS
+- id: SRC-BS-032
+  title: Regulation (EU) 2022/2065 (Digital Services Act), Article 25 Online interface design and organisation
+  url: https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng
+  author: European Parliament and Council
+  publisher: Official Journal of the European Union
+  published: '2022-10-19'
+  accessed: '2026-12-06'
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: Regulator/legislator; normative not empirical.
+  limitations: EUR-Lex retrieval returned empty content this session; article wording recalled, not retrieved. Must
+    be checked against the Official Journal before reliance. Not legal advice.
+  workstreams:
+  - BS
+- id: SRC-BS-033
+  title: Directive 2005/29/EC (Unfair Commercial Practices Directive), incl. Annex I blacklist
+  url: https://eur-lex.europa.eu/eli/dir/2005/29/oj
+  author: European Parliament and Council
+  publisher: Official Journal of the European Union
+  published: '2005-05-11'
+  accessed: '2026-12-06'
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: Regulator/legislator; normative not empirical.
+  limitations: Not retrieved this session. Annex I contents (e.g. false limited-time claims, fake reviews added
+    by later amendment) recalled. Not legal advice.
+  workstreams:
+  - BS
+- id: SRC-BS-034
+  title: 'The Persuasion Knowledge Model: How People Cope with Persuasion Attempts'
+  url: https://doi.org/10.1086/209380
+  author: Friestad, M.; Wright, P.
+  publisher: Journal of Consumer Research
+  published: '1994'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; conceptual model.
+  workstreams:
+  - BS
+- id: SRC-BS-035
+  title: 'The psychology of curiosity: A review and reinterpretation'
+  url: https://doi.org/10.1037/0033-2909.116.1.75
+  author: Loewenstein, G.
+  publisher: Psychological Bulletin
+  published: '1994'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved via Crossref; content not read this session; theoretical review (information-gap
+    theory).
+  workstreams:
+  - BS
+- id: SRC-BS-036
+  title: 'The Wick in the Candle of Learning: Epistemic Curiosity Activates Reward Circuitry and Enhances Memory'
+  url: https://doi.org/10.1111/j.1467-9280.2009.02402.x
+  author: Kang, M. J.; Hsu, M.; Krajbich, I. M.; Loewenstein, G.; McClure, S. M.
+  publisher: Psychological Science
+  published: '2009'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; trivia questions, small fMRI samples plus behavioural follow-ups.
+  workstreams:
+  - BS
+- id: SRC-BS-037
+  title: Managing the Power of Curiosity for Effective Web Advertising Strategies
+  url: https://doi.org/10.1080/00913367.2002.10673672
+  author: Menon, S.; Soman, D.
+  publisher: Journal of Advertising
+  published: '2002'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; simulated internet environment, single study.
+  workstreams:
+  - BS
+- id: SRC-BS-038
+  title: A New Product Growth for Model Consumer Durables
+  url: https://doi.org/10.1287/mnsc.15.5.215
+  author: Bass, F. M.
+  publisher: Management Science
+  published: '1969'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 11 consumer durables; descriptive/forecasting model fitted to adopters, survivorship
+    in which products are modelled.
+  workstreams:
+  - BS
+- id: SRC-BS-039
+  title: A Meta-Analysis of Applications of Diffusion Models
+  url: https://doi.org/10.2307/3172552
+  author: Sultan, F.; Farley, J. U.; Lehmann, D. R.
+  publisher: Journal of Marketing Research
+  published: '1990'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved; no abstract indexed; coefficient estimates NOT retrieved this session.
+  workstreams:
+  - BS
+- id: SRC-BS-040
+  title: Diffusion of Innovations (5th ed.)
+  url: https://openalex.org/search?q=diffusion%20of%20innovations%20rogers
+  author: Rogers, E. M.
+  publisher: Free Press
+  published: '2003'
+  accessed: '2026-12-06'
+  source_type: book
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Catalogue record and publisher description retrieved via OpenAlex; book not read this session. Adopter-category
+    percentages are definitional (standard deviations), not empirical.
+  workstreams:
+  - BS
+- id: SRC-BS-041
+  title: Network Externalities, Competition, and Compatibility
+  url: https://www.jstor.org/stable/1814809
+  author: Katz, M. L.; Shapiro, C.
+  publisher: American Economic Review
+  published: '1985'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved via OpenAlex (no DOI/abstract); JSTOR stable URL not independently checked this
+    session. Theoretical.
+  workstreams:
+  - BS
+- id: SRC-BS-042
+  title: Estimating the reproducibility of psychological science
+  url: https://doi.org/10.1126/science.aac4716
+  author: Open Science Collaboration
+  publisher: Science
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 100 studies from three 2008 psychology journals.
+  workstreams:
+  - BS
+- id: SRC-BS-043
+  title: 'Investigating Variation in Replicability: A ''Many Labs'' Replication Project'
+  url: https://doi.org/10.1027/1864-9335/a000178
+  author: Klein, R. A.; Ratliff, K. A.; Vianello, M.; et al.
+  publisher: Social Psychology
+  published: '2014'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 13 effects, 36 samples, N=6,344.
+  workstreams:
+  - BS
+- id: SRC-BS-044
+  title: 'Many Labs 2: Investigating Variation in Replicability Across Samples and Settings'
+  url: https://doi.org/10.1177/2515245918810225
+  author: Klein, R. A.; Vianello, M.; Hasselman, F.; et al.
+  publisher: Advances in Methods and Practices in Psychological Science
+  published: '2018'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 28 effects, 125 samples, N=15,305.
+  workstreams:
+  - BS
+- id: SRC-BS-045
+  title: 'Behavioral Priming: It''s All in the Mind, but Whose Mind?'
+  url: https://doi.org/10.1371/journal.pone.0029081
+  author: Doyen, S.; Klein, O.; Pichon, C.-L.; Cleeremans, A.
+  publisher: PLoS ONE
+  published: '2012'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; replication of Bargh et al. (1996) elderly-walking priming.
+  workstreams:
+  - BS
+- id: SRC-BS-046
+  title: 'From primed concepts to action: A meta-analysis of the behavioral effects of incidentally presented words'
+  url: https://doi.org/10.1037/bul0000030
+  author: Weingarten, E.; Chen, Q.; McAdams, M.; Yi, J.; Hepler, J.; et al.
+  publisher: Psychological Bulletin
+  published: '2016'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved (d~0.35); meta-analyses of literatures affected by publication bias can overstate
+    effects despite reported bias checks; contrast with direct replications (SRC-BS-043..045). Sixth author from
+    prior knowledge, first five retrieved.
+  workstreams:
+  - BS
+- id: SRC-BS-047
+  title: Uniting the Tribes of Fluency to Form a Metacognitive Nation
+  url: https://doi.org/10.1177/1088868309341564
+  author: Alter, A. L.; Oppenheimer, D. M.
+  publisher: Personality and Social Psychology Review
+  published: '2009'
+  accessed: '2026-12-06'
+  source_type: systematic-review
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved via Crossref; content not read this session.
+  workstreams:
+  - BS
+- id: SRC-BS-048
+  title: 'Processing Fluency and Aesthetic Pleasure: Is Beauty in the Perceiver''s Processing Experience?'
+  url: https://doi.org/10.1207/s15327957pspr0804_3
+  author: Reber, R.; Schwarz, N.; Winkielman, P.
+  publisher: Personality and Social Psychology Review
+  published: '2004'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved via Crossref; content not read this session.
+  workstreams:
+  - BS
+- id: SRC-BS-049
+  title: 'The Truth About the Truth: A Meta-Analytic Review of the Truth Effect'
+  url: https://doi.org/10.1177/1088868309352251
+  author: Dechêne, A.; Stahl, C.; Hansen, J.; Wänke, M.
+  publisher: Personality and Social Psychology Review
+  published: '2010'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved (51 studies); OpenAlex lists online year 2009; pooled effect sizes not retrieved.
+  workstreams:
+  - BS
+- id: SRC-BS-050
+  title: 'A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels'
+  url: https://doi.org/10.1086/586910
+  author: Goldstein, N. J.; Cialdini, R. B.; Griskevicius, V.
+  publisher: Journal of Consumer Research
+  published: '2008'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; two field experiments in one US hotel.
+  workstreams:
+  - BS
+- id: SRC-BS-051
+  title: 'A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests'' Towel Reuse Behavior'
+  url: https://doi.org/10.1371/journal.pone.0104086
+  author: Bohner, G.; Schlüter, L. E.
+  publisher: PLoS ONE
+  published: '2014'
+  accessed: '2026-12-06'
+  source_type: replication
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; two German hotels, N=724 and N=204.
+  workstreams:
+  - BS
+- id: SRC-BS-052
+  title: 'Scarcity effects on value: A quantitative review of the commodity theory literature'
+  url: https://doi.org/10.1002/mar.4220080105
+  author: Lynn, M.
+  publisher: Psychology & Marketing
+  published: '1991'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved but contains no effect sizes; pre-dates modern bias correction.
+  workstreams:
+  - BS
+- id: SRC-BS-053
+  title: 'Scarcity tactics in marketing: A meta-analysis of product scarcity effects on consumer purchase intentions'
+  url: https://doi.org/10.1016/j.jretai.2022.06.003
+  author: Barton, B.; Zlatevska, N.; Oppewal, H.
+  publisher: Journal of Retailing
+  published: '2022'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 416 effect sizes, 131 studies; outcome is purchase INTENTION, not purchase.
+  workstreams:
+  - BS
+- id: SRC-BS-054
+  title: Brand Community
+  url: https://doi.org/10.1086/319618
+  author: Muñiz, A. M.; O'Guinn, T. C.
+  publisher: Journal of Consumer Research
+  published: '2001'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; ethnography of three brand communities (Bronco, Macintosh, Saab) - selected,
+    surviving communities.
+  workstreams:
+  - BS
+- id: SRC-BS-055
+  title: 'The Social Influence of Brand Community: Evidence from European Car Clubs'
+  url: https://doi.org/10.1509/jmkg.69.3.19.66363
+  author: Algesheimer, R.; Dholakia, U. M.; Herrmann, A.
+  publisher: Journal of Marketing
+  published: '2005'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; survey + SEM (correlational); identification also produces normative pressure
+    and reactance.
+  workstreams:
+  - BS
+- id: SRC-BS-056
+  title: An Integrative Model of Organizational Trust
+  url: https://doi.org/10.2307/258792
+  author: Mayer, R. C.; Davis, J. H.; Schoorman, F. D.
+  publisher: Academy of Management Review
+  published: '1995'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; conceptual model (ability, benevolence, integrity) not a test.
+  workstreams:
+  - BS
+- id: SRC-BS-057
+  title: The Commitment-Trust Theory of Relationship Marketing
+  url: https://doi.org/10.1177/002224299405800302
+  author: Morgan, R. M.; Hunt, S. D.
+  publisher: Journal of Marketing
+  published: '1994'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; cross-sectional survey of tire retailers.
+  workstreams:
+  - BS
+- id: SRC-BS-058
+  title: A Model of Perceived Risk and Intended Risk-Handling Activity
+  url: https://doi.org/10.1086/209386
+  author: Dowling, G. R.; Staelin, R.
+  publisher: Journal of Consumer Research
+  published: '1994'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; single setting (women purchasing a dress), intentions.
+  workstreams:
+  - BS
+- id: SRC-BS-059
+  title: Constructive Consumer Choice Processes
+  url: https://doi.org/10.1086/209535
+  author: Bettman, J. R.; Luce, M. F.; Payne, J. W.
+  publisher: Journal of Consumer Research
+  published: '1998'
+  accessed: '2026-12-06'
+  source_type: systematic-review
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; integrative review.
+  workstreams:
+  - BS
+- id: SRC-BS-060
+  title: 'The Buying Center: Structure and Interaction Patterns'
+  url: https://doi.org/10.1177/002224298104500312
+  author: Johnston, W. J.; Bonoma, T. V.
+  publisher: Journal of Marketing
+  published: '1981'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 31 firms; dated.
+  workstreams:
+  - BS
+- id: SRC-BS-061
+  title: A General Model for Understanding Organizational Buying Behavior
+  url: https://doi.org/10.1177/002224297203600204
+  author: Webster, F. E.; Wind, Y.
+  publisher: Journal of Marketing
+  published: '1972'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; conceptual.
+  workstreams:
+  - BS
+- id: SRC-BS-062
+  title: Emotion-Induced Engagement in Internet Video Advertisements
+  url: https://doi.org/10.1509/jmr.10.0207
+  author: Teixeira, T. S.; Wedel, M.; Pieters, R.
+  publisher: Journal of Marketing Research
+  published: '2012'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; lab eye-tracking/facial coding; outcome is viewing retention, not brand memory
+    or sales.
+  workstreams:
+  - BS
+- id: SRC-BS-063
+  title: 'Attention Capture and Transfer in Advertising: Brand, Pictorial, and Text-Size Effects'
+  url: https://doi.org/10.1509/jmkg.68.2.36.27794
+  author: Pieters, R.; Wedel, M.
+  publisher: Journal of Marketing
+  published: '2004'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 1,363 print ads, >3,600 consumers, eye tracking.
+  workstreams:
+  - BS
+- id: SRC-BS-064
+  title: Double Jeopardy Revisited
+  url: https://doi.org/10.1177/002224299005400307
+  author: Ehrenberg, A. S. C.; Goodhardt, G. J.; Barwise, T. P.
+  publisher: Journal of Marketing
+  published: '1990'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; empirical regularity review by the group later associated with the Ehrenberg-Bass
+    Institute (affiliated school of thought).
+  workstreams:
+  - BS
+- id: SRC-BS-065
+  title: Identity-based consumer behavior
+  url: https://doi.org/10.1016/j.ijresmar.2012.08.002
+  author: Reed, A.; Forehand, M.; Puntoni, S.; Warlop, L.
+  publisher: International Journal of Research in Marketing
+  published: '2012'
+  accessed: '2026-12-06'
+  source_type: systematic-review
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved; no abstract indexed; content not read.
+  workstreams:
+  - BS
+- id: SRC-BS-066
+  title: 'Distributed practice in verbal recall tasks: A review and quantitative synthesis'
+  url: https://doi.org/10.1037/0033-2909.132.3.354
+  author: Cepeda, N. J.; Pashler, H.; Vul, E.; Wixted, J. T.; Rohrer, D.
+  publisher: Psychological Bulletin
+  published: '2006'
+  accessed: '2026-12-06'
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; 839 assessments, 317 experiments; verbal learning, not advertising.
+  workstreams:
+  - BS
+- id: SRC-BS-067
+  title: News from Generative Artificial Intelligence Is Believed Less
+  url: https://doi.org/10.1145/3531146.3533077
+  author: Longoni, C.; Fradkin, A.; Cian, L.; Pennycook, G.
+  publisher: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+  published: '2022'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; preregistered, N=4,034 US; news headlines, not marketing content.
+  workstreams:
+  - BS
+- id: SRC-BS-068
+  title: People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume
+    full AI automation
+  url: https://doi.org/10.1093/pnasnexus/pgae403
+  author: Altay, S.; Gilardi, F.
+  publisher: PNAS Nexus
+  published: '2024'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; preregistered, N=4,976 US/UK; headlines.
+  workstreams:
+  - BS
+- id: SRC-BS-069
+  title: 'Human favoritism, not AI aversion: People''s perceptions (and bias) toward generative AI, human experts,
+    and human-GAI collaboration in persuasive content generation'
+  url: https://doi.org/10.1017/jdm.2023.37
+  author: Zhang, Y.; Gosline, R. R.
+  publisher: Judgment and Decision Making
+  published: '2023'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; advertising/persuasive content with a consulting-firm partner; perceived quality,
+    not sales.
+  workstreams:
+  - BS
+- id: SRC-BS-070
+  title: 'Attention span during lectures: 8 seconds, 10 minutes, or more?'
+  url: https://doi.org/10.1152/advan.00109.2016
+  author: Bradbury, N. A.
+  publisher: Advances in Physiology Education
+  published: '2016'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; literature review on lecture attention.
+  workstreams:
+  - BS
+- id: SRC-BS-071
+  title: 'Communication is 93% Nonverbal: An Urban Legend Proliferates'
+  url: https://doi.org/10.56816/2471-0032.1000
+  author: Lapakko, D.
+  publisher: Communication and Theater Association of Minnesota Journal
+  published: '2015'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; OpenAlex lists 2015 (article may have appeared earlier in print).
+  workstreams:
+  - BS
+- id: SRC-BS-072
+  title: Is Your Attention Span Shorter Than a Goldfish's? (WSJ, 2017) and Busting the attention span myth (BBC,
+    2017), course-page reprint
+  url: https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Goldfish_MythBusting.pdf
+  author: McGinty, J. C. (WSJ); Maybin, S. (BBC)
+  publisher: University of Wisconsin course reprint of WSJ and BBC articles
+  published: '2017'
+  accessed: '2026-12-06'
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: none identified
+  limitations: Read via a university-hosted reprint, not the original publisher pages. Traces the 8-second figure
+    to 'Statistic Brain' cited in a 2015 Microsoft Canada report.
+  workstreams:
+  - BS
+- id: SRC-BS-073
+  title: 'Online Manipulation: Hidden Influences in a Digital World'
+  url: https://doi.org/10.2139/ssrn.3306006
+  author: Susser, D.; Roessler, B.; Nissenbaum, H.
+  publisher: SSRN (later Georgetown Law Technology Review)
+  published: '2018'
+  accessed: '2026-12-06'
+  source_type: preprint
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved; no abstract; content characterised from prior knowledge (manipulation as hidden
+    influence exploiting vulnerabilities).
+  workstreams:
+  - BS
+- id: SRC-BS-074
+  title: '(Online) manipulation: sometimes hidden, always careless'
+  url: https://doi.org/10.1080/00346764.2021.1894350
+  author: Klenk, M.
+  publisher: Review of Social Economy
+  published: '2021'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Abstract retrieved; philosophical account.
+  workstreams:
+  - BS
+- id: SRC-BS-075
+  title: 'Online ads and offline sales: measuring the effect of retail advertising via a controlled experiment on
+    Yahoo!'
+  url: https://doi.org/10.1007/s11129-014-9146-6
+  author: Lewis, R. A.; Reiley, D. H.
+  publisher: Quantitative Marketing and Economics
+  published: '2014'
+  accessed: '2026-12-06'
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: none identified
+  limitations: Metadata retrieved; abstract not available; findings not used for conclusions.
+  workstreams:
+  - BS
+- id: SRC-BS-076
+  title: How Customers Think (source of the popular '95% of purchase decisions are subconscious' claim)
+  url: https://openalex.org/search?q=zaltman%20how%20customers%20think
+  author: Zaltman, G.
+  publisher: Harvard Business School Press
+  published: '2003'
+  accessed: '2026-12-06'
+  source_type: book
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: Authors promote proprietary methods/consulting associated with the claims.
+  limitations: Not retrieved this session; attribution of the 95% figure is from recall.
+  workstreams:
+  - BS
+- id: SRC-BS-077
+  title: How Brands Grow / Building Distinctive Brand Assets (Ehrenberg-Bass Institute books)
+  url: https://openalex.org/search?q=how%20brands%20grow%20sharp
+  author: Sharp, B.; Romaniuk, J.
+  publisher: Oxford University Press
+  published: unknown
+  accessed: '2026-12-06'
+  source_type: book
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: unverified-recall
+  confidence: low
+  conflicts_of_interest: Authors promote proprietary methods/consulting associated with the claims.
+  limitations: Not retrieved this session; mental-availability and distinctive-asset claims recalled. School-of-thought
+    advocacy; causal claims largely rest on descriptive regularities.
+  workstreams:
+  - BS
+- id: SRC-BS-078
+  title: Gartner/CEB B2B buying-journey claims (e.g. share of buying time spent with suppliers; buying-group size)
+  url: https://www.gartner.com/en/sales/insights/b2b-buying-journey
+  author: Gartner
+  publisher: Gartner
+  published: unknown
+  accessed: '2026-12-06'
+  source_type: company-statement
+  independence: self-reported
+  quality: E
+  relevance: high
+  verification: unverified-recall
+  confidence: very-low
+  conflicts_of_interest: Sells advisory services premised on the findings.
+  limitations: Not retrieved this session; vendor research with proprietary samples and commercial interest in the
+    conclusions. URL not checked.
+  workstreams:
+  - BS

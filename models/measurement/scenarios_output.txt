@@ -1,0 +1,40 @@
+peeking_fpr_5_looks: 0.1389
+peeking_fpr_20_looks: 0.2483
+obf_spend_4_looks: ((0.25, 8.857543832130332e-05, 8.857543832130332e-05), (0.5, 0.005574596680784527, 0.005486021242463224), (0.75, 0.023625121317601305, 0.018050524636816778), (1.0, 0.05, 0.026374878682398697))
+obf_bounds_4_looks: (3.9199, 2.7792, 2.3018, 2.0418)
+type_sm_small_test: {'power': 0.1769, 'type_s': 0.008, 'exaggeration': 2.4315}
+ex001_mde_activation_150_each: 0.1617
+ex001_mde_activation_300_each: 0.1144
+ex002_mde_log_24_slots_each: 0.647
+ex002_ratio_mde_24: 1.9098
+ex002_ratio_mde_48: 1.5801
+ex003_pairs_pref_60: 194
+ex003_pairs_pref_65: 85
+ex003_tost_pairs_margin0.5: 50
+ex003_email_ctr_mde_1500_each: 0.02
+ex004_n_deposit_1v3pct: (766, 766)
+ex004_mde_deposit_600_each: 0.0226
+ex004_mde_waitlist_600_each: 0.0485
+ex005_mde_purchase_4000v1000: 0.0139
+ex005_mde_purchase_2500v2500: 0.0111
+ex005_n_for_2_to_2.5pct_50_50: (13807, 13807)
+ex005_test_and_roll_n: 583
+ex005_evpi_usd_year: 2478.8021
+ex005_evsi_usd_year_se0.45: 910.8657
+ex006_ctr_mde_15k_each: 0.0037
+ex006_lp_conv_mde_150_each: 0.1121
+ex006_always_valid_p_if_diff_6pp: (1.0, 0.9528, 0.7699, 0.5937, 0.4449, 0.3269, 0.237, 0.17)
+ex007_pairs_acc_65: 67
+ex007_pairs_acc_70: 37
+ex008_n_format_30v40: (354, 354)
+ex009_mde_unsub_1000_each_holm: 0.0327
+ex009_mde_active_1000_each: 0.0686
+ex010_mde_meeting_100_each: 0.0776
+ex010_mde_meeting_250_each: 0.0491
+ex010_design_effect_m3_icc0.1: 1.2
+ex011_mde_bsignup_2000_each: 0.0048
+ex011_ni_n_per_arm_margin0.3pp: 5474
+ex012_rr_detectable_28v7: 1.511
+ex012_rr_detectable_28v7_base2: 1.928
+pooling_demo: {'mu': 0.1043, 'tau': 0.0489, 'Q': 4.4439, 'shrunk': (0.11530954753850642, 0.08943582435417247, 0.1073009260613291, 0.11700963732812619, 0.09225728133075303)}
+normal_update_demo: (0.15, 0.1414)

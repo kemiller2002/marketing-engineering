@@ -22,3 +22,19 @@ Consumer: incremental acquisition, activation, retention, contribution margin. B
 No confidential customer information, private business strategy, unauthorized publishing, paid promotion, contracts, fabricated testimonials, spam or undisclosed sponsorship. Public evidence must respect copyright, privacy and platform terms. Research findings do not authorize deployment or expenditure.
 
 First mission: verify the BrainCandy case study, then propose comparative research and testable zero-audience hypotheses.
+
+## Workstream status (2026-12-06)
+
+First pass complete. Reports: [A BrainCandy/Steppa](braincandy-steppa/README.md) ·
+[B comparative companies](comparative-companies/README.md) ·
+[C distribution engineering](distribution-engineering/README.md) ·
+[D behavioral science](behavioral-science/literature-review.md) ·
+[E content engineering](content-engineering/README.md) ·
+[F AI-native marketing](ai-native-marketing/README.md) ·
+[G marketing economics](marketing-economics/README.md) ·
+[H portfolio marketing](portfolio-marketing/README.md) ·
+[I product discovery](product-discovery/README.md) ·
+[J causal measurement](causal-measurement/README.md) ·
+[K adversarial review](adversarial-review/README.md) ·
+[L Echelon integration](echelon-integration/README.md).
+Cross-workstream synthesis: [../reports/synthesis.md](../reports/synthesis.md).

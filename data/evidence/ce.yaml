@@ -1,0 +1,201 @@
+# Workstream CE evidence. date_observed 2026-12-06.
+- id: EV-CE-001
+  claim: "The Upworthy Research Archive contains 32,487 randomized headline/image package experiments (150,817 arms; 538,272,878 participant assignments) run Jan 2013-Apr 2015, with the outcome measured as package click-through; the archive authors warn Upworthy used no control groups or power analysis and that its 'significance' field is not a statistical test."
+  kind: observation
+  sources: [SRC-CE-001]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: high
+  limitations: "Describes the dataset; click is a proxy far from demand."
+  date_observed: 2026-12-06
+- id: EV-CE-002
+  claim: "Across 140,918 Chartbeat headline A/B tests on 293 news domains, a text-feature model picked the winning headline with precision@1 = 0.566 overall (0.61 for two-variant tests vs 0.50 random), beating random by at least 0.11 but described by the authors as 'modest'."
+  kind: literature-finding
+  sources: [SRC-CE-002]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: high
+  limitations: "Click-through in news; vendor-affiliated co-author."
+  date_observed: 2026-12-06
+- id: EV-CE-003
+  claim: "When identical sets of headline variants were re-tested (4,698 repeat tests), the winner changed 26% (two-variant) to 43.6% (four-variant) of the time; the authors treat the 56.4-74.0% replication rate as an approximate ceiling on content-only predictability."
+  kind: literature-finding
+  sources: [SRC-CE-002]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-005, HY-ME-2026-013]
+  confidence: high
+  limitations: "Repeats may differ on unobserved context (site, time, audience), which is precisely the point."
+  date_observed: 2026-12-06
+- id: EV-CE-004
+  claim: "In the Chartbeat sample the median winning headline had 23% higher CTR than the test average, with 0.5% of winners exceeding 2x; i.e., testing reliably finds within-test gains even though cross-test rules generalize poorly."
+  kind: literature-finding
+  sources: [SRC-CE-002, SRC-CE-003]
+  supports: [HY-ME-2026-001]
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: medium
+  limitations: "Winner lift is inflated by selection (winner's curse) when tests stop at convergence; CTR only."
+  date_observed: 2026-12-06
+- id: EV-CE-005
+  claim: "A registered report on Upworthy tests (12,448 RCTs, 53,699 headlines, >205M impressions) found each additional negative word raised CTR by about 2.3% and each positive word lowered it by about 1.0% for an average-length headline."
+  kind: literature-finding
+  sources: [SRC-CE-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006, HY-ME-2026-005]
+  confidence: high
+  limitations: "Small per-word effects; click-bait publisher 2013-15; sadness rather than anger drove the effect; ethical tension with negativity optimization."
+  date_observed: 2026-12-06
+- id: EV-CE-006
+  claim: "A pre-registered confirmatory analysis of Upworthy tests confirmed several small linguistic effects (e.g., negative-emotion words beta=0.18, first-person singular pronouns beta=0.24, longer headlines beta=0.07) but did NOT support readability or positive-emotion words; pairwise prediction accuracy was 54.42% (peak 58.3%), which the authors call 'still low'."
+  kind: literature-finding
+  sources: [SRC-CE-005]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: high
+  limitations: "One publisher; text-only features."
+  date_observed: 2026-12-06
+- id: EV-CE-007
+  claim: "Banerjee & Urminsky's analysis of thousands of Upworthy experiments reports that textual cues from prior research and industry advice do affect headline effectiveness, but that such advice does not always indicate the direction of the effect."
+  kind: literature-finding
+  sources: [SRC-CE-006]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: medium
+  limitations: "Abstract only."
+  date_observed: 2026-12-06
+- id: EV-CE-008
+  claim: "In an artificial music market of 14,341 participants, stronger social influence increased both inequality and unpredictability of success; quality only partly determined outcomes (best songs rarely did badly, worst rarely did well)."
+  kind: literature-finding
+  sources: [SRC-CE-007]
+  supports: [HY-ME-2026-006, HY-ME-2026-007]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Abstract-level; lab-like web experiment on songs."
+  date_observed: 2026-12-06
+- id: EV-CE-009
+  claim: "Analysis of New York Times most-emailed articles found high-arousal emotions (awe, anger, anxiety) associated with more sharing and low-arousal sadness with less, controlling for placement and for surprise, interest and usefulness."
+  kind: literature-finding
+  sources: [SRC-CE-008]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: medium
+  limitations: "Observational; sharing outcome; contrasts with Upworthy click result where sadness increased clicks (EV-CE-005) - emotion effects are outcome-specific."
+  date_observed: 2026-12-06
+- id: EV-CE-010
+  claim: "A meta-analysis of 369 correlations found humor in advertising enhances positive affect, attitude toward the ad (about twice its effect on brand attitude), brand attitude and purchase intention, but significantly reduces source credibility, with effects decaying from lower- to higher-order outcomes."
+  kind: literature-finding
+  sources: [SRC-CE-009]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006, HY-ME-2026-005]
+  confidence: medium
+  limitations: "Abstract-level; mainly lab/pretest outcomes, not sales; author flags some bias in the literature."
+  date_observed: 2026-12-06
+- id: EV-CE-011
+  claim: "Pechmann & Stewart's review of ad-repetition research concludes that apparently contradictory wear-in/wear-out findings largely reconcile once studies are grouped by method and measure; repetition tends to strengthen memory while affective/attitudinal responses can plateau or decline (wear-out)."
+  kind: literature-finding
+  sources: [SRC-CE-010]
+  supports: [HY-ME-2026-014]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Full text not read; pre-digital; repetition of the same ad, not volume of distinct content."
+  date_observed: 2026-12-06
+- id: EV-CE-012
+  claim: "In a Yahoo! Front Page natural experiment, some display campaigns showed significant decreasing returns after one or two impressions while others showed constant returns even after fifty; naive analyses ignoring selection overstate wear-out."
+  kind: literature-finding
+  sources: [SRC-CE-012]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: medium
+  limitations: "Thesis abstract; frequency of one ad, not content volume; heterogeneity is the finding."
+  date_observed: 2026-12-06
+- id: EV-CE-013
+  claim: "A meta-analysis of ~120 experimental comparisons (1994-2018) found culturally adapted value appeals only slightly more persuasive (mean r=.049) and better liked (r=.055) than unadapted appeals, concluding the effects 'do not allow for dependable advice for practitioners'."
+  kind: literature-finding
+  sources: [SRC-CE-013]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: medium
+  limitations: "Abstract excerpts only; lab persuasion measures."
+  date_observed: 2026-12-06
+- id: EV-CE-014
+  claim: "NN/g eyetracking reports that web users default to an F-shaped scanning pattern (also on mobile) when pages lack strong formatting cues, and that headings, bolding and front-loaded words change the pattern."
+  kind: source-reported-claim
+  sources: [SRC-CE-014]
+  supports: [HY-ME-2026-001]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Non-peer-reviewed proprietary studies; describes attention, not persuasion."
+  date_observed: 2026-12-06
+- id: EV-CE-015
+  claim: "In a 1997 NN/g usability study, a version of a sample page that was concise, scannable and objective scored 124% higher on a composite usability measure than promotional 'marketese' (concise +58%, scannable +47%, objective +27%)."
+  kind: source-reported-claim
+  sources: [SRC-CE-015]
+  supports: [HY-ME-2026-001]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Single page, small lab samples, 1997; usability not conversion."
+  date_observed: 2026-12-06
+- id: EV-CE-016
+  claim: "Branch et al.'s 3-year RCT tweeting randomly selected papers found 2.6-3.9x downloads right after tweeting and higher Altmetric (+81%) but no statistically significant citation increase."
+  kind: literature-finding
+  sources: [SRC-CE-018]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-016]
+  confidence: medium
+  limitations: "Abstract-level; single tweet from one account per paper; academic citation is a slow, narrow outcome."
+  date_observed: 2026-12-06
+- id: EV-CE-017
+  claim: "An agency analysis of 258 brands reports brands that repurpose posts average ~115k vs ~46k monthly social views (+152%); no causal design. No peer-reviewed or experimental test of 'content atomization' was found in this session."
+  kind: source-reported-claim
+  sources: [SRC-CE-019]
+  supports: [HY-ME-2026-016]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Self-interested agency; confounded by posting volume and brand resources; absence-of-evidence statement reflects limited search."
+  date_observed: 2026-12-06
+- id: EV-CE-018
+  claim: "The 2024 Edelman-LinkedIn survey (~3,484 executives, seven markets) reports 73% of buyers find thought leadership a more trustworthy basis than marketing materials, yet only ~13% rate typical thought leadership very good/excellent and only 29% of producers can link leads/wins to it."
+  kind: source-reported-claim
+  sources: [SRC-CE-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-016, HY-ME-2026-014]
+  confidence: low
+  limitations: "Sponsored attitudinal survey by sellers of the practice; figures via secondary summaries; percentages not verified against the PDF."
+  date_observed: 2026-12-06
+- id: EV-CE-019
+  claim: "Inference: across headline datasets, content features explain a small, partly direction-unstable share of performance, and context/audience variance (winners flip on identical re-tests) is large; therefore a content-engineering system should rely on local testing and portfolio selection rather than transferable 'winning formulas', while codifying process, quality gates and measurement."
+  kind: inference
+  sources: [SRC-CE-002, SRC-CE-005, SRC-CE-006, SRC-CE-004]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-005, HY-ME-2026-001]
+  confidence: medium
+  limitations: "Evidence is mostly headline click-through in news; may not transfer to longer formats, B2B or purchase outcomes."
+  date_observed: 2026-12-06
+- id: EV-CE-020
+  claim: "Inference: Schmidt & Eisend (2015) is reported by later work to show repetition strengthens memory but has a different (non-monotone) pattern for attitudes; this would bound HY-ME-2026-014 but its findings were not retrieved."
+  kind: inference
+  sources: [SRC-CE-011]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: low
+  limitations: "Unverified recall plus citing-paper description."
+  date_observed: 2026-12-06

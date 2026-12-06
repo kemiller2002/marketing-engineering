@@ -1,0 +1,292 @@
+# Distribution engineering (Workstream C / DE) sources. Accessed 2026-12-06.
+# verification: verified-primary = original page/PDF/abstract retrieved and read this session;
+# partially-verified = only search-engine summaries or secondary accounts seen this session.
+
+- id: SRC-DE-001
+  title: "Google users are less likely to click on links when an AI summary appears in the results"
+  url: https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+  author: "Athena Chapekis; Anna Lieb"
+  publisher: Pew Research Center
+  published: 2025-07-22
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "900 US adults (KnowledgePanel Digital), 68,879 Google searches, March 2025 only; SERPs re-collected April 2025 by scraper; Google only; observational (queries with AI summaries differ from those without)."
+  workstreams: [DE]
+
+- id: SRC-DE-002
+  title: "2024 Zero-Click Search Study: For every 1,000 EU Google Searches, only 374 clicks go to the Open Web. In the US, it's 360."
+  url: https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/
+  author: Rand Fishkin
+  publisher: SparkToro
+  published: 2024-07-02
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Author's company sells audience-research software built on the Datos (Semrush) panel used here; author holds stated views on Google antitrust."
+  limitations: "Clickstream panel; iPhones largely absent; mobile only Jan-May 2024; desktop/mobile weighting from external Sistrix figures; ad blockers distort paid/organic split. Note: the URL slug transposes US/EU; the headline and body (checked) give US 360 and EU 374 per 1,000."
+  workstreams: [DE]
+
+- id: SRC-DE-003
+  title: "HubSpot Database Decay Simulation"
+  url: https://www.hubspot.com/database-decay
+  author: HubSpot
+  publisher: HubSpot
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Vendor of CRM/email software; decay framing promotes list-hygiene and inbound products."
+  limitations: "States email databases 'naturally degrade by about 22.5% every year'; footnote attributes this to MarketingSherpa research that B2B data decays 2.1%/month. No sample, period or method given; B2B figure generalized to all email databases."
+  workstreams: [DE]
+
+- id: SRC-DE-004
+  title: "Email Marketing Benchmarks and Statistics by Industry"
+  url: https://mailchimp.com/resources/email-marketing-benchmarks/
+  author: Mailchimp (Intuit)
+  publisher: Mailchimp
+  published: 2023-12
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Email service provider reporting its own customers' metrics."
+  limitations: "Last updated December 2023; only campaigns to >=1,000 subscribers with tracking on and self-reported industry; open rates affected by Apple Mail Privacy Protection (page says so); per-campaign rates, not annual churn."
+  workstreams: [DE]
+
+- id: SRC-DE-005
+  title: "Email sender guidelines (Google Workspace Admin Help)"
+  url: https://support.google.com/a/answer/81126
+  author: Google
+  publisher: Google
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Mailbox provider setting rules for senders."
+  limitations: "Authoritative for what Google requires (from 2024-02-01 for senders of 5,000+/day to personal Gmail); says nothing about outcomes. Yahoo's parallel rules not retrieved."
+  workstreams: [DE]
+
+- id: SRC-DE-006
+  title: "Facebook Zero: Considering Life After the Demise of Organic Reach"
+  url: https://www.slideshare.net/socialogilvy/facebook-zero-white-paper-31934430
+  author: Social@Ogilvy
+  publisher: Ogilvy
+  published: 2014-03
+  accessed: 2026-12-06
+  source_type: agency-case-study
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Agency that sells paid social services."
+  limitations: "Seen only through search summaries; ~100 brand pages, Feb 2014; 'zero' is a forecast; dated (pre-2018 feed changes not covered)."
+  workstreams: [DE]
+
+- id: SRC-DE-007
+  title: "Old News, New Reality: A Year of Meta's News Ban in Canada / When journalism is turned off (preliminary report)"
+  url: https://static1.squarespace.com/static/6450265301129e5dbabfe8a2/t/6622c8a408f39611294ebdb2/1713555621401/Whenjournalism+is+turned+off_Preliminary+Report.pdf
+  author: Media Ecosystem Observatory (McGill University / University of Toronto)
+  publisher: Media Ecosystem Observatory
+  published: 2024-04
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None identified; academic observatory."
+  limitations: "Preprint draft; pre/post means comparison (no counterfactual control); engagement not reach or revenue; Canada-specific policy shock. Retrieved PDF text read via text extraction."
+  workstreams: [DE]
+
+- id: SRC-DE-008
+  title: "TikTok Inc. v. Garland, 604 U.S. ___ (2025), per curiam"
+  url: https://supremecourt.gov/opinions/24pdf/24-656_ca7d.pdf
+  author: Supreme Court of the United States
+  publisher: Supreme Court of the United States
+  published: 2025-01-17
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Holding seen via search summaries (SCOTUSblog, CRS, Constitution Center), opinion PDF not read; subsequent enforcement/divestiture history not researched here."
+  workstreams: [DE]
+
+- id: SRC-DE-009
+  title: "Focusing on the Long-term: It's Good for Users and Business"
+  url: https://research.google/pubs/pub43887/
+  author: "Henning Hohnhold; Deirdre O'Brien; Diane Tang"
+  publisher: "ACM KDD 2015 (Google Research)"
+  published: 2015-08
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Authors are Google employees studying Google ads."
+  limitations: "Abstract seen via search summary; full paper not read; Google search ads context."
+  workstreams: [DE]
+
+- id: SRC-DE-010
+  title: "Measuring Consumer Sensitivity to Audio Advertising: A Long-Run Field Experiment on Pandora Internet Radio"
+  url: https://arxiv.org/abs/2412.05516v1
+  author: "Ali Goli; Jason Huang; David Reiley; Nickolai M. Riabov"
+  publisher: "Quantitative Marketing and Economics 23(3) 2025 (arXiv preprint read)"
+  published: 2024-12
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Authors include then-Pandora employees; data from Pandora."
+  limitations: "Abstract read; effect magnitudes not extracted; audio streaming, 2014-2016."
+  workstreams: [DE]
+
+- id: SRC-DE-011
+  title: "Going Native: Effects of Disclosure Position and Language on the Recognition and Evaluation of Online Native Advertising"
+  url: https://news.uga.edu/native-advertising-research-2015/
+  author: "Bartosz W. Wojdynski; Nathaniel J. Evans"
+  publisher: "Journal of Advertising 45(2):157-168 (2016)"
+  published: 2016
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Seen via university press release and search summaries; lab/online experiments with student/adult samples; recognition, not long-run trust."
+  workstreams: [DE]
+
+- id: SRC-DE-012
+  title: "Referral Programs and Customer Value"
+  url: https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf
+  author: "Philipp Schmitt; Bernd Skiera; Christophe Van den Bulte"
+  publisher: "Journal of Marketing 75(1):46-59"
+  published: 2011-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Data provided by an anonymous bank."
+  limitations: "One German bank, ~3 years; referred customers may differ unobservably; abstract and introduction read."
+  workstreams: [DE]
+
+- id: SRC-DE-013
+  title: "What's a realistic conversion rate for paid newsletters?"
+  url: https://simonowens.substack.com/p/whats-a-realistic-conversion-rate
+  author: Simon Owens
+  publisher: Substack (author newsletter)
+  published: unknown
+  accessed: 2026-12-06
+  source_type: social-post
+  independence: independent
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Newsletter author writing about the industry."
+  limitations: "Seen via search summary with other third-party analyses (reallygoodbusinessideas.com); no official Substack benchmark found; denominators differ (all vs engaged free subscribers)."
+  workstreams: [DE]
+
+- id: SRC-DE-014
+  title: "Why do people unsubscribe from email newsletters? (GetApp GetData survey) and related unsubscribe-reason surveys"
+  url: https://www.getapp.com/resources/new-research-getdata-why-do-people-unsubscribe-from-email-newsletters
+  author: GetApp
+  publisher: GetApp (Gartner)
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Software-review vendor content marketing."
+  limitations: "Direct fetch returned HTTP 403; figures seen only via search summaries alongside Baymard, Mailgun, MarketingSherpa, Litmus, ZeroBounce surveys; self-reported stated reasons, varying wording."
+  workstreams: [DE]
+
+- id: SRC-DE-015
+  title: "The dynamics of crowdfunding: An exploratory study"
+  url: https://papers.ssrn.com/abstract=2088298
+  author: Ethan Mollick
+  publisher: "Journal of Business Venturing 29(1):1-16"
+  published: 2014
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Seen via search summaries and citing papers; ~48,500 Kickstarter projects; correlational; Facebook-friends finding reported second-hand."
+  workstreams: [DE]
+
+- id: SRC-DE-016
+  title: "Dropbox referral program secondary accounts (Referral Rock, SaaSquatch, Viral Loops)"
+  url: https://referralrock.com/blog/dropbox-referral-program/
+  author: unknown
+  publisher: Referral Rock
+  published: unknown
+  accessed: 2026-12-06
+  source_type: agency-case-study
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Referral-software vendors promoting referral programs."
+  limitations: "Original 2010 founder presentation not retrieved; secondary accounts disagree (35% of signups vs 60% signup increase); survivorship-selected case."
+  workstreams: [DE]
+
+- id: SRC-DE-017
+  title: "ZeroBounce Email List Decay Report"
+  url: https://www.zerobounce.net/email-list-decay
+  author: ZeroBounce
+  publisher: ZeroBounce
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Email-validation vendor; higher decay figures promote its product."
+  limitations: "Seen via search summaries (reported ~28% for 2024 and ~23% for 2025); method is validation of customer-uploaded lists, which are not representative."
+  workstreams: [DE]

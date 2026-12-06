@@ -1,0 +1,156 @@
+# Portfolio marketing (Workstream H / PM) sources. Accessed 2026-12-06.
+# verification: verified-primary = original read this session; partially-verified = search
+# summaries / secondary accounts only.
+
+- id: SRC-PM-001
+  title: "How Is Manifest Branding Strategy Related to the Intangible Value of a Corporation? (MSI working paper: Branding Strategy and the Intangible Value of the Firm)"
+  url: https://msi.org/working-papers/branding-strategy-and-the-intangible-value-of-the-firm
+  author: "Vithala R. Rao; Manoj K. Agarwal; Denise Dahlhoff"
+  publisher: "Marketing Science Institute; Journal of Marketing 68(4) 2004"
+  published: 2004
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Seen via MSI page and search summaries; 113 US firms, five years; cross-sectional association with Tobin's q; branding strategy self-selected; large consumer firms, not small portfolios."
+  workstreams: [PM]
+
+- id: SRC-PM-002
+  title: "Brand Portfolio Strategy and Firm Performance"
+  url: https://people.duke.edu/~moorman/Marketing-Strategy-Seminar-2015/Morgan%20and%20Rego%202009%20.pdf
+  author: "Neil A. Morgan; Lopo L. Rego"
+  publisher: "Journal of Marketing 73(1):59-74"
+  published: 2009-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract and introduction read; 72 large US consumer firms 1994-2003; observational panel."
+  workstreams: [PM]
+
+- id: SRC-PM-003
+  title: "Halo (Spillover) Effects in Social Media: Do Product Recalls of One Brand Hurt or Help Rival Brands?"
+  url: https://www.washington.edu/news/2015/07/31/social-media-amplifies-damage-of-product-recalls-to-firms-rivals-too/
+  author: "Abhishek Borah; Gerard J. Tellis"
+  publisher: "Journal of Marketing Research 53(2):143-160 (2016)"
+  published: 2016
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Seen via university/AMA press releases and search summaries; US automobile recalls (48 nameplates, 4 makers); chatter-based measures."
+  workstreams: [PM]
+
+- id: SRC-PM-004
+  title: "Negative Spillover in Brand Portfolios: Exploring the Antecedents of Asymmetric Effects"
+  url: https://cris.maastrichtuniversity.nl/en/publications/negative-spillover-in-brand-portfolios-exploring-the-antecedents-/
+  author: "Jing Lei; Niraj Dawar; Jos Lemmink"
+  publisher: "Journal of Marketing 72(3):111-123"
+  published: 2008
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None identified."
+  limitations: "Abstract seen via repository summaries; experimental; first-author name varies across records."
+  workstreams: [PM]
+
+- id: SRC-PM-005
+  title: "GDPR Recital 48: Overriding legitimate interest within group of undertakings"
+  url: https://gdpr-info.eu/recitals/no-48/
+  author: European Parliament and Council (Regulation (EU) 2016/679)
+  publisher: gdpr-info.eu (unofficial consolidation)
+  published: 2016-04-27
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Recital text seen via search summaries; recitals interpret but do not bind; marketing lawful basis and ePrivacy rules not researched here. Not legal advice."
+  workstreams: [PM]
+
+- id: SRC-PM-006
+  title: "California Civil Code section 1798.140 (CCPA/CPRA definitions: 'business', common branding, control)"
+  url: https://california.public.law/codes/ca_civ_code_section_1798.140
+  author: State of California
+  publisher: california.public.law (unofficial)
+  published: unknown
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Statute text seen via search summaries; subdivision numbering changed across amendments; official leginfo text not checked. Not legal advice."
+  workstreams: [PM]
+
+- id: SRC-PM-007
+  title: "OECD Transfer Pricing Guidelines, Chapter VII: simplified approach for low value-adding intra-group services (via EY/KPMG summaries)"
+  url: https://globaltaxnews.ey.com/news/2015-1956-oecd-releases-new-guidance-on-transfer-pricing-for-low-value-adding-intra-group-services-under-beps-actions-8-10
+  author: EY (summarizing OECD)
+  publisher: EY Global Tax News
+  published: 2015-10-13
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Advisory firm summary."
+  limitations: "OECD text not read directly; summaries note a June 2026 OECD consultation proposing Chapter VII revisions, outcome unknown. Not tax advice."
+  workstreams: [PM]
+
+- id: SRC-PM-008
+  title: "CNET's AI-Generated Articles Lead to Errors and Plagiarism (OECD AI Incidents Monitor) and contemporaneous reporting"
+  url: https://oecd.ai/en/incidents/2023-01-21-1512
+  author: OECD.AI (aggregating press reports)
+  publisher: OECD
+  published: 2023-01-21
+  accessed: 2026-12-06
+  source_type: third-party-tracker
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Seen via search summaries of OECD, The Register, DeepLearning.AI; consequences for sister sites' traffic/trust not measured."
+  workstreams: [PM]
+
+- id: SRC-PM-009
+  title: "Exclusive: Insider Inc. buys majority stake in Morning Brew in all-cash deal"
+  url: https://www.axios.com/2020/10/29/insider-inc-buys-majority-stake-morning-brew
+  author: Sara Fischer
+  publisher: Axios
+  published: 2020-10-29
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: low
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Axios is itself a newsletter-led publisher."
+  limitations: "Seen via search summary; reported ~$75M valuation is unaudited; 2025 full-ownership step (MediaPost) also seen only via summary."
+  workstreams: [PM]

@@ -1,0 +1,161 @@
+# Workstream PD evidence. date_observed 2026-12-06.
+- id: EV-PD-001
+  claim: "Of 48,526 Kickstarter projects ($237M pledged), 48.1% reached their goal; failures typically failed badly (mean 10.3% of goal; only 3% raised half) and successes typically succeeded narrowly (25% funded within 3% of goal)."
+  kind: literature-finding
+  sources: [SRC-PD-001]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: high
+  limitations: "2009-2012 Kickstarter; all-or-nothing mechanics encourage last-minute support by founders' networks."
+  date_observed: 2026-12-06
+- id: EV-PD-002
+  claim: "In Mollick's model for an average Film project (founders with linked Facebook accounts), success probability rose from 9% with 10 friends to 20% with 100 and 40% with 1,000 friends - pre-existing network size predicts crowdfunding success."
+  kind: literature-finding
+  sources: [SRC-PD-001]
+  supports: [HY-ME-2026-003]
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: medium
+  limitations: "~1/3 of projects; endogeneity acknowledged by author; shows audience helps fund, not that funding measures market demand beyond the network."
+  date_observed: 2026-12-06
+- id: EV-PD-003
+  claim: "Only 24.9% of funded Technology/Design Kickstarter projects delivered on time; over 75% delivered late, with delays larger for bigger and over-funded projects, while outright failure/fraud was rare (<5%) in the 2014 sample."
+  kind: literature-finding
+  sources: [SRC-PD-001]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: high
+  limitations: "Subsample; early platform era."
+  date_observed: 2026-12-06
+- id: EV-PD-004
+  claim: "A 2015 survey of 47,188 backers of 30,323 funded Kickstarter projects estimated ~9% failed to deliver rewards (8.6% by majority-of-backers criterion; 5.6% if all backers judged failure), and only ~13% of backers of failed projects received refunds."
+  kind: source-reported-claim
+  sources: [SRC-PD-002]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: medium
+  limitations: "Backer self-report; via press and repository summary."
+  date_observed: 2026-12-06
+- id: EV-PD-005
+  claim: "Murphy et al.'s meta-analysis of 28 stated-preference studies (83 observations) found a median hypothetical-to-actual WTP ratio of 1.35 with a heavily right-skewed distribution; choice-based elicitation reduced bias."
+  kind: literature-finding
+  sources: [SRC-PD-003]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: medium
+  limitations: "Mostly environmental/public goods; skew means some studies overstate by multiples."
+  date_observed: 2026-12-06
+- id: EV-PD-006
+  claim: "Schmidt & Bijmolt's meta-analysis of 77 studies (115 effect sizes) on consumer goods found hypothetical WTP exceeds real WTP by 21% on average; bias is larger for higher-valued and specialty goods and within-subject designs, and indirect methods (e.g., conjoint) overstate more than direct methods."
+  kind: literature-finding
+  sources: [SRC-PD-004]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: medium
+  limitations: "Abstract-level."
+  date_observed: 2026-12-06
+- id: EV-PD-007
+  claim: "Miller et al. benchmarked four WTP methods against real purchases: incentive-aligned methods (BDM, incentive-aligned conjoint) passed statistical and decision tests; open-ended and non-incentive conjoint showed hypothetical bias yet may still yield usable demand curves and pricing decisions."
+  kind: literature-finding
+  sources: [SRC-PD-005]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: medium
+  limitations: "Abstract-level; one product context."
+  date_observed: 2026-12-06
+- id: EV-PD-008
+  claim: "Among >1,000 successful Kickstarter product campaigns (survey responses 173 complete + 51 partial), the number of backers - not dollars raised - was associated with later market performance; founders credited backers with awareness and candid feedback."
+  kind: literature-finding
+  sources: [SRC-PD-006]
+  supports: [HY-ME-2026-010, HY-ME-2026-003]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Self-reported market success; successful campaigns only; observational."
+  date_observed: 2026-12-06
+- id: EV-PD-009
+  claim: "In an RCT with ~100+ Italian early-stage startups, training founders to frame and test hypotheses (a 'scientific approach') improved decision precision: treated firms pivoted and dropped out more often (working-paper figures: 26 vs 12 pivots) and performed better; a later four-RCT study (759 firms) is reported as consistent."
+  kind: literature-finding
+  sources: [SRC-PD-007, SRC-PD-018]
+  supports: [HY-ME-2026-010]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Abstract/press-level; tests structured hypothesis testing generally, not marketing-led discovery specifically."
+  date_observed: 2026-12-06
+- id: EV-PD-010
+  claim: "Among ~35,000 tech startups, A/B-testing adopters improved performance 30-100% after a year, failed faster when signals were negative and scaled more often when positive (quasi-experimental identification using a tool-launch shock)."
+  kind: literature-finding
+  sources: [SRC-PD-008]
+  supports: [HY-ME-2026-010]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Abstract-level; performance largely web-traffic based; adoption is selected."
+  date_observed: 2026-12-06
+- id: EV-PD-011
+  claim: "Customer development (Blank), the Mom Test (Fitzpatrick) and jobs-to-be-done (Christensen et al.) converge on one prescription: elicit past behaviour and the job/problem rather than opinions about a proposed product, because compliments and future-tense intent are unreliable."
+  kind: source-reported-claim
+  sources: [SRC-PD-009, SRC-PD-010, SRC-PD-011]
+  supports: [HY-ME-2026-010]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Practitioner frameworks, not empirical tests; consistent with but not proven by the hypothetical-bias literature."
+  date_observed: 2026-12-06
+- id: EV-PD-012
+  claim: "Audience-first media businesses have been acquired for their audiences: Insider took a majority of Morning Brew (reported ~$75M, ~2.5M subscribers, 2020) and HubSpot acquired The Hustle (reported ~$27M, >1.5M subscribers, 2021) as a lead-generation/brand asset."
+  kind: source-reported-claim
+  sources: [SRC-PD-012, SRC-PD-013]
+  supports: [HY-ME-2026-003]
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: medium
+  limitations: "Valuations from anonymous sources; survivorship - many newsletters never monetize; shows audience value as an asset, not that audiences validated a product."
+  date_observed: 2026-12-06
+- id: EV-PD-013
+  claim: "Practitioner guidance on fake-door tests identifies deception/trust harm as the main risk, prescribes prompt honest reveal, and notes clicks do not validate purchase; no empirical study or regulatory standard on the practice was found."
+  kind: source-reported-claim
+  sources: [SRC-PD-014]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: low
+  limitations: "Vendor blogs."
+  date_observed: 2026-12-06
+- id: EV-PD-014
+  claim: "Recalled (unverified): purchase intentions predict sales better for existing than new products, for durables than non-durables, and over shorter horizons; intentions explain roughly 20-30% of behaviour variance in social-psychology meta-analyses."
+  kind: literature-finding
+  sources: [SRC-PD-015, SRC-PD-017]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-010]
+  confidence: low
+  limitations: "Unverified recall; do not cite above low confidence."
+  date_observed: 2026-12-06
+- id: EV-PD-015
+  claim: "Theory (Chemla & Tinn) treats reward-crowdfunding pre-sales as a credible market survey with real-option value: firms invest only after observing sufficient demand."
+  kind: source-reported-claim
+  sources: [SRC-PD-016]
+  supports: [HY-ME-2026-003, HY-ME-2026-010]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Model, not empirical test; ignores backer-pool non-representativeness (cf. EV-PD-002)."
+  date_observed: 2026-12-06
+- id: EV-PD-016
+  claim: "Inference: the evidence supports a graded demand ladder in which signals with real cost (money, time, reputation) carry more information than attention or stated intent; content-attracted audiences may over-represent the founder's network (EV-PD-002) and enthusiasts, so audience signals need calibration against payment and retention."
+  kind: inference
+  sources: [SRC-PD-001, SRC-PD-004, SRC-PD-006]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-010, HY-ME-2026-003]
+  confidence: medium
+  limitations: "Synthesis; no study directly compares content-audience vs cold-audience conversion was found."
+  date_observed: 2026-12-06

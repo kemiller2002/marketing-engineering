@@ -1,0 +1,365 @@
+# Workstream BC (part 2): Steppa marketing reconstruction and case economics.
+# ID range reserved for this file: EV-BC-200 .. EV-BC-399.
+
+- id: EV-BC-200
+  claim: "Steppa - Step Challenges was released on the US App Store on 2025-12-08 by Steppa, LLC (Health & Fitness), is iPhone/Apple Watch only, and carries Apple content advisories 'Gambling' and 'Frequent/Intense Contests' with a 17+/18+ age rating."
+  kind: observation
+  sources: [SRC-BC-201, SRC-BC-200]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Store metadata only."
+  date_observed: 2026-12-06
+
+- id: EV-BC-201
+  claim: "All seven App Store screenshots lead with money or competition: 'Get PAID to Move', 'Walk & Earn Real Money', 'Put Your Steps to Work', 'Show Up Every Single Day', 'Your Steps -> Your Money', 'Never Miss any Challenge', 'Stay Sporty and Rich'; they show a cartoon kangaroo mascot, cash/coin imagery, prize pools ($1.2K-$56.8K) and a '+$145 / Net profit +$125' result card."
+  kind: observation
+  sources: [SRC-BC-201, SRC-BC-200]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Screenshots are marketing mockups; displayed pools/participants are not evidence of real challenges."
+  date_observed: 2026-12-06
+
+- id: EV-BC-202
+  claim: "Steppa's Terms define challenges as a 'skill-based fitness competition platform, NOT a gambling service', state monetary challenges are 'void where prohibited by law', require age 18 (19/21 where required), make players represent they are in a permitted jurisdiction, and reserve geographic restriction where skill contests with entry fees are restricted."
+  kind: observation
+  sources: [SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "The terms state the company's legal position; no regulator view was verified."
+  date_observed: 2026-12-06
+
+- id: EV-BC-203
+  claim: "Public Steppa-associated creative uses wagering and chance vocabulary that the company's legal framing and creator brief avoid: the @playsteppa TikTok bio says 'Wager on your steps'; a BrainCandy-hosted creative says 'bet on yourself ... giving you a chance to earn real cash'; an in-app 'Big Spenders - For the Ballers' card shared by Daily Loud shows casino chips; the Content Rewards brief says 'No gambling language ... \"Bet on yourself\" is the only acceptable phrasing'."
+  kind: inference
+  sources: [SRC-BC-215, SRC-BC-212, SRC-BC-213, SRC-BC-217, SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: medium
+  limitations: "Each element is observed; the reading of 'tension' is our interpretation. Dates of the bio and creatives are unknown, so ordering versus the brief cannot be set."
+  date_observed: 2026-12-06
+
+- id: EV-BC-204
+  claim: "Steppa's current fee structure (Terms updated 2026-11-19): stakes $10-$500 enter the pool and are paid 100% to finishers; Steppa charges an up-front Service Fee (flat + % of stake; stated as $0.50 + 4% in Oct 2026 and $0.99 + 5% in Dec 2026), a 5% Creator Fee on public challenges paid to the creator, an optional 15% 'Rake' model, a sponsor fee up to 15% on funded pools, retains missed-day amounts on Solo Goals, and sells 'Steppa Pro' (service fee waived; up to 5 concurrent challenges)."
+  kind: observation
+  sources: [SRC-BC-208, SRC-BC-205, SRC-BC-204]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Stated rules, not realized revenue mix."
+  date_observed: 2026-12-06
+
+- id: EV-BC-205
+  claim: "Steppa's monetization changed during 2026: challenges created before 2026-06-18 used a legacy model taking a 5%-15% platform fee from the pool depending on completion rate (plus a creator cut, default 10% before 2026-05-23 then 5%); later challenges moved to an up-front service fee with no deduction from the pool, and the stated service fee rose between Oct and Dec 2026."
+  kind: observation
+  sources: [SRC-BC-208, SRC-BC-205, SRC-BC-204]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Reconstructed from references inside the current terms; prior term versions not retrieved."
+  date_observed: 2026-12-06
+
+- id: EV-BC-206
+  claim: "Steppa Pro is sold as App Store in-app purchases priced $4.99-$119.99; a paywall captured 2026-10-13 offers $119.99/year with a 7-day free trial ('50% OFF') or $19.99/month, headed 'Best value for serious challengers'."
+  kind: observation
+  sources: [SRC-BC-200, SRC-BC-206]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Prices only; subscriber counts unknown."
+  date_observed: 2026-12-06
+
+- id: EV-BC-207
+  claim: "Steppa reports 215k+ players signed up, 85k+ challenges finished, $5.4M+ paid out to players and 16B+ steps walked."
+  kind: source-reported-claim
+  sources: [SRC-BC-203, SRC-BC-207]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011]
+  confidence: medium
+  limitations: "Undated, unaudited cumulative figures; 'challenges finished' is ambiguous (challenges vs player completions). 'Paid out' includes returned stakes, so it is not revenue or player profit."
+  date_observed: 2026-12-06
+
+- id: EV-BC-208
+  claim: "BrainCandy reports 250K+ Steppa downloads, a #7 peak on the App Store and 'Millions in challenge volume' (explicitly 'not revenue'), and says it ran Steppa 'the way the studio runs a client: native posts, in the voice of the page, repeated until the idea was a thing people already knew'."
+  kind: source-reported-claim
+  sources: [SRC-BC-210, SRC-BC-211]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011]
+  confidence: medium
+  limitations: "Category, country and date of #7 peak not stated; no channel attribution. The independent tracker shows position 154 in Top Free Health & Fitness on 2026-10-25 (SRC-BC-206), a single later data point that neither confirms nor refutes the peak."
+  date_observed: 2026-12-06
+
+- id: EV-BC-209
+  claim: "BrainCandy states that figures printed inside Steppa memes (prize pool, payout, 'a six-figure competition') are creative, 'not a second set of results'."
+  kind: observation
+  sources: [SRC-BC-210]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Supports HY-013 only in the narrow sense that the publisher itself separates displayed numbers from outcomes."
+  date_observed: 2026-12-06
+
+- id: EV-BC-210
+  claim: "Steppa's presumed official owned social accounts are small: TikTok @playsteppa had 428 followers, 4,537 likes and 107 videos (unverified badge), and YouTube @PlaySteppa had 32 subscribers, at 2026-12-06."
+  kind: observation
+  sources: [SRC-BC-215, SRC-BC-216]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011]
+  confidence: medium
+  limitations: "Official status not confirmed by playsteppa.com; Instagram and X official accounts not found/retrievable (Instagram 429; X handle 'playsteppa' not found via mirror)."
+  date_observed: 2026-12-06
+
+- id: EV-BC-211
+  claim: "A Daily Loud X post (2026-08-31; ~1.60M views, 1,453 likes at retrieval) shared an in-app result card for a public Steppa challenge 'Big Spenders - For the Ballers' (Aug 10-21, 2026): 1,017 participants, 903 winners, $159K prize pool, '$159450 distributed', one player's earnings $176.57; caption: 'Nearly 1 in 9 people couldn't make it ... Steppa says 10k steps is a lot harder than it sounds'."
+  kind: observation
+  sources: [SRC-BC-213]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Screenshot authenticity and whether the post was paid are unverified; the figures are internally consistent (159,450/903 = 176.58)."
+  date_observed: 2026-12-06
+
+- id: EV-BC-212
+  claim: "From the Big Spenders card: completion 88.8%, implied mean stake ~$157 (159,450/1,017) if the pool was stakes only, so the average finisher gained ~$20 over stake before fees; at $0.50 + 4% the service fee would have been ~$6.77 per entry (~$6.9K total), i.e. company revenue from a '$159K' challenge is ~4% of the headline pool."
+  kind: inference
+  sources: [SRC-BC-213, SRC-BC-205]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: low
+  limitations: "Assumes uniform stakes, up-front-fee model and no Pro waivers or promo credits; actual model for that challenge unknown."
+  date_observed: 2026-12-06
+
+- id: EV-BC-213
+  claim: "Content Rewards listing 'Playsteppa X Syndicate' (launched ~Aug 2026, now paused) paid $1.00 per 1K views on TikTok/Instagram faceless slideshows ('no camera needed', with 'ready-to-use prompts' supplied) (max $600 per video); its $489 budget is fully used across 52 clippers with 596.1K approved views and average clipper earnings of $7.54."
+  kind: observation
+  sources: [SRC-BC-217]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Platform-reported; operator ('Syndicate') relationship to Steppa unknown; 'launched 4 months ago' is relative."
+  date_observed: 2026-12-06
+
+- id: EV-BC-214
+  claim: "Trybe (via Trybe Insider) lists Steppa since 2026-10-21 (US market) paying $100 per video submission and 7% of sales, with $5K+ paid to creators, 300+ creators, 257 submissions in the last 30 days, and a 'Puts videos into ads' score of 70/100."
+  kind: source-reported-claim
+  sources: [SRC-BC-218]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Third-party mirror of a login-gated marketplace; the ads score is the tracker's metric, suggesting (not proving) that creator videos are used in paid ads."
+  date_observed: 2026-12-06
+
+- id: EV-BC-215
+  claim: "Steppa runs an in-app 'Post Rewards' program: users claim a per-1,000-view reward for public TikTok/Instagram/YouTube posts about Steppa carrying their invite code, submitted 3-14 days after posting with analytics screenshots; rates are shown in-app, may differ by account, count only views from listed countries, cap per post, are subject to a monthly budget, and grant Steppa a royalty-free licence to reuse the post."
+  kind: observation
+  sources: [SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Actual rates and spend are not public (shown only in-app). The terms do not mention FTC-style sponsorship disclosure requirements beyond 'comply with platform rules and law'."
+  date_observed: 2026-12-06
+
+- id: EV-BC-216
+  claim: "Steppa's terms describe a layered incentive stack (referral promo credit and Free Challenge Entries up to $15, streak rewards $1-$3 and join discounts, starter tasks $0.50-$3) and personalised one-time offers where the company 'may hold offers back from a share of the players who fit, to measure what they change'."
+  kind: observation
+  sources: [SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: high
+  limitations: "Shows in-app holdout testing is permitted/used for offers; no evidence of holdout measurement for external marketing."
+  date_observed: 2026-12-06
+
+- id: EV-BC-217
+  claim: "playsteppa.com hosts 94 English blog posts published 2026-08-03 to 2026-12-04 (38 dated 2026-10-20), mostly search-intent pages (step conversions, 'get paid to walk', many 'Steppa vs X' and 'X alternatives' comparisons), plus ~48-51 localized pages in each of 13 locale folders."
+  kind: observation
+  sources: [SRC-BC-207, SRC-BC-209]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: high
+  limitations: "Page counts only; no traffic or conversion data. Batch publication suggests templated/AI-assisted production (inference, not verified)."
+  date_observed: 2026-12-06
+
+- id: EV-BC-218
+  claim: "A source comment in playsteppa.com's homepage HTML states that its earlier hand-written structured data 'claimed 4.9 from 8,000 ratings against a real 4.5 from ~1,190' and calls this a Google structured-data policy breach, now replaced by a generated live rating."
+  kind: observation
+  sources: [SRC-BC-202]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011]
+  confidence: high
+  limitations: "Undated; shows that at least one earlier self-reported Steppa metric was overstated and later corrected."
+  date_observed: 2026-12-06
+
+- id: EV-BC-219
+  claim: "Reported App Store rating counts rise over time across sources: ~1,190 (earlier, per site source comment), ~1,700 (Oct 2026 blog), 1,866 and 2,119 (Adapty, Oct-Nov 2026), 2,172 (US lookup, 2026-12-06) and 2,876 (site, all storefronts, 2026-12-06)."
+  kind: observation
+  sources: [SRC-BC-202, SRC-BC-205, SRC-BC-206, SRC-BC-201, SRC-BC-204]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Mixed storefront scopes; ratings are a weak proxy for installs."
+  date_observed: 2026-12-06
+
+- id: EV-BC-220
+  claim: "Adapty's paywall library estimates Steppa at about US$90K revenue and about 30K downloads for September 2026 (header elsewhere shows '$100K' monthly revenue and '100,000+' monthly downloads) and reports position 154 in Top Free Health & Fitness on 2026-10-25."
+  kind: source-reported-claim
+  sources: [SRC-BC-206]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Undisclosed method; internally inconsistent download figures; likely App Store IAP only."
+  date_observed: 2026-12-06
+
+- id: EV-BC-221
+  claim: "Public revenue figures for Steppa are not comparable: entry fees are processed by Whop outside Apple IAP (Terms), so store-revenue trackers likely capture only Steppa Pro, while 'paid out' and 'challenge volume' are gross stake flows mostly returned to players."
+  kind: inference
+  sources: [SRC-BC-208, SRC-BC-206, SRC-BC-210, SRC-BC-203]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: medium
+  limitations: "Tracker methodology not disclosed; Fitcoin (SRC-BC-225) reported Stripe as processor in Aug 2026, so processors may have changed."
+  date_observed: 2026-12-06
+
+- id: EV-BC-222
+  claim: "US App Store reviews shown include praise for accountability and support, alongside complaints that the app 'is like a casino', undercounts steps after an anti-cheat update (2026-10-19 review), and that leaderboards show implausible step counts suggesting cheating (2026-08-28 review)."
+  kind: observation
+  sources: [SRC-BC-200]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Individual reviews; Apple's selection; not representative."
+  date_observed: 2026-12-06
+
+- id: EV-BC-223
+  claim: "Steppa sells its own attention inventory to brands: sponsored challenges pinned at the top of the feed, a mandatory pre-join brand video, finisher rewards and an end report; the sponsor funds the pool and pays a service fee of up to 15%."
+  kind: observation
+  sources: [SRC-BC-203, SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "No evidence of any completed sponsored challenge or sponsor revenue."
+  date_observed: 2026-12-06
+
+- id: EV-BC-224
+  claim: "Earned media exists but is small and cautious: The Trek (2026-08-05) describes Steppa's fees and notes leaderboard payouts mostly in the $30-60 range, without completing a challenge; competitor publisher Fitcoin (2026-08-31) describes Steppa as a 'social newcomer' favouring already-active walkers."
+  kind: observation
+  sources: [SRC-BC-222, SRC-BC-225]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Two articles; Men's Fitness and MalwareTips coverage could not be retrieved."
+  date_observed: 2026-12-06
+
+- id: EV-BC-225
+  claim: "The App Store version history shows ~27 releases from 1.1.2 (Mar 7) to 1.10.2 (2026-11-19); the Nov release notes emphasise onboarding conversion ('a short race demo, a simpler sign-in and a progress bar'), and terms add a 'Getting started' reward list for accounts created from 2026-11-09."
+  kind: observation
+  sources: [SRC-BC-200, SRC-BC-208]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Release notes are mostly generic; years inferred from release date 2025-12-08 and current-version date."
+  date_observed: 2026-12-06
+
+- id: EV-BC-226
+  claim: "Three BrainCandy-showcased Steppa creatives are 4:5 static news-style memes with large all-caps headlines ('WHY GEN Z IS OBSESSED WITH \"WALKMAXXING\"', 'WALKING 10,000 STEPS A DAY HAS NOW BECOME A SIX-FIGURE COMPETITION', 'WALKING IS BECOMING A SIDE HUSTLE'); hooks use trend slang, a well-known TV-drama-style image beside cash stacks, and an in-app 'CHALLENGE WON +$39.28 / 157% ROI' overlay; only one of three names or shows the app."
+  kind: observation
+  sources: [SRC-BC-212, SRC-BC-210]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Publication account, date, caption, disclosure and metrics of each creative unknown. The Threads post in SRC-BC-214 appears to reuse the 'six-figure competition' headline."
+  date_observed: 2026-12-06
+
+- id: EV-BC-227
+  claim: "Scenario model: with public anchors and stated assumption ranges, the 'network share of acquisition inputs' (imputed BrainCandy placement value vs cash acquisition spend) spans p5 12% / p50 45% / p95 78%, and is driven almost entirely by unobserved placement count, CPM-equivalent price and paid-ad spend; cash contribution is positive in 60% of draws but only 16% after costing network placements."
+  kind: model-output
+  sources: [SRC-BC-203, SRC-BC-208, SRC-BC-206, SRC-BC-213]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011, HY-ME-2026-002]
+  confidence: low
+  limitations: "Model output, not evidence of actual results (models/steppa/output.md). Uniform priors over assumption ranges; excludes fixed costs and incrementality."
+  date_observed: 2026-12-06
+
+- id: EV-BC-228
+  claim: "Public data cannot apportion Steppa's downloads between BrainCandy owned/partner placements, creators, paid ads, SEO and referrals: there is no channel attribution, no download time series, and no inventory of which network pages ran Steppa posts or when."
+  kind: inference
+  sources: [SRC-BC-210, SRC-BC-206, SRC-BC-226]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-011, HY-ME-2026-002]
+  confidence: high
+  limitations: "Absence of evidence in public sources; private data may exist."
+  date_observed: 2026-12-06
+
+- id: EV-BC-229
+  claim: "Steppa's growth relied on borrowed and purchased reach rather than its own brand accounts: BrainCandy-network-style memes, a 6.8M-follower aggregator post, per-view and per-video creator payments (Content Rewards, Trybe, Post Rewards) and referral credits, while its own TikTok/YouTube accounts have <500 followers. This is consistent with HY-ME-2026-011 but does not show the share attributable to pre-existing BrainCandy access."
+  kind: inference
+  sources: [SRC-BC-210, SRC-BC-213, SRC-BC-215, SRC-BC-216, SRC-BC-217, SRC-BC-218, SRC-BC-208]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Daily Loud's relationship to BrainCandy is unknown; creator programs are reproducible by any company with budget, which cuts against the 'not reproducible' half of HY-011."
+  date_observed: 2026-12-06
+
+- id: EV-BC-230
+  claim: "Steppa simultaneously pays for reach per view (Content Rewards $1/1K; Post Rewards per-1K rate), per video ($100 on Trybe), per sale (7%) and per referral, suggesting audience access is repeatedly purchased per campaign rather than accumulating into a falling-marginal-cost owned asset; no public data shows marginal reach cost over time."
+  kind: inference
+  sources: [SRC-BC-217, SRC-BC-218, SRC-BC-208, SRC-BC-215]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "BrainCandy's own network may still exhibit falling marginal cost; that is outside Steppa-specific evidence."
+  date_observed: 2026-12-06
+
+- id: EV-BC-231
+  claim: "Steppa's publicly visible marketing metrics (1.6M views on one aggregator post; 596.1K approved creator views for $489; 250K+ downloads; $5.4M+ paid out) carry no published link to incremental paying users, retention or margin."
+  kind: inference
+  sources: [SRC-BC-213, SRC-BC-217, SRC-BC-210, SRC-BC-203]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: high
+  limitations: "Does not test HY-013; shows the case cannot provide a test."
+  date_observed: 2026-12-06
+
+- id: EV-BC-232
+  claim: "Unretrieved secondary claims (search-tool summaries only): Men's Fitness reportedly described user complaints that platform fees took most of the pot and a developer move toward a zero-fee structure; MalwareTips reportedly mentioned a Czech regulator warning (May 2026) about problem gambling. Neither was verified."
+  kind: source-reported-claim
+  sources: [SRC-BC-223, SRC-BC-224]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: very-low
+  limitations: "Recorded as leads only; must not support any conclusion. The fee-complaint lead is directionally consistent with the observed 2026-06-18 shift to no pool deduction (EV-BC-205)."
+  date_observed: 2026-12-06

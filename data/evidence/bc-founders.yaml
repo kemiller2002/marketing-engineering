@@ -1,0 +1,377 @@
+# Workstream BC, part 1: founders, timeline, operating model.
+# IDs EV-BC-001..199 reserved for this file. Steppa marketing artifacts/economics: IDs 200+ (other agent).
+# 'confidence' = confidence that the claim AS WORDED is true (for source-reported claims:
+# that the source said it, unless the wording asserts the underlying fact).
+
+# ---------- Founders and entities ----------
+
+- id: EV-BC-001
+  claim: "BrainCandy's website (accessed 2026-12-06) names John Orefice as 'Founder' and Cory Scandalis as 'Co-Founder', and describes the team as 'operators, not marketers'."
+  kind: observation
+  sources: [SRC-BC-001, SRC-BC-002]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Shows what the site states, not legal ownership or equity split. The homepage also calls Steppa 'our co-founder john's own app', a minor title inconsistency."
+  date_observed: 2026-12-06
+
+- id: EV-BC-002
+  claim: "BrainCandy says Orefice 'built multiple 7-figure consumer brands using internet-native distribution and meme marketing'. No brand is named on the site and no independent record of these brands was found."
+  kind: source-reported-claim
+  sources: [SRC-BC-002]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Unverifiable as worded; the LinkedIn experience history was blocked by a login wall."
+  date_observed: 2026-12-06
+
+- id: EV-BC-003
+  claim: "BrainCandy says Scandalis 'scaled instagram networks from 0 to 60M+ followers', is the 'creator of @Wasted (20M+ followers)' and is 'driving over 3B views across pages in-house'."
+  kind: source-reported-claim
+  sources: [SRC-BC-002]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Self-reported. Supports HY-011 only in that the company itself presents its co-founder's pre-existing network as a core asset."
+  date_observed: 2026-12-06
+
+- id: EV-BC-004
+  claim: "In a Bored Panda email Q&A (article dated 2024-04-20), Scandalis is described as co-founder of Weird Media with Alen Radolovic and Russell Hart. He says he was involved in starting @wasted in 2016 and that @gamemes grew out of demand from the @wasted audience. The article gives @wasted 13.7M followers."
+  kind: source-reported-claim
+  sources: [SRC-BC-019]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Founder statement relayed by a listicle. The follower figure may predate the displayed date. This qualifies BrainCandy's 'creator of @Wasted' phrasing: Weird Media had co-founders."
+  date_observed: 2026-12-06
+
+- id: EV-BC-005
+  claim: "wasted.media, the domain @wasted uses for submissions, serves the Weird Media site. That site lists 'Our Brands' with Wasted 22.5m, GreatestReactions 9m, WeirdVidz 4.2m, Outdoorskie 2.4m, WeirdAnimation 2.1m and ten smaller pages (about 49M summed), and claims '45 M+ In house followers', '15 B+ Impressions since 2020' and '1 B+ Monthly impressions'."
+  kind: observation
+  sources: [SRC-BC-018, SRC-BC-031]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "The observation is that the site says this; the follower and impression figures themselves are self-reported (medium-low). The sum was calculated by this agent from the listed per-page figures."
+  date_observed: 2026-12-06
+
+- id: EV-BC-006
+  claim: "@wasted and @GreatestReactions appear both as Weird Media 'Our Brands' and in BrainCandy's network list. BrainCandy says its ~60M owned in-house followers include @Wasted. Both sites list campaigns for Warner Bros., DreamWorks, Dubai, Carl's Jr., Airbnb and Universal. Weird Media's linked @wasted campaign posts decode (from Instagram shortcodes) to dates between 2024-09-23 and 2025-04-21."
+  kind: observation
+  sources: [SRC-BC-018, SRC-BC-001, SRC-BC-003, SRC-BC-005]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "The overlap is observed. Shortcode-to-date decoding is a standard technique, but the posts themselves were not opened. The legal or contractual relationship between BrainCandy, Inc. and Weird Media is unknown."
+  date_observed: 2026-12-06
+
+- id: EV-BC-007
+  claim: "Inference: BrainCandy's 'owned' distribution and part of its client portfolio appear to come from the Weird Media/@wasted network, which existed before BrainCandy's current positioning (@wasted since 2016 per its co-founder; Weird Media claims impressions 'since 2020'). They do not appear to be an audience BrainCandy built for itself."
+  kind: inference
+  sources: [SRC-BC-018, SRC-BC-019, SRC-BC-002, SRC-BC-003]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Rests on self-reported pages and an ownership overlap. Alternative: Weird Media and BrainCandy may be one operation under two brands, or BrainCandy may hold equity in or contracts with Weird Media; either way the audience predates the BrainCandy offer."
+  date_observed: 2026-12-06
+
+- id: EV-BC-008
+  claim: "Search-result titles show John Orefice's LinkedIn headline as 'Founder @BrainCandy & Steppa' and Cory Scandalis's LinkedIn headline as 'Founder: Weird Media'. Snippets list earlier roles for Scandalis at TriNorth Media, The BLU Market, Badoo and Bellator MMA."
+  kind: source-reported-claim
+  sources: [SRC-BC-025, SRC-BC-026]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Profiles were not retrieved (HTTP 999), so there are no role dates. Scandalis's headline naming Weird Media, not BrainCandy, is consistent with EV-BC-007 but not decisive."
+  date_observed: 2026-12-06
+
+- id: EV-BC-009
+  claim: "BrainCandy's Terms of Service identify the operator as 'BrainCandy, Inc.' with an effective date of 05/05/2024. They describe 'large-scale social media distribution through our owned and operated digital network' and a client dashboard called 'Iris'."
+  kind: observation
+  sources: [SRC-BC-010]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "An effective date is not an incorporation date. State of incorporation and filings were not checked (search budget exhausted)."
+  date_observed: 2026-12-06
+
+- id: EV-BC-010
+  claim: "The Internet Archive holds captures of braincandy.xyz dated 2018-08-11, 2024-01-13, 2024-09-07, 2025-03-15/28 and 2026-04-10, and of wasted.media dated 2021-12-30 and 2024-05-18. Their contents could not be retrieved."
+  kind: observation
+  sources: [SRC-BC-024]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Captures show existence only. The 2018 braincandy.xyz capture may belong to an earlier domain holder. BrainCandy's founding date remains unknown."
+  date_observed: 2026-12-06
+
+- id: EV-BC-011
+  claim: "No relationship between PolarPod and Orefice, Scandalis or BrainCandy was found. Searches returned only unrelated ice-bath products. A different John Orefice (founder of Polaris Strategic Solutions, healthcare analytics) appears in search results, which creates a name-collision risk."
+  kind: observation
+  sources: [SRC-BC-032, SRC-BC-033]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "This is a negative search result, not a refutation. Company registries and trademark databases were not queried. The PolarPod lead stays unverified."
+  date_observed: 2026-12-06
+
+- id: EV-BC-012
+  claim: "No public funding round, investor, Crunchbase or PitchBook record, press interview, or podcast appearance by Orefice or Scandalis about BrainCandy was found this session. Crunchbase returned 403. Per Slate, Orefice agreed to an interview and then stopped responding."
+  kind: observation
+  sources: [SRC-BC-016, SRC-BC-032]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "The search budget ran out partway. X and LinkedIn posts could not be read. Absence is not evidence of no funding."
+  date_observed: 2026-12-06
+
+# ---------- Steppa formation / ownership (economics left to IDs 200+) ----------
+
+- id: EV-BC-013
+  claim: "BrainCandy states that 'Steppa is John Orefice's app, not an outside client', that BrainCandy 'ran it the way the studio runs a client' on 'BrainCandy pages', and that it uses 'our own marketing money'. It reports 250K+ downloads, a #7 peak on the App Store, and 'Millions in challenge volume' that it says is 'not revenue'."
+  kind: source-reported-claim
+  sources: [SRC-BC-006, SRC-BC-001]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Confidence applies to the statement having been made. Download, rank and volume figures are unaudited, and rank category, country and date are unstated."
+  date_observed: 2026-12-06
+
+- id: EV-BC-014
+  claim: "The App Store lists 'Steppa - Step Challenges' (id 6755126064) under seller 'Steppa, LLC', Health & Fitness, with a US release date of 2025-12-08, version 1.10.2 dated 2026-11-19, and 2,172 US ratings averaging 4.62. The domain playsteppa.com was registered on 2025-10-28."
+  kind: observation
+  sources: [SRC-BC-020, SRC-BC-023, SRC-BC-022]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Neither record names Orefice; his link to Steppa rests on BrainCandy, LinkedIn and Slate. The ratings count is not a download count."
+  date_observed: 2026-12-06
+
+- id: EV-BC-015
+  claim: "An unrelated app, 'Steppa - Social Step Counter' by SMRLND LLC (released 2025-12-28, 7 ratings), shares the name. It should not be conflated with Steppa, LLC."
+  kind: observation
+  sources: [SRC-BC-021]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "This is a data-hygiene note."
+  date_observed: 2026-12-06
+
+- id: EV-BC-016
+  claim: "Slate (Kevin M. Kearney, 2026-12-06) reports that Steppa's founder John Orefice 'hadn't just partnered with the social accounts astroturfing walkmaxxing—he controlled them'. It reports that the posts carried a #SteppaPartner tag 'at the very bottom' and that Orefice is a founder of BrainCandy."
+  kind: source-reported-claim
+  sources: [SRC-BC-016, SRC-BC-017]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "This is the only independent journalism found, and it does not show how account control was established. It is consistent with BrainCandy's own 'BrainCandy pages' statement (EV-BC-013)."
+  date_observed: 2026-12-06
+
+- id: EV-BC-017
+  claim: "Slate reports that Google Trends showed little walkmaxxing search volume before November 2026, after a wave of coordinated posts. It also reports that Dictionary.com named 'maxxing' its 2026 word of the year in October and that walkmaxxing.com was registered in May 2026 by an unrelated marketer."
+  kind: source-reported-claim
+  sources: [SRC-BC-016]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-007]
+  confidence: medium
+  limitations: "Trends data was not re-pulled here. This bears on timing: the campaign rode an existing 'maxxing' meme wave, so network reach and cultural timing are confounded."
+  date_observed: 2026-12-06
+
+# ---------- Operating model ----------
+
+- id: EV-BC-018
+  claim: "BrainCandy claims about 780M combined followers across owned and partnered pages ('An aggregate. Not unique reach.'), about 60M owned in-house including @Wasted, and a 60-70% US audience. Its listed sample pages are all Instagram."
+  kind: source-reported-claim
+  sources: [SRC-BC-001, SRC-BC-003]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: medium
+  limitations: "Self-reported and unaudited, with no breakdown of owned vs partnered pages."
+  date_observed: 2026-12-06
+
+- id: EV-BC-019
+  claim: "Inference: on BrainCandy's own figures, about 92% of claimed follower reach (720M of 780M) sits on partner pages it does not own. The model is mainly brokered distribution over a smaller owned core, and every listed page is on one platform (Instagram)."
+  kind: inference
+  sources: [SRC-BC-001, SRC-BC-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-012, HY-ME-2026-011]
+  confidence: medium
+  limitations: "Follower counts are not reach. Overlap between pages is unknown. Pages on other platforms may exist but are not listed."
+  date_observed: 2026-12-06
+
+- id: EV-BC-020
+  claim: "BrainCandy describes two commercial lines: 'cpm campaigns ... priced per thousand views' and 'equity for eyeballs ... selective. our distribution in exchange for equity'. The site says 'No pricing on this site'. The Terms say 'CPM estimates and impression counts are based on historical averages'."
+  kind: source-reported-claim
+  sources: [SRC-BC-001, SRC-BC-004, SRC-BC-010]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Confidence applies to the statements having been made. No CPM rate, equity terms or named equity deal was found."
+  date_observed: 2026-12-06
+
+- id: EV-BC-021
+  claim: "BrainCandy states a four-step method: Listen (start from what the audience already laughs at), Write (a handful of hooks), Make (in-house, in the page's format, client approves before posting), and Stay ('Repetition is the point'; partnerships 'run in months, not a single post'). It also says every sponsored post carries the platform and FTC label."
+  kind: source-reported-claim
+  sources: [SRC-BC-004, SRC-BC-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: high
+  limitations: "This is the stated process, not observed practice. Repetition across months on owned pages implies reuse of one distribution asset across clients, which bears on HY-002 but gives no cost data."
+  date_observed: 2026-12-06
+
+- id: EV-BC-022
+  claim: "Both BrainCandy and Slate say sponsored Steppa posts carried a disclosure tag. They disagree on prominence: BrainCandy says 'We do not claim the audience cannot tell', while Slate calls the #SteppaPartner tag 'reluctantly admitted at the very bottom'."
+  kind: observation
+  sources: [SRC-BC-004, SRC-BC-016]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "No post was examined directly here; Steppa creative is covered by the other agent. Whether 'partner' labelling is apt when the page owner promotes their own app is an open question."
+  date_observed: 2026-12-06
+
+- id: EV-BC-023
+  claim: "BrainCandy describes 'Iris' as a client dashboard for tracking campaigns and sending creative requests, 'not a public product with published results'. The Terms and Privacy Policy reference post analytics and scheduling tools in it."
+  kind: source-reported-claim
+  sources: [SRC-BC-012, SRC-BC-010, SRC-BC-011]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "No independent view of the tool's capabilities."
+  date_observed: 2026-12-06
+
+- id: EV-BC-024
+  claim: "BrainCandy's network page lists 11 Instagram pages as 'A sample, not the full network'. It omits per-page follower counts 'because the ones on the current site are no longer the figure to use' and does not mark which pages are owned."
+  kind: observation
+  sources: [SRC-BC-003]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "None beyond self-description."
+  date_observed: 2026-12-06
+
+- id: EV-BC-025
+  claim: "Third-party tracker CreatorDB showed @wasted at about 25.9M Instagram followers on 2026-12-01 (+1.8M over 30 days) and about 9.8 posts per week. It reports #ebenezerpartner and #lovablepartner as recurring sponsored tags."
+  kind: source-reported-claim
+  sources: [SRC-BC-031]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Internally inconsistent tracker (also says 22M), and Instagram could not be fetched. Indicates continued third-party sponsorship on @wasted."
+  date_observed: 2026-12-06
+
+# ---------- Portfolio / client claims vs independent verification ----------
+
+- id: EV-BC-026
+  claim: "BrainCandy's SpinQuest case study claims '130M+ views' (summed across posts, not unique), 'Thousands of signups' and months of repeated placement on @todayyearsold and the network. It quotes Robby Mier of Social Gaming Room. The work index says 'Two studies have confirmed figures' (SpinQuest, Steppa) without naming who confirmed them."
+  kind: source-reported-claim
+  sources: [SRC-BC-007, SRC-BC-005]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Confidence applies to the statement having been made. There is no independent confirmation of the views or signups, no incrementality and no dates."
+  date_observed: 2026-12-06
+
+- id: EV-BC-027
+  claim: "An affiliate casino-review site says SpinQuest is operated by Social Gaming Room LLC (California), was founded by Robby Mier, and launched in March 2025. This matches the attribution on BrainCandy's testimonial."
+  kind: source-reported-claim
+  sources: [SRC-BC-030]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Low-quality commercial source. It confirms the client identity is plausible, not BrainCandy's results."
+  date_observed: 2026-12-06
+
+- id: EV-BC-028
+  claim: "BrainCandy shows a testimonial attributed to Blake Anderson, 'Co-Founder of Cal AI (acquired) & 10x', saying BrainCandy 'drove explosive impressions that actually converted'. The site gives no metrics or dates for the Cal AI work."
+  kind: source-reported-claim
+  sources: [SRC-BC-008, SRC-BC-001]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Confidence applies to the testimonial appearing on the site."
+  date_observed: 2026-12-06
+
+- id: EV-BC-029
+  claim: "MyFitnessPal acquired Cal AI (TechCrunch, 2026-03-02; deal closed in December). MyFitnessPal attributes 15M+ downloads and $30M+ annual revenue to Cal AI. TechCrunch names Zach Yadegari and Henry Langmack as co-founders and does not mention Blake Anderson or BrainCandy. Search summaries elsewhere describe Anderson as a co-founder."
+  kind: observation
+  sources: [SRC-BC-027, SRC-BC-028, SRC-BC-029]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-007]
+  confidence: medium
+  limitations: "The acquisition is verified. Anderson's role is only partially verified. Nothing found attributes any share of Cal AI's growth to BrainCandy."
+  date_observed: 2026-12-06
+
+- id: EV-BC-030
+  claim: "Inference: BrainCandy's portfolio mixes outcomes from clients that were already growing (Cal AI) or are large brands (Warner Bros., Meta, Universal) with two self-confirmed case studies, one of which is the founder's own app. On the available evidence, client outcomes cannot be attributed to BrainCandy's distribution, and the portfolio shows the survivorship and selection pattern HY-007 warns about."
+  kind: inference
+  sources: [SRC-BC-005, SRC-BC-027, SRC-BC-001]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Absence of attribution evidence is not evidence of no effect. BrainCandy itself hedges ('Posts, without a scoreboard')."
+  date_observed: 2026-12-06
+
+- id: EV-BC-031
+  claim: "BrainCandy lists Kalshi work as 'Election season, in the format people were already arguing in'. Slate dates this to October 2024, attributing the description to the company. No Kalshi-side confirmation or metrics were found."
+  kind: source-reported-claim
+  sources: [SRC-BC-009, SRC-BC-016]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Slate repeats the company's claim and does not independently verify it."
+  date_observed: 2026-12-06
+
+- id: EV-BC-032
+  claim: "BrainCandy's work index and homepage list further brand work (Warner Bros. 'Mickey 17' on the network; Cash App on @todayyearsold; Dubai, Airbnb, DreamWorks and Carl's Jr. on @wasted) and logos (Warner Bros, Universal, Meta, Kalshi, Raising Cane's). Several of these brands also appear on Weird Media's site."
+  kind: observation
+  sources: [SRC-BC-005, SRC-BC-013, SRC-BC-014, SRC-BC-015, SRC-BC-018]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "This observes the listings only. No client confirmed. Overlap with Weird Media suggests shared provenance (see EV-BC-006)."
+  date_observed: 2026-12-06
+
+# ---------- Synthesis-level inference ----------
+
+- id: EV-BC-033
+  claim: "Inference: available evidence fits HY-011. Steppa was promoted on pages its founder's company owns or brokers (EV-BC-013, EV-BC-016), and BrainCandy's owned audience predates the venture via @wasted and Weird Media (EV-BC-007). No evidence was found of the same process producing comparable results from a zero-audience start."
+  kind: inference
+  sources: [SRC-BC-006, SRC-BC-016, SRC-BC-018, SRC-BC-019]
+  supports: [HY-ME-2026-011]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "This is consistent with HY-011 but does not test it. Competing explanations (real-money incentive mechanic, 'maxxing' timing, paid ads not visible here) are not excluded, and Steppa's channel mix is unknown."
+  date_observed: 2026-12-06

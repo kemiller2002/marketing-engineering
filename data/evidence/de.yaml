@@ -1,0 +1,232 @@
+# Distribution engineering evidence. date_observed 2026-12-06 unless stated.
+
+- id: EV-DE-001
+  claim: "In Pew's March 2025 panel (900 US adults, 68,879 Google searches), users clicked a traditional result on 8% of visits to result pages with an AI summary vs 15% without; 1% clicked a link inside the summary; 26% of AI-summary pages ended the browsing session vs 16% without; ~18% of searches produced a summary."
+  kind: source-reported-claim
+  sources: [SRC-DE-001]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: medium
+  limitations: "Observational; queries that trigger AI summaries differ from those that do not, so the 8% vs 15% gap is not a causal effect estimate. One month, Google only. Supports HY-012 only in the sense that search-derived reach is controlled by a platform that can reduce outbound clicks."
+  date_observed: 2026-12-06
+
+- id: EV-DE-002
+  claim: "SparkToro/Datos clickstream (Sep 2022-May 2024): 58.5% of US and 59.7% of EU Google searches ended with zero clicks; per 1,000 searches, 360 (US) and 374 (EU) clicks reached non-Google, non-advertiser properties; almost 30% of US clicks went to Google-owned properties."
+  kind: source-reported-claim
+  sources: [SRC-DE-002]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Panel without most iPhones; author has commercial ties to the data provider; predates broad AI Overviews rollout; not comparable to other zero-click series using different panels."
+  date_observed: 2026-12-06
+
+- id: EV-DE-003
+  claim: "The widely repeated '22.5% annual email database decay' figure traces (per HubSpot's own footnote) to MarketingSherpa research on B2B data decaying 2.1% per month, with no published sample, period or method; it is generalized beyond B2B without justification."
+  kind: observation
+  sources: [SRC-DE-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-012]
+  confidence: high
+  limitations: "Confidence is that the provenance is as described, not that the rate is correct. B2B decay is driven by job changes; consumer-list decay drivers differ."
+  date_observed: 2026-12-06
+
+- id: EV-DE-004
+  claim: "Mailchimp reports an all-users average of 35.63% open, 2.62% click and 0.22% unsubscribe per campaign (data last updated Dec 2023; campaigns to >=1,000 subscribers) and states that open rates may be affected by Apple Mail Privacy Protection."
+  kind: source-reported-claim
+  sources: [SRC-DE-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: medium
+  limitations: "Self-reported by ESP; per-campaign rates; opens inflated by MPP so open-based engagement durability metrics are unreliable after 2021."
+  date_observed: 2026-12-06
+
+- id: EV-DE-005
+  claim: "Inference: a 0.22% per-send unsubscribe rate compounds to ~10% annual loss at one send per week (1-0.9978^52 = 0.108) and ~20% at two per week, before hard bounces, address abandonment and inactivity; unsubscribe-only churn therefore understates list decay, and send frequency is a first-order driver of decay."
+  kind: inference
+  sources: [SRC-DE-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "Arithmetic on an average; assumes independence across sends and constant rate; real unsubscribes concentrate among new subscribers and after specific sends."
+  date_observed: 2026-12-06
+
+- id: EV-DE-006
+  claim: "Since 2024-02-01 Google requires senders of 5,000+ messages/day to personal Gmail accounts to authenticate (SPF, DKIM, DMARC), keep Postmaster-reported spam rate below 0.30% (recommended below 0.10%) and support one-click unsubscribe (RFC 8058 headers) for marketing mail."
+  kind: observation
+  sources: [SRC-DE-005]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: high
+  limitations: "Shows that 'owned' email reach is conditional on mailbox-provider policy (a platform dependency), not that it is as fragile as social reach."
+  date_observed: 2026-12-06
+
+- id: EV-DE-007
+  claim: "Social@Ogilvy (Feb 2014, 100+ brand pages) reported average Facebook page organic reach of ~6% (~2% for pages with >500k likes), down from ~16% cited for 2012."
+  kind: source-reported-claim
+  sources: [SRC-DE-006]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Agency white paper seen only via summaries; dated; reach definitions changed later."
+  date_observed: 2026-12-06
+
+- id: EV-DE-008
+  claim: "After Meta blocked news for Canadian users (from Aug 2023), national news outlets' Facebook pages lost ~64% and local outlets ~85% of engagement; almost half of local outlets stopped posting on Facebook; engagement with politically relevant pages/groups was unchanged (users stayed, publishers' access was removed)."
+  kind: source-reported-claim
+  sources: [SRC-DE-007]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Preprint; pre/post comparison without control; engagement not revenue; a regulatory-policy shock, i.e. an instance of combined platform and regulatory hazard rather than an algorithm change."
+  date_observed: 2026-12-06
+
+- id: EV-DE-009
+  claim: "On 2025-01-17 the US Supreme Court unanimously upheld the Protecting Americans from Foreign Adversary Controlled Applications Act (divest-or-ban for TikTok) against a First Amendment challenge, establishing that an entire platform audience can be subject to legal removal risk independent of any creator's conduct."
+  kind: source-reported-claim
+  sources: [SRC-DE-008]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Opinion text not read; subsequent enforcement and corporate developments not researched; the second clause is our interpretation."
+  date_observed: 2026-12-06
+
+- id: EV-DE-010
+  claim: "In a 21-month randomized experiment on ~35 million Pandora listeners, higher ad load reduced hours listened, days listened and probability of listening at all, while increasing paid ad-free subscriptions; long-run ad-load sensitivity was ~3x what a month-long test would have shown, and observational estimates were biased or directionally wrong."
+  kind: literature-finding
+  sources: [SRC-DE-010]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: high
+  limitations: "Audio streaming; effect sizes not extracted here. Relevance: commercialization intensity erodes the audience asset, and short tests understate the erosion."
+  date_observed: 2026-12-06
+
+- id: EV-DE-011
+  claim: "Hohnhold, O'Brien and Tang (KDD 2015) report that users learn 'ads blindness' driven by the quality of previously seen ads, measured with long-term experiments; Google applied the findings including a 50% reduction in mobile search ad load."
+  kind: literature-finding
+  sources: [SRC-DE-009]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: medium
+  limitations: "Abstract seen via search summary only; Google search ads context."
+  date_observed: 2026-12-06
+
+- id: EV-DE-012
+  claim: "In Wojdynski and Evans's experiments, only a small minority of readers (reported ~7% in study 1, ~17% in an eye-tracking study) recognized native ads as advertising; labels using 'advertising' or 'sponsored' and mid-page placement increased recognition."
+  kind: literature-finding
+  sources: [SRC-DE-011]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: medium
+  limitations: "Recognition, not trust or long-run audience loss; via press release. Implication: low recognition means trust damage from sponsorship may be delayed and discovered, not immediate."
+  date_observed: 2026-12-06
+
+- id: EV-DE-013
+  claim: "Schmitt, Skiera and Van den Bulte (2011), ~3 years of data from a German bank: referred customers had higher contribution margin (difference eroding over time), higher retention (difference persisting), and average value at least 16% higher than comparable non-referred customers; the differential varied by segment."
+  kind: literature-finding
+  sources: [SRC-DE-012]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Single firm and industry; supports the value of referral networks as a distribution asset, not compounding of audience size."
+  date_observed: 2026-12-06
+
+- id: EV-DE-014
+  claim: "No official Substack free-to-paid conversion benchmark was found; third-party analyses report typical rates around 1-3% (one reports a median ~3%), with an earlier 5-10% platform-era rule of thumb disputed; denominators (all vs engaged free subscribers) differ."
+  kind: source-reported-claim
+  sources: [SRC-DE-013]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: low
+  limitations: "Anecdotal, survivorship-prone; search summaries only."
+  date_observed: 2026-12-06
+
+- id: EV-DE-015
+  claim: "Across consumer surveys (GetApp, Baymard, Mailgun, MarketingSherpa, Litmus, ZeroBounce), 'too many emails' is the most commonly stated unsubscribe reason, cited by roughly 20% to 67% of respondents depending on survey and wording; irrelevance and spam-like content follow."
+  kind: source-reported-claim
+  sources: [SRC-DE-014]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "Stated reasons, vendor surveys, varied wording; primary pages not read (one returned 403)."
+  date_observed: 2026-12-06
+
+- id: EV-DE-016
+  claim: "Mollick (2014; ~48,500 Kickstarter projects) is reported to find founders' Facebook network size positively associated with crowdfunding success, i.e. pre-launch social reach correlates with launch outcomes."
+  kind: literature-finding
+  sources: [SRC-DE-015]
+  supports: [HY-ME-2026-003]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Second-hand; correlational (network size proxies founder quality); does not show that building an audience pre-launch reduces acquisition cost."
+  date_observed: 2026-12-06
+
+- id: EV-DE-017
+  claim: "Secondary accounts report that Dropbox's two-sided referral program coincided with growth from ~100k to ~4M users in ~15 months, with referrals variously reported as ~35% of daily signups or a 60% signup increase."
+  kind: source-reported-claim
+  sources: [SRC-DE-016]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Conflicting secondary figures; original not retrieved; survivorship-selected famous case; product-intrinsic virality (file sharing) not separable from the program."
+  date_observed: 2026-12-06
+
+- id: EV-DE-018
+  claim: "Email-validation vendor ZeroBounce reports annual list decay of ~28% (2024) and ~23% (2025) in its customer data."
+  kind: source-reported-claim
+  sources: [SRC-DE-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "Vendor-selected lists likely skew toward problem lists; via summaries."
+  date_observed: 2026-12-06
+
+- id: EV-DE-019
+  claim: "Inference: 'owned vs rented' is a continuum, not a binary. Email and SMS depend on mailbox/carrier gatekeepers (EV-DE-006) but retain portability (the contact can be moved to another provider); social followers and search rankings are non-portable and subject to unilateral reach changes (EV-DE-001, EV-DE-002, EV-DE-007, EV-DE-008) and legal removal (EV-DE-009). The evidence supports the platform-dependency half of HY-ME-2026-012; no source retrieved compares conversion per acquisition dollar across asset types over multi-year horizons, so the 'more value per unit cost' half is untested."
+  kind: inference
+  sources: [SRC-DE-001, SRC-DE-002, SRC-DE-005, SRC-DE-007, SRC-DE-008]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: medium
+  limitations: "Synthesis; selection of shock cases (news ban, TikTok) may overweight tail events."
+  date_observed: 2026-12-06
+
+- id: EV-DE-020
+  claim: "Model output (models/distribution, hypothetical parameters): with commercial-fatigue churn u = u0 + phi*c^2, PV is maximized at an interior commercial intensity that still shrinks the audience; the PV-maximizing intensity falls as the horizon lengthens (0.75 at 36 periods vs 0.65 at 120 in the example), and omitting a terminal value pushes the optimizer toward liquidating the audience. Low portability plus a per-period platform hazard of 1-4% materially reduces PV."
+  kind: model-output
+  sources: [SRC-DE-004, SRC-DE-010]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-012]
+  confidence: low
+  limitations: "Not real-world validation; functional forms and all parameters are assumptions; demonstrates a mechanism, not a magnitude."
+  date_observed: 2026-12-06
+
+- id: EV-DE-021
+  claim: "Inference: distribution can be built pre-launch (audiences, lists, communities around a problem domain), but retrieved evidence does not show it lowers acquisition cost at launch; reuse across a portfolio is bounded by audience relevance and by consent scope (see EV-PM-005), so the transferable part is usually the method and infrastructure, plus audiences only for adjacent products."
+  kind: inference
+  sources: [SRC-DE-015, SRC-DE-012]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-003, HY-ME-2026-009]
+  confidence: low
+  limitations: "Absence of evidence in this pass, not evidence of absence; waitlist-to-customer conversion data were not found from independent sources."
+  date_observed: 2026-12-06

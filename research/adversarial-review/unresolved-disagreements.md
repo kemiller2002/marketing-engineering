@@ -1,0 +1,18 @@
+# Unresolved disagreements
+
+Status: adversarial review, 2026-12-06. These are points where the evidence supports
+more than one reading, or where this review disagrees with the program's framing.
+They are recorded to be preserved, not resolved by consensus (AGENTS.md §1.6).
+
+| ID | Disagreement | Adversarial position | Strongest counter-position | What would resolve it |
+|---|---|---|---|---|
+| D-01 | Does item-level unpredictability (EV-AR-005, EV-AR-006) defeat "engineering"? | Yes for the program's stated aim of "more predictable outcomes" (HY-ME-2026-001). | Portfolio-level expected value can be engineered even when individual hits cannot (EV-AR-011). | A pre-registered multi-quarter comparison of portfolio outcomes vs baseline, with variance reported. |
+| D-02 | Is heterogeneity in ad effects (EV-AR-001, EV-AR-002) noise or structure? | Mostly noise at the scale a small org can measure (EV-AR-007). | Moderators explain part of it (EV-AR-002); conceptual replications succeed (EV-AR-025). | Out-of-sample prediction tests of transferred patterns (reworded HY-ME-2026-005). |
+| D-03 | Do platform A/B tests produce usable knowledge? | They answer "which ad wins on this platform now", not transferable causal knowledge (EV-AR-003). | Holdout/Lift designs are valid (EV-AR-004); for operational decisions the platform-bound answer is enough. | Cross-platform / cross-period stability check of winning variants. |
+| D-04 | Does the program's infrastructure pay for itself at small scale? | Likely not: measurement precision needs scale (EV-AR-007), and no cost estimate of the stack exists. | Lightweight experimentation is associated with better start-up outcomes (EV-AR-010). | A costed budget (hours + cash) for the stack compared with the decision value it could plausibly change. Not yet done. |
+| D-05 | BrainCandy as evidence. | Evidence of an asset bought/built before Steppa; survivorship-biased; not evidence of a process from zero (EV-AR-023). | It still demonstrates a working distribution-for-products model whose mechanics can be studied. | Channel attribution for Steppa installs (requires company disclosure; possibly never available). |
+| D-06 | AI content and trust. | Differentiation loss via homogenisation (EV-AR-012) is the real long-run risk; parity results measure CTR only. | No average performance penalty in live data (EV-AR-013). | Conversion/retention-level tests; similarity tracking over time. |
+| D-07 | Novelty of "Marketing Engineering". | Re-labels growth hacking + marketing science + marketing ops; name already used by Lilien & Rangaswamy (EV-AR-020, EV-AR-021). | AI-agent operation with explicit evidence provenance and portfolio knowledge assets may be a genuine delta. | Program states its delta explicitly and tests that delta (e.g. reworded HY-ME-2026-004, -005), rather than re-testing HY-ME-2026-013. |
+| D-08 | Content volume (HY-ME-2026-014). | No good evidence either way; vendor data are non-causal (EV-AR-019). | Fat tails favour more attempts (EV-AR-011). | Within-org volume experiment with holdout-measured outcomes. |
+| D-09 | Rising CAC. | Popular figures are untraceable (EV-AR-015); only concavity and dated shocks (EV-AR-016) are well evidenced. | Practitioners widely report rising CAC; absence of public data is not absence of trend. | Independent panel data on acquisition costs over time (not found in this review). |
+| D-10 | Should HY-ME-2026-011 be pursued at all? | It is practically unfalsifiable externally; effort is better spent on zero-start experiments. | Even partial evidence (timelines, placements) narrows the confound. | Owner/synthesis decision on research priorities. |

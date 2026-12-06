@@ -1,0 +1,323 @@
+# Workstream EI (Echelon integration) evidence. Observations are of public repository files at
+# the commits recorded in data/sources/ei.yaml. "Absent" findings rest on keyword search plus
+# reading of the named files; they are bounded by that method (see limitations).
+- id: EV-EI-001
+  claim: "Mercatus defines itself as an evidence-driven commercial intelligence and execution system and explicitly not a CRM, mass-email engine, AI content mill, social scheduler without strategy, opaque lead scorer or vanity-metric dashboard."
+  kind: observation
+  sources: [SRC-EI-001, SRC-EI-003]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Statement of intent (README, PRD-24), not of implemented behaviour."
+  date_observed: 2026-12-06
+- id: EV-EI-002
+  claim: "Mercatus code consists only of a Tier 1/2 F# domain core for the first slice: Organization, Lead, Opportunity, Observation, Evidence, MarketHypothesis, ProblemHypothesis, Obligation and LearningRecord modules; there is no host, persistence or UI code."
+  kind: observation
+  sources: [SRC-EI-009, SRC-EI-010]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Module declarations read; tests not run; status may change after commit 5266545."
+  date_observed: 2026-12-06
+- id: EV-EI-003
+  claim: "Campaign, CampaignTarget, OutreachMessage, Experiment, Signal, Asset, public Claim, Relationship and Decision exist in Mercatus only as requirements (DSM-10 to DSM-21), not as code."
+  kind: observation
+  sources: [SRC-EI-004, SRC-EI-010]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Based on module list in src/domain at the recorded commit."
+  date_observed: 2026-12-06
+- id: EV-EI-004
+  claim: "Mercatus' entity model is account-centric (Organization, Contact, Lead, Opportunity, BuyingGroup, Offering). No first-class Creator, owned Audience (permission-based list or follower base) or DistributionAsset entity is specified; ExternalAudience appears only as a canonical integration type and partner/channel relationships only as hypotheses (PCR-21) and referrals (PCR-20)."
+  kind: observation
+  sources: [SRC-EI-003, SRC-EI-005, SRC-EI-006]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Absence established by keyword search (creator, influencer, audience, newsletter, followers, partner) over requirements/*.md plus reading of PRD, DSM and PCR; could miss differently named concepts."
+  date_observed: 2026-12-06
+- id: EV-EI-005
+  claim: "Mercatus requires experiments to be distinct from campaigns, with hypothesis, expected signal defined before running, stopping rules, cost, human and agent effort, raw outcomes and contradictory evidence; no requirement in the files read specifies control groups, holdouts, sample-size or power planning, or incrementality estimation."
+  kind: observation
+  sources: [SRC-EI-003, SRC-EI-004, SRC-EI-007]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Absence based on search for holdout, incremental, control group, counterfactual, baseline, sample size, power; CLS-04 does name a BaselineDefined state for outcome validation."
+  date_observed: 2026-12-06
+- id: EV-EI-006
+  claim: "Mercatus requires that attention not be silently promoted into evidence of purchasing demand (LEG-03, with weak/moderate/strong evidence tiers) and that attribution outputs be labelled as models, not facts, with the final interaction never treated as causal by default (PRD-21)."
+  kind: observation
+  sources: [SRC-EI-011, SRC-EI-003]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Design principle in requirements; says nothing about whether the principle is empirically right. Relevant to HY-ME-2026-013 as alignment, not as evidence."
+  date_observed: 2026-12-06
+- id: EV-EI-007
+  claim: "Mercatus specifies content-to-commercial traceability (PCR-16), atomization of one evidence-backed idea into channel derivatives with lineage and preserved claim scope (PCR-17), canonical assets with traceable channel variants (PRD-12), a publishing pipeline separate from listening (INT-05, INT-16) and claim governance before publication (PRD-30, DSM-16)."
+  kind: observation
+  sources: [SRC-EI-003, SRC-EI-004, SRC-EI-005, SRC-EI-006]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Requirements only; no implementation. Mechanism relevant to HY-ME-2026-016 is designed but untested."
+  date_observed: 2026-12-06
+- id: EV-EI-008
+  claim: "Mercatus cost requirements are SHOULD-level: costs include human time, model/API spend, data, advertising, content, conferences and software, and cost per meaningful conversation, qualified opportunity, customer, campaign and channel is computed 'where evidence permits' (PRD-16); CEX-10 lists per-motion economics fields; EFF-01 names a CostAndBudget projection."
+  kind: observation
+  sources: [SRC-EI-003, SRC-EI-007, SRC-EI-013]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Requirements only."
+  date_observed: 2026-12-06
+- id: EV-EI-009
+  claim: "Mercatus requires commercial memory: prior experiments, campaigns, messages, offers, outcomes, failures and negative evidence must be retained so agents can detect substantially equivalent prior work (PRD-26.2, IMP-05), and negative knowledge (meaningful absence) must be representable (PRD-26.4)."
+  kind: observation
+  sources: [SRC-EI-003, SRC-EI-012]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Requirement; scoped to Mercatus' own commercial work, not cross-organization transfer. Relevant to HY-ME-2026-005 as a mechanism, not as evidence of transfer."
+  date_observed: 2026-12-06
+- id: EV-EI-010
+  claim: "Mercatus' intended users are Echelon's own commercial work; the charter's first bounded outcome is the PRD-25 slice (MarketHypothesis to Learning), with real outbound sending and production personal data excluded until gates and reviews pass."
+  kind: observation
+  sources: [SRC-EI-002, SRC-EI-003]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Charter status is draft."
+  date_observed: 2026-12-06
+- id: EV-EI-011
+  claim: "In the Echelon Registry, Mercatus and Signal are registered as application-artifact systems with empty 'provides' and 'optionalConsumes'; no registered system provides any marketing, commercial, audience, content or experiment capability."
+  kind: observation
+  sources: [SRC-EI-015, SRC-EI-016]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Registered capabilities at commit f26c9b7: agent.identity, engineering.metrics, followup.*, time.*, installation.*, quality.*, percepta.evidence, echelon.repository-lifecycle."
+  date_observed: 2026-12-06
+- id: EV-EI-012
+  claim: "The Registry invariant requires every Echelon system to install and perform its core functions when optional providers are absent; integration is through capabilities resolving to available/unavailable/misconfigured, and receiving systems own their integration executables and storage transformation."
+  kind: observation
+  sources: [SRC-EI-014, SRC-EI-017]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: ""
+  date_observed: 2026-12-06
+- id: EV-EI-013
+  claim: "EDF, the Knowledge Store, Causa and clarity-framework are not registered systems; clarity-service is registered with no documented responsibilities in public sources; time primitives (Chrona) and ledger/invoicing/payments (Summa) are planned capabilities that must not appear in 'provides' until implemented."
+  kind: observation
+  sources: [SRC-EI-016, SRC-EI-018, SRC-EI-019]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Registry state at commit f26c9b7."
+  date_observed: 2026-12-06
+- id: EV-EI-014
+  claim: "The Registry's provisional capability matrix assigns structured knowledge representation and retrieval to the Knowledge Store (research status), survey and assessment to Signal, causal investigation to the unregistered Causa (GAP-03), and records Dokimos' independent verification of completion claims as implemented but not registered."
+  kind: source-reported-claim
+  sources: [SRC-EI-018]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Matrix declares itself provisional and descriptive; 'implemented' means code exists, not verified in production."
+  date_observed: 2026-12-06
+- id: EV-EI-015
+  claim: "EDF is a diagnostic grammar answering 'What is happening?' (system context, manifestations, origin network, propagation, evidence, control points, sufficiency); Clarity is described as answering 'What should we do?' and consumes EDF's calibrated understanding."
+  kind: observation
+  sources: [SRC-EI-021, SRC-EI-022]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Clarity's role is stated by EDF, not by a Clarity repository."
+  date_observed: 2026-12-06
+- id: EV-EI-016
+  claim: "EDF reports that three preregistered benchmarks found it does not improve language-model diagnosis over a general prompt or Kepner-Tregoe; its remaining plausible value as a format that helps people state and challenge diagnoses is untested."
+  kind: source-reported-claim
+  sources: [SRC-EI-020, SRC-EI-021]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Summary as stated in the README; underlying reports not re-analysed. Claude-family analyzers on synthetic cases."
+  date_observed: 2026-12-06
+- id: EV-EI-017
+  claim: "EDF's specification has no marketing-specific specialization, although its benchmark corpus contains synthetic commercial-decline cases in which marketing effect is a candidate contributor that is repeatedly judged unmeasurable for lack of attribution data."
+  kind: observation
+  sources: [SRC-EI-022, SRC-EI-048]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Corpus inspected by keyword search only; cases are synthetic."
+  date_observed: 2026-12-06
+- id: EV-EI-018
+  claim: "Signal is a deterministic, URL-first survey and assessment engine that by charter collects no personal data and no free-form answers during its trial; at 2026-11-30 it reported 74 of 183 requirement groups tested, 90 partial and 18 missing."
+  kind: observation
+  sources: [SRC-EI-023, SRC-EI-024]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Coverage figures are self-reported by the repository."
+  date_observed: 2026-12-06
+- id: EV-EI-019
+  claim: "Praxis provides a work protocol, canonical research records (journals, packages, theories, evidence, hypotheses, experiments, decisions) with generated registries, agent identity and provenance, and execution telemetry; its artifact-metadata schema requires ids matching PREFIX-AREA-YYYY-NNNN (four-character suffix) and its evidence schema restricts evidence_type to primary, secondary, derived or test-result."
+  kind: observation
+  sources: [SRC-EI-025, SRC-EI-026]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: ""
+  date_observed: 2026-12-06
+- id: EV-EI-020
+  claim: "Praxis' own research corpus drifts from its schemas: evidence records use evidence_type values outside the enum (repository-observation, comparative-synthesis, comparative-institutional-observation) and some decisions use confidence 'medium-high'; no decision-specific schema exists (DF- records are validated only by artifact-metadata)."
+  kind: observation
+  sources: [SRC-EI-026, SRC-EI-027]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Counts from grep over research/ in praxis and mercatus at the recorded commits."
+  date_observed: 2026-12-06
+- id: EV-EI-021
+  claim: "Mercatus' public evidence schema is byte-identical to the Praxis evidence schema, so Mercatus research records share Praxis' id pattern and evidence_type enumeration."
+  kind: observation
+  sources: [SRC-EI-046, SRC-EI-026]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Applies to repository research records, not to Mercatus' commercial domain Evidence aggregate."
+  date_observed: 2026-12-06
+- id: EV-EI-022
+  claim: "Mercatus' domain Evidence aggregate distinguishes SourceEvidence from AgentInference origin, has states Candidate, Accepted, Contested, Superseded and Invalidated, requires human acceptance with claim, scope, source and a validity window, and computes freshness as a projection (effectiveCurrent) rather than a stored state."
+  kind: observation
+  sources: [SRC-EI-010, SRC-EI-004]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Type and function declarations read; behaviour not executed."
+  date_observed: 2026-12-06
+- id: EV-EI-023
+  claim: "Ordo is the State-Directed Engineering methodology plus an executable runtime library of primitives (states, transitions, evidence, capabilities, obligations, bounded decisions); Praxis is the runtime authority for work execution and Ordo the semantic authority for legal state; neither is a general business-workflow or campaign scheduler."
+  kind: observation
+  sources: [SRC-EI-030, SRC-EI-031, SRC-EI-028]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "'Not a scheduler' is inferred from documented scope; Ordo has a verification scheduler for engineering plans."
+  date_observed: 2026-12-06
+- id: EV-EI-024
+  claim: "Dokimos owns code-quality measurement and longitudinal quality evidence (registered quality.snapshot/compare/evaluate/history); security belongs to Aegis/Tutela and process telemetry to Praxis. It does not describe verification of research or commercial evidence."
+  kind: observation
+  sources: [SRC-EI-032, SRC-EI-016]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: ""
+  date_observed: 2026-12-06
+- id: EV-EI-025
+  claim: "The Knowledge Store research recommends keeping Markdown with YAML front matter canonical and compiling it (derived inverse links, closures, authority, diagnostics, task packages), and rejects a DSL, F# source, JSON source, graph database, service and central repository as knowledge storage."
+  kind: source-reported-claim
+  sources: [SRC-EI-034, SRC-EI-035, SRC-EI-036, SRC-EI-037]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "One model family, short Q&A tasks; report self-assessed PARTIALLY COMPLETE."
+  date_observed: 2026-12-06
+- id: EV-EI-026
+  claim: "The Knowledge Store found that F# used as a validator of knowledge-as-code catches typos and dangling ids but not semantic errors, costs about 75% more metadata tokens than YAML front matter, and cannot be read safely without the F# compiler; it recommends F# as compiler and schema language, not as storage."
+  kind: source-reported-claim
+  sources: [SRC-EI-034, SRC-EI-041]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Token figures measured on Echelon's corpus (568 records); not trialled with agents as corpus format."
+  date_observed: 2026-12-06
+- id: EV-EI-027
+  claim: "In Knowledge Store write-path trials, agents fabricated or misstated evidence sources that passed every structural check; compiler feedback did not prevent this, while an explicit integrity policy in the instructions did (2 of 2 to 0 of 2 runs)."
+  kind: source-reported-claim
+  sources: [SRC-EI-034, SRC-EI-036]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Very small number of runs; one model family."
+  date_observed: 2026-12-06
+- id: EV-EI-028
+  claim: "The Knowledge Store epistemic model separates claims from evidence records, derives standing (Unassessed, Supported, Contested, Refuted) from evidence links rather than declaring it, keeps confidence qualitative, separates source reliability from conclusion confidence, and recommends authoring links on the evidence side ('supports') with the inverse derived."
+  kind: source-reported-claim
+  sources: [SRC-EI-038, SRC-EI-039]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Design recommendations; adversarial cases specified but not yet executed with agents."
+  date_observed: 2026-12-06
+- id: EV-EI-029
+  claim: "The Knowledge Store recommends that source repositories own their knowledge, with cross-repository references written as repo:ID and no central knowledge copy; its KSI requirements state that it must not become a second authority and that derived nodes carry source path and content digest."
+  kind: source-reported-claim
+  sources: [SRC-EI-040, SRC-EI-042]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Cross-repository references are proposed and untested; KSI requirements are unmeasured."
+  date_observed: 2026-12-06
+- id: EV-EI-030
+  claim: "The Clarity repository named in the brief (kemiller2002/clarity) could not be accessed. Public siblings describe Clarity as separating facts, assumptions, evidence, alternatives, uncertainty and decisions (Echelon Foundry site), and Mercatus scenarios use it to record objective, evidence, assumptions, alternatives, reversibility, stop criteria and decision posture; the Registry lists clarity-service (an F# CLI) and clarity-framework instead."
+  kind: source-reported-claim
+  sources: [SRC-EI-047, SRC-EI-044, SRC-EI-045, SRC-EI-019]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "No Clarity source code or requirements were read; descriptions are promotional or second-hand. Clarity capabilities must be treated as unknown."
+  date_observed: 2026-12-06
+- id: EV-EI-031
+  claim: "Praxis execution telemetry carries provider, model and token-measurement references per execution, the Registry registers Chrona time.record/query/approve, and ledger/payment capabilities are only planned (Summa); no registered capability records marketing spend."
+  kind: observation
+  sources: [SRC-EI-029, SRC-EI-016]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Telemetry cost fields depend on runtime adapters; not verified in operation."
+  date_observed: 2026-12-06
+- id: EV-EI-032
+  claim: "Mercatus' requirements prohibit mechanically pushing the whole portfolio (PCR-25), allow evidence to merge, rename or retire offerings (PCR-26), and require a portfolio experiment view answering problem-, population-, message- and offer-level questions without a single composite marketing score (PCR-32)."
+  kind: observation
+  sources: [SRC-EI-005]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Scoped to one organization's offerings; says nothing about shared versus product-specific audiences, which HY-ME-2026-009 concerns."
+  date_observed: 2026-12-06

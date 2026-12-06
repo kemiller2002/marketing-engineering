@@ -1,0 +1,298 @@
+# Workstream J — causal measurement (CM) evidence. See research/causal-measurement/.
+
+- id: EV-CM-001
+  claim: "In 15 large Facebook advertising RCTs (~500M user-experiment observations), commonly used observational methods using industry-typical data often failed to reproduce the experimental ad effects; the publisher's release states they generally overestimated (and in some cases significantly underestimated) effectiveness."
+  kind: literature-finding
+  sources: [SRC-CM-001, SRC-CM-002]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Large advertisers on one platform; magnitudes not extracted; Facebook co-authors."
+  date_observed: 2026-12-06
+
+- id: EV-CM-002
+  claim: "Across 25 large display-advertising field experiments (~$2.8M spend), the median confidence interval on ROI exceeded 100 percentage points because individual sales are very noisy relative to per-person ad cost; informative experiments can require more than 10 million person-weeks."
+  kind: literature-finding
+  sources: [SRC-CM-004]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Display ads for large retailers; small organizations face the same noise problem with far fewer units, which is our inference, not the paper's test."
+  date_observed: 2026-12-06
+
+- id: EV-CM-003
+  claim: "eBay paid-search experiments found brand-keyword ads had no measurable short-term benefit and non-brand ads had negative average returns because spending concentrated on frequent users who would have bought anyway; returns were a fraction of non-experimental estimates."
+  kind: literature-finding
+  sources: [SRC-CM-005]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "One very well-known brand; for unknown small brands, brand search and new-user effects may differ (the paper itself finds new/infrequent users respond)."
+  date_observed: 2026-12-06
+
+- id: EV-CM-004
+  claim: "Ghost-ad methodology identifies control-group counterparts of would-be-exposed users, lowering the cost and noise of ad-effect experiments; it was deployed at scale on a display platform."
+  kind: literature-finding
+  sources: [SRC-CM-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Requires platform implementation; small advertisers can access it only where a platform offers conversion-lift tooling. Accessibility to small orgs is our inference."
+  date_observed: 2026-12-06
+
+- id: EV-CM-005
+  claim: "For 288 established CPG brands, estimated TV advertising elasticities were small (many insignificant or negative) and marginal ROI was negative for more than 80% of brands, implying systematic over-spending when allocation is not causally measured."
+  kind: literature-finding
+  sources: [SRC-CM-006]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Established brands, TV only, quasi-experimental identification; may not apply to new brands."
+  date_observed: 2026-12-06
+
+- id: EV-CM-006
+  claim: "In 70 randomized emailed-offer experiments, offers raised spending by ~37% during the promotion window, but ~90% of the gain did not come through offer redemption, with carry-over and cross-category spillover — so redemption-based (last-touch-like) attribution would badly mis-measure the email's incremental effect."
+  kind: literature-finding
+  sources: [SRC-CM-007]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-012]
+  confidence: medium
+  limitations: "One ticket-resale platform, discount offers; shows email can be incremental there, not that newsletters generally are."
+  date_observed: 2026-12-06
+
+- id: EV-CM-007
+  claim: "Profit-maximizing A/B test sizes (Test & Roll) are substantially smaller than hypothesis-test sizes, scale with the square root of the available population, and achieve regret of the same order as Thompson-sampling bandits; in a display-ad example 11,391 per arm sufficed where a hypothesis test needed ~4.78M per arm."
+  kind: literature-finding
+  sources: [SRC-CM-009]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: high
+  limitations: "Optimizes a deploy decision, not knowledge; requires informative priors from previous tests."
+  date_observed: 2026-12-06
+
+- id: EV-CM-008
+  claim: "Fixed-horizon p-values are unreliable when experimenters continuously monitor and stop; always-valid p-values derived from mixture sequential probability ratio tests (mSPRT) control Type I error at any stopping time and were deployed in a commercial A/B platform."
+  kind: literature-finding
+  sources: [SRC-CM-008, SRC-CM-010]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: high
+  limitations: "Efficiency results are asymptotic; sequential validity is paid for with lower power at a fixed sample size."
+  date_observed: 2026-12-06
+
+- id: EV-CM-009
+  claim: "Simulation: checking a fixed-horizon two-sided z-test (alpha 0.05) at 5 interim looks and stopping at first significance gives a false-positive rate of ~13.9%; at 20 looks ~24.8%."
+  kind: model-output
+  sources: [SRC-CM-008]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: high
+  limitations: "Null-true normal simulation (models/measurement/scenarios.py, seeded); not real data."
+  date_observed: 2026-12-06
+
+- id: EV-CM-010
+  claim: "Design analysis: a test with true lift 1pp on a 5% base and 1,000 users per arm has ~18% power, and estimates that reach significance exaggerate the true effect by ~2.4x on average (Type M), so 'winning patterns' from small marketing tests are systematically overstated."
+  kind: model-output
+  sources: [SRC-CM-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005, HY-ME-2026-008, HY-ME-2026-001]
+  confidence: high
+  limitations: "Illustrative parameters; Monte Carlo (seeded)."
+  date_observed: 2026-12-06
+
+- id: EV-CM-011
+  claim: "When the distribution of idea quality is very fat-tailed, a 'lean' strategy of running many smaller experiments is preferred over a few high-powered ones; with thinner tails, fewer big experiments are optimal."
+  kind: literature-finding
+  sources: [SRC-CM-018]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008, HY-ME-2026-006]
+  confidence: medium
+  limitations: "Evidence of fat tails from Bing; tail shape for small-org marketing ideas is unknown."
+  date_observed: 2026-12-06
+
+- id: EV-CM-012
+  claim: "Google researchers argue media mix model estimates are causal only under narrow conditions, citing data limitations, selection bias (e.g. targeting) and model-specification problems."
+  kind: literature-finding
+  sources: [SRC-CM-025]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Vendor technical report."
+  date_observed: 2026-12-06
+
+- id: EV-CM-013
+  claim: "Robyn's README describes it as built for granular datasets with many independent variables and especially suitable for digital/direct-response advertisers with rich data; Meridian's README encourages geo-level data, supports calibration with experiments and recommends at least one GPU."
+  kind: observation
+  sources: [SRC-CM-026, SRC-CM-027]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: high
+  limitations: "Tool documentation; says nothing about outcome quality."
+  date_observed: 2026-12-06
+
+- id: EV-CM-014
+  claim: "Inference: open-source MMM (Robyn, Meridian) is not a suitable primary measurement tool for a zero-audience small organization with one or two channels and under two years of spend history; experiments and owned-channel holdouts should come first, with MMM reserved for when multiple paid channels and long histories exist, and calibrated by experiments."
+  kind: inference
+  sources: [SRC-CM-025, SRC-CM-026, SRC-CM-027]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "No source states a minimum data threshold; the cut-off is our judgment."
+  date_observed: 2026-12-06
+
+- id: EV-CM-015
+  claim: "Geo experiments randomize non-overlapping regions to treatment/control; time-based regression was developed because geo-level regression is inapplicable when few geographic units are available; synthetic control, synthetic DiD and Bayesian structural time series construct counterfactuals for one or few treated units, and Abadie (2021) explicitly sets out settings where synthetic controls can fail."
+  kind: literature-finding
+  sources: [SRC-CM-011, SRC-CM-012, SRC-CM-013, SRC-CM-014, SRC-CM-029]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: medium
+  limitations: "Abstract-level reads; small organizations rarely have enough regional volume for geo designs (our inference)."
+  date_observed: 2026-12-06
+
+- id: EV-CM-016
+  claim: "Recent DiD econometrics shows the canonical two-period parallel-trends setup breaks down with staggered treatment timing and plausible trend violations, requiring alternative estimators and sensitivity analysis."
+  kind: literature-finding
+  sources: [SRC-CM-016]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Abstract-level read."
+  date_observed: 2026-12-06
+
+- id: EV-CM-017
+  claim: "Treatment effects measured in short experiments can drift over time because of user learning (novelty decays; primacy grows); Google and Microsoft developed long-term/holdback methods to estimate this."
+  kind: literature-finding
+  sources: [SRC-CM-020, SRC-CM-021, SRC-CM-022]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: medium
+  limitations: "Product/search-ads contexts at very large scale."
+  date_observed: 2026-12-06
+
+- id: EV-CM-018
+  claim: "When units interact (interference), standard experimental estimators are biased; cluster-randomized designs reduce the bias."
+  kind: literature-finding
+  sources: [SRC-CM-023]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-009, HY-ME-2026-002]
+  confidence: medium
+  limitations: "Social-network setting; relevance to shared portfolio audiences is our inference."
+  date_observed: 2026-12-06
+
+- id: EV-CM-019
+  claim: "Using pre-experiment data as a covariate (CUPED) reduces metric variance and increases experiment sensitivity without extra sample."
+  kind: literature-finding
+  sources: [SRC-CM-019]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Requires pre-period data per unit, which zero-audience organizations lack initially."
+  date_observed: 2026-12-06
+
+- id: EV-CM-020
+  claim: "Practitioner sources describe 'how did you hear about us' self-reported attribution as relying on recall, over-attributing recognizable platforms, measuring perceived influence rather than causation, and not estimating lift; they recommend it as qualitative context alongside incrementality tests."
+  kind: source-reported-claim
+  sources: [SRC-CM-031, SRC-CM-032]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: low
+  limitations: "Vendor opinion; no controlled data."
+  date_observed: 2026-12-06
+
+- id: EV-CM-021
+  claim: "This session's searches found no controlled study comparing self-reported attribution against experimentally measured lift; the calibration of SRA is an open gap (motivating EX-ME-2026-008)."
+  kind: observation
+  sources: [SRC-CM-031, SRC-CM-032]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-013]
+  confidence: low
+  limitations: "Absence of evidence from a limited search; academic literature may exist that was not found."
+  date_observed: 2026-12-06
+
+- id: EV-CM-022
+  claim: "Goodhart failures have at least four distinct mechanisms — regressional (selecting on proxy also selects proxy-goal noise), extremal (relationship breaks at extreme proxy values), causal (intervening on an indirect proxy breaks the link) and adversarial (other agents exploit the metric)."
+  kind: literature-finding
+  sources: [SRC-CM-030]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Conceptual; application to marketing metrics is our inference."
+  date_observed: 2026-12-06
+
+- id: EV-CM-023
+  claim: "BG/NBD gives a tractable (spreadsheet-implementable) model of repeat purchasing and customer 'death' for non-contractual settings, making cohort-based CLV estimation feasible for small organizations once repeat-transaction data exist."
+  kind: literature-finding
+  sources: [SRC-CM-024]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: medium
+  limitations: "Needs transaction histories; pre-revenue organizations cannot apply it."
+  date_observed: 2026-12-06
+
+- id: EV-CM-024
+  claim: "Planning model: on a 5,000-subscriber list with a 2% 8-week purchase rate, an 80/20 holdout can only detect an absolute lift of ~1.39pp (~70% relative) at 80% power; detecting 2.0% to 2.5% needs ~13,800 per arm; a Test & Roll design with s=$15, prior SD $0.50 needs only ~583 per arm; EVPI of the 'keep promotional email' decision is ~$2.5k/yr under stated priors."
+  kind: model-output
+  sources: [SRC-CM-009]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-012, HY-ME-2026-002, HY-ME-2026-008]
+  confidence: high
+  limitations: "Hypothetical inputs (models/measurement/scenarios.py); confidence refers to arithmetic, not to real-world values."
+  date_observed: 2026-12-06
+
+- id: EV-CM-025
+  claim: "Planning model: with ~$150 per creative arm (~15k impressions, ~150 clicks), a Bonferroni-adjusted test can detect a CTR difference of ~0.37pp on a 1% base but only an ~11pp landing-conversion difference on a 10% base — small budgets can resolve attention proxies but not demand outcomes, creating structural pressure to optimize proxies."
+  kind: model-output
+  sources: [SRC-CM-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008, HY-ME-2026-013]
+  confidence: medium
+  limitations: "Hypothetical CPM/CPC assumptions; the mechanism (proxy pressure) is inference."
+  date_observed: 2026-12-06
+
+- id: EV-CM-026
+  claim: "Inference: for small organizations the binding constraint on 'engineered' marketing is statistical, not procedural — most single tests cannot detect realistic effects on commercial outcomes, so a repeatable capability must rely on pre-registered decision rules, large-effect screening, cheap owned-channel randomization, partial pooling across experiments and value-of-information budgeting rather than significance on each test."
+  kind: inference
+  sources: [SRC-CM-004, SRC-CM-009, SRC-CM-017, SRC-CM-008]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Synthesis; no study tests whether organizations using such rules outperform others."
+  date_observed: 2026-12-06
+
+- id: EV-CM-027
+  claim: "Lan-DeMets alpha-spending lets a pre-registered test take a flexible number of interim looks while controlling overall Type I error; an O'Brien-Fleming-type schedule with 4 equal looks spends ~0.0001, 0.0055, 0.0181, 0.0264 (two-sided boundaries |Z| ~3.92, 2.78, 2.30, 2.04)."
+  kind: literature-finding
+  sources: [SRC-CM-015]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-001]
+  confidence: high
+  limitations: "Boundaries after look 1 computed by seeded Monte Carlo in models/measurement (model output)."
+  date_observed: 2026-12-06

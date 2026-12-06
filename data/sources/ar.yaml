@@ -1,0 +1,420 @@
+# Adversarial review (AR) sources. Retrieved 2026-12-06 via web search / fetch.
+# "verified-primary" = abstract or page read directly from publisher/index/author;
+# "verified-secondary" = bibliographic details and findings seen in search-result
+# summaries of the original record (abstract pages, press releases), not full text.
+- id: SRC-AR-001
+  title: "TV Advertising Effectiveness and Profitability: Generalizable Results from 288 Brands"
+  url: https://econpapers.repec.org/RePEc:wly:emetrp:v:89:y:2021:i:4:p:1855-1879
+  author: "Bradley T. Shapiro; Günter J. Hitsch; Anna E. Tuchman"
+  publisher: Econometrica 89(4):1855-1879
+  published: 2021-07
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Abstract read, not full text. Established CPG brands and TV only; authors note results may not apply to new brands or digital/creator channels."
+  workstreams: [AR]
+- id: SRC-AR-002
+  title: "How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities"
+  url: https://papers.ssrn.com/ab_id=1866002
+  author: "Raj Sethuraman; Gerard J. Tellis; Richard A. Briesch"
+  publisher: Journal of Marketing Research 48(3):457-471
+  published: 2011-06
+  accessed: 2026-12-06
+  source_type: meta-analysis
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Findings taken from abstract summaries (working-paper and published versions differ in sample counts). Mostly pre-2008, pre-social data."
+  workstreams: [AR]
+- id: SRC-AR-003
+  title: "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising"
+  url: https://www.ama.org/2025/01/07/can-you-trust-your-ad-data-a-new-study-exposes-a-hidden-flaw-in-a-b-testing-on-digital-ad-platforms/
+  author: "Michael Braun; Eric M. Schwartz"
+  publisher: Journal of Marketing (DOI 10.1177/00222429241275886)
+  published: 2024-08
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Full text not retrieved (SSRN 403; author preprint link 404). Findings from AMA summary and search abstracts. Simulation plus one field demonstration; magnitude in typical campaigns not established."
+  workstreams: [AR, CM]
+- id: SRC-AR-004
+  title: "Characterizing and Minimizing Divergent Delivery in Meta Advertising Experiments"
+  url: https://arxiv.org/abs/2508.21251
+  author: "Gordon Burtch; Robert Moakler; Brett R. Gordon; Poppy Zhang; Shawndra Hill"
+  publisher: arXiv (econ.GN)
+  published: 2025-08-28
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Uses Meta platform data and is promoted in a Meta-hosted webinar; co-author employment not verified this session but platform affiliation is likely. Treat as affiliated."
+  limitations: "Preprint, not peer-reviewed. Abstract only; mitigation effect sizes not retrieved."
+  workstreams: [AR, CM]
+- id: SRC-AR-005
+  title: "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market"
+  url: https://collaborate.princeton.edu/en/publications/experimental-study-of-inequality-and-unpredictability-in-an-artif/
+  author: "Matthew J. Salganik; Peter Sheridan Dodds; Duncan J. Watts"
+  publisher: Science 311:854-856
+  published: 2006-02
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Artificial music market, 14,341 participants; external validity to commercial marketing is inferred. Later work (arXiv 1505.02469) argues unpredictability depends on how social influence is presented."
+  workstreams: [AR, BS]
+- id: SRC-AR-006
+  title: "Exploring Limits to Prediction in Complex Social Systems"
+  url: https://arxiv.org/abs/1602.01013
+  author: "Travis Martin; Jake M. Hofman; Amit Sharma; Ashton Anderson; Duncan J. Watts"
+  publisher: Proceedings of WWW 2016 (DOI 10.1145/2872427.2883001)
+  published: 2016-02
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Authors at Microsoft Research at the time; no marketing COI."
+  limitations: "Twitter cascades; abstract read only."
+  workstreams: [AR]
+- id: SRC-AR-007
+  title: "The Unfavorable Economics of Measuring the Returns to Advertising"
+  url: https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html
+  author: "Randall A. Lewis; Justin M. Rao"
+  publisher: Quarterly Journal of Economics 130(4):1941-1973
+  published: 2015
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "Authors were at Google / Microsoft Research for an earlier version; experiments with retailers and brokerages."
+  limitations: "25 experiments, ~$2.8M spend, display advertising; 2007-2012-era data."
+  workstreams: [AR, CM]
+- id: SRC-AR-008
+  title: "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment"
+  url: https://www.nber.org/papers/w20171
+  author: "Thomas Blake; Chris Nosko; Steven Tadelis"
+  publisher: Econometrica 83(1):155-174
+  published: 2015-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "Conducted with eBay data/cooperation."
+  limitations: "One very large, well-known brand; search ads only."
+  workstreams: [AR, CM]
+- id: SRC-AR-009
+  title: "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook"
+  url: https://econpapers.repec.org/RePEc:inm:ormksc:v:38:y:2019:i:2:p:193-225
+  author: "Brett R. Gordon; Florian Zettelmeyer; Neha Bhargava; Dan Chapsky"
+  publisher: Marketing Science 38(2):193-225
+  published: 2019
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "Two co-authors at Facebook."
+  limitations: "15 experiments; findings from abstract/press summaries."
+  workstreams: [AR, CM]
+- id: SRC-AR-010
+  title: "Experimentation and Start-up Performance: Evidence from A/B Testing"
+  url: https://www.nber.org/papers/w26278
+  author: "Rembrand Koning; Sharique Hasan; Aaron Chatterji"
+  publisher: Management Science 68(9):6434-6453
+  published: 2022-09
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Observational (adoption not randomized); NBER abstract read; '30%-100% after a year' figure seen only in search summary. Outcomes are web/product metrics (page views, product launches), not marketing ROI."
+  workstreams: [AR, CM, EC]
+- id: SRC-AR-011
+  title: "A/B Testing with Fat Tails"
+  url: https://www.journals.uchicago.edu/doi/10.1086/710607
+  author: "Eduardo M. Azevedo; Alex Deng; José Luis Montiel Olea; Justin Rao; E. Glen Weyl"
+  publisher: Journal of Political Economy 128(12)
+  published: 2020-12
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Uses Microsoft Bing experiment data; some authors Microsoft-affiliated."
+  limitations: "Abstract-level. Bing product experiments, not marketing creative."
+  workstreams: [AR, CM]
+- id: SRC-AR-012
+  title: "Generative AI enhances individual creativity but reduces the collective diversity of novel content"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532
+  author: "Anil R. Doshi; Oliver P. Hauser"
+  publisher: Science Advances 10(28):eadn5290
+  published: 2024-07-12
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Short-story writing task with 2023-era LLM ideas; transfer to marketing content is inferred."
+  workstreams: [AR, AI, CE]
+- id: SRC-AR-013
+  title: "AI in Disguise: Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads"
+  url: https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0547
+  author: "Yannick Exner; Jochen Hartmann; Oded Netzer; Shunyuan Zhang; Ziqian Ding"
+  publisher: Marketing Science (DOI 10.1287/mksc.2025.0547)
+  published: 2025
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Data from an ad platform (reported as Taboola) that sells AI creative tools."
+  limitations: "Quasi-experimental; CTR only, not conversion or trust. Working-paper (16B impressions, 'outperform') and published version (~369M impressions, 'no detectable average CTR disadvantage') differ; author order from search summaries."
+  workstreams: [AR, AI]
+- id: SRC-AR-014
+  title: "Disclaimer! This content is AI-generated: How AI-disclosures influence trust in advertisements and organizations"
+  url: https://dare.uva.nl/id/dc6a541b-3dac-4913-9f07-a6573b5764f0
+  author: "Koning; Voorveld (per search summary)"
+  publisher: Journal of Interactive Advertising (DOI 10.1080/15252019.2025.2554149)
+  published: 2025
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "N=304 online experiment; mixed (negative and positive) paths to trust; details from search summary only."
+  workstreams: [AR, AI]
+- id: SRC-AR-015
+  title: "Brands Losing a Record $29 for Each New Customer Acquired (press release)"
+  url: https://www.businesswire.com/news/home/20220719005425/en/Brands-Losing-a-Record-29-for-Each-New-Customer-Acquired
+  author: SimplicityDX
+  publisher: Business Wire
+  published: 2022-07-19
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Vendor selling a commerce product that benefits from a 'rising CAC' narrative."
+  limitations: "Methodology not disclosed; widely repeated '60% in five years' is an unnamed 'industry estimate' in the same release."
+  workstreams: [AR, EC]
+- id: SRC-AR-016
+  title: "Privacy Regulation and Targeted Advertising: Evidence from Apple's App Tracking Transparency"
+  url: https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/privacy-regulation-and-targeted-advertising-evidence-from-apples-app
+  author: "Guy Aridor; Yeon-Koo Che; Brett Hollenbeck; Maximilian Kaiser; Daniel McCarthy"
+  publisher: Management Science (forthcoming per search summary); CESifo WP 10928
+  published: 2025
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Figures differ between versions (CTR -7.7% in 2024 WP vs -37% in later summary); not read in full."
+  workstreams: [AR, DE, EC]
+- id: SRC-AR-017
+  title: "Diluting Brand Beliefs: When Do Brand Extensions Have a Negative Impact?"
+  url: https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2020-03/loken%20and%20john%201993.pdf
+  author: "Barbara Loken; Deborah Roedder John"
+  publisher: Journal of Marketing 57(3):71-84
+  published: 1993-07
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Lab study of brand extensions within one family brand; shared-channel portfolio marketing is a different structure."
+  workstreams: [AR, PM]
+- id: SRC-AR-018
+  title: "The Dynamics of Crowdfunding: An Exploratory Study"
+  url: https://econpapers.repec.org/RePEc:eee:jbvent:v:29:y:2014:i:1:p:1-16
+  author: "Ethan Mollick"
+  publisher: Journal of Business Venturing 29(1):1-16
+  published: 2014
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Correlational; founder Facebook-friend count as proxy for network; 48,526 Kickstarter projects. Coefficients not verified."
+  workstreams: [AR, PD]
+- id: SRC-AR-019
+  title: "Buffer posting-frequency studies (consistent posting; LinkedIn 2M+ posts; Instagram)"
+  url: https://buffer.com/library/how-often-to-post-on-linkedin/
+  author: Buffer
+  publisher: Buffer
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Vendor of social scheduling software; benefits from 'post more' conclusions."
+  limitations: "Observational, selection on who posts often; results differ across Buffer's own studies and platforms."
+  workstreams: [AR, CE]
+- id: SRC-AR-020
+  title: "Marketing engineering (Lilien & Rangaswamy; Principles of Marketing Engineering and Analytics)"
+  url: https://en.wikipedia.org/wiki/Marketing_engineering
+  author: "Gary L. Lilien; Arvind Rangaswamy (as described by Wikipedia/ESSEC listings)"
+  publisher: Wikipedia; ESSEC faculty listing
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None."
+  limitations: "Secondary description; book (1998; 3rd ed. 2017) not read."
+  workstreams: [AR, SY]
+- id: SRC-AR-021
+  title: "Growth hacking (glossary / origin accounts attributing the term to Sean Ellis, 2010)"
+  url: https://review.firstround.com/glossary/growth-hacking/
+  author: First Round Review
+  publisher: First Round Capital
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "VC publication."
+  limitations: "Secondary; origin attribution varies across sources."
+  workstreams: [AR]
+- id: SRC-AR-022
+  title: "Answering critics (Ehrenberg-Bass Institute)"
+  url: https://marketingscience.info/answering-critics
+  author: Ehrenberg-Bass Institute
+  publisher: Ehrenberg-Bass Institute for Marketing Science
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Institute defending its own empirical generalizations."
+  limitations: "Partisan; evidence concentrated within the institute per critics."
+  workstreams: [AR]
+- id: SRC-AR-023
+  title: "'Byron Sharp is ignoring 60 years of published work' (Felipe Thomaz critique)"
+  url: https://contagious.com/news-and-views/byron-sharp-how-brands-grow-ignores-60-years-of-published-work-felipe-thomaz
+  author: Contagious
+  publisher: Contagious
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: low
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Opinion piece."
+  limitations: "Critique, not data."
+  workstreams: [AR]
+- id: SRC-AR-024
+  title: "BrainCandy homepage"
+  url: https://braincandy.xyz/
+  author: BrainCandy
+  publisher: BrainCandy
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Promotional; describes its own network and results."
+  limitations: "Unaudited; no founding dates; no Steppa channel attribution."
+  workstreams: [AR, BC]
+- id: SRC-AR-025
+  title: "Replication Research in Marketing Revisited: A Note on a Disturbing Trend"
+  url: https://repository.upenn.edu/entities/publication/9dd5cf39-dbbc-439b-8235-7196262a4aee
+  author: "unknown (attribution to Evanschitzky, Baumgarth, Hubbard & Armstrong is unverified recall)"
+  publisher: University of Pennsylvania repository (published in Journal of Business Research per recall)
+  published: unknown
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "None known."
+  limitations: "Only the search-summary claim that the replication rate fell to ~1.2% of articles was seen; measures how often replications are published, not whether findings replicate."
+  workstreams: [AR, BS]
+- id: SRC-AR-026
+  title: "Replication Corner (IJRM) editorial: conceptual replications in marketing"
+  url: https://people.duke.edu/~jch8/bio/Papers/Lynch%20Bradlow%20Huber%20Lehmann%20Replication%20Corner.pdf
+  author: "John G. Lynch Jr.; Eric T. Bradlow; Joel C. Huber; Donald R. Lehmann"
+  publisher: International Journal of Research in Marketing
+  published: 2015
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Editors reporting on their own journal section."
+  limitations: "30 conceptual replications, selected by journal; publication selection possible."
+  workstreams: [AR, BS]
