@@ -12,7 +12,7 @@ supporting_evidence: [EV-DE-016, EV-PD-002, EV-PD-008, EV-PD-012, EV-PD-015]
 contradicting_evidence: []
 falsification_criteria: "Pre-launch audiences convert at rates indistinguishable from cold audiences, or the cost of building them exceeds the acquisition cost saved at launch."
 tags: [foundational]
-qualifying_evidence: [EV-AR-018, EV-DE-021, EV-PD-001, EV-PD-003, EV-PD-004, EV-PD-016, EV-PM-005]
+qualifying_evidence: [EV-AR-018, EV-DE-021, EV-EC-026, EV-PD-001, EV-PD-003, EV-PD-004, EV-PD-016, EV-PM-005]
 ---
 
 # HY-ME-2026-003: Organizations can develop qualified audiences before their products are complete, and doing so reduces launch risk or acquisition cost
@@ -30,6 +30,8 @@ Pre-launch audiences convert at rates indistinguishable from cold audiences, or 
 Status `active`, confidence `low`, validation `none` (no Echelon experiment has run).
 
 Crowdfunding evidence supports audiences before product completion, but founder-network size is a large confound (success 9%→40%) and delivery risk is high (EV-PD-002, EV-PD-003, EV-PD-008). Pre-launch interest correlates with outcomes (EV-DE-016) but no evidence was found that it lowers acquisition cost (EV-DE-021).
+
+Economics model output (EV-EC-026): pre-launch marketing yields more customers in ≥94% of draws but a better 36-month net in only 0–55% (≤16% for consumer models).
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 
