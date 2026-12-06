@@ -8,11 +8,11 @@
 |---|---|---|---|---|
 | b2b_saas | 0 | n/a | 31% | 31% |
 | b2b_saas | 100 | 0% | 25% | 24% |
-| b2b_saas | 500 | 0% | 28% | 22% |
-| b2b_saas | 1000 | 0% | 32% | 20% |
-| b2b_saas | 5000 | 0% | 61% | 13% |
-| b2b_saas | 10000 | 0% | 83% | 11% |
-| b2b_saas | 50000 | 0% | 100% | 10% |
+| b2b_saas | 500 | 0% | 26% | 21% |
+| b2b_saas | 1000 | 0% | 28% | 18% |
+| b2b_saas | 5000 | 0% | 35% | 5% |
+| b2b_saas | 10000 | 0% | 39% | 1% |
+| b2b_saas | 50000 | 0% | 46% | 0% |
 | consumer_app | 0 | n/a | 98% | 98% |
 | consumer_app | 100 | 0% | 97% | 96% |
 | consumer_app | 500 | 0% | 97% | 95% |
@@ -23,17 +23,17 @@
 | consumer_dtc | 0 | n/a | 90% | 90% |
 | consumer_dtc | 100 | 0% | 83% | 82% |
 | consumer_dtc | 500 | 0% | 82% | 77% |
-| consumer_dtc | 1000 | 0% | 81% | 69% |
+| consumer_dtc | 1000 | 0% | 81% | 68% |
 | consumer_dtc | 5000 | 0% | 70% | 15% |
 | consumer_dtc | 10000 | 0% | 65% | 2% |
 | consumer_dtc | 50000 | 0% | 56% | 0% |
 | open_core | 0 | n/a | 60% | 60% |
 | open_core | 100 | 0% | 49% | 48% |
-| open_core | 500 | 0% | 50% | 43% |
+| open_core | 500 | 0% | 49% | 43% |
 | open_core | 1000 | 0% | 51% | 38% |
-| open_core | 5000 | 0% | 67% | 18% |
-| open_core | 10000 | 0% | 83% | 9% |
-| open_core | 50000 | 0% | 100% | 1% |
+| open_core | 5000 | 0% | 57% | 17% |
+| open_core | 10000 | 0% | 61% | 9% |
+| open_core | 50000 | 0% | 67% | 0% |
 | open_source | 0 | n/a | 100% | 100% |
 | open_source | 100 | 0% | 100% | 100% |
 | open_source | 500 | 0% | 100% | 100% |
@@ -48,15 +48,15 @@
 | professional_services | 5000 | 0% | 15% | 0% |
 | professional_services | 10000 | 0% | 58% | 0% |
 | professional_services | 50000 | 0% | 100% | 0% |
-| research_publication | 0 | n/a | 99% | 99% |
+| research_publication | 0 | n/a | 98% | 98% |
 | research_publication | 100 | 0% | 97% | 97% |
 | research_publication | 500 | 0% | 97% | 96% |
-| research_publication | 1000 | 0% | 98% | 95% |
+| research_publication | 1000 | 0% | 97% | 95% |
 | research_publication | 5000 | 0% | 98% | 79% |
 | research_publication | 10000 | 0% | 98% | 57% |
 | research_publication | 50000 | 0% | 98% | 4% |
 | subscription | 0 | n/a | 89% | 89% |
-| subscription | 100 | 0% | 81% | 80% |
+| subscription | 100 | 0% | 82% | 81% |
 | subscription | 500 | 0% | 80% | 75% |
 | subscription | 1000 | 0% | 79% | 66% |
 | subscription | 5000 | 0% | 67% | 15% |
@@ -72,10 +72,10 @@ Inputs with the largest gap in success probability between their bottom and top 
 | parameter | bottom-tercile upper bound | P(success) bottom tercile | top-tercile lower bound | P(success) top tercile |
 |---|---|---|---|---|
 | price_monthly | 662 | 39% | 1,064 | 92% |
-| organic_yield | 38.4 | 53% | 91.9 | 85% |
-| evergreen_yield | 5.16 | 54% | 12.3 | 82% |
-| founder_wage | 68 | 82% | 84.7 | 56% |
-| hours_per_unit_manual | 4 | 78% | 5.18 | 62% |
+| organic_yield | 38.4 | 54% | 91.9 | 85% |
+| evergreen_yield | 5.16 | 55% | 12.3 | 83% |
+| founder_wage | 68 | 82% | 84.7 | 57% |
+| hours_per_customer | 16 | 76% | 22.9 | 60% |
 
 ### b2b_saas @ $1,000/mo — success = cash_payback (overall 100%)
 
@@ -131,10 +131,10 @@ Inputs with the largest gap in success probability between their bottom and top 
 
 | parameter | bottom-tercile upper bound | P(success) bottom tercile | top-tercile lower bound | P(success) top tercile |
 |---|---|---|---|---|
-| organic_yield | 26.2 | 3% | 61.2 | 21% |
+| organic_yield | 26.2 | 3% | 61.2 | 22% |
 | evergreen_yield | 1.32 | 4% | 3.1 | 18% |
-| founder_wage | 68.4 | 16% | 85.4 | 5% |
 | hours_per_unit_manual | 4.01 | 16% | 5.18 | 5% |
+| founder_wage | 68.4 | 16% | 85.4 | 5% |
 | capture_rate | 0.0598 | 5% | 0.0771 | 15% |
 
 ### consumer_dtc @ $1,000/mo — success = cash_payback (overall 100%)
@@ -161,11 +161,11 @@ Inputs with the largest gap in success probability between their bottom and top 
 
 | parameter | bottom-tercile upper bound | P(success) bottom tercile | top-tercile lower bound | P(success) top tercile |
 |---|---|---|---|---|
-| organic_yield | 51.4 | 25% | 122 | 62% |
-| price_monthly | 1,166 | 23% | 1,690 | 57% |
-| evergreen_yield | 6.44 | 26% | 15.3 | 60% |
-| capture_rate | 0.0567 | 25% | 0.0836 | 56% |
-| stock_paid_share | 0.0117 | 25% | 0.0171 | 55% |
+| organic_yield | 51.4 | 24% | 122 | 61% |
+| evergreen_yield | 6.44 | 25% | 15.3 | 60% |
+| price_monthly | 1,166 | 24% | 1,690 | 57% |
+| stock_paid_share | 0.0118 | 26% | 0.0171 | 55% |
+| capture_rate | 0.0567 | 25% | 0.0836 | 55% |
 
 ### open_core @ $1,000/mo — success = cash_payback (overall 100%)
 
@@ -217,11 +217,11 @@ Inputs with the largest gap in success probability between their bottom and top 
 | ai_time_multiplier | 0.5 | 100% | 0.616 | 100% |
 | ai_cost_per_unit | 0.791 | 100% | 1.44 | 100% |
 
-### research_publication @ $0/mo — success = economic_payback (overall 1%)
+### research_publication @ $0/mo — success = economic_payback (overall 2%)
 
 | parameter | bottom-tercile upper bound | P(success) bottom tercile | top-tercile lower bound | P(success) top tercile |
 |---|---|---|---|---|
-| organic_yield | 32.9 | 0% | 76.9 | 3% |
+| organic_yield | 32.9 | 1% | 76.9 | 3% |
 | capture_rate | 0.232 | 0% | 0.296 | 3% |
 | evergreen_yield | 2.63 | 1% | 6.24 | 3% |
 | price_monthly | 11.9 | 1% | 16.3 | 3% |
@@ -253,9 +253,9 @@ Inputs with the largest gap in success probability between their bottom and top 
 |---|---|---|---|---|
 | organic_yield | 26 | 4% | 61.4 | 23% |
 | evergreen_yield | 1.92 | 5% | 4.63 | 22% |
-| capture_rate | 0.101 | 5% | 0.13 | 17% |
 | hours_per_unit_manual | 3.99 | 17% | 5.18 | 6% |
 | price_monthly | 15.2 | 6% | 19.6 | 17% |
+| capture_rate | 0.101 | 6% | 0.13 | 17% |
 
 ### subscription @ $1,000/mo — success = cash_payback (overall 100%)
 
@@ -307,13 +307,13 @@ Inputs with the largest gap in success probability between their bottom and top 
 
 | churn \ new_audience_conversion | 0.015 | 0.0208 | 0.0267 | 0.0325 | 0.0383 | 0.0442 | 0.05 |
 |---|---|---|---|---|---|---|---|
-| 0.007 | 18 | 16 | 15 | 14 | 13 | 12 | 12 |
-| 0.0125 | 18 | 16 | 15 | 14 | 13 | 12 | 12 |
+| 0.007 | 18 | 17 | 15 | 14 | 13 | 12 | 12 |
+| 0.0125 | 19 | 17 | 15 | 14 | 13 | 12 | 12 |
 | 0.018 | 19 | 17 | 15 | 14 | 13 | 12 | 12 |
-| 0.0235 | 19 | 17 | 15 | 14 | 13 | 12 | 12 |
-| 0.029 | 19 | 17 | 15 | 14 | 13 | 12 | 12 |
-| 0.0345 | 19 | 17 | 16 | 14 | 13 | 13 | 12 |
-| 0.04 | 19 | 17 | 16 | 14 | 13 | 13 | 12 |
+| 0.0235 | 19 | 17 | 16 | 14 | 13 | 13 | 12 |
+| 0.029 | 19 | 17 | 16 | 14 | 13 | 13 | 12 |
+| 0.0345 | 19 | 17 | 16 | 15 | 14 | 13 | 12 |
+| 0.04 | 20 | 18 | 16 | 15 | 14 | 13 | 12 |
 
 ### professional_services @ $1,000/mo — cash payback month
 
@@ -355,10 +355,10 @@ Inputs with the largest gap in success probability between their bottom and top 
 
 | churn \ stock_paid_share | 0.005 | 0.00917 | 0.0133 | 0.0175 | 0.0217 | 0.0258 | 0.03 |
 |---|---|---|---|---|---|---|---|
-| 0.007 | >36 | >36 | 35 | 32 | 29 | 27 | 26 |
-| 0.0108 | >36 | 35 | 30 | 27 | 25 | 24 | 22 |
-| 0.0147 | >36 | 31 | 27 | 24 | 23 | 21 | 20 |
-| 0.0185 | 36 | 29 | 25 | 23 | 21 | 20 | 19 |
-| 0.0223 | 34 | 27 | 23 | 21 | 20 | 18 | 18 |
-| 0.0262 | 32 | 26 | 22 | 20 | 19 | 18 | 17 |
-| 0.03 | 31 | 24 | 21 | 19 | 18 | 17 | 16 |
+| 0.007 | >36 | >36 | 36 | 32 | 30 | 28 | 26 |
+| 0.0108 | >36 | 35 | 31 | 28 | 26 | 24 | 23 |
+| 0.0147 | >36 | 32 | 28 | 25 | 23 | 22 | 20 |
+| 0.0185 | >36 | 29 | 25 | 23 | 21 | 20 | 19 |
+| 0.0223 | 35 | 27 | 24 | 22 | 20 | 19 | 18 |
+| 0.0262 | 33 | 26 | 23 | 20 | 19 | 18 | 17 |
+| 0.03 | 31 | 25 | 22 | 20 | 18 | 17 | 16 |

@@ -93,6 +93,11 @@ def draws(cfg: Config) -> Mapping[str, Mapping[str, np.ndarray]]:
     return {k: sample_params(cfg.types[k], rngs[k], cfg.mc_draws) for k in sorted(cfg.types)}
 
 
+def nan_inf(x: np.ndarray) -> np.ndarray:
+    """Map 'not applicable' (nan) to 'never' (inf) without touching existing infs."""
+    return np.where(np.isnan(x), np.inf, x)
+
+
 def q(x: np.ndarray) -> tuple[float, ...]:
     return tuple(float(v) for v in np.quantile(x, QS, method="nearest"))
 
@@ -104,14 +109,14 @@ MC_FIELDS = ("net_economic", "net_cash", "cum_contribution", "customers_active_e
 def monte_carlo(cfg: Config, samples: Mapping) -> tuple[dict, ...]:
     def row(key: str, tier: int) -> dict:
         m = run_metrics(cfg, samples[key], tier)
-        cp = np.nan_to_num(m["cash_payback_month"], nan=np.inf)
+        cp = nan_inf(m["cash_payback_month"])
         r = {"type": key, "tier": tier, "draws": cfg.mc_draws,
              "p_cash_payback_36": float(np.mean(np.isfinite(cp))) if tier > 0 else float("nan"),
              "p_economic_payback_36": float(np.mean(np.isfinite(m["economic_payback_month"]))),
              "p_labour_exceeds_contribution": float(np.mean(m["labour_exceeds_contribution"])),
              "p_net_economic_positive": float(np.mean(m["net_economic"] > 0))}
         for f in MC_FIELDS:
-            x = np.nan_to_num(m[f], nan=np.inf) if "month" in f else m[f]
+            x = nan_inf(m[f]) if "month" in f else m[f]
             r.update({f"{f}_p10": q(x)[0], f"{f}_p50": q(x)[1], f"{f}_p90": q(x)[2]})
         return r
     return tuple(row(k, t) for k in sorted(cfg.types) for t in cfg.tiers)
@@ -127,7 +132,7 @@ def failure_regions(cfg: Config, samples: Mapping, tiers: Sequence[int]) -> tupl
         if not bt.revenue:
             return
         m = run_metrics(cfg, samples[key], tier)
-        target = m["economic_payback_month"] if tier == 0 else np.nan_to_num(m["cash_payback_month"], nan=np.inf)
+        target = m["economic_payback_month"] if tier == 0 else nan_inf(m["cash_payback_month"])
         ok = np.isfinite(target)
         for name, d in bt.dists.items():
             if not d.varies:

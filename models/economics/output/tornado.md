@@ -2,27 +2,27 @@
 
 > Model output (scenario simulation) from `models/economics/`. Not an observation and not real-world validation. Inputs and sources: `models/economics/parameters.yaml`.
 
-## b2b_saas @ $1,000/mo (metric: net_economic, base 15,289)
+## b2b_saas @ $1,000/mo (metric: net_economic, base 32,438)
 
 | parameter | low_value | high_value | at_low | at_high | swing | source |
 |---|---|---|---|---|---|---|
-| price_monthly | 200 | 2,000 | -84,345 | 513,460 | 597,805 | assumption |
-| hours_per_customer | 5 | 40 | 87,178 | -74,082 | 161,260 | assumption |
-| founder_wage | 30 | 120 | 86,857 | -42,743 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| capture_rate | 0.007 | 0.022 | -37,399 | 38,992 | 76,391 | SRC-EC-007 (visitor->lead 0.7% PPC to 2.2% LinkedIn/2.1% SEO) |
-| organic_yield | 16.7 | 216 | -19,121 | 55,325 | 74,446 | assumption |
-| hours_per_unit_manual | 2 | 8 | 44,914 | -27,129 | 72,043 | assumption |
+| price_monthly | 200 | 2,000 | -77,486 | 582,055 | 659,540 | assumption |
+| hours_per_customer | 5 | 40 | 80,956 | -59,778 | 140,734 | assumption |
+| founder_wage | 30 | 120 | 104,006 | -25,594 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
+| organic_yield | 16.7 | 216 | -9,728 | 97,383 | 107,111 | assumption |
+| hours_per_unit_manual | 2 | 8 | 76,918 | -26,107 | 103,025 | assumption |
+| capture_rate | 0.007 | 0.022 | -36,087 | 66,770 | 102,857 | SRC-EC-007 (visitor->lead 0.7% PPC to 2.2% LinkedIn/2.1% SEO) |
 
-## b2b_saas @ $10,000/mo (metric: net_economic, base -270,359)
+## b2b_saas @ $10,000/mo (metric: net_economic, base -44,602)
 
 | parameter | low_value | high_value | at_low | at_high | swing | source |
 |---|---|---|---|---|---|---|
-| price_monthly | 200 | 2,000 | -393,004 | 342,867 | 735,872 | assumption |
-| hours_per_customer | 5 | 40 | -26,007 | -397,483 | 371,476 | assumption |
-| founder_wage | 30 | 120 | -198,791 | -328,391 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| founder_hours_month | 20 | 80 | -314,337 | -204,476 | 109,862 | assumption |
-| churn_monthly | 0.007 | 0.04 | -259,728 | -317,414 | 57,686 | assumption (informed by SRC-EC-023: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22) |
-| gross_margin | 0.7 | 0.85 | -291,324 | -252,015 | 39,309 | assumption |
+| price_monthly | 200 | 2,000 | -302,702 | 1,245,895 | 1,548,597 | assumption |
+| capture_rate | 0.007 | 0.022 | -243,465 | 77,859 | 321,323 | SRC-EC-007 (visitor->lead 0.7% PPC to 2.2% LinkedIn/2.1% SEO) |
+| organic_yield | 16.7 | 216 | -141,552 | 165,945 | 307,497 | assumption |
+| evergreen_yield | 2.22 | 28.8 | -171,326 | 90,275 | 261,601 | assumption |
+| new_audience_conversion | 0.015 | 0.05 | -166,005 | 69,234 | 235,239 | SRC-EC-007 (product of stage rates: LinkedIn ~1.8%, email ~3.0%, SEO ~3.7%); high is assumption |
+| freelance_per_word | 0.05 | 0.4 | 96,712 | -126,833 | 223,546 | SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption |
 
 ## consumer_app @ $1,000/mo (metric: net_economic, base -138,266)
 
@@ -68,27 +68,27 @@
 | gross_margin | 0.4 | 0.7 | -270,634 | -117,534 | 153,100 | assumption |
 | price_monthly | 4 | 15 | -245,554 | -104,012 | 141,541 | assumption |
 
-## open_core @ $1,000/mo (metric: net_economic, base -90,632)
+## open_core @ $1,000/mo (metric: net_economic, base -93,298)
 
 | parameter | low_value | high_value | at_low | at_high | swing | source |
 |---|---|---|---|---|---|---|
-| price_monthly | 500 | 3,000 | -120,700 | 29,641 | 150,341 | assumption |
-| founder_wage | 30 | 120 | -19,064 | -148,664 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| capture_rate | 0.02 | 0.15 | -126,713 | 2,220 | 128,934 | assumption |
-| stock_paid_share | 0.005 | 0.03 | -120,687 | 2,119 | 122,806 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
-| founder_hours_month | 20 | 80 | -56,495 | -158,905 | 102,411 | assumption |
-| organic_yield | 22.2 | 288 | -111,173 | -19,146 | 92,027 | assumption |
+| price_monthly | 500 | 3,000 | -122,033 | 21,642 | 143,675 | assumption |
+| capture_rate | 0.02 | 0.15 | -127,780 | 5,228 | 133,008 | assumption |
+| founder_wage | 30 | 120 | -21,730 | -151,330 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
+| stock_paid_share | 0.005 | 0.03 | -122,020 | 5,085 | 127,105 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
+| founder_hours_month | 20 | 80 | -59,171 | -161,552 | 102,381 | assumption |
+| organic_yield | 22.2 | 288 | -112,897 | -22,958 | 89,939 | assumption |
 
-## open_core @ $10,000/mo (metric: net_economic, base -312,410)
+## open_core @ $10,000/mo (metric: net_economic, base -307,074)
 
 | parameter | low_value | high_value | at_low | at_high | swing | source |
 |---|---|---|---|---|---|---|
-| price_monthly | 500 | 3,000 | -393,589 | 12,306 | 405,895 | assumption |
-| capture_rate | 0.02 | 0.15 | -395,817 | -239,452 | 156,365 | assumption |
-| stock_paid_share | 0.005 | 0.03 | -376,503 | -239,471 | 137,033 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
-| founder_wage | 30 | 120 | -240,842 | -370,442 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| organic_yield | 22.2 | 288 | -351,457 | -244,267 | 107,190 | assumption |
-| freelance_per_word | 0.05 | 0.4 | -255,006 | -360,087 | 105,081 | SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption |
+| price_monthly | 500 | 3,000 | -390,921 | 28,315 | 419,236 | assumption |
+| capture_rate | 0.02 | 0.15 | -407,690 | -68,940 | 338,750 | assumption |
+| stock_paid_share | 0.005 | 0.03 | -390,884 | -69,192 | 321,691 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
+| freelance_per_word | 0.05 | 0.4 | -141,226 | -368,914 | 227,688 | SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption |
+| organic_yield | 22.2 | 288 | -358,488 | -132,959 | 225,529 | assumption |
+| churn_monthly | 0.007 | 0.03 | -391,992 | -189,780 | 202,212 | assumption (informed by SRC-EC-023) |
 
 ## open_source @ $1,000/mo (metric: audience_end, base 4,672)
 
