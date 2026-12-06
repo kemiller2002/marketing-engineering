@@ -29,7 +29,7 @@ Outlier successes are reproduced at high rates by organizations applying the sam
 
 Status `supported`, confidence `medium`, validation `none` (no Echelon experiment has run).
 
-Cumulative-advantage experiments, cascade-prediction ceilings and survivorship in case studies support a large role for luck and timing (EV-BS-020, EV-AR-005, EV-AR-006, EV-CC-044). The same mechanism produced opposite outcomes across cases (EV-CC-034). 'Large share' is not quantified.
+Cumulative-advantage experiments, cascade-prediction ceilings and survivorship in case studies support a large role for luck and timing (EV-BS-020, EV-AR-005, EV-AR-006, EV-CC-044). The same creator-fame mechanism produced opposite outcomes (Feastables vs Prime; EV-CC-022, EV-CC-024). 'Large share' is not quantified.
 
 Adversarial verdict and falsifiers: [`research/adversarial-review/hypothesis-falsification.md`](../../research/adversarial-review/hypothesis-falsification.md).
 
