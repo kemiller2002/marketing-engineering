@@ -1,0 +1,249 @@
+# Workstream G (EC) — marketing economics evidence.
+# EV-EC-001..012: source-reported benchmark claims (vendor samples; see source limitations).
+# EV-EC-020..031: MODEL OUTPUTS from models/economics/ (seed 20261206, 10,000 draws).
+#   Model outputs are consequences of stated assumptions — many inputs are labelled
+#   "assumption" — and are NOT observations or real-world validation.
+
+- id: EV-EC-001
+  claim: "RevenueCat reports 2025 median download-to-paid conversion (day 35) of 2.0% overall, 2.1% for freemium and 10.7% for hard-paywall apps; median revenue per install $0.34 at day 60; median monthly price $8."
+  kind: source-reported-claim
+  sources: [SRC-EC-001]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Vendor sample of apps above volume thresholds; medians; some internal inconsistencies."
+  date_observed: 2026-12-06
+
+- id: EV-EC-002
+  claim: "Platform-sample medians for newsletter free-to-paid conversion are below 1% (beehiiv 0.62%; a 134-publication Substack sample 0.83%, top quartile >=2.85%), well below the frequently repeated 5-10% figure."
+  kind: source-reported-claim
+  sources: [SRC-EC-018, SRC-EC-003, SRC-EC-020]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Both samples are self-selected platform/tool users; Substack sample excludes zero-paid publications."
+  date_observed: 2026-12-06
+
+- id: EV-EC-003
+  claim: "beehiiv reports median monthly paid-newsletter churn ranging from 5.06% (food & drink) to 13.33% (AI) by vertical, with median price $10/month or $100/year."
+  kind: source-reported-claim
+  sources: [SRC-EC-018, SRC-EC-020]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Steady-state 1/churn lifetimes, not cohort curves; single platform."
+  date_observed: 2026-12-06
+
+- id: EV-EC-004
+  claim: "Metadata.io's 2025 B2B sample (153 advertisers) reports median LinkedIn CPC $9.39, CPM $63.19 and cost per lead $202; Facebook CPC $1.95; Google Ads CPC $9.76."
+  kind: source-reported-claim
+  sources: [SRC-EC-006]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Vendor customer sample; medians without dispersion."
+  date_observed: 2026-12-06
+
+- id: EV-EC-005
+  claim: "An agency's B2B SaaS client data implies visitor-to-lead rates of 0.7-2.2% and lead-to-closed-won rates of roughly 1.8-3.7% (product of reported stage rates) depending on channel."
+  kind: source-reported-claim
+  sources: [SRC-EC-007]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Agency client data, undisclosed sample and period; stage definitions vary across sources."
+  date_observed: 2026-12-06
+
+- id: EV-EC-006
+  claim: "At Anthropic list prices (Sonnet 5 $2/$10, Opus 5.5 $4/$20 per million input/output tokens), AI compute for one ~1,200-word content unit is on the order of $0.05-3 under an assumed 100k-input/20k-output token budget — small relative to freelance writing ($60-480 per unit at $0.05-0.40/word) or founder time ($80/h reference)."
+  kind: inference
+  sources: [SRC-EC-004, SRC-EC-010, SRC-EC-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Token budget per unit is an assumption; excludes subscriptions, tooling, review time and quality differences. Says nothing about output quality."
+  date_observed: 2026-12-06
+
+- id: EV-EC-007
+  claim: "BLS reports a May-2025 median wage of $79.70/hour for advertising, promotions and marketing managers."
+  kind: source-reported-claim
+  sources: [SRC-EC-017]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Used only as a reference opportunity cost; founders' true opportunity cost varies widely."
+  date_observed: 2026-12-06
+
+- id: EV-EC-008
+  claim: "Reported freelance content rates span roughly $0.05-0.40 per word (EFA 2026 blog writing $0.25-0.40; a 2025 self-selected survey found about half of writers at $0.05-0.10)."
+  kind: source-reported-claim
+  sources: [SRC-EC-010, SRC-EC-011]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Both known via search summaries; EFA chart PDF not read."
+  date_observed: 2026-12-06
+
+- id: EV-EC-009
+  claim: "Published creator rate cards disagree by an order of magnitude for the same follower tier (e.g. Instagram nano 500-10k followers $20-100/post per IMH via Meltwater vs $500-2,000 per an impact.com US rate card)."
+  kind: source-reported-claim
+  sources: [SRC-EC-009]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "impact.com figure seen only in a search summary (not recorded as a separate source)."
+  date_observed: 2026-12-06
+
+- id: EV-EC-010
+  claim: "An OpenView/Pendo survey of 1,000+ mostly B2B products reports 'good' 6-month account-level free-to-paid conversion of 3-5% for self-serve freemium and 8-12% for free trials."
+  kind: source-reported-claim
+  sources: [SRC-EC-015]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "'Good' thresholds, not medians; survey of growth-oriented companies."
+  date_observed: 2026-12-06
+
+- id: EV-EC-011
+  claim: "Secondary summaries put the 2024 median B2B SaaS CAC payback at roughly 20 months (KeyBanc/Sapphire) and median gross revenue retention near 88% (Benchmarkit)."
+  kind: source-reported-claim
+  sources: [SRC-EC-021, SRC-EC-022]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Primary reports not retrieved."
+  date_observed: 2026-12-06
+
+- id: EV-EC-012
+  claim: "Reported Meta/Facebook CPCs cluster around $0.70-1.92 depending on objective (US link CPC $1.09 in Oct-2026 per Birch via Shopify; WordStream 2025 traffic $0.70, lead $1.92)."
+  kind: source-reported-claim
+  sources: [SRC-EC-008, SRC-EC-027]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "No official Meta benchmark; secondary and vendor figures."
+  date_observed: 2026-12-06
+
+# ------------------------------------------------------------------ model outputs
+
+- id: EV-EC-020
+  claim: "Model output: at cash tiers of $0-1,000/month, valued founder marketing time (base 40 h/month at $79.70 = ~$115k over 36 months) is the dominant cost; for consumer app, DTC, consumer subscription and research-publication models P(36-month founder labour cost > 36-month contribution) is 0.86-0.996 and P(economic payback within 36 months) is <=0.07."
+  kind: model-output
+  sources: [SRC-EC-017, SRC-EC-001, SRC-EC-018]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004, HY-ME-2026-008]
+  confidence: low
+  limitations: "Founder hours/wage are assumptions; for research publications the content is also the product, so counting all writing hours as marketing overstates marketing cost. See models/economics/output/monte_carlo_summary.md."
+  date_observed: 2026-12-06
+
+- id: EV-EC-021
+  claim: "Model output: cash payback is easy at low tiers and misleading — at $100/month P(cash payback within 36 months) is 0.78-1.00 across revenue types while P(economic payback including founder labour) is 0.007-0.05 for consumer types; the cash view hides the founder subsidy."
+  kind: model-output
+  sources: [SRC-EC-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: low
+  limitations: "Organic-yield inputs driving low-tier contribution are unsourced assumptions."
+  date_observed: 2026-12-06
+
+- id: EV-EC-022
+  claim: "Model output (closed form, base inputs): paid-channel LTV/CAC is below 1 for consumer subscription apps (0.27) and paid newsletters (0.21), near 1 for DTC (0.91) and consumer subscriptions (0.97), and above 1 for B2B SaaS (1.45), founder-led professional services (7.9) and open-core (8.7, weakly sourced inputs); higher cash tiers therefore lower 36-month net for consumer models rather than reaching break-even."
+  kind: model-output
+  sources: [SRC-EC-001, SRC-EC-008, SRC-EC-006, SRC-EC-007, SRC-EC-018, SRC-EC-003, SRC-EC-023]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008, HY-ME-2026-002]
+  confidence: low
+  limitations: "Undiscounted, uncapped LTV; joint optimistic/pessimistic envelopes span ~0.01x to >10x, so sign is not robust. See output/paid_unit_economics.md."
+  date_observed: 2026-12-06
+
+- id: EV-EC-023
+  claim: "Model output: at month-6 traffic for tiers <=$1,000/month, detecting a 20% relative lift (alpha 0.05, power 0.8) in bottom-funnel (first purchase/paid) conversion takes 38-128 months for DTC, 112-379 for consumer subscription, 141-500 for a consumer app and >700 for B2B SaaS, professional services, publications and open-core; in 3 months only lifts of ~74% (DTC at $1k) to >1,000% (B2B, publication) are detectable. Top-funnel tests (install, newsletter signup) are feasible in ~2-8 months."
+  kind: model-output
+  sources: [SRC-EC-001, SRC-EC-007, SRC-EC-018]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: medium
+  limitations: "Power arithmetic is standard and verified by simulation; traffic levels are model outputs under assumed organic yields. Sequential/Bayesian designs and pooled priors change the numbers but not the order of magnitude."
+  date_observed: 2026-12-06
+
+- id: EV-EC-024
+  claim: "Model output: with equal hours and budget, AI-assisted production beats traditional production on 36-month net (or adopters) in 72-94% of draws at $0-1,000/month; AI compute is <=2.6% of cash at $1,000/month; the advantage disappears if AI content loses more than ~21-39% of organic yield, and shrinks at $10,000/month (47-78% excluding professional services) where paid spend dominates. No advantage where delivery capacity binds (professional services at $10k)."
+  kind: model-output
+  sources: [SRC-EC-004, SRC-EC-010]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: low
+  limitations: "The AI time-saving multiplier (0.3-0.9) and quality penalty (0-25%) are unsourced assumptions; any favourable reading is conditional on them and is not evidence that AI content performs equivalently. See output/hy004_ai_vs_traditional.csv."
+  date_observed: 2026-12-06
+
+- id: EV-EC-025
+  claim: "Model output: fully-loaded cost per newly captured audience member falls between month 6 and month 36 in 96-100% of draws at $0-1,000/month, but in 0% of draws when referral and evergreen-content mechanisms are switched off; with market saturation, the fall occurs in only 45% (consumer app) to 97% of draws at $10,000/month."
+  kind: model-output
+  sources: [SRC-EC-016]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "Compounding is built in through assumed referral/evergreen parameters; the model cannot test whether those mechanisms exist. See output/hy002_compounding.csv."
+  date_observed: 2026-12-06
+
+- id: EV-EC-026
+  claim: "Model output: marketing for 6 months before a product can be sold yields more paying customers at month 36 in >=94% of draws for most models, but a better 36-month net (including founder labour and pre-launch cash) in only 0-55% of draws (consumer models <=16%), because pre-launch audience decays and pre-launch time is costly."
+  kind: model-output
+  sources: [SRC-EC-016, SRC-EC-019]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-003]
+  confidence: low
+  limitations: "Assumes pre-launch audience converts like any other audience (no intent premium or penalty) and ignores product-discovery value of early audiences. See output/hy003_pre_launch.csv."
+  date_observed: 2026-12-06
+
+- id: EV-EC-027
+  claim: "Model output: a founder-delivered professional-services firm capped at 6 concurrent clients reaches economic payback in ~97% of draws at <=$1,000/month, 42% at $10,000 and 0% at $50,000 — beyond delivery capacity, marketing spend only adds cost."
+  kind: model-output
+  sources: [SRC-EC-024, SRC-EC-002]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: low
+  limitations: "Capacity, price and gross margin are assumptions; founder delivery time is not valued."
+  date_observed: 2026-12-06
+
+- id: EV-EC-028
+  claim: "Model output: across models, the largest one-way sensitivities are founder hours and opportunity wage at <=$1,000/month, and price, capture rate and first conversion at $10,000/month; unsourced organic-yield and content-returns assumptions appear among the top drivers in most models."
+  kind: model-output
+  sources: [SRC-EC-017]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "One-way analysis ignores interactions. See output/tornado.md and failure_regions.csv."
+  date_observed: 2026-12-06
+
+- id: EV-EC-029
+  claim: "Model output: an adoption-only open-source initiative reaches median ~1,400 active adopters at month 36 with $0 cash (p10-p90 ~400-5,000) and ~17,000 at $50,000/month, at a fully-loaded cost of roughly $50-66 per adopter acquired in the base case; capture rate and content-returns exponent dominate."
+  kind: model-output
+  sources: [SRC-EC-006]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: very-low
+  limitations: "Almost all open-source inputs are assumptions; no adoption benchmark was retrieved."
+  date_observed: 2026-12-06
