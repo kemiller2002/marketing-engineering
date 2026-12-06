@@ -164,16 +164,17 @@ def monthly_inputs(p: Mapping, budget: float, software: float, scen: Scenario) -
     else:
         ai_cost, mult, quality = np.zeros_like(content_hours), np.ones_like(content_hours), 1.0
     rest = np.maximum(budget - software - ai_cost, 0.0)
-    shares = np.stack(np.broadcast_arrays(a("alloc_paid"), a("alloc_creator"), a("alloc_freelance")))
+    alloc_sales = np.asarray(p.get("alloc_sales", 0.0), dtype=float)
+    shares = np.stack(np.broadcast_arrays(a("alloc_paid"), a("alloc_creator"), a("alloc_freelance"), alloc_sales))
     shares = shares / np.maximum(shares.sum(axis=0), 1e-12)
-    paid, creator, freelance = rest * shares[0], rest * shares[1], rest * shares[2]
+    paid, creator, freelance, sales = (rest * shares[i] for i in range(4))
     units = (content_hours / (a("hours_per_unit_manual") * mult)
              + freelance / (a("freelance_per_word") * a("words_per_unit")))
     return dict(
         software=software, ai_cost=ai_cost, units=units, quality=quality,
         paid_visits=paid / a("cpc"),
         creator_visits=creator / a("creator_cost_per_1k") * 1000.0 * a("creator_follower_to_visit"),
-        sales_hours=a("founder_hours_month") - content_hours,
+        sales_hours=a("founder_hours_month") - content_hours + sales / a("sales_hour_cost"),
         labour=a("founder_hours_month") * a("founder_wage"),
     )
 

@@ -54,6 +54,8 @@ global:
     words_per_unit: {dist: fixed, value: 1200, source: assumption}
     ai_quality_penalty: {dist: triangular, low: 0.0, mode: 0.05, high: 0.25, source: assumption,
       note: "Fractional reduction of organic yield for AI-assisted content (trust/quality). Only applied when AI-native."}
+    sales_hour_cost: {dist: triangular, low: 40, mode: 60, high: 100, source: assumption,
+      note: "Cost per bought hour of contract sales/onboarding capacity (only types with alloc_sales > 0)."}
     creator_cost_per_1k: {dist: triangular, low: 2, mode: 10, high: 40,
       source: "assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)",
       note: "Creator fee per 1,000 followers per sponsored post."}
@@ -158,9 +160,11 @@ types:
         source: "assumption (informed by SRC-EC-028: ~95-day average SQL->closed-won, via secondary citation of Dreamdata)"}
       hours_per_customer: {dist: triangular, low: 5, mode: 15, high: 40, source: assumption}
       capacity: {dist: fixed, value: .inf, source: assumption}
-      alloc_paid: {dist: fixed, value: 0.70, source: assumption}
+      alloc_paid: {dist: fixed, value: 0.50, source: assumption}
       alloc_creator: {dist: fixed, value: 0.05, source: assumption}
-      alloc_freelance: {dist: fixed, value: 0.25, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.20, source: assumption}
+      alloc_sales: {dist: fixed, value: 0.25, source: assumption,
+        note: "Cash share buying contract sales capacity (founder alone caps deals at ~1/month)."}
 
   professional_services:
     label: "Professional services (founder-delivered retainer)"
@@ -304,4 +308,5 @@ types:
       capacity: {dist: fixed, value: .inf, source: assumption}
       alloc_paid: {dist: fixed, value: 0.20, source: assumption}
       alloc_creator: {dist: fixed, value: 0.15, source: assumption}
-      alloc_freelance: {dist: fixed, value: 0.65, source: assumption}
+      alloc_freelance: {dist: fixed, value: 0.50, source: assumption}
+      alloc_sales: {dist: fixed, value: 0.15, source: assumption}
