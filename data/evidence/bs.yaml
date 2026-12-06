@@ -1,0 +1,734 @@
+# Workstream D (behavioral science) evidence. See research/behavioral-science/literature-review.md.
+- id: EV-BS-001
+  claim: 'Choice overload is not a general effect: a meta-analysis of 50 experiments (N=5,036) found a mean effect
+    of virtually zero with large between-study variance and no identified sufficient conditions.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-001
+  - SRC-BS-003
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Mostly lab/field experiments with consumer goods; heterogeneity means it can occur in specific settings.
+  date_observed: '2026-12-06'
+- id: EV-BS-002
+  claim: 'Choice overload is conditional: a meta-analysis of 99 observations (N=7,202) found reliable moderators
+    - choice-set complexity, decision-task difficulty, preference uncertainty and decision goal.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-002
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Lab-dominated; corrigendum published; moderators identified post hoc across studies.
+  date_observed: '2026-12-06'
+- id: EV-BS-003
+  claim: 'Ego depletion (''decision fatigue'' via a limited self-control resource) failed preregistered multi-lab
+    replication: d=0.04, 95% CI [-0.07, 0.15] across 23 labs (N=2,141); a proponent-led 36-lab test (N=3,531) found
+    confirmatory d=0.06 (ns).'
+  kind: literature-finding
+  sources:
+  - SRC-BS-004
+  - SRC-BS-005
+  - SRC-BS-007
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Tests specific lab paradigms; does not show fatigue never affects decisions in the field.
+  date_observed: '2026-12-06'
+- id: EV-BS-004
+  claim: The earlier meta-analytic support for ego depletion (83 studies, significant effect) is not reliable evidence
+    because bias-corrected meta-analytic tests find very little evidence for the depletion effect.
+  kind: literature-finding
+  sources:
+  - SRC-BS-006
+  - SRC-BS-007
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: 'Disagreement preserved: Hagger 2010 reported a medium effect; corrections dispute it.'
+  date_observed: '2026-12-06'
+- id: EV-BS-005
+  claim: 'Habit formation in a real-world study took highly variable time: 18 to 254 days to reach 95% of asymptotic
+    automaticity; consistency of performance in a stable context predicted fit; missing one occasion did not materially
+    affect the process.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-008
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: 96 volunteers (82 analysable; model fitted well for 39); self-chosen health behaviours; self-report.
+    The popular '21 days' and a single '66 days' figure are oversimplifications - the latter is a summary statistic
+    of a wide distribution (66-day median from recall, not retrieved).
+  date_observed: '2026-12-06'
+- id: EV-BS-006
+  claim: Habits are context-cued responses that form through repetition during goal pursuit and then operate as
+    an efficient default, partially independent of current intentions; interventions to change consumer behaviour
+    work better by altering contexts/cues than by information alone.
+  kind: literature-finding
+  sources:
+  - SRC-BS-010
+  - SRC-BS-009
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Narrative reviews; much evidence is from health behaviours.
+  date_observed: '2026-12-06'
+- id: EV-BS-007
+  claim: Repeated exposure increases liking, but the meta-analytic dose-response is an inverted U (positive slope,
+    negative quadratic) across 268 curve estimates; liking eventually declines with too many exposures.
+  kind: literature-finding
+  sources:
+  - SRC-BS-012
+  - SRC-BS-013
+  - SRC-BS-011
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Lab stimuli (mostly visual); Bornstein 1989 effect sizes were not retrieved this session.
+  date_observed: '2026-12-06'
+- id: EV-BS-008
+  claim: Repetition increases perceived truth of statements (illusory truth effect), established by a meta-analysis
+    of 51 studies; explained by processing fluency.
+  kind: literature-finding
+  sources:
+  - SRC-BS-049
+  - SRC-BS-047
+  - SRC-BS-048
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Trivia statements; ethically relevant because repetition raises belief independent of accuracy.
+  date_observed: '2026-12-06'
+- id: EV-BS-009
+  claim: In forced-exposure experiments, ad attitude peaks at roughly ten exposures while recall rises roughly linearly
+    through at least eight exposures; spacing enhances attitude effects and repetition effects decay over time.
+  kind: literature-finding
+  sources:
+  - SRC-BS-025
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Experimental settings with attention guaranteed; does not identify a sales-optimal frequency and
+    does not support a universal 'rule of 7'.
+  date_observed: '2026-12-06'
+- id: EV-BS-010
+  claim: 'Narratives have a small persuasive effect: meta-analytic r=.17 (beliefs, k=37), .19 (attitudes, k=40),
+    .17 (intentions, k=28), .23 (behaviours, k=5), with unidentified moderators.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-016
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Behaviour estimate rests on 5 studies; mostly non-commercial messages.
+  date_observed: '2026-12-06'
+- id: EV-BS-011
+  claim: Narrative transportation is an established construct with a meta-analysed antecedent/consequence model
+    (132 effect sizes from 76 articles) in consumer research.
+  kind: literature-finding
+  sources:
+  - SRC-BS-014
+  - SRC-BS-015
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Pooled effect sizes not retrieved this session; outcomes mostly attitudes/intentions.
+  date_observed: '2026-12-06'
+- id: EV-BS-012
+  claim: 'Measuring advertising returns is statistically difficult even with large RCTs: across 25 field experiments
+    the median ROI confidence interval exceeded 100 percentage points, and informative experiments can require more
+    than 10 million person-weeks; selection bias cripples observational methods.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-017
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-001
+  confidence: high
+  limitations: Large-retailer digital display campaigns; smaller firms face worse power, which bounds how 'engineerable'
+    marketing can be.
+  date_observed: '2026-12-06'
+- id: EV-BS-013
+  claim: At eBay, brand-keyword search ads had no measurable short-term benefit, and non-brand search returns were
+    a fraction of non-experimental estimates and negative on average because ads mostly reached frequent users who
+    would have bought anyway.
+  kind: literature-finding
+  sources:
+  - SRC-BS-018
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Single, highly known brand; effects were positive for new/infrequent users.
+  date_observed: '2026-12-06'
+- id: EV-BS-014
+  claim: 'In big Facebook field experiments, observational methods (even with rich covariates) often failed to recover
+    RCT lift and tended to overstate it - one cited example: 416% observational vs ~77% experimental lift.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-019
+  - SRC-BS-020
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Example figure from a university summary of an earlier version; platform-affiliated co-authors.
+  date_observed: '2026-12-06'
+- id: EV-BS-015
+  claim: 'Experimental measurement can be made cheaper and more precise: ''ghost ads'' methodology recovered a retargeting
+    lift of +17.2% site visits and +10.5% purchases for one retailer.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-021
+  supports:
+  - HY-ME-2026-001
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: One campaign; methodology requires platform cooperation.
+  date_observed: '2026-12-06'
+- id: EV-BS-016
+  claim: Across 288 CPG brands, TV advertising elasticities were substantially smaller than prior literature with
+    many insignificant or negative estimates; marginal ROI was negative for more than 80% of brands and the overall
+    schedule ROI positive for only about one third.
+  kind: literature-finding
+  sources:
+  - SRC-BS-022
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Quasi-experimental observational design; US CPG TV only; implies over-investment, not that advertising
+    never works.
+  date_observed: '2026-12-06'
+- id: EV-BS-017
+  claim: Brand advertising elasticities average about .12 short-term and .24 long-term (meta-analysis of 751/402
+    elasticities) and have declined over time; higher for durables and early life-cycle stages.
+  kind: literature-finding
+  sources:
+  - SRC-BS-024
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-013
+  confidence: high
+  limitations: Mostly observational source studies; average hides wide dispersion.
+  date_observed: '2026-12-06'
+- id: EV-BS-018
+  claim: In 389 split-cable TV experiments, increasing ad weight relative to competitors did not increase sales
+    in general, and standard recall and persuasion copy-test scores were not strongly related to sales effectiveness;
+    changes in brand/copy/media strategy mattered more in some conditions.
+  kind: literature-finding
+  sources:
+  - SRC-BS-023
+  supports:
+  - HY-ME-2026-013
+  - HY-ME-2026-006
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: 1990s US packaged goods; still the best large-scale evidence that ad-memory metrics do not equal
+    sales effect.
+  date_observed: '2026-12-06'
+- id: EV-BS-019
+  claim: Advertising creativity has robust positive effects on ad and brand reactions (878 effect sizes), requiring
+    both originality and appropriateness; effects are stronger for high-involvement products.
+  kind: literature-finding
+  sources:
+  - SRC-BS-026
+  supports:
+  - HY-ME-2026-006
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Outcomes mostly attitudinal, not sales; shows creative quality matters but not that it can be produced
+    by formula.
+  date_observed: '2026-12-06'
+- id: EV-BS-020
+  claim: In an artificial music market (N=14,341), social influence increased both inequality and unpredictability
+    of success; quality only partly determined outcomes - the best rarely did poorly, the worst rarely did well,
+    but anything else was possible.
+  kind: literature-finding
+  sources:
+  - SRC-BS-027
+  supports:
+  - HY-ME-2026-007
+  - HY-ME-2026-006
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Artificial market of unknown songs; generalises to cultural products with strong social signals.
+  date_observed: '2026-12-06'
+- id: EV-BS-021
+  claim: 'Social proof via descriptive norms is not reliably superior to a standard appeal: the hotel towel-reuse
+    descriptive-norm advantage (Goldstein et al. 2008) did not replicate in two German hotels (N=724, N=204), although
+    any message beat no message.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-050
+  - SRC-BS-051
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Two small field replications vs two original field studies; cultural differences possible. Treat
+    'provincial norm' claims as contested.
+  date_observed: '2026-12-06'
+- id: EV-BS-022
+  claim: Social influence (popularity information) causally shifts choices in markets of experience goods while
+    amplifying cumulative advantage.
+  kind: literature-finding
+  sources:
+  - SRC-BS-027
+  supports:
+  - HY-ME-2026-007
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Download choice in a lab-like web market.
+  date_observed: '2026-12-06'
+- id: EV-BS-023
+  claim: 'Scarcity cues increase purchase intentions on average (meta-analysis of 416 effect sizes, 131 studies),
+    with effectiveness depending on scarcity type: demand-based for utilitarian, supply-based for experiences, time-based
+    for high-involvement products.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-053
+  - SRC-BS-052
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Purchase intentions, not purchases; mostly hypothetical scenarios; publication-bias handling not
+    checked. Fake scarcity is illegal/deceptive regardless (see EV-BS-033).
+  date_observed: '2026-12-06'
+- id: EV-BS-024
+  claim: 'Small vs. large brands: smaller brands typically have far fewer buyers who also buy slightly less often
+    (''double jeopardy''), a widely replicated empirical regularity across categories.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-064
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-007
+  confidence: high
+  limitations: Descriptive regularity of stationary markets; it does not by itself show that 'mental availability'
+    building causes growth.
+  date_observed: '2026-12-06'
+- id: EV-BS-025
+  claim: Ehrenberg-Bass prescriptions (build mental availability via distinctive brand assets and broad reach; '95-5'
+    B2B in-market claim) are widely cited but were not retrieved this session; their causal claims rest largely
+    on descriptive regularities and are disputed by other schools.
+  kind: literature-finding
+  sources:
+  - SRC-BS-077
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: Unverified recall; recorded only to flag that these should be treated as plausible but not established
+    causal laws.
+  date_observed: '2026-12-06'
+- id: EV-BS-026
+  claim: 'Eye-tracking of 1,363 print ads (>3,600 consumers): pictorials best capture attention regardless of size,
+    text captures attention in proportion to its size, and the brand element best transfers attention to other elements.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-063
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Print; attention capture only, not memory or sales.
+  date_observed: '2026-12-06'
+- id: EV-BS-027
+  claim: In internet video ads, surprise concentrates attention and joy retains viewers (lower zapping); different
+    emotion dynamics drive attention capture vs viewer retention.
+  kind: literature-finding
+  sources:
+  - SRC-BS-062
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Lab study; retention outcome only. Shows capture and retention are distinct outcomes with distinct
+    drivers.
+  date_observed: '2026-12-06'
+- id: EV-BS-028
+  claim: Curiosity (information-gap) increases willingness to pay time/tokens for answers and improves memory for
+    surprising information; a curiosity-generating web ad strategy improved focused attention, learning and comprehension
+    relative to detailed information.
+  kind: literature-finding
+  sources:
+  - SRC-BS-036
+  - SRC-BS-037
+  - SRC-BS-035
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Small samples, trivia and simulated web environments; no sales outcomes; 'clickbait' gaps that are
+    not resolved honestly may harm trust (untested here).
+  date_observed: '2026-12-06'
+- id: EV-BS-029
+  claim: Spacing of exposures (distributed practice) robustly improves retention relative to massed presentation,
+    with optimal spacing increasing with retention interval (839 assessments, 317 experiments).
+  kind: literature-finding
+  sources:
+  - SRC-BS-066
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Verbal learning; transfer to advertising is consistent with SRC-BS-025's spacing finding but is an
+    inference.
+  date_observed: '2026-12-06'
+- id: EV-BS-030
+  claim: 'Behavioural/social priming effects are fragile: Many Labs found flag and currency priming did not replicate;
+    Many Labs 2 found 54% of 28 effects replicated with median d shrinking from 0.60 to 0.15; the elderly-walking
+    priming effect appeared only when experimenters expected it; OSC found 36% significant replications.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-042
+  - SRC-BS-043
+  - SRC-BS-044
+  - SRC-BS-045
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-001
+  confidence: high
+  limitations: Replication failures concern specific effects; semantic/repetition priming in memory research is
+    not implicated.
+  date_observed: '2026-12-06'
+- id: EV-BS-031
+  claim: A meta-analysis of word-prime-to-behaviour studies reports a small average effect (d~0.35), contrasting
+    with direct-replication failures; the discrepancy is unresolved and the meta-analytic estimate likely overstates
+    real-world effects.
+  kind: literature-finding
+  sources:
+  - SRC-BS-046
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: Meta-analysis vs replication disagreement preserved; the 'likely overstates' part is inference.
+  date_observed: '2026-12-06'
+- id: EV-BS-032
+  claim: 'Dark patterns are common in e-commerce: a crawl of ~53K product pages on ~11K shopping sites found 1,818
+    instances (15 types, 7 categories), 183 sites using outright deceptive practices and 22 third-party vendors
+    selling them turnkey.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-028
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Lower bound (text-detectable patterns only), 2019.
+  date_observed: '2026-12-06'
+- id: EV-BS-033
+  claim: 'Dark patterns are effective in the short term: mild dark patterns more than doubled sign-up for a dubious
+    service vs control, aggressive ones nearly quadrupled it; aggressive versions produced backlash, mild ones did
+    not, and less-educated subjects were more susceptible.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-030
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Online experiment with a hypothetical service; effectiveness makes them a regulatory and ethical,
+    not merely a performance, question.
+  date_observed: '2026-12-06'
+- id: EV-BS-034
+  claim: The FTC (Sept 2022) identified four common dark-pattern families - disguised ads/fake countdown timers,
+    hard-to-cancel subscriptions, buried terms and junk fees, and tricking users into sharing data - and stated
+    it will take action against them.
+  kind: source-reported-claim
+  sources:
+  - SRC-BS-031
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Press release; staff report itself not retrieved; US law applies via FTC Act Section 5 and specific
+    statutes.
+  date_observed: '2026-12-06'
+- id: EV-BS-035
+  claim: The EU DSA Article 25 prohibits online platforms from designing interfaces that deceive, manipulate or
+    materially distort users' ability to make free and informed decisions, except practices already covered by the
+    UCPD or GDPR; the UCPD blacklist includes false limited-availability claims.
+  kind: source-reported-claim
+  sources:
+  - SRC-BS-032
+  - SRC-BS-033
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: Unverified recall - EUR-Lex retrieval failed. Verify before relying. Not legal advice.
+  date_observed: '2026-12-06'
+- id: EV-BS-036
+  claim: 'Consumers develop persuasion knowledge: recognising a tactic as a persuasion attempt changes how they
+    interpret the message and the marketer, so tactics that are detected can reduce trust.'
+  kind: literature-finding
+  sources:
+  - SRC-BS-034
+  supports:
+  - HY-ME-2026-015
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Conceptual model; the link to AI-disclosure effects is an inference.
+  date_observed: '2026-12-06'
+- id: EV-BS-037
+  claim: Labeling news headlines as AI-generated lowers their perceived accuracy and sharing intentions even when
+    true or human-made (preregistered, N=4,976), though the effect is about three times smaller than labeling them
+    false; AI-written headlines were rated less accurate than human ones (N=4,034).
+  kind: literature-finding
+  sources:
+  - SRC-BS-067
+  - SRC-BS-068
+  supports:
+  - HY-ME-2026-015
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: News headlines, not marketing content; accuracy/sharing rather than purchase.
+  date_observed: '2026-12-06'
+- id: EV-BS-038
+  claim: For advertising and persuasive content, GPT-4-generated content was perceived as higher quality than human-expert
+    content; revealing the source reduced but did not reverse the gap, driven by human favoritism rather than AI
+    aversion.
+  kind: literature-finding
+  sources:
+  - SRC-BS-069
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-015
+  confidence: high
+  limitations: Perceived quality ratings, not trust in the brand or sales; one study with one consulting partner.
+  date_observed: '2026-12-06'
+- id: EV-BS-039
+  claim: Trust is conceptualised as willingness to be vulnerable based on perceived ability, benevolence and integrity;
+    in relationship marketing, commitment and trust mediate relational outcomes.
+  kind: literature-finding
+  sources:
+  - SRC-BS-056
+  - SRC-BS-057
+  supports:
+  - HY-ME-2026-006
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Conceptual and cross-sectional; trust develops through repeated interactions, which is why it resists
+    fast standardisation (inference).
+  date_observed: '2026-12-06'
+- id: EV-BS-040
+  claim: Perceived risk increases intended risk-handling activity (search, guarantees, reliance on brands/retailers),
+    especially once risk exceeds an individual's acceptable level.
+  kind: literature-finding
+  sources:
+  - SRC-BS-058
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Single setting, intentions.
+  date_observed: '2026-12-06'
+- id: EV-BS-041
+  claim: Consumers frequently construct preferences at the point of decision using contingent strategies rather
+    than retrieving stable preferences.
+  kind: literature-finding
+  sources:
+  - SRC-BS-059
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Review; implies context/presentation effects are real but bounded.
+  date_observed: '2026-12-06'
+- id: EV-BS-042
+  claim: Organisational purchases are made by multi-person buying centres whose structure and interaction vary by
+    purchase type (e.g. capital equipment vs services).
+  kind: literature-finding
+  sources:
+  - SRC-BS-060
+  - SRC-BS-061
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Dated (1972, 1981); contemporary numerical claims from Gartner/CEB were not retrieved and are treated
+    as unverified vendor claims (SRC-BS-078).
+  date_observed: '2026-12-06'
+- id: EV-BS-043
+  claim: Brand communities show shared consciousness, rituals/traditions and moral responsibility; identification
+    with a community increases engagement but also creates normative pressure and reactance.
+  kind: literature-finding
+  sources:
+  - SRC-BS-054
+  - SRC-BS-055
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Ethnography of surviving communities plus one correlational survey; survivorship in which communities
+    are studied.
+  date_observed: '2026-12-06'
+- id: EV-BS-044
+  claim: New-product adoption timing can be described by innovation (external) and imitation (internal, number of
+    prior adopters) coefficients, giving good fits to historical durable-goods sales peaks.
+  kind: literature-finding
+  sources:
+  - SRC-BS-038
+  - SRC-BS-039
+  - SRC-BS-040
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-007
+  confidence: medium
+  limitations: Fitted after the fact to successful products; parameters are hard to forecast before launch. Coefficient
+    values not retrieved this session.
+  date_observed: '2026-12-06'
+- id: EV-BS-045
+  claim: With network externalities, the value of a product to each user rises with the number of users, producing
+    tipping and path dependence in competition.
+  kind: literature-finding
+  sources:
+  - SRC-BS-041
+  supports:
+  - HY-ME-2026-007
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Theoretical; metadata-only retrieval.
+  date_observed: '2026-12-06'
+- id: EV-BS-046
+  claim: 'The popular ''humans have an 8-second attention span, shorter than a goldfish'' claim has no traceable
+    scientific source: it entered a 2015 Microsoft Canada report via ''Statistic Brain'', whose cited sources could
+    not locate it; attention researchers say attention is task-dependent and basic measures have been stable.'
+  kind: source-reported-claim
+  sources:
+  - SRC-BS-072
+  - SRC-BS-070
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Journalism (WSJ, BBC) read via reprint; Bradbury shows even the '10-15 minute lecture attention'
+    figure lacks primary support.
+  date_observed: '2026-12-06'
+- id: EV-BS-047
+  claim: The '93% of communication is nonverbal (7-38-55)' claim derives from two 1967 studies with serious methodological
+    limitations and is widely misapplied.
+  kind: literature-finding
+  sources:
+  - SRC-BS-071
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: Original Mehrabian studies not retrieved this session.
+  date_observed: '2026-12-06'
+- id: EV-BS-048
+  claim: 'Inference: the outcomes ''attention captured'', ''attention retained'', ''remembered'', ''trusted'' and
+    ''purchased'' have distinct drivers and weak measured links: attention capture and retention have different
+    emotional drivers (EV-BS-027), recall/persuasion copy-test scores did not strongly predict sales (EV-BS-018),
+    click/exposure-based observational attribution overstates lift (EV-BS-013, EV-BS-014), and attitude and recall
+    follow different repetition curves (EV-BS-009).'
+  kind: inference
+  sources:
+  - SRC-BS-062
+  - SRC-BS-023
+  - SRC-BS-018
+  - SRC-BS-019
+  - SRC-BS-025
+  supports:
+  - HY-ME-2026-013
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Synthesis across heterogeneous studies; no single study measures all five outcomes.
+  date_observed: '2026-12-06'
+- id: EV-BS-049
+  claim: 'Inference: because most famous lab effects used in marketing folklore (priming, ego depletion, choice
+    overload, provincial norms) shrank or failed under replication, behavioural-science claims cannot be imported
+    as engineering constants; they must be treated as hypotheses tested in context.'
+  kind: inference
+  sources:
+  - SRC-BS-042
+  - SRC-BS-044
+  - SRC-BS-004
+  - SRC-BS-001
+  - SRC-BS-051
+  supports: []
+  contradicts: []
+  qualifies:
+  - HY-ME-2026-001
+  confidence: medium
+  limitations: Robust findings (repetition/spacing/truth effect, double jeopardy, measurement difficulty) remain
+    usable.
+  date_observed: '2026-12-06'
+- id: EV-BS-050
+  claim: 'Inference: manipulation can be distinguished from persuasion by whether influence works through the target''s
+    capacity for informed choice (persuasion) or bypasses/exploits it - often hidden, careless of the target''s
+    interests, or deceptive (manipulation).'
+  kind: inference
+  sources:
+  - SRC-BS-073
+  - SRC-BS-074
+  - SRC-BS-029
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: Philosophical literature disagrees on whether hiddenness is necessary (Klenk argues not).
+  date_observed: '2026-12-06'
+- id: EV-BS-051
+  claim: Claims that '95% of purchase decisions are subconscious' trace to a book (Zaltman 2003) and lack a retrievable
+    empirical basis.
+  kind: source-reported-claim
+  sources:
+  - SRC-BS-076
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: Unverified recall; the claim is unfalsifiable as usually stated.
+  date_observed: '2026-12-06'
+- id: EV-BS-052
+  claim: Identity-based consumer behaviour (choosing products consistent with salient identities) is an established
+    review topic in marketing.
+  kind: literature-finding
+  sources:
+  - SRC-BS-065
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: Metadata only; content not read this session.
+  date_observed: '2026-12-06'

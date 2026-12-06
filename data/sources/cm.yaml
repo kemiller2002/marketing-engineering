@@ -1,0 +1,548 @@
+# Workstream J — causal measurement (CM). Sources retrieved 2026-12-06 unless noted.
+# "verified-secondary" here means: abstract / publisher, institutional or index page read
+# this session, full text not read. "verified-primary": original full text (or the
+# original artifact itself) read this session.
+
+- id: SRC-CM-001
+  title: "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook"
+  url: https://pubsonline.informs.org/doi/10.1287/mksc.2018.1135
+  author: "Brett R. Gordon; Florian Zettelmeyer; Neha Bhargava; Dan Chapsky"
+  publisher: Marketing Science 38(2):193-225
+  published: 2019
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Two authors were Facebook employees; data supplied by Facebook (which benefits from advocating RCT products)."
+  limitations: "Read: Kellogg abstract page and INFORMS news release (2019-03-20). 15 large-advertiser experiments; magnitudes of observational bias not taken from full text."
+  workstreams: [CM]
+
+- id: SRC-CM-002
+  title: "How measurable is online advertising? (INFORMS news release on Gordon et al.)"
+  url: https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/How-measurable-is-online-advertising
+  author: INFORMS
+  publisher: INFORMS
+  published: 2019-03-20
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Publisher press release for its own journal article."
+  limitations: "States observational methods generally overestimate and sometimes underestimate; no magnitudes."
+  workstreams: [CM]
+
+- id: SRC-CM-003
+  title: "Ghost Ads: Improving the Economics of Measuring Online Ad Effectiveness"
+  url: https://www.kellogg.northwestern.edu/faculty/research/detail/2017/ghost-ads-improving-the-economics-of-measuring-online-ad
+  author: "Garrett A. Johnson; Randall A. Lewis; Elmar I. Nubbemeyer"
+  publisher: Journal of Marketing Research 54(6)
+  published: 2017-12
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Authors had industry (ad platform) affiliations at time of research."
+  limitations: "Abstract-level read via Kellogg/AMA/MSI listings. Method requires ad-platform implementation; not directly available to small advertisers."
+  workstreams: [CM]
+
+- id: SRC-CM-004
+  title: "The Unfavorable Economics of Measuring the Returns to Advertising"
+  url: https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html
+  author: "Randall A. Lewis; Justin M. Rao"
+  publisher: Quarterly Journal of Economics 130(4):1941-1973
+  published: 2015
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Authors worked at Yahoo!/Microsoft research when experiments were run."
+  limitations: "Abstract-level read (RePEc). 25 large-advertiser display experiments (~$2.8M spend)."
+  workstreams: [CM]
+
+- id: SRC-CM-005
+  title: "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment"
+  url: https://www.nber.org/papers/w20171
+  author: "Thomas Blake; Chris Nosko; Steven Tadelis"
+  publisher: Econometrica 83(1):155-174
+  published: 2015
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Conducted with/at eBay."
+  limitations: "Abstract-level read (NBER/RePEc). Single large, well-known brand; brand-keyword result may not generalize to unknown small brands."
+  workstreams: [CM]
+
+- id: SRC-CM-006
+  title: "TV Advertising Effectiveness and Profitability: Generalizable Results from 288 Brands"
+  url: https://econometricsociety.org/publications/econometrica/2021/07/01/tv-advertising-effectiveness-and-profitability-generalizable
+  author: "Bradley T. Shapiro; Günter J. Hitsch; Anna E. Tuchman"
+  publisher: Econometrica 89(4):1855-1879
+  published: 2021
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Abstract/Kellogg summary read. Established CPG brands, observational (quasi-experimental) design; Kellogg Insight notes results may not apply to newer brands."
+  workstreams: [CM]
+
+- id: SRC-CM-007
+  title: "Do Targeted Discount Offers Serve as Advertising? Evidence from 70 Field Experiments"
+  url: https://pubsonline.informs.org/doi/10.1287/mnsc.2016.2450
+  author: "Navdeep S. Sahni; Dan Zou; Pradeep K. Chintagunta"
+  publisher: Management Science 63(8):2688-2705
+  published: 2017-08
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Data from a cooperating ticket-resale platform."
+  limitations: "Abstract-level read. Single platform; emailed discount offers, not editorial newsletters."
+  workstreams: [CM]
+
+- id: SRC-CM-008
+  title: "Always Valid Inference: Bringing Sequential Analysis to A/B Testing (arXiv 1512.04922); published as 'Always Valid Inference: Continuous Monitoring of A/B Tests', Operations Research (2021)"
+  url: https://arxiv.org/abs/1512.04922
+  author: "Ramesh Johari; Pete Koomen; Leonid Pekelis; David Walsh"
+  publisher: arXiv / Operations Research
+  published: 2015-12-15
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Implemented in Optimizely's commercial platform; some authors affiliated."
+  limitations: "Read arXiv full text (ar5iv). mSPRT efficiency results are asymptotic; mixing-distribution choice matters."
+  workstreams: [CM]
+
+- id: SRC-CM-009
+  title: "Test & Roll: Profit-Maximizing A/B Tests"
+  url: https://arxiv.org/abs/1811.00457
+  author: "Elea McDonnell Feit; Ron Berman"
+  publisher: Marketing Science 38(6):1038-1058
+  published: 2019
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Read arXiv full text. Normal-normal model with known response variance; priors must be estimated from past tests, which small organizations often lack."
+  workstreams: [CM]
+
+- id: SRC-CM-010
+  title: "Time-uniform, nonparametric, nonasymptotic confidence sequences"
+  url: https://arxiv.org/abs/1810.08240
+  author: "Steven R. Howard; Aaditya Ramdas; Jon McAuliffe; Jasjeet Sekhon"
+  publisher: arXiv (later Annals of Statistics; not verified this session)
+  published: 2018-10-18
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Abstract read via arXiv API."
+  workstreams: [CM]
+
+- id: SRC-CM-011
+  title: "Measuring Ad Effectiveness Using Geo Experiments"
+  url: https://research.google/pubs/measuring-ad-effectiveness-using-geo-experiments/
+  author: "Jon Vaver; Jim Koehler"
+  publisher: Google
+  published: 2011
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Google, an ad seller."
+  limitations: "Abstract-level read. Technical report, not peer reviewed."
+  workstreams: [CM]
+
+- id: SRC-CM-012
+  title: "Estimating Ad Effectiveness using Geo Experiments in a Time-Based Regression Framework"
+  url: https://research.google/pubs/estimating-ad-effectiveness-using-geo-experiments-in-a-time-based-regression-framework/
+  author: "Peng Wang; Jon Vaver"
+  publisher: Google
+  published: 2017
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Google."
+  limitations: "Abstract-level read; motivates TBR for settings with few geographic units."
+  workstreams: [CM]
+
+- id: SRC-CM-013
+  title: "Using Synthetic Controls: Feasibility, Data Requirements, and Methodological Aspects"
+  url: https://ideas.repec.org/a/aea/jeclit/v59y2021i2p391-425.html
+  author: "Alberto Abadie"
+  publisher: Journal of Economic Literature 59(2):391-425
+  published: 2021
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: A
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Abstract-level read; specific feasibility conditions not extracted from full text."
+  workstreams: [CM]
+
+- id: SRC-CM-014
+  title: "Synthetic Difference in Differences"
+  url: https://arxiv.org/abs/1812.09970
+  author: "Dmitry Arkhangelsky; Susan Athey; David A. Hirshberg; Guido W. Imbens; Stefan Wager"
+  publisher: arXiv (published American Economic Review 2021 — not verified this session)
+  published: 2018-12-24
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Abstract read via arXiv API."
+  workstreams: [CM]
+
+- id: SRC-CM-015
+  title: "Discrete sequential boundaries for clinical trials"
+  url: https://doi.org/10.2307/2336502
+  author: "K. K. Gordon Lan; David L. DeMets"
+  publisher: Biometrika 70(3):659-663
+  published: 1983
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Abstract and secondary software documentation read; spending-function formulas implemented in models/measurement are the standard OBF-type and Pocock-type forms."
+  workstreams: [CM]
+
+- id: SRC-CM-016
+  title: "What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature"
+  url: https://arxiv.org/abs/2201.01194
+  author: "Jonathan Roth; Pedro H. C. Sant'Anna; Alyssa Bilinski; John Poe"
+  publisher: arXiv (published Journal of Econometrics 2023 — not verified this session)
+  published: 2022-01-04
+  accessed: 2026-12-06
+  source_type: systematic-review
+  independence: independent
+  quality: A
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Abstract read; narrative synthesis rather than formal systematic review."
+  workstreams: [CM]
+
+- id: SRC-CM-017
+  title: "Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors"
+  url: https://sites.stat.columbia.edu/gelman/research/published/PPS551642_REV2.pdf
+  author: "Andrew Gelman; John Carlin"
+  publisher: Perspectives on Psychological Science 9(6)
+  published: 2014
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "None."
+  limitations: "Abstract/secondary summaries read; retrodesign logic re-implemented in models/measurement.type_s_m."
+  workstreams: [CM]
+
+- id: SRC-CM-018
+  title: "A/B Testing with Fat Tails"
+  url: https://www.journals.uchicago.edu/doi/10.1086/710607
+  author: "Eduardo M. Azevedo; Alex Deng; José Luis Montiel Olea; Justin Rao; E. Glen Weyl"
+  publisher: Journal of Political Economy 128(12)
+  published: 2020
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Empirical data from Microsoft Bing; some authors affiliated."
+  limitations: "Abstract-level read."
+  workstreams: [CM]
+
+- id: SRC-CM-019
+  title: "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data (CUPED)"
+  url: https://exp-platform.com/cuped/
+  author: "Alex Deng; Ya Xu; Ron Kohavi; Toby Walker"
+  publisher: WSDM 2013 (ACM), pp. 123-132
+  published: 2013-02
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "Microsoft authors."
+  limitations: "Abstract-level read."
+  workstreams: [CM]
+
+- id: SRC-CM-020
+  title: "Focusing on the Long-term: It's Good for Users and Business"
+  url: https://research.google/pubs/focus-on-the-long-term-its-better-for-users-and-business/
+  author: "Henning Hohnhold; Deirdre O'Brien; Diane Tang"
+  publisher: KDD 2015, pp. 1849-1858
+  published: 2015
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Google authors and data."
+  limitations: "Abstract/secondary summary read."
+  workstreams: [CM]
+
+- id: SRC-CM-021
+  title: "Novelty and Primacy: A Long-Term Estimator for Online Experiments"
+  url: https://arxiv.org/abs/2102.12893
+  author: "Soheil Sadeghi; Somit Gupta; Stefan Gramatovici; Jiannan Lu; Hao Ai; Ruhan Zhang"
+  publisher: arXiv
+  published: 2021-02-18
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Microsoft authors."
+  limitations: "Abstract read via arXiv API."
+  workstreams: [CM]
+
+- id: SRC-CM-022
+  title: "Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing"
+  url: https://www.cambridge.org/core/product/identifier/9781108653985/type/book
+  author: "Ron Kohavi; Diane Tang; Ya Xu"
+  publisher: Cambridge University Press
+  published: 2020-04
+  accessed: 2026-12-06
+  source_type: book
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Authors from Microsoft, Google, LinkedIn."
+  limitations: "Only bibliographic data and index (novelty effect pp. 33, 49, 174) verified; content not read this session."
+  workstreams: [CM]
+
+- id: SRC-CM-023
+  title: "Design and analysis of experiments in networks: Reducing bias from interference"
+  url: https://arxiv.org/abs/1404.7530
+  author: "Dean Eckles; Brian Karrer; Johan Ugander"
+  publisher: arXiv
+  published: 2014-04-29
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: affiliated
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Facebook-affiliated authors at the time."
+  limitations: "Abstract read via arXiv API."
+  workstreams: [CM]
+
+- id: SRC-CM-024
+  title: "'Counting Your Customers' the Easy Way: An Alternative to the Pareto/NBD Model"
+  url: https://pubsonline.informs.org/doi/10.1287/mksc.1040.0098
+  author: "Peter S. Fader; Bruce G. S. Hardie; Ka Lok Lee"
+  publisher: Marketing Science 24(2):275-284
+  published: 2005
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-secondary
+  confidence: high
+  conflicts_of_interest: "None known."
+  limitations: "Bibliographic/abstract-level read; authors also publish a spreadsheet implementation note."
+  workstreams: [CM]
+
+- id: SRC-CM-025
+  title: "Challenges and Opportunities in Media Mix Modeling"
+  url: https://research.google/pubs/challenges-and-opportunities-in-media-mix-modeling/
+  author: "David Chan; Michael Perry"
+  publisher: Google
+  published: 2017
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Google, an ad seller."
+  limitations: "Abstract read; full-text examples (e.g. multiple models with similar fit) not verified."
+  workstreams: [CM]
+
+- id: SRC-CM-026
+  title: "google/meridian README"
+  url: https://github.com/google/meridian
+  author: Google
+  publisher: GitHub
+  published: unknown
+  accessed: 2026-12-06
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor-authored tool documentation."
+  limitations: "README only; no stated minimum history length; version numbers inconsistent across pages."
+  workstreams: [CM]
+
+- id: SRC-CM-027
+  title: "facebookexperimental/Robyn README"
+  url: https://github.com/facebookexperimental/Robyn
+  author: Meta Marketing Science
+  publisher: GitHub
+  published: unknown
+  accessed: 2026-12-06
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Vendor-authored tool documentation."
+  limitations: "README only."
+  workstreams: [CM]
+
+- id: SRC-CM-028
+  title: "facebookincubator/GeoLift (Augmented synthetic control for geo lift)"
+  url: https://github.com/facebookincubator/GeoLift
+  author: Meta
+  publisher: GitHub
+  published: unknown
+  accessed: 2026-12-06
+  source_type: repository
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Vendor-authored tool."
+  limitations: "Repository/README not directly retrievable this session; existence and description from search-result summaries; data-requirement guidance (>=25 pre-periods, >20 geos) only from a search snippet."
+  workstreams: [CM]
+
+- id: SRC-CM-029
+  title: "Inferring causal impact using Bayesian structural time-series models"
+  url: https://arxiv.org/abs/1506.00356
+  author: "Kay H. Brodersen; Fabian Gallusser; Jim Koehler; Nicolas Remy; Steven L. Scott"
+  publisher: arXiv (Annals of Applied Statistics 2015 — not verified this session)
+  published: 2015-06-01
+  accessed: 2026-12-06
+  source_type: peer-reviewed
+  independence: affiliated
+  quality: B
+  relevance: high
+  verification: verified-secondary
+  confidence: medium
+  conflicts_of_interest: "Google authors."
+  limitations: "Abstract read via arXiv API."
+  workstreams: [CM]
+
+- id: SRC-CM-030
+  title: "Categorizing Variants of Goodhart's Law"
+  url: https://arxiv.org/abs/1803.04585
+  author: "David Manheim; Scott Garrabrant"
+  publisher: arXiv
+  published: 2018-03-13
+  accessed: 2026-12-06
+  source_type: preprint
+  independence: independent
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None known."
+  limitations: "Conceptual taxonomy, not empirical."
+  workstreams: [CM]
+
+- id: SRC-CM-031
+  title: "How did you hear about us surveys (RevenueCat blog)"
+  url: https://www.revenuecat.com/blog/growth/how-did-you-hear-about-us-surveys
+  author: "David Vargas"
+  publisher: RevenueCat
+  published: 2025-12-16
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Vendor content marketing."
+  limitations: "Practitioner opinion; no controlled comparison."
+  workstreams: [CM]
+
+- id: SRC-CM-032
+  title: "HockeyStack self-reported attribution report 2024"
+  url: https://www.hockeystack.com/lab-blog-posts/hockeystacks-sra-report-2024
+  author: HockeyStack
+  publisher: HockeyStack
+  published: 2024
+  accessed: 2026-12-06
+  source_type: agency-case-study
+  independence: self-reported
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Attribution-software vendor."
+  limitations: "Seen only via search summary (>8,000 B2B responses; states SRA does not estimate lift). Descriptive, not causal."
+  workstreams: [CM]

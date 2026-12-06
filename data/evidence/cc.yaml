@@ -1,0 +1,527 @@
+# Workstream CC (comparative companies) evidence. Observed 2026-12-06.
+# kind: observation = read directly in a retrieved primary artifact; source-reported-claim = someone
+# says it (incl. journalism relaying company figures); inference = our cross-case interpretation.
+
+# ---------- Product-led / developer-led ----------
+- id: EV-CC-001
+  claim: "Dropbox's S-1 states it acquires users 'efficiently and at relatively low costs through word-of-mouth referrals, direct in-product referrals, and sharing of content', generated more than 90% of revenue from self-serve channels, and had 500M+ registered users and 11M+ paying users (approx. 2.2% paid conversion, our calculation)."
+  kind: observation
+  sources: [SRC-CC-001]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Management characterization of channel efficiency; no channel-level CAC."
+  date_observed: 2026-12-06
+
+- id: EV-CC-002
+  claim: "Despite product-embedded virality, Dropbox's sales and marketing expense was $314.0M in 2017 (approx. 28% of $1,106.8M revenue), with the 2017 increase driven mainly by brand campaign fees, lead generation fees and third-party sales representative fees."
+  kind: observation
+  sources: [SRC-CC-001]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: high
+  limitations: "Ratio computed by us from audited line items."
+  date_observed: 2026-12-06
+
+- id: EV-CC-003
+  claim: "Cloudflare's S-1 presents its free plan as a source of scale, brand marketing, early product testing and developer/employee attraction, but lists as a risk that the costs of the free plan 'could outweigh the benefits'; sales and marketing was $94.4M in 2018 against $192.7M revenue (approx. 49%)."
+  kind: observation
+  sources: [SRC-CC-002]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: high
+  limitations: "Free-tier benefits not quantified."
+  date_observed: 2026-12-06
+
+- id: EV-CC-004
+  claim: "HubSpot's FY2015 10-K attributes its brand to inbound thought leadership including blogs attracting 2.5M+ visits per month, yet sales and marketing expense was 62% of revenue in 2015 (68% in 2014) on $181.9M revenue."
+  kind: observation
+  sources: [SRC-CC-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-014]
+  confidence: high
+  limitations: "No split between inbound-sourced and sales-sourced customers; 2015 is a high-growth, pre-scale year."
+  date_observed: 2026-12-06
+
+- id: EV-CC-005
+  claim: "Across the three cases with audited filings (Dropbox, Cloudflare, HubSpot), celebrated organic channels (referral, free tier, content) coexisted with sales and marketing spend of roughly 28-62% of revenue; organic distribution acted as a complement to, not a substitute for, conventional go-to-market spend at scale."
+  kind: inference
+  sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Three cases; no counterfactual; S&M includes sales headcount unrelated to marketing channels."
+  date_observed: 2026-12-06
+
+- id: EV-CC-006
+  claim: "Duolingo investor materials describe word of mouth as its primary growth driver; reported sales and marketing of approx. $126M on approx. $1,037.6M FY2025 revenue implies approx. 12% of revenue (our calculation)."
+  kind: source-reported-claim
+  sources: [SRC-CC-004]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Primary document blocked (403); figures from search summary; ratio not company-stated."
+  date_observed: 2026-12-06
+
+- id: EV-CC-007
+  claim: "Duolingo's DAU growth decelerated from >=40% YoY (Q2 2022-Q2 2025) to 30% in Q4 2025 with ~20% guided for 2026; an April 2025 'AI-first' memo drew social backlash, the CEO said the company stopped 'edgy' social posts, and Morgan Stanley estimated the memo contributed to ~10% decline in US DAUs. Revenue continued to beat estimates (TechCrunch)."
+  kind: source-reported-claim
+  sources: [SRC-CC-005, SRC-CC-006]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-007]
+  confidence: medium
+  limitations: "Attribution of slowdown to backlash is contested and partly analyst estimate; maturation is an alternative explanation."
+  date_observed: 2026-12-06
+
+- id: EV-CC-008
+  claim: "Canva reported >265M monthly active users, >31M paid users (approx. 11.7% paid, our calculation) and >$4B annualized revenue for 2025, and says it is free-cash-flow profitable."
+  kind: source-reported-claim
+  sources: [SRC-CC-018]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Company-supplied; annualized vs recognized revenue differ; marketing spend undisclosed."
+  date_observed: 2026-12-06
+
+- id: EV-CC-009
+  claim: "PostHog's current handbook says it splits paid budget roughly 50/50 between conversion and awareness and runs Google Search, Reddit, LinkedIn, X, YouTube, Meta (experimental) and connected TV; it has tried and dropped ChatGPT ads, Bing, Product Hunt, Carbon Ads and Google Display. Earlier handbook versions (seen in search snippets) stated it did not buy awareness ads and focused on word of mouth by default."
+  kind: observation
+  sources: [SRC-CC-019, SRC-CC-020]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Undated living documents; the change over time is inferred from differing versions."
+  date_observed: 2026-12-06
+
+- id: EV-CC-010
+  claim: "Supabase claimed 1.8M developers and 3.5M databases in April 2025 when raising $200M at $2B; TechCrunch attributed momentum to 'vibe coding'; it raised $100M at $5B in October 2025 and let community members buy stock in that round."
+  kind: source-reported-claim
+  sources: [SRC-CC-021, SRC-CC-022]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: medium
+  limitations: "Developer counts are company claims; timing attribution is journalistic."
+  date_observed: 2026-12-06
+
+- id: EV-CC-011
+  claim: "Stripe said at launch (2018) that Stripe Press is not a major revenue source but a way to advance its mission; no retrieved source measures Stripe Press's or Stripe docs' effect on acquisition."
+  kind: source-reported-claim
+  sources: [SRC-CC-023]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-016]
+  confidence: medium
+  limitations: "Absence of outcome evidence is itself the main finding."
+  date_observed: 2026-12-06
+
+- id: EV-CC-012
+  claim: "HashiCorp's August 2023 switch from MPL 2.0 to BSL 1.1 prompted a community fork (OpenTF/OpenTofu) accepted by the Linux Foundation in September 2023; an analyst quoted by The Register/TechTarget had seen no evidence of significant business toll on HashiCorp."
+  kind: source-reported-claim
+  sources: [SRC-CC-036]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-012]
+  confidence: medium
+  limitations: "Commercial impact unmeasured; developer-community goodwill is not legally owned by the company."
+  date_observed: 2026-12-06
+
+- id: EV-CC-013
+  claim: "Notion operates a reviewed template marketplace open to any creator; third-party accounts describe an ambassador programme and community-led growth, but no retrieved source quantifies its contribution to user or revenue growth."
+  kind: source-reported-claim
+  sources: [SRC-CC-016, SRC-CC-017]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "VC-published practitioner narrative; outcome attribution absent."
+  date_observed: 2026-12-06
+
+# ---------- Owned audience / publishing ----------
+- id: EV-CC-014
+  claim: "Insider Inc. bought a majority stake in Morning Brew in October 2020 at a reported ~$75M valuation; the flagship newsletter had ~2.5M subscribers (3M across newsletters) and expected ~$20M revenue that year."
+  kind: source-reported-claim
+  sources: [SRC-CC-007]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Valuation from unnamed sources; revenue company-reported."
+  date_observed: 2026-12-06
+
+- id: EV-CC-015
+  claim: "Morning Brew's referral programme (launched 2017, milestone swag rewards) was reported to account for ~35% of newsletter list growth."
+  kind: source-reported-claim
+  sources: [SRC-CC-008]
+  supports: [HY-ME-2026-002]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Trade-press relay of company statement; date and denominator unclear."
+  date_observed: 2026-12-06
+
+- id: EV-CC-016
+  claim: "Stratechery had ~$200k annual revenue in 2015 (Nieman Lab); Fortune's unofficial estimate was >$3M revenue in 2020; no official subscriber count is published."
+  kind: source-reported-claim
+  sources: [SRC-CC-024, SRC-CC-025]
+  supports: [HY-ME-2026-008, HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Later figures are estimates; founder had prior industry credibility."
+  date_observed: 2026-12-06
+
+- id: EV-CC-017
+  claim: "The Information launched in 2013 as an ad-free $399/year subscription; it was reported in 2019 that >90% of revenue came from subscriptions, and the founder states it is profitable; exact subscriber counts are undisclosed."
+  kind: source-reported-claim
+  sources: [SRC-CC-026]
+  supports: [HY-ME-2026-008, HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Profitability is founder claim; founder had a prior WSJ reporting career and network."
+  date_observed: 2026-12-06
+
+- id: EV-CC-018
+  claim: "Meta shut its Bulletin newsletter platform by early 2023 and allowed writers to keep subscription revenue and take their subscriber lists and content with them."
+  kind: source-reported-claim
+  sources: [SRC-CC-054]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Portability shows survivability of list assets, not their value."
+  date_observed: 2026-12-06
+
+# ---------- Brand / media / creator-led ----------
+- id: EV-CC-019
+  claim: "Red Bull Stratos (14 Oct 2012) set a YouTube record of >8M concurrent live views per Guinness (Red Bull claims 9.5M); no retrieved source discloses its cost or sales effect."
+  kind: source-reported-claim
+  sources: [SRC-CC-009]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005, HY-ME-2026-008]
+  confidence: medium
+  limitations: "Reach, not outcome; capital-intensive spectacle by a large incumbent."
+  date_observed: 2026-12-06
+
+- id: EV-CC-020
+  claim: "Liquid Death was valued at $1.4B after a $67M Series E in March 2024 (double its Oct 2022 valuation); revenue figures (e.g. ~$333M for 2024) are third-party estimates and profitability is undisclosed."
+  kind: source-reported-claim
+  sources: [SRC-CC-010, SRC-CC-011]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: medium
+  limitations: "Valuation is not profitability; brand built with substantial venture capital."
+  date_observed: 2026-12-06
+
+- id: EV-CC-021
+  claim: "Gymshark's FY24 (to July 2024) revenue was GBP 607.3m, its twelfth consecutive year of growth, while pre-tax profit fell for a third straight year to ~GBP 11.8-11.9m amid omnichannel investment."
+  kind: source-reported-claim
+  sources: [SRC-CC-012]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: medium
+  limitations: "Influencer spend undisclosed; profit decline has multiple causes."
+  date_observed: 2026-12-06
+
+- id: EV-CC-022
+  claim: "Investor documents reported by Bloomberg showed Feastables at ~$250M 2024 sales and ~$20M profit (Q4 partly estimated), making it MrBeast's main profit source."
+  kind: source-reported-claim
+  sources: [SRC-CC-013]
+  supports: [HY-ME-2026-002, HY-ME-2026-007]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Documents prepared for fundraising; secondary relay."
+  date_observed: 2026-12-06
+
+- id: EV-CC-023
+  claim: "In 2023 MrBeast sued Virtual Dining Concepts alleging 'inedible' MrBeast Burger food and that more than half its virtual restaurants had under 2/5 stars; VDC countersued for ~$100M alleging Donaldson damaged the brand."
+  kind: source-reported-claim
+  sources: [SRC-CC-014, SRC-CC-015]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-002, HY-ME-2026-005]
+  confidence: medium
+  limitations: "Competing litigation allegations; outcome not retrieved."
+  date_observed: 2026-12-06
+
+- id: EV-CC-024
+  claim: "Prime (Logan Paul/KSI) went from ~$1.2B projected 2023 sales to reported steep declines (estimates range ~42% YoY to >70% in the UK); its bottler sued for ~$67.7M alleging demand fell as social-media buzz faded."
+  kind: source-reported-claim
+  sources: [SRC-CC-052, SRC-CC-053]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: low
+  limitations: "No audited totals; plaintiff's characterization; suit reportedly dismissed on jurisdiction."
+  date_observed: 2026-12-06
+
+# ---------- Bootstrapped / small organisations ----------
+- id: EV-CC-025
+  claim: "Plausible reports a $0 paid advertising budget and no affiliate programme, relying on content marketing; 324 days to $400 MRR, nine months to $10k MRR, then $500k ARR ten months later, with an April 2020 Hacker News post drawing 50,000+ readers versus 27,300 visitors in the prior 15 months; team of two full-time founders plus one part-time employee (Oct 2021)."
+  kind: source-reported-claim
+  sources: [SRC-CC-028]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: [HY-ME-2026-007]
+  confidence: medium
+  limitations: "Self-reported; a single viral post was the inflection point."
+  date_observed: 2026-12-06
+
+- id: EV-CC-026
+  claim: "Plausible's founders reported reaching $1M ARR (~$83.6k MRR) in June 2022 while bootstrapped."
+  kind: source-reported-claim
+  sources: [SRC-CC-055]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Unaudited founder post."
+  date_observed: 2026-12-06
+
+- id: EV-CC-027
+  claim: "ConvertKit's founder reported crossing $15M ARR in March 2019 and called partner webinars 'the first scalable growth channel we found that really worked', run hundreds of times with affiliate partners over three years."
+  kind: source-reported-claim
+  sources: [SRC-CC-029]
+  supports: [HY-ME-2026-005, HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Founder self-report; no channel attribution numbers."
+  date_observed: 2026-12-06
+
+- id: EV-CC-028
+  claim: "A secondary account says ConvertKit paid affiliates 30% recurring commission and that partner webinars took MRR from ~$98k to ~$625k in about a year."
+  kind: source-reported-claim
+  sources: [SRC-CC-030]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Unverified compilation."
+  date_observed: 2026-12-06
+
+- id: EV-CC-029
+  claim: "37signals/Basecamp's founders publicly advocate bootstrapping and built audience through a blog (since 1999) and books (Getting Real 2006; Rework 2010, NYT best seller); no audited revenue or acquisition data was retrieved, and a Bezos personal investment complicates the no-outside-money narrative."
+  kind: source-reported-claim
+  sources: [SRC-CC-027]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-008, HY-ME-2026-016]
+  confidence: low
+  limitations: "Founder-sourced press."
+  date_observed: 2026-12-06
+
+# ---------- Tabletop / crowdfunding ----------
+- id: EV-CC-030
+  claim: "Exploding Kittens' 2015 Kickstarter closed with $8,782,571 from 219,382 backers, then the most-backed project on the platform."
+  kind: source-reported-claim
+  sources: [SRC-CC-031]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Pledges, not margin. The contribution of a co-creator's pre-existing webcomic audience is widely reported but was not verified in text retrieved this session."
+  date_observed: 2026-12-06
+
+- id: EV-CC-031
+  claim: "During the January 2023 D&D OGL controversy Paizo sold through an eight-month supply of the Pathfinder Core Rulebook in about two weeks; a distributor attributed a spike in non-D&D RPG sales to the OGL debate."
+  kind: source-reported-claim
+  sources: [SRC-CC-032]
+  supports: [HY-ME-2026-007, HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Windfall from incumbent misstep; durability not measured."
+  date_observed: 2026-12-06
+
+- id: EV-CC-032
+  claim: "Sly Flourish's The Lazy DM's Companion (2021) raised ~$388k from ~10,840 backers against a $15,000 goal, ~$200k in its first week, without stretch goals."
+  kind: source-reported-claim
+  sources: [SRC-CC-033]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Pledges; one-person publisher's long-running site/audience assumed but not quantified here."
+  date_observed: 2026-12-06
+
+- id: EV-CC-033
+  claim: "Sine Nomine Publishing releases free versions of core rulebooks alongside paid deluxe editions and has run repeated successful Kickstarters (Worlds Without Number >$220k from >4,500 backers; Cities Without Number 5,825 backers; Ashes Without Number $247,963 from 3,842 backers vs $40k goal)."
+  kind: source-reported-claim
+  sources: [SRC-CC-034, SRC-CC-035]
+  supports: [HY-ME-2026-002, HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "No cost data; repeated backer bases inferred to overlap, not measured."
+  date_observed: 2026-12-06
+
+# ---------- Failures ----------
+- id: EV-CC-034
+  claim: "Quibi raised ~$1.75B, launched April 2020 and announced shutdown about six months later (October 2020), reportedly returning ~$350M to investors."
+  kind: source-reported-claim
+  sources: [SRC-CC-037]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: high
+  limitations: "Pandemic timing confounds diagnosis (mobile-on-the-go use case vanished)."
+  date_observed: 2026-12-06
+
+- id: EV-CC-035
+  claim: "The SEC alleged MoviePass/HMNY executives misled investors about profitability at $9.95/month; the FTC alleged MoviePass invalidated passwords of its ~75,000 heaviest users; HMNY filed Chapter 7 in January 2020 and its former CEO pleaded guilty to securities fraud in January 2025 (DOJ)."
+  kind: source-reported-claim
+  sources: [SRC-CC-038, SRC-CC-039, SRC-CC-056]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Regulatory allegations plus one plea; read via summary."
+  date_observed: 2026-12-06
+
+- id: EV-CC-036
+  claim: "Clubhouse reached a reported ~$4B valuation during the pandemic, saw downloads fall ~80% YoY (H1 2021 to H1 2022, per Protocol via SF Standard) and cut more than half its staff in April 2023."
+  kind: source-reported-claim
+  sources: [SRC-CC-040, SRC-CC-041]
+  supports: [HY-ME-2026-007, HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Download decline is a secondhand estimate."
+  date_observed: 2026-12-06
+
+- id: EV-CC-037
+  claim: "Juicero raised ~$120M, cut its press price from $700 to $400, and shut down in September 2017 after Bloomberg showed its juice packs could be squeezed by hand with similar results."
+  kind: source-reported-claim
+  sources: [SRC-CC-042]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Fortune also cites inability to reach economies of scale."
+  date_observed: 2026-12-06
+
+- id: EV-CC-038
+  claim: "Glossier, valued at $1.8B in July 2021, laid off ~80 corporate staff (about one-third, mostly tech) in January 2022 with the founder acknowledging mistakes; she stepped down as CEO in May 2022."
+  kind: source-reported-claim
+  sources: [SRC-CC-043, SRC-CC-044]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-002]
+  confidence: medium
+  limitations: "Layoffs reflect tech over-investment more than marketing failure; later 2026 cuts seen only on Wikipedia, not recorded."
+  date_observed: 2026-12-06
+
+- id: EV-CC-039
+  claim: "Fyre Festival's founder was sentenced to six years for wire fraud (Oct 2018); Kendall Jenner returned $90,000 via bankruptcy settlement of a reported $250-275k fee for a single promotional Instagram post."
+  kind: source-reported-claim
+  sources: [SRC-CC-045, SRC-CC-046]
+  supports: [HY-ME-2026-013]
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "Fraud case: an extreme of attention without product."
+  date_observed: 2026-12-06
+
+- id: EV-CC-040
+  claim: "LittleThings (~100 staff) shut down in February 2018, saying Facebook's News Feed change cut its organic traffic ~75%; Comscore traffic fell from 58M to 40M; NewsWhip found other publishers' declines less severe."
+  kind: source-reported-claim
+  sources: [SRC-CC-047, SRC-CC-048]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Company's own 75% figure; unusual degree of dependence."
+  date_observed: 2026-12-06
+
+- id: EV-CC-041
+  claim: "Mic, which raised ~$60M, laid off almost all staff and sold to Bustle for ~$5M or less in November 2018 after its Facebook Watch show was cancelled and its monthly Facebook video views fell >90% (Dec 2017-Oct 2018, CrowdTangle); Digiday argues strategic errors, not only Facebook, explain the collapse."
+  kind: source-reported-claim
+  sources: [SRC-CC-049, SRC-CC-050]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Competing explanations preserved."
+  date_observed: 2026-12-06
+
+- id: EV-CC-042
+  claim: "BuzzFeed closed BuzzFeed News in April 2023; the CEO's memo said he had over-invested and relied too much on social media distribution, contrasting HuffPost as less dependent on social platforms."
+  kind: source-reported-claim
+  sources: [SRC-CC-051]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "CEO self-diagnosis; ad-market downturn concurrent."
+  date_observed: 2026-12-06
+
+# ---------- Cross-case inferences ----------
+- id: EV-CC-043
+  claim: "Publishers whose audience lived mainly on platform feeds (LittleThings, Mic, BuzzFeed News) failed after platform policy shifts, while email/subscription-based publishers in the set (Morning Brew, Stratechery, The Information) persisted or were acquired, and Bulletin writers could carry lists out - a pattern consistent with HY-ME-2026-012 but confounded by business model, era and selection."
+  kind: inference
+  sources: [SRC-CC-047, SRC-CC-049, SRC-CC-051, SRC-CC-007, SRC-CC-026, SRC-CC-054]
+  supports: [HY-ME-2026-012]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Small, non-random sample; no per-dollar retention or conversion data; failed email newsletters are under-documented (survivorship)."
+  date_observed: 2026-12-06
+
+- id: EV-CC-044
+  claim: "Most outlier outcomes in the set coincide with an unusual starting condition: a pre-existing mega-audience (Feastables, Prime, Exploding Kittens), a timing shock (Clubhouse/Quibi pandemic, Supabase AI-coding wave, Paizo's competitor misstep, Plausible's single viral post), or large capital (Quibi, Liquid Death, Red Bull). Pure 'method' explanations are rarely sufficient."
+  kind: inference
+  sources: [SRC-CC-013, SRC-CC-052, SRC-CC-031, SRC-CC-040, SRC-CC-037, SRC-CC-022, SRC-CC-032, SRC-CC-028, SRC-CC-010, SRC-CC-009]
+  supports: [HY-ME-2026-007]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Qualitative coding by one agent; no base rate of practitioners who used the same methods and failed."
+  date_observed: 2026-12-06
+
+- id: EV-CC-045
+  claim: "Small organisations in the set (Plausible, Sly Flourish, Sine Nomine, early Stratechery, The Information, ConvertKit) reached sustainable niche outcomes on small or zero paid budgets via expertise-led content, free tiers and partner channels, but none displaced an incumbent at scale; HY-ME-2026-008 is supported only for niche competition."
+  kind: inference
+  sources: [SRC-CC-028, SRC-CC-033, SRC-CC-034, SRC-CC-024, SRC-CC-026, SRC-CC-029]
+  supports: [HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Selected on visible success; failed small publishers/SaaS not sampled systematically."
+  date_observed: 2026-12-06
+
+- id: EV-CC-046
+  claim: "Specific mechanisms recur across unrelated domains - referral loops (Dropbox software, Morning Brew newsletter), free tier plus paid upgrade (Cloudflare, Canva, Plausible's open source, Sine Nomine's free rulebooks), partner/affiliate channels (ConvertKit) - suggesting mechanism-level knowledge transfers, but no case documents a controlled transfer or its predictive accuracy."
+  kind: inference
+  sources: [SRC-CC-001, SRC-CC-008, SRC-CC-002, SRC-CC-018, SRC-CC-034, SRC-CC-029]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-005]
+  confidence: low
+  limitations: "Narrative similarity is not predictive validation."
+  date_observed: 2026-12-06
+
+- id: EV-CC-047
+  claim: "No case in the set reports per-piece or per-period incremental returns to content volume; HY-ME-2026-014 cannot be assessed from public company evidence gathered here. Indirect signals only: Duolingo curtailed edgy posting after backlash; creator-product demand (Prime) decayed as buzz faded."
+  kind: inference
+  sources: [SRC-CC-005, SRC-CC-052, SRC-CC-003]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: medium
+  limitations: "Absence-of-data finding."
+  date_observed: 2026-12-06

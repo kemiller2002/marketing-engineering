@@ -1,0 +1,311 @@
+# Workstream F (AI) — evidence and claims. Kinds per methodology/record-conventions.md.
+# literature-finding = what a retrieved study reports; inference = our interpretation;
+# model-output = illustrative cost scenario (NOT real-world validation).
+
+- id: EV-AI-001
+  claim: "In a preregistered experiment (n=453 college-educated professionals, mid-level writing tasks), ChatGPT access reduced average task time by 40% and raised grader-rated output quality by 18%, and reduced inequality between workers."
+  kind: literature-finding
+  sources: [SRC-AI-001]
+  supports: [HY-ME-2026-004]
+  contradicts: []
+  qualifies: [HY-ME-2026-008]
+  confidence: medium
+  limitations: "Task-level, short, standardized writing; not organizational marketing output or market outcomes. Abstract only."
+  date_observed: 2026-12-06
+
+- id: EV-AI-002
+  claim: "Access to a generative-AI assistant raised customer-support productivity (issues resolved per hour) by 14% on average across 5,179 agents, by 34% for novice/low-skilled workers, with minimal impact for experienced/high-skilled workers."
+  kind: literature-finding
+  sources: [SRC-AI-002]
+  supports: [HY-ME-2026-004, HY-ME-2026-008]
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: medium
+  limitations: "Single firm and tool; customer support, not marketing creation. Read from NBER abstract page."
+  date_observed: 2026-12-06
+
+- id: EV-AI-003
+  claim: "For 18 consulting tasks inside the AI 'frontier', BCG consultants with GPT-4 completed 12.2% more tasks, 25.1% faster, with more than 40% higher quality; gains accrued to below-average (+43%) and above-average (+17%) performers."
+  kind: literature-finding
+  sources: [SRC-AI-003]
+  supports: [HY-ME-2026-004, HY-ME-2026-008]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Working-paper version; BCG-affiliated co-authors; consulting tasks; quality is grader-rated."
+  date_observed: 2026-12-06
+
+- id: EV-AI-004
+  claim: "For a task selected to lie outside the AI frontier, consultants using AI were 19 percentage points less likely to produce correct solutions than those without AI."
+  kind: literature-finding
+  sources: [SRC-AI-003]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "One out-of-frontier task; the frontier is task-specific and moves with model versions, so which marketing tasks are 'outside' must be tested, not assumed."
+  date_observed: 2026-12-06
+
+- id: EV-AI-005
+  claim: "Writers given LLM story ideas produced stories rated more creative, better written and more enjoyable (especially less creative writers), but AI-enabled stories were more similar to each other than human-only stories (reduced collective diversity)."
+  kind: literature-finding
+  sources: [SRC-AI-004]
+  supports: [HY-ME-2026-006, HY-ME-2026-015]
+  contradicts: []
+  qualifies: [HY-ME-2026-014, HY-ME-2026-004]
+  confidence: medium
+  limitations: "Short fiction, not ads; abstract only. Link to HY-ME-2026-015 is via the 'differentiation' clause only."
+  date_observed: 2026-12-06
+
+- id: EV-AI-006
+  claim: "In randomized human-human vs human-AI teams (2,234 participants, 11,024 ads), human-AI teams produced ~50% more ads per worker and higher text quality, human-human teams produced higher image quality, and human-AI outputs were more homogeneous ('diversity collapse'); in a field test on X (~5M impressions) text quality raised CTR and image quality improved cost-per-click."
+  kind: literature-finding
+  sources: [SRC-AI-008]
+  supports: [HY-ME-2026-004, HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: medium
+  limitations: "Preprint; abstract only; CTR/CPC not conversions or brand outcomes."
+  date_observed: 2026-12-06
+
+- id: EV-AI-007
+  claim: "Across >16 billion display-ad impressions from >7,000 advertisers (quasi-experimental), ads with AI-generated images outperformed human-image ads on CTR only when the AI images did not 'look like AI'; intense color saturation signalled AI generation to consumers."
+  kind: literature-finding
+  sources: [SRC-AI-007]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Advertiser self-selection into the tool; CTR only; working paper."
+  date_observed: 2026-12-06
+
+- id: EV-AI-008
+  claim: "NYU Stern reports that in Ghose et al., fully AI-generated visual ads achieved up to 19% higher CTR than human-expert ads, AI-modified human ads showed no significant improvement, and telling consumers an ad was made with generative AI reduced CTR by 31.5%."
+  kind: source-reported-claim
+  sources: [SRC-AI-009]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: low
+  limitations: "Institutional summary; design and sample not stated; underlying paper not read."
+  date_observed: 2026-12-06
+
+- id: EV-AI-009
+  claim: "INFORMS reports that in Daviet & Nishimura (Marketing Science), an active-learning AI image portfolio achieved mean CTR 0.98% vs 0.65% for a professional human designer on Instagram for one outdoor-activities firm, and 3.38% vs 3.24% vs a contemporary human campaign 18 months later without retraining."
+  kind: source-reported-claim
+  sources: [SRC-AI-010]
+  supports: [HY-ME-2026-004]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Press release; images were screened for brand standards by humans before testing (a governance step); one firm, one designer; sample sizes absent."
+  date_observed: 2026-12-06
+
+- id: EV-AI-010
+  claim: "In two preregistered experiments (N=4,976, US/UK), labeling headlines 'AI-generated' lowered perceived accuracy and sharing intention regardless of whether headlines were true or human-made; the effect was about one-third of a 'false' label and was attributed to people assuming full automation without human supervision."
+  kind: literature-finding
+  sources: [SRC-AI-006]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "News headlines, not ads. Implies disclosure wording that conveys human oversight may matter (inference, untested here)."
+  date_observed: 2026-12-06
+
+- id: EV-AI-011
+  claim: "A cross-sectional US survey model (N=412) associates AI disclosure in retail ads with weaker credibility pathways and stronger eeriness pathways to trust."
+  kind: literature-finding
+  sources: [SRC-AI-011]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Associative PLS-SEM, not causal; abstract only."
+  date_observed: 2026-12-06
+
+- id: EV-AI-012
+  claim: "In an experiment with 720 TikTok users aged 18-24, AI-content disclosure increased perceived risk and reduced content trust, yet had a positive direct effect on prolonged-watching intention (curiosity/novelty cue)."
+  kind: literature-finding
+  sources: [SRC-AI-012]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-015]
+  confidence: low
+  limitations: "Intentions, young sample, abstract only. Shows trust penalty and attention gain can coexist."
+  date_observed: 2026-12-06
+
+- id: EV-AI-013
+  claim: "A preprint 2x2 experiment (N=224) found higher AI realism raised ad and brand trust, disclosure strengthened that trust effect, and undisclosed high-realism AI raised perceived deception most."
+  kind: literature-finding
+  sources: [SRC-AI-013]
+  supports: []
+  contradicts: [HY-ME-2026-015]
+  qualifies: []
+  confidence: low
+  limitations: "Unreviewed preprint; small sample; fictitious brand; key three-way interaction not significant."
+  date_observed: 2026-12-06
+
+- id: EV-AI-014
+  claim: "Indiscriminate training of generative models on model-generated content causes irreversible defects in which the tails of the original distribution disappear ('model collapse'); data from genuine human interactions becomes more valuable."
+  kind: literature-finding
+  sources: [SRC-AI-005]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-006]
+  confidence: medium
+  limitations: "About model training. Application to marketing knowledge bases (agents learning from their own outputs) is an analogy, see EV-AI-025."
+  date_observed: 2026-12-06
+
+- id: EV-AI-015
+  claim: "On Vectara's grounded-summarization benchmark (updated 2026-11-30, ~120 models), measured hallucination rates range from 1.8% to 24.2% (median about 9.6%); current Anthropic models listed score about 9.8%-12.2%."
+  kind: observation
+  sources: [SRC-AI-023]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Automated judge; summarization of supplied documents, which is easier than open-ended factual claims. Rates for marketing claims are unknown; the benchmark shows non-trivial residual error even when grounded."
+  date_observed: 2026-12-06
+
+- id: EV-AI-016
+  claim: "The FTC's 2024 final rule prohibits creating, buying or disseminating fake reviews/testimonials, explicitly including AI-generated fake reviews, undisclosed insider reviews, and buying fake social-media indicators; civil penalties can be sought against knowing violators."
+  kind: observation
+  sources: [SRC-AI-014]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: high
+  limitations: "Press-release summary of the rule; current enforcement status not checked."
+  date_observed: 2026-12-06
+
+- id: EV-AI-017
+  claim: "In Operation AI Comply (Sept 2024) the FTC charged Rytr with providing the means to generate false reviews via an AI 'Testimonial & Review' feature (3-2 vote) and settled with DoNotPay over unsupported 'robot lawyer' claims ($193,000)."
+  kind: observation
+  sources: [SRC-AI-015]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: high
+  limitations: "Allegations/settlements, not adjudications."
+  date_observed: 2026-12-06
+
+- id: EV-AI-018
+  claim: "EU AI Act Art. 50(4) requires deployers to disclose deep fakes and AI-generated/manipulated text published to inform the public on matters of public interest, but exempts such text where it underwent human review or editorial control and a person holds editorial responsibility; per the source, Art. 50 applies from 2 August 2026."
+  kind: observation
+  sources: [SRC-AI-016]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Unofficial consolidated text; possible later amendments not checked. Support for HY-ME-2026-006 is inferential: the law gives human editorial responsibility a distinct legal role."
+  date_observed: 2026-12-06
+
+- id: EV-AI-019
+  claim: "YouTube and TikTok require creators to disclose/label realistic AI-generated or significantly altered content (penalties: labels applied, removal, restriction, or YPP suspension); Meta announced on 2026-12-02 that unlabeled realistic AI content, and in some cases profiles posting it, become ineligible for recommendations on Instagram and Facebook."
+  kind: observation
+  sources: [SRC-AI-017, SRC-AI-018, SRC-AI-019]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004, HY-ME-2026-015]
+  confidence: high
+  limitations: "Organic-content policies; paid-ads AI disclosure rules not read. Policies change often."
+  date_observed: 2026-12-06
+
+- id: EV-AI-020
+  claim: "As of 2026-12-06 Anthropic lists API prices per million tokens (input/output): Haiku 5.5 $0.10/$0.50 (prompts up to 100k tokens), Sonnet 5.5 $2/$10, Opus 5.5 $4/$20; Batch API 50% discount; web search $10 per 1,000 searches."
+  kind: observation
+  sources: [SRC-AI-020]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: high
+  limitations: "One vendor; list prices; token consumption per marketing task is an assumption in EV-AI-022."
+  date_observed: 2026-12-06
+
+- id: EV-AI-021
+  claim: "BLS (May 2025) median annual pay: marketing managers $166,790; advertising and promotions managers $133,660; market research analysts (OEWS 13-1161, incl. marketing specialists) $78,760."
+  kind: observation
+  sources: [SRC-AI-021, SRC-AI-022]
+  supports: []
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Wages only (no benefits/payroll tax); US national medians; read via automated summarization."
+  date_observed: 2026-12-06
+
+- id: EV-AI-022
+  claim: "Illustrative scenario: model inference for an AI-native marketing operation costs roughly $45-$6,500 per month (500-10,000 agent tasks at stated token assumptions), one to two orders of magnitude below the wage cost of the human governance it still requires (0.5-1.0 FTE, ~$39k-$167k/yr wages), so labor for review and approval, not compute, dominates AI-native operating cost."
+  kind: model-output
+  sources: [SRC-AI-020, SRC-AI-021, SRC-AI-022]
+  supports: [HY-ME-2026-004]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Scenario with labeled assumptions (research/ai-native-marketing/operating-models-comparison.md). Excludes engineering setup, tooling, ad spend, creator fees, error costs. Not validation of equal quality."
+  date_observed: 2026-12-06
+
+- id: EV-AI-023
+  claim: "A BC Civil Resolution Tribunal held Air Canada liable (about CAD 812) for its website chatbot's incorrect bereavement-fare information, rejecting the argument that the chatbot was 'a separate legal entity'; the firm is responsible for all information on its website."
+  kind: source-reported-claim
+  sources: [SRC-AI-024]
+  supports: []
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: medium
+  limitations: "Small-claims tribunal; Canadian; journalism account of the decision."
+  date_observed: 2026-12-06
+
+- id: EV-AI-024
+  claim: "McDonald's Netherlands removed a fully AI-generated 45-second Christmas ad (agency TBWA\\Neboko with The Sweetshop) about three days after its 6 Dec 2025 release, following widespread online criticism of it as 'creepy' and 'soulless'."
+  kind: source-reported-claim
+  sources: [SRC-AI-025, SRC-AI-026]
+  supports: [HY-ME-2026-015]
+  contradicts: []
+  qualifies: []
+  confidence: medium
+  limitations: "Single anecdote; backlash measured by social reaction, not sales; theme (holiday stress) is a confound alongside AI execution."
+  date_observed: 2026-12-06
+
+- id: EV-AI-025
+  claim: "Inference: an AI-native marketing knowledge base that ingests its own agents' outputs as evidence risks a self-referential narrowing analogous to model collapse; provenance tagging and preserving first-hand market data (customer interviews, experiment results) are needed."
+  kind: inference
+  sources: [SRC-AI-005, SRC-AI-004, SRC-AI-008]
+  supports: [HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-014]
+  confidence: low
+  limitations: "Analogy across domains; untested in marketing organizations."
+  date_observed: 2026-12-06
+
+- id: EV-AI-026
+  claim: "Inference: across three field/online experiments, generative-AI gains are largest for less experienced workers and inside the capability frontier, which favors small generalist teams (HY-ME-2026-008) for routine production, while the residual value of experts concentrates on out-of-frontier judgment, taste and verification."
+  kind: inference
+  sources: [SRC-AI-001, SRC-AI-002, SRC-AI-003]
+  supports: [HY-ME-2026-008, HY-ME-2026-006]
+  contradicts: []
+  qualifies: [HY-ME-2026-004]
+  confidence: low
+  limitations: "None of the studies measures marketing commercial outcomes or small-firm competition."
+  date_observed: 2026-12-06
+
+- id: EV-AI-027
+  claim: "Inference: AI-assisted output homogenization (Doshi & Hauser; Ju & Aral) provides a mechanism by which high-volume AI content production could hit diminishing differentiation returns; no retrieved study measures incremental returns to content volume."
+  kind: inference
+  sources: [SRC-AI-004, SRC-AI-008]
+  supports: [HY-ME-2026-014]
+  contradicts: []
+  qualifies: []
+  confidence: low
+  limitations: "Mechanism only; no volume-response data."
+  date_observed: 2026-12-06
+
+- id: EV-AI-028
+  claim: "Field and quasi-field evidence (AI image ads with CTR advantages; human-AI teams producing more ads per worker) contradicts the view that AI-generated marketing creative is generally lower-performing on immediate response metrics; reported penalties are concentrated in disclosure or visible 'AI look'."
+  kind: inference
+  sources: [SRC-AI-007, SRC-AI-008, SRC-AI-009, SRC-AI-010]
+  supports: [HY-ME-2026-004]
+  contradicts: []
+  qualifies: [HY-ME-2026-015]
+  confidence: low
+  limitations: "CTR is a proxy; no long-run brand, trust or conversion outcomes; two of four sources are summaries/press releases."
+  date_observed: 2026-12-06

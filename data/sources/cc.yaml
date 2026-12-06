@@ -938,3 +938,20 @@
   conflicts_of_interest: "Founder self-report."
   limitations: "Unaudited."
   workstreams: [CC]
+
+- id: SRC-CC-056
+  title: "U.S. DOJ victim notification page: MoviePass case (Farnsworth plea)"
+  url: https://www.justice.gov/criminal-vns/case/MoviePass
+  author: U.S. Department of Justice
+  publisher: U.S. DOJ
+  published: 2025
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: C
+  relevance: medium
+  verification: partially-verified
+  confidence: medium
+  conflicts_of_interest: "Prosecuting agency."
+  limitations: "Search summary only; co-defendant status not confirmed."
+  workstreams: [CC]

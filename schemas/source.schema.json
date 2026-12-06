@@ -4,37 +4,203 @@
   "title": "Marketing Engineering source record",
   "description": "One entry of a data/sources/<ws>.yaml list. Mirrors methodology/record-conventions.md and the enumerations in tools/validate.py. YAML dates must be converted to strings before validation (PyYAML loads unquoted dates as date objects). A source describes where information came from; it never states a conclusion.",
   "type": "object",
-  "required": ["id", "title", "url", "accessed", "source_type", "quality", "verification", "confidence"],
+  "required": [
+    "id",
+    "title",
+    "url",
+    "accessed",
+    "source_type",
+    "quality",
+    "verification",
+    "confidence"
+  ],
   "properties": {
-    "id": {"type": "string", "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"},
-    "title": {"type": "string", "minLength": 1},
-    "url": {"type": "string", "minLength": 1, "description": "Canonical retrieval URL. For repositories, a commit-pinned GitHub blob/tree URL."},
-    "author": {"type": "string", "description": "Person or organization; 'unknown' allowed. Public professional identity only."},
-    "publisher": {"type": "string"},
-    "published": {"$ref": "#/$defs/partialDate"},
-    "accessed": {"$ref": "#/$defs/date"},
-    "source_type": {"enum": ["peer-reviewed", "meta-analysis", "systematic-review", "replication", "preprint", "book", "company-filing", "company-statement", "founder-interview", "original-artifact", "dataset", "independent-journalism", "trade-press", "agency-case-study", "social-post", "third-party-tracker", "government", "repository", "other"]},
-    "independence": {"enum": ["independent", "affiliated", "self-reported"]},
-    "quality": {"enum": ["A", "B", "C", "D", "E"], "description": "Grade of the source type for its intended use; see conventions."},
-    "relevance": {"enum": ["high", "medium", "low"]},
-    "verification": {"enum": ["verified-primary", "verified-secondary", "partially-verified", "unverified-recall", "unavailable", "contradicted"]},
-    "confidence": {"$ref": "#/$defs/confidence"},
-    "conflicts_of_interest": {"type": "string"},
-    "limitations": {"type": "string"},
-    "workstreams": {"type": "array", "items": {"$ref": "#/$defs/workstream"}, "uniqueItems": true},
-    "supersedes": {"type": "array", "items": {"type": "string", "pattern": "^SRC-"}},
-    "superseded_by": {"type": "array", "items": {"type": "string", "pattern": "^SRC-"}}
+    "id": {
+      "type": "string",
+      "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical retrieval URL. For repositories, a commit-pinned GitHub blob/tree URL."
+    },
+    "author": {
+      "type": "string",
+      "description": "Person or organization; 'unknown' allowed. Public professional identity only."
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "published": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/partialDate"
+        },
+        {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 2999,
+          "description": "Bare year as loaded from unquoted YAML (e.g. published: 2015)."
+        }
+      ]
+    },
+    "accessed": {
+      "$ref": "#/$defs/date"
+    },
+    "source_type": {
+      "enum": [
+        "peer-reviewed",
+        "meta-analysis",
+        "systematic-review",
+        "replication",
+        "preprint",
+        "book",
+        "company-filing",
+        "company-statement",
+        "founder-interview",
+        "original-artifact",
+        "dataset",
+        "independent-journalism",
+        "trade-press",
+        "agency-case-study",
+        "social-post",
+        "third-party-tracker",
+        "government",
+        "repository",
+        "other"
+      ]
+    },
+    "independence": {
+      "enum": [
+        "independent",
+        "affiliated",
+        "self-reported"
+      ]
+    },
+    "quality": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "description": "Grade of the source type for its intended use; see conventions."
+    },
+    "relevance": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "verified-primary",
+        "verified-secondary",
+        "partially-verified",
+        "unverified-recall",
+        "unavailable",
+        "contradicted"
+      ]
+    },
+    "confidence": {
+      "$ref": "#/$defs/confidence"
+    },
+    "conflicts_of_interest": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "workstreams": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/workstream"
+      },
+      "uniqueItems": true
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-"
+      }
+    },
+    "superseded_by": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-"
+      }
+    }
   },
   "allOf": [
-    {"if": {"properties": {"verification": {"enum": ["unverified-recall", "unavailable"]}}, "required": ["verification"]},
-     "then": {"properties": {"confidence": {"enum": ["very-low", "low"]}}},
-     "description": "Integrity policy: a source not retrieved this session cannot itself carry medium or high confidence."}
+    {
+      "if": {
+        "properties": {
+          "verification": {
+            "enum": [
+              "unverified-recall",
+              "unavailable"
+            ]
+          }
+        },
+        "required": [
+          "verification"
+        ]
+      },
+      "then": {
+        "properties": {
+          "confidence": {
+            "enum": [
+              "very-low",
+              "low"
+            ]
+          }
+        }
+      },
+      "description": "Integrity policy: a source not retrieved this session cannot itself carry medium or high confidence."
+    }
   ],
   "additionalProperties": false,
   "$defs": {
-    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
-    "partialDate": {"type": "string", "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|unknown)$"},
-    "confidence": {"enum": ["very-low", "low", "medium", "high"]},
-    "workstream": {"enum": ["BC", "CC", "DE", "BS", "CE", "AI", "EC", "PM", "PD", "CM", "AR", "EI", "SY"]}
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "partialDate": {
+      "type": "string",
+      "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|unknown)$"
+    },
+    "confidence": {
+      "enum": [
+        "very-low",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "workstream": {
+      "enum": [
+        "BC",
+        "CC",
+        "DE",
+        "BS",
+        "CE",
+        "AI",
+        "EC",
+        "PM",
+        "PD",
+        "CM",
+        "AR",
+        "EI",
+        "SY"
+      ]
+    }
   }
 }

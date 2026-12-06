@@ -4,52 +4,251 @@
   "title": "Marketing Engineering distribution asset record",
   "description": "Proposed record (DA-<WS>-NNN) in data/distribution-assets/<ws>.yaml: a means of reaching an audience whose value can be assessed as an asset (acquisition, maintenance, portability, trust, decay; RQ-DE-01). Sizes are always qualified by basis and uniqueness; aggregate follower counts are not audience size. Real named people may appear only as public professional accounts; private individuals never.",
   "type": "object",
-  "required": ["id", "name", "asset_type", "control", "status", "sources"],
+  "required": [
+    "id",
+    "name",
+    "asset_type",
+    "control",
+    "status",
+    "sources"
+  ],
   "properties": {
-    "id": {"type": "string", "pattern": "^DA-[A-Z]{2}-[0-9]{3,}$"},
-    "name": {"type": "string", "minLength": 1},
-    "asset_type": {"enum": ["owned-email-list", "owned-website", "owned-community", "owned-app", "platform-account", "creator-relationship", "partner-relationship", "publication-relationship", "community-relationship", "search-presence", "marketplace-listing", "event-presence", "referral-network", "paid-media-access", "other"]},
-    "control": {"enum": ["owned", "rented", "borrowed", "shared", "unknown"], "description": "owned: organization holds the relationship and contact permission; rented: platform controls reach; borrowed: access through another party's audience; shared: jointly held."},
-    "holder": {"type": "string", "description": "Organization holding the asset, or 'hypothetical'."},
-    "platform": {"type": "string"},
-    "status": {"enum": ["hypothetical", "observed", "active", "dormant", "lost", "retired"]},
-    "permission_basis": {"enum": ["explicit-opt-in", "follow", "contractual", "membership", "none", "unknown"]},
-    "portability": {"enum": ["high", "medium", "low", "none", "unknown"], "description": "Can the relationship be moved if the platform or partner changes terms?"},
+    "id": {
+      "type": "string",
+      "pattern": "^DA-[A-Z]{2}-[0-9]{3,}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "asset_type": {
+      "enum": [
+        "owned-email-list",
+        "owned-website",
+        "owned-community",
+        "owned-app",
+        "platform-account",
+        "creator-relationship",
+        "partner-relationship",
+        "publication-relationship",
+        "community-relationship",
+        "search-presence",
+        "marketplace-listing",
+        "event-presence",
+        "referral-network",
+        "paid-media-access",
+        "other"
+      ]
+    },
+    "control": {
+      "enum": [
+        "owned",
+        "rented",
+        "borrowed",
+        "shared",
+        "unknown"
+      ],
+      "description": "owned: organization holds the relationship and contact permission; rented: platform controls reach; borrowed: access through another party's audience; shared: jointly held."
+    },
+    "holder": {
+      "type": "string",
+      "description": "Organization holding the asset, or 'hypothetical'."
+    },
+    "platform": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "hypothetical",
+        "observed",
+        "active",
+        "dormant",
+        "lost",
+        "retired"
+      ]
+    },
+    "permission_basis": {
+      "enum": [
+        "explicit-opt-in",
+        "follow",
+        "contractual",
+        "membership",
+        "none",
+        "unknown"
+      ]
+    },
+    "portability": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "none",
+        "unknown"
+      ],
+      "description": "Can the relationship be moved if the platform or partner changes terms?"
+    },
     "size": {
       "type": "object",
-      "required": ["value", "unit", "basis", "unique"],
+      "required": [
+        "value",
+        "unit",
+        "basis",
+        "unique"
+      ],
       "properties": {
-        "value": {"type": ["number", "null"]},
-        "unit": {"type": "string", "description": "e.g. subscribers, followers, monthly-visitors, members."},
-        "as_of": {"type": "string", "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|unknown)$"},
-        "basis": {"enum": ["measured-internal", "platform-displayed", "self-reported", "third-party-estimate", "assumption", "unknown"]},
-        "unique": {"enum": [true, false, "unknown"], "description": "Deduplicated people (true) versus aggregate across accounts (false)."}
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "description": "e.g. subscribers, followers, monthly-visitors, members."
+        },
+        "as_of": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|unknown)$"
+            },
+            {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 2999,
+              "description": "Bare year as loaded from unquoted YAML (e.g. published: 2015)."
+            }
+          ]
+        },
+        "basis": {
+          "enum": [
+            "measured-internal",
+            "platform-displayed",
+            "self-reported",
+            "third-party-estimate",
+            "assumption",
+            "unknown"
+          ]
+        },
+        "unique": {
+          "enum": [
+            true,
+            false,
+            "unknown"
+          ],
+          "description": "Deduplicated people (true) versus aggregate across accounts (false)."
+        }
       },
       "additionalProperties": false
     },
-    "engagement_quality": {"type": "string", "description": "Qualitative description with evidence ids; no composite scores."},
-    "trust": {"enum": ["high", "medium", "low", "unknown"]},
-    "platform_risk": {"enum": ["high", "medium", "low", "unknown"]},
+    "engagement_quality": {
+      "type": "string",
+      "description": "Qualitative description with evidence ids; no composite scores."
+    },
+    "trust": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "platform_risk": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
     "economics": {
       "type": "object",
       "properties": {
-        "acquisition_cost": {"type": "array", "items": {"type": "string", "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"}},
-        "maintenance_cost": {"type": "array", "items": {"type": "string", "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"}},
-        "decay": {"type": "array", "items": {"type": "string", "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"}}
+        "acquisition_cost": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"
+          }
+        },
+        "maintenance_cost": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"
+          }
+        },
+        "decay": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"
+          }
+        }
       },
       "additionalProperties": false
     },
-    "overlaps_with": {"type": "array", "items": {"type": "string", "pattern": "^DA-[A-Z]{2}-[0-9]{3,}$"}, "description": "Assets whose audiences overlap; overlap matters for portfolio reach."},
-    "serves": {"type": "array", "items": {"type": "string"}, "description": "Products/offerings served (anonymized or hypothetical in this public repository)."},
-    "sources": {"type": "array", "items": {"type": "string", "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"}},
-    "evidence": {"type": "array", "items": {"type": "string", "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"}},
-    "limitations": {"type": "string"},
-    "workstreams": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z]{2}$"}, "uniqueItems": true}
+    "overlaps_with": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DA-[A-Z]{2}-[0-9]{3,}$"
+      },
+      "description": "Assets whose audiences overlap; overlap matters for portfolio reach."
+    },
+    "serves": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Products/offerings served (anonymized or hypothetical in this public repository)."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"
+      }
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "workstreams": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "uniqueItems": true
+    }
   },
   "allOf": [
-    {"if": {"properties": {"status": {"not": {"const": "hypothetical"}}}},
-     "then": {"properties": {"sources": {"minItems": 1}}},
-     "description": "Only hypothetical assets may lack sources."}
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "not": {
+              "const": "hypothetical"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sources": {
+            "minItems": 1
+          }
+        }
+      },
+      "description": "Only hypothetical assets may lack sources."
+    }
   ],
   "additionalProperties": false
 }

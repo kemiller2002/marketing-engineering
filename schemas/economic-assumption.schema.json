@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kemiller2002/marketing-engineering/schemas/economic-assumption.schema.json",
+  "title": "Marketing Engineering economic assumption record",
+  "description": "Proposed record (EA-<WS>-NNN) in data/economic-assumptions/<ws>.yaml: one named model parameter with its value or range, basis and provenance. Models in models/ must read parameters from these records (explicit inputs) so that every scenario output can be traced to its assumptions. An assumption is never evidence; a model built on it produces model-output evidence only.",
+  "type": "object",
+  "required": [
+    "id",
+    "parameter",
+    "statement",
+    "unit",
+    "basis",
+    "confidence"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EA-[A-Z]{2}-[0-9]{3,}$"
+    },
+    "parameter": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Machine name used by models, e.g. cost_per_short_video_usd."
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Central value; null when only a range is defensible or the value is unknown."
+    },
+    "low": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "high": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "distribution": {
+      "enum": [
+        "point",
+        "uniform",
+        "triangular",
+        "normal",
+        "lognormal",
+        "beta",
+        "empirical",
+        "unknown"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "description": "e.g. usd, hours, ratio, per-month, usd-per-1000-impressions."
+    },
+    "currency_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Price year for monetary values."
+    },
+    "as_of": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|unknown)$"
+        },
+        {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 2999,
+          "description": "Bare year as loaded from unquoted YAML (e.g. published: 2015)."
+        }
+      ]
+    },
+    "basis": {
+      "enum": [
+        "observed",
+        "source-reported",
+        "literature",
+        "expert-judgement",
+        "placeholder"
+      ],
+      "description": "placeholder: an explicit stand-in chosen to make a model run; must be replaced before any decision relies on it."
+    },
+    "applies_to": {
+      "type": "object",
+      "properties": {
+        "business_type": {
+          "enum": [
+            "b2b",
+            "b2c",
+            "professional-services",
+            "research",
+            "open-source",
+            "regulated",
+            "any"
+          ]
+        },
+        "budget_level": {
+          "type": "string"
+        },
+        "channel": {
+          "type": "string"
+        },
+        "geography": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-[A-Z]{2}-[0-9]{3,}$"
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EV-[A-Z]{2}-[0-9]{3,}$"
+      },
+      "uniqueItems": true
+    },
+    "sensitivity": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ],
+      "description": "Influence on model conclusions, from a recorded sensitivity analysis."
+    },
+    "used_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Model files or scenario ids that read this parameter."
+    },
+    "confidence": {
+      "enum": [
+        "very-low",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EA-"
+      }
+    },
+    "workstreams": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "observed",
+              "source-reported",
+              "literature"
+            ]
+          }
+        },
+        "required": [
+          "basis"
+        ]
+      },
+      "then": {
+        "anyOf": [
+          {
+            "required": [
+              "sources"
+            ],
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          },
+          {
+            "required": [
+              "evidence"
+            ],
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        ]
+      },
+      "description": "Grounded assumptions must cite a source or evidence record."
+    },
+    {
+      "if": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "placeholder",
+              "expert-judgement"
+            ]
+          }
+        },
+        "required": [
+          "basis"
+        ]
+      },
+      "then": {
+        "properties": {
+          "confidence": {
+            "enum": [
+              "very-low",
+              "low"
+            ]
+          }
+        }
+      },
+      "description": "Ungrounded assumptions cannot carry medium or high confidence."
+    }
+  ],
+  "additionalProperties": false
+}
