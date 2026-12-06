@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|---|
 | capture_rate | 0.03 | 0.12 | -351,355 | 9,211 | 360,566 | assumption |
 | new_audience_conversion | 0.15 | 0.5 | -333,302 | -81,892 | 251,410 | assumption |
-| cpc | 0.7 | 1.92 | -122,094 | -313,843 | 191,749 | SRC-EC-008, SRC-EC-030 |
+| cpc | 0.7 | 1.92 | -122,094 | -313,843 | 191,749 | SRC-EC-008, SRC-EC-027 |
 | upfront_revenue | 40 | 100 | -281,182 | -126,348 | 154,834 | assumption |
 | founder_hours_month | 20 | 80 | -178,395 | -332,961 | 154,566 | assumption |
 | gross_margin | 0.4 | 0.7 | -296,442 | -162,698 | 133,744 | assumption |
@@ -76,7 +76,7 @@
 | founder_wage | 30 | 120 | -51,085 | -180,685 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
 | capture_rate | 0.02 | 0.15 | -139,501 | -66,940 | 72,561 | assumption |
 | price_monthly | 500 | 3,000 | -136,710 | -66,422 | 70,288 | assumption |
-| stock_paid_share | 0.005 | 0.03 | -136,704 | -66,575 | 70,129 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
+| stock_paid_share | 0.005 | 0.03 | -136,704 | -66,575 | 70,129 | assumption (informed by SRC-EC-023: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
 | organic_yield | 22.2 | 288 | -134,113 | -81,582 | 52,532 | assumption |
 
 ## open_core @ $10,000/mo (metric: net_economic, base -396,572)
@@ -85,7 +85,7 @@
 |---|---|---|---|---|---|---|
 | capture_rate | 0.02 | 0.15 | -443,332 | -244,050 | 199,282 | assumption |
 | price_monthly | 500 | 3,000 | -435,670 | -240,179 | 195,490 | assumption |
-| stock_paid_share | 0.005 | 0.03 | -435,652 | -240,612 | 195,040 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
+| stock_paid_share | 0.005 | 0.03 | -435,652 | -240,612 | 195,040 | assumption (informed by SRC-EC-023: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') |
 | founder_hours_month | 20 | 80 | -346,436 | -497,526 | 151,090 | assumption |
 | founder_wage | 30 | 120 | -325,004 | -454,604 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
 | content_returns_exponent | 0.5 | 1 | -437,370 | -310,271 | 127,099 | assumption |
@@ -140,8 +140,8 @@
 |---|---|---|---|---|---|---|
 | founder_hours_month | 20 | 80 | -89,680 | -258,528 | 168,847 | assumption |
 | founder_wage | 30 | 120 | -74,297 | -203,897 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| stock_paid_share | 0.003 | 0.0285 | -147,703 | -133,275 | 14,428 | SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) |
-| price_monthly | 7 | 27 | -147,336 | -137,530 | 9,806 | SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27) |
+| stock_paid_share | 0.003 | 0.0285 | -147,703 | -133,275 | 14,428 | SRC-EC-018, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) |
+| price_monthly | 7 | 27 | -147,336 | -137,530 | 9,806 | SRC-EC-018, SRC-EC-020 (beehiiv median $10/mo; travel $7; investing $27) |
 | organic_yield | 13.9 | 180 | -147,443 | -140,288 | 7,155 | assumption |
 | capture_rate | 0.1 | 0.45 | -148,791 | -142,039 | 6,752 | assumption |
 
@@ -151,8 +151,8 @@
 |---|---|---|---|---|---|---|
 | founder_hours_month | 20 | 80 | -395,412 | -565,028 | 169,616 | assumption |
 | founder_wage | 30 | 120 | -380,348 | -509,948 | 129,600 | SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption |
-| stock_paid_share | 0.003 | 0.0285 | -460,620 | -392,329 | 68,291 | SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) |
-| price_monthly | 7 | 27 | -458,771 | -413,066 | 45,705 | SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27) |
+| stock_paid_share | 0.003 | 0.0285 | -460,620 | -392,329 | 68,291 | SRC-EC-018, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) |
+| price_monthly | 7 | 27 | -458,771 | -413,066 | 45,705 | SRC-EC-018, SRC-EC-020 (beehiiv median $10/mo; travel $7; investing $27) |
 | capture_rate | 0.1 | 0.45 | -465,270 | -435,632 | 29,637 | assumption |
 | new_audience_conversion | 0 | 0.01 | -457,830 | -428,268 | 29,562 | assumption |
 
@@ -174,6 +174,6 @@
 | price_monthly | 8 | 30 | -339,083 | 34,052 | 373,135 | assumption |
 | capture_rate | 0.05 | 0.2 | -346,517 | 25,841 | 372,358 | assumption |
 | new_audience_conversion | 0.03 | 0.15 | -314,421 | -85,377 | 229,044 | assumption |
-| cpc | 0.7 | 1.92 | -105,955 | -310,315 | 204,360 | SRC-EC-008, SRC-EC-030 |
+| cpc | 0.7 | 1.92 | -105,955 | -310,315 | 204,360 | SRC-EC-008, SRC-EC-027 |
 | gross_margin | 0.4 | 0.8 | -305,161 | -135,555 | 169,607 | assumption |
 | founder_hours_month | 20 | 80 | -169,216 | -323,580 | 154,364 | assumption |

@@ -268,9 +268,9 @@
   claim: "Planning model: with ~$150 per creative arm (~15k impressions, ~150 clicks), a Bonferroni-adjusted test can detect a CTR difference of ~0.37pp on a 1% base but only an ~11pp landing-conversion difference on a 10% base — small budgets can resolve attention proxies but not demand outcomes, creating structural pressure to optimize proxies."
   kind: model-output
   sources: [SRC-CM-017]
-  supports: [HY-ME-2026-013]
+  supports: []
   contradicts: []
-  qualifies: [HY-ME-2026-008]
+  qualifies: [HY-ME-2026-008, HY-ME-2026-013]
   confidence: medium
   limitations: "Hypothetical CPM/CPC assumptions; the mechanism (proxy pressure) is inference."
   date_observed: 2026-12-06

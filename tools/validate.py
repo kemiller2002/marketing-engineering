@@ -110,7 +110,9 @@ def check_evidence(known: frozenset, unverified: frozenset) -> callable:
         overclaim = ((Issue(where, f"{rec.get('id')}: rests only on unverified-recall sources "
                                    f"but confidence is {rec.get('confidence')}"),)
                      if recall_only and rec.get("confidence") in ("medium", "high") else ())
-        return (missing_fields(where, rec, EVIDENCE_REQUIRED)
+        model_support = ((Issue(where, f"{rec.get('id')}: model-output may qualify but not support a hypothesis"),)
+                         if rec.get("kind") == "model-output" and rec.get("supports") else ())
+        return (missing_fields(where, rec, EVIDENCE_REQUIRED) + model_support
                 + enum_issue(where, rec, "kind", EVIDENCE_KINDS)
                 + enum_issue(where, rec, "confidence", CONFIDENCE)
                 + dangling + overclaim)

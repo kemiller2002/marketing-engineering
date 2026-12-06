@@ -103,12 +103,18 @@ not the marketing world.
 
 ## Integrity notes
 
-- Testing the new schemas against every existing record (277 sources, 125 evidence records
-  at the time of the check) turned up two things in files owned by other workstreams. EI
-  did not edit those files.
-  - The schema rule "model output may not support a hypothesis" flagged EV-AI-022, a
-    `model-output` record with `supports: [HY-ME-2026-004]`. Under the integrity policy a
-    model output is not validation, so the record should use `qualifies` instead.
+- The new schemas were run against every existing record: 389 sources, 345 evidence
+  records and 31 artifacts at the last check. That turned up four things in files owned by
+  other workstreams. EI did not edit those files.
+  - The rule "model output may not support a hypothesis" flagged two `model-output`
+    records: EV-AI-022 (`supports: [HY-ME-2026-004]`) and EV-CM-025
+    (`supports: [HY-ME-2026-013]`). Under the integrity policy a model output is not
+    validation, so both should use `qualifies` instead.
+  - Four artifacts in `data/artifacts/bc.yaml` (ART-BC-009, -014, -024, -025) have
+    free-text `published` values. The artifact schema adds `published_note` so the date
+    can stay machine-readable.
+  - The artifact schema was written to accept the field set the BC workstream already uses
+    rather than replace it.
   - Many source records store `published` as a bare YAML integer year. The schemas now
     accept this explicitly.
 - No private repository was read. No private Echelon strategy, prioritization or budget

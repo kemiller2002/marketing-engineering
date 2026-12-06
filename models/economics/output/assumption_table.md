@@ -24,7 +24,7 @@
 | creator_cost_per_1k | 10 | triangular 2 - 40 | assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post) | Creator fee per 1,000 followers per sponsored post. |
 | creator_follower_to_visit | 0.002 | triangular 0.0005 - 0.01 | assumption | Visitors generated per follower per sponsored post. |
 
-| software_cost_by_tier | {0: 0.0, 100: 40.0, 500: 100.0, 1000: 150.0, 5000: 400.0, 10000: 800.0, 50000: 2500.0} | fixed | assumption (informed by SRC-EC-027: newsletter platforms ~$39-49/mo entry, free tiers to 2.5k-10k subscribers) | |
+| software_cost_by_tier | {0: 0.0, 100: 40.0, 500: 100.0, 1000: 150.0, 5000: 400.0, 10000: 800.0, 50000: 2500.0} | fixed | assumption (informed by SRC-EC-025: newsletter platforms ~$39-49/mo entry, free tiers to 2.5k-10k subscribers) | |
 
 ## consumer_app — Consumer subscription app
 
@@ -34,7 +34,7 @@
 | upfront_revenue | 0 | fixed | assumption |  |
 | gross_margin | 0.8 | triangular 0.7 - 0.85 | assumption | App-store fees and hosting; store fee schedule not retrieved. |
 | churn_monthly | 0.15 | triangular 0.08 - 0.3 | assumption (informed by SRC-EC-001: year-1 realized LTV per payer median $23 vs $8/mo median price) |  |
-| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-030 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92) |  |
+| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-027 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92) |  |
 | capture_rate | 0.35 | triangular 0.2 - 0.6 | assumption | Click -> install. |
 | new_audience_conversion | 0.02 | triangular 0.01 - 0.107 | SRC-EC-001 (download-to-paid D35: overall median 2.0%, freemium 2.1%, hard paywall 10.7%) |  |
 | stock_conversion | 0 | fixed | assumption | Most trials start on install day (SRC-EC-001), so late conversion of the free pool is set to zero. |
@@ -60,7 +60,7 @@
 | upfront_revenue | 60 | triangular 40 - 100 | assumption | First-order value. |
 | gross_margin | 0.55 | triangular 0.4 - 0.7 | assumption | After COGS, fulfilment, payment fees. |
 | churn_monthly | 0.2 | triangular 0.1 - 0.35 | assumption | Monthly lapse of repeat buyers. |
-| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-030 |  |
+| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-027 |  |
 | capture_rate | 0.06 | triangular 0.03 - 0.12 | assumption | Visitor -> email/SMS capture or purchase. |
 | new_audience_conversion | 0.3 | triangular 0.15 - 0.5 | assumption | Captured -> first purchase (implies ~1-6% visitor purchase rate). |
 | stock_conversion | 0.005 | triangular 0.002 - 0.01 | assumption |  |
@@ -85,7 +85,7 @@
 | price_monthly | 500 | triangular 200 - 2,000 | assumption | ARPA; ACV $2.4k-24k. |
 | upfront_revenue | 0 | fixed | assumption |  |
 | gross_margin | 0.78 | triangular 0.7 - 0.85 | assumption |  |
-| churn_monthly | 0.012 | triangular 0.007 - 0.04 | assumption (informed by SRC-EC-023: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22) |  |
+| churn_monthly | 0.012 | triangular 0.007 - 0.04 | assumption (informed by SRC-EC-022: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22) |  |
 | cpc | 9.39 | triangular 5.26 - 11 | SRC-EC-002, SRC-EC-006 (Google Ads avg $5.26; B2B LinkedIn median $9.39, Google $9.76 in B2B sample); high is assumption |  |
 | capture_rate | 0.014 | triangular 0.007 - 0.022 | SRC-EC-007 (visitor->lead 0.7% PPC to 2.2% LinkedIn/2.1% SEO) |  |
 | new_audience_conversion | 0.03 | triangular 0.015 - 0.05 | SRC-EC-007 (product of stage rates: LinkedIn ~1.8%, email ~3.0%, SEO ~3.7%); high is assumption |  |
@@ -96,7 +96,7 @@
 | customer_referral | 0.02 | triangular 0 - 0.1 | assumption |  |
 | organic_yield | 60 | lognormal sigma 1 (p10 16.7, p90 216) | assumption |  |
 | evergreen_yield | 8 | lognormal sigma 1 (p10 2.22, p90 28.8) | assumption |  |
-| sales_delay | 3 | fixed | assumption (informed by SRC-EC-028: ~95-day average SQL->closed-won, via secondary citation of Dreamdata) |  |
+| sales_delay | 3 | fixed | assumption (informed by SRC-EC-026: ~95-day average SQL->closed-won, via secondary citation of Dreamdata) |  |
 | hours_per_customer | 15 | triangular 5 - 40 | assumption |  |
 | capacity | >36 | fixed | assumption |  |
 | market_size | 20,000 | lognormal sigma 1 (p10 5,552, p90 72,044) | assumption | Reachable prospective buyers (people) in the niche. Captured audience saturates as cumulative reach approaches this. |
@@ -120,7 +120,7 @@
 | stock_paid_share | 0 | fixed | assumption |  |
 | audience_decay | 0.022 | triangular 0.015 - 0.03 | assumption (informed by SRC-EC-016) |  |
 | audience_referral | 0.001 | triangular 0 - 0.005 | assumption |  |
-| customer_referral | 0.15 | triangular 0.05 - 0.4 | assumption (informed by SRC-EC-026: referrals + direct outreach ~2/3 of new business) | Referred inquiries per active client per month. |
+| customer_referral | 0.15 | triangular 0.05 - 0.4 | assumption (informed by SRC-EC-024: referrals + direct outreach ~2/3 of new business) | Referred inquiries per active client per month. |
 | organic_yield | 30 | lognormal sigma 1 (p10 8.33, p90 108) | assumption |  |
 | evergreen_yield | 4 | lognormal sigma 1 (p10 1.11, p90 14.4) | assumption |  |
 | sales_delay | 1 | fixed | assumption |  |
@@ -139,7 +139,7 @@
 | upfront_revenue | 0 | fixed | assumption |  |
 | gross_margin | 0.6 | triangular 0.4 - 0.8 | assumption |  |
 | churn_monthly | 0.068 | triangular 0.04 - 0.12 | SRC-EC-014 (Recurly B2C average monthly churn 6.77%, 2021-22); range is assumption |  |
-| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-030 |  |
+| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-027 |  |
 | capture_rate | 0.1 | triangular 0.05 - 0.2 | assumption |  |
 | new_audience_conversion | 0.08 | triangular 0.03 - 0.15 | assumption |  |
 | stock_conversion | 0.005 | triangular 0.002 - 0.01 | assumption |  |
@@ -161,15 +161,15 @@
 
 | parameter | value | range | source | note |
 |---|---|---|---|---|
-| price_monthly | 10 | triangular 7 - 27 | SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27) |  |
+| price_monthly | 10 | triangular 7 - 27 | SRC-EC-018, SRC-EC-020 (beehiiv median $10/mo; travel $7; investing $27) |  |
 | upfront_revenue | 0 | fixed | assumption |  |
 | gross_margin | 0.9 | triangular 0.85 - 0.95 | assumption | Platform + payment fees; fee schedules not retrieved. |
-| churn_monthly | 0.08 | triangular 0.05 - 0.133 | SRC-EC-019 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI) |  |
-| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-030 |  |
+| churn_monthly | 0.08 | triangular 0.05 - 0.133 | SRC-EC-018 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI) |  |
+| cpc | 1.09 | triangular 0.7 - 1.92 | SRC-EC-008, SRC-EC-027 |  |
 | capture_rate | 0.25 | triangular 0.1 - 0.45 | assumption | Visitor -> free subscriber. |
 | new_audience_conversion | 0.002 | triangular 0 - 0.01 | assumption |  |
 | stock_conversion | 0 | fixed | assumption |  |
-| stock_paid_share | 0.0062 | triangular 0.003 - 0.0285 | SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) | Steady-state paid/free ratio; monthly free->paid rate = share x churn. |
+| stock_paid_share | 0.0062 | triangular 0.003 - 0.0285 | SRC-EC-018, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%) | Steady-state paid/free ratio; monthly free->paid rate = share x churn. |
 | audience_decay | 0.02 | triangular 0.012 - 0.03 | assumption (informed by SRC-EC-016, SRC-EC-005: unsubscribe 0.22%/send) |  |
 | audience_referral | 0.005 | triangular 0 - 0.02 | assumption |  |
 | customer_referral | 0 | fixed | assumption |  |
@@ -216,18 +216,18 @@
 | price_monthly | 1,000 | triangular 500 - 3,000 | assumption |  |
 | upfront_revenue | 0 | fixed | assumption |  |
 | gross_margin | 0.78 | triangular 0.7 - 0.85 | assumption |  |
-| churn_monthly | 0.015 | triangular 0.007 - 0.03 | assumption (informed by SRC-EC-023) |  |
+| churn_monthly | 0.015 | triangular 0.007 - 0.03 | assumption (informed by SRC-EC-022) |  |
 | cpc | 3 | triangular 1 - 9.39 | assumption (informed by SRC-EC-006) |  |
 | capture_rate | 0.05 | triangular 0.02 - 0.15 | assumption |  |
 | new_audience_conversion | 0 | fixed | assumption |  |
 | stock_conversion | 0 | fixed | assumption |  |
-| stock_paid_share | 0.01 | triangular 0.005 - 0.03 | assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') | Steady-state paying orgs / active adopters. |
+| stock_paid_share | 0.01 | triangular 0.005 - 0.03 | assumption (informed by SRC-EC-023: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good') | Steady-state paying orgs / active adopters. |
 | audience_decay | 0.04 | triangular 0.02 - 0.08 | assumption |  |
 | audience_referral | 0.01 | triangular 0 - 0.04 | assumption |  |
 | customer_referral | 0.02 | triangular 0 - 0.1 | assumption |  |
 | organic_yield | 80 | lognormal sigma 1 (p10 22.2, p90 288) | assumption |  |
 | evergreen_yield | 10 | lognormal sigma 1 (p10 2.78, p90 36) | assumption |  |
-| sales_delay | 3 | fixed | assumption (informed by SRC-EC-028) |  |
+| sales_delay | 3 | fixed | assumption (informed by SRC-EC-026) |  |
 | hours_per_customer | 20 | triangular 5 - 40 | assumption |  |
 | capacity | >36 | fixed | assumption |  |
 | market_size | 200,000 | lognormal sigma 1 (p10 55,521, p90 720,445) | assumption |  |

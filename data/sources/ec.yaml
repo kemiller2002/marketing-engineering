@@ -1,0 +1,462 @@
+# Workstream G (EC) — marketing economics sources. Retrieved 2026-12-06.
+# Vendor benchmark reports are samples of each vendor's own customers (selection bias,
+# survivorship, self-serve users of that tool); treat their medians as ranges, not truths.
+
+- id: SRC-EC-001
+  title: "State of Subscription Apps 2026"
+  url: https://www.revenuecat.com/state-of-subscription-apps-2026/
+  author: RevenueCat
+  publisher: RevenueCat
+  published: 2026
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Subscription-infrastructure vendor; report markets its product."
+  limitations: "115k+ apps on RevenueCat meeting volume thresholds (selection bias toward apps that already monetize). Only the first ~100k characters of the page were read; retention/renewal numerics were not captured. Some geography figures are internally inconsistent across sections. Medians, not means."
+  workstreams: [EC]
+
+- id: SRC-EC-002
+  title: "Google Ads Benchmarks 2025 (WordStream / LocaliQ)"
+  url: https://www.wordstream.com/blog/2025-google-ads-benchmarks
+  author: WordStream
+  publisher: WordStream (LocaliQ)
+  published: 2025
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Ad-management vendor."
+  limitations: "Direct fetch returned HTTP 403; figures (avg CPC $5.26, CVR 7.52%, CPL $70.11, 16k+ US campaigns Apr-2024 to Mar-2025; legal CPC $8.58 of uncertain year) come from a web-search summary of the page and of Search Engine Land coverage. Client-account sample."
+  workstreams: [EC]
+
+- id: SRC-EC-003
+  title: "Substack paid conversion rate benchmark (Narrareach)"
+  url: https://www.narrareach.com/blog/substack-paid-conversion-rate
+  author: Narrareach
+  publisher: Narrareach
+  published: 2026-11-26
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Publishing-tool vendor."
+  limitations: "134 publications from 82 accounts that connected to the tool; excludes publications with zero paid subscribers (biases rate upward); comped subs may count as paid. Median 0.83%, IQR 0.33-2.85%, top decile >=4.70%."
+  workstreams: [EC]
+
+- id: SRC-EC-004
+  title: "Claude API pricing"
+  url: https://platform.claude.com/docs/en/about-claude/pricing
+  author: Anthropic
+  publisher: Anthropic
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: self-reported
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: "Vendor price list (authoritative for list prices)."
+  limitations: "List prices only; token volume per content unit is our assumption. Prices change frequently. Batch API halves costs; caching reduces input cost."
+  workstreams: [EC]
+
+- id: SRC-EC-005
+  title: "Email marketing benchmarks (Mailchimp)"
+  url: https://mailchimp.com/resources/email-marketing-benchmarks/
+  author: Mailchimp
+  publisher: Intuit Mailchimp
+  published: 2023-12
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: C
+  relevance: low
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Email vendor."
+  limitations: "Data last updated Dec 2023; open rates distorted by Apple Mail Privacy Protection; page FAQ and table disagree on all-user open rate (34.23% vs 35.63%). Unsubscribe 0.22% per campaign (all users)."
+  workstreams: [EC]
+
+- id: SRC-EC-006
+  title: "What LinkedIn ads cost — 2026 B2B Paid Media Benchmark (Metadata.io)"
+  url: https://metadata.io/resources/blog/what-linkedin-ads-cost
+  author: Metadata.io
+  publisher: Metadata.io
+  published: 2026
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "B2B ad-automation vendor."
+  limitations: "153 B2B advertisers, $57.6M spend, 2025 campaigns; medians across advertisers; no percentiles. LinkedIn CPC $9.39, CPM $63.19, CPL $202; Facebook CPC $1.95; Google CPC $9.76 (B2B)."
+  workstreams: [EC]
+
+- id: SRC-EC-007
+  title: "B2B SaaS funnel conversion benchmarks (First Page Sage)"
+  url: https://firstpagesage.com/reports/b2b-saas-funnel-conversion-benchmarks/
+  author: First Page Sage
+  publisher: First Page Sage
+  published: 2025-06-11
+  accessed: 2026-12-06
+  source_type: agency-case-study
+  independence: affiliated
+  quality: E
+  relevance: high
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "SEO agency; data from its own clients."
+  limitations: "'50+ B2B SaaS clients' over 'the last decade', mostly $10-100M revenue; no sample sizes, methods or dates. Visitor->lead 0.7-2.2% by channel; stage rates 26-51%."
+  workstreams: [EC]
+
+- id: SRC-EC-008
+  title: "How much do Facebook ads cost (Shopify, citing Birch Oct-2026 analysis)"
+  url: https://shopify.com/blog/facebook-ads-cost
+  author: Shopify
+  publisher: Shopify
+  published: 2026
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: D
+  relevance: high
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Commerce platform content marketing; primary analysis by an ad-tool vendor (Birch)."
+  limitations: "Single averages (US link CPC $1.09, CPM $18.20, Oct 2026), no ranges or sample description. Primary Birch page not retrieved."
+  workstreams: [EC]
+
+- id: SRC-EC-009
+  title: "Influencer marketing costs (Meltwater, citing Influencer Marketing Hub)"
+  url: https://www.meltwater.com/en/blog/influencer-marketing-costs-rates-pricing
+  author: Meltwater
+  publisher: Meltwater
+  published: 2026-06-18
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: verified-secondary
+  confidence: low
+  conflicts_of_interest: "Influencer/media-intelligence vendor."
+  limitations: "Rate ranges span 1-2 orders of magnitude; page's TikTok bullets contradict its table; other retrieved rate cards (impact.com) are 10x higher for the same tiers. Primary IMH page not retrieved."
+  workstreams: [EC]
+
+- id: SRC-EC-010
+  title: "EFA 2026 Editorial Rate Chart"
+  url: https://www.the-efa.org/rates/
+  author: Editorial Freelancers Association
+  publisher: Editorial Freelancers Association
+  published: 2026-03
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Professional association of the freelancers whose rates are reported."
+  limitations: "Blog-post writing $0.25-0.40/word (range of medians; 1,100+ members, 2025 work) known only from search summaries; the PDF chart itself was not read."
+  workstreams: [EC]
+
+- id: SRC-EC-011
+  title: "2025 freelance writer rate survey (Jack Limebear; 350 writers)"
+  url: "unknown (surfaced only in a web-search summary on 2026-12-06; originating page not identified)"
+  author: Jack Limebear
+  publisher: unknown
+  published: 2025
+  accessed: 2026-12-06
+  source_type: other
+  independence: independent
+  quality: E
+  relevance: low
+  verification: partially-verified
+  confidence: very-low
+  conflicts_of_interest: unknown
+  limitations: "Self-selected online survey; ~half of writers at $0.05-0.10/word, avg $53/h. Only used to inform the low end of an assumption range."
+  workstreams: [EC]
+
+- id: SRC-EC-012
+  title: "App retention benchmarks (Getstream summary of AppsFlyer Q3-2024 data)"
+  url: https://getstream.io/blog/app-retention-guide
+  author: Stream
+  publisher: Stream
+  published: 2026
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Developer-tools vendor summarising an attribution vendor."
+  limitations: "Known via search summary: iOS D1/D7/D30 23.9/8.3/3.7%, Android 20.3/5.6/2.1%. Primary AppsFlyer 2025 report page returned only its introduction. Definitions differ across vendors."
+  workstreams: [EC]
+
+- id: SRC-EC-013
+  title: "Churn rate benchmarks (Recurly, page updated with July-2026 data)"
+  url: https://www.recurly.com/research/churn-rate-benchmarks
+  author: Recurly
+  publisher: Recurly
+  published: 2026-07
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: low
+  conflicts_of_interest: "Subscription-billing vendor."
+  limitations: "Labels figures 'annual' (all-industry 3.60%, SaaS 3.22%) while vendor docs describe monthly periods; internally inconsistent industry values; no sample size. Not used as a model input because the period is ambiguous."
+  workstreams: [EC]
+
+- id: SRC-EC-014
+  title: "Recurly churn benchmarks 2021-22 (B2B 4.91%, B2C 6.77% average monthly churn)"
+  url: https://recurly.com/research/churn-rate-benchmarks/
+  author: Recurly
+  publisher: Recurly
+  published: 2022
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Subscription-billing vendor."
+  limitations: "Figures (1,900+ sites, Jan-2021 to Jul-2022) known only from a search summary of an earlier version of the page; the current page shows different, ambiguous-period figures (SRC-EC-013)."
+  workstreams: [EC]
+
+- id: SRC-EC-015
+  title: "What is a good free-to-paid conversion rate (Lenny's Newsletter; OpenView/Pendo survey)"
+  url: https://www.lennysnewsletter.com/p/what-is-a-good-free-to-paid-conversion
+  author: Lenny Rachitsky
+  publisher: Lenny's Newsletter
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "None stated; co-produced with OpenView (VC) and Pendo (vendor)."
+  limitations: "1,000+ mostly B2B SaaS products; account-level 6-month cohort conversion. Freemium self-serve good 3-5% / great 6-8%; free trial good 8-12% / great 15-25%. Survey respondents skew to growth-oriented companies."
+  workstreams: [EC]
+
+- id: SRC-EC-016
+  title: "List analytics and database decay (HubSpot)"
+  url: https://blog.hubspot.com/customers/list-analytics-database-decay
+  author: HubSpot
+  publisher: HubSpot
+  published: unknown
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "CRM vendor."
+  limitations: "'Marketing databases decay ~23% per year' known via search summary; underlying study not identified. Other vendors cite 22.5-30%+ for B2B."
+  workstreams: [EC]
+
+- id: SRC-EC-017
+  title: "Occupational Outlook Handbook: Advertising, Promotions, and Marketing Managers"
+  url: https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm
+  author: U.S. Bureau of Labor Statistics
+  publisher: U.S. Bureau of Labor Statistics
+  published: 2025
+  accessed: 2026-12-06
+  source_type: government
+  independence: independent
+  quality: B
+  relevance: medium
+  verification: verified-primary
+  confidence: high
+  conflicts_of_interest: none
+  limitations: "Median wage May 2025: $79.70/h ($165,780/yr) combined category; marketing managers $166,790/yr. A founder's true opportunity cost may be far lower or higher; used only as a reference point."
+  workstreams: [EC]
+
+- id: SRC-EC-018
+  title: "The State of Paid Newsletters 2026 (beehiiv)"
+  url: https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026
+  author: beehiiv
+  publisher: beehiiv
+  published: 2026-06
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: C
+  relevance: high
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Newsletter platform promoting paid subscriptions on its platform."
+  limitations: "First-party data from beehiiv publications only; lifetime = 1/churn steady-state, not cohort curves; small verticals self-select. Median free->paid 0.62%, median price $10/mo / $100/yr, monthly churn 5.06-13.33% by vertical, median time to launch paid tier 45 days."
+  workstreams: [EC]
+
+- id: SRC-EC-019
+  title: "The State of Newsletters 2026 (beehiiv)"
+  url: https://www.beehiiv.com/blog/the-state-of-newsletters-2026
+  author: beehiiv
+  publisher: beehiiv
+  published: 2026-01
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: C
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: "Newsletter platform."
+  limitations: "No sample size or window given. Median time to first dollar 66 days for 2025 launches; paid subscription revenue on platform $19M (2025) vs $8M (2024). A 'median 8,314 subscribers after year 1' figure appeared only in secondary coverage and was not found on the page."
+  workstreams: [EC]
+
+- id: SRC-EC-020
+  title: "Newsletters 2026: prices, retention and churn (Press Gazette)"
+  url: https://pressgazette.co.uk/newsletters/newsletters-2026-prices-retention-churn/
+  author: Press Gazette
+  publisher: Press Gazette
+  published: 2026
+  accessed: 2026-12-06
+  source_type: independent-journalism
+  independence: independent
+  quality: D
+  relevance: medium
+  verification: verified-primary
+  confidence: medium
+  conflicts_of_interest: none
+  limitations: "Reports beehiiv's own data (>2,500 newsletters); not an independent dataset."
+  workstreams: [EC]
+
+- id: SRC-EC-021
+  title: "KeyBanc Capital Markets / Sapphire Ventures private SaaS company survey (CAC payback)"
+  url: https://info.sapphireventures.com/2024-keybanc-capital-markets-and-sapphire-ventures-saas-survey
+  author: KeyBanc Capital Markets; Sapphire Ventures
+  publisher: Sapphire Ventures
+  published: 2024
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Investment bank and VC; respondents are their network."
+  limitations: "Median CAC payback ~20 months (2024), ~23-26 months (2022) known only from secondary summaries in search results; report itself not read. Used only as a comparison point, not a model input."
+  workstreams: [EC]
+
+- id: SRC-EC-022
+  title: "Benchmarkit 2025 B2B SaaS Performance Metrics (secondary summaries)"
+  url: https://www.benchmarkit.ai/2025benchmarks
+  author: Benchmarkit
+  publisher: Benchmarkit
+  published: 2025
+  accessed: 2026-12-06
+  source_type: dataset
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Benchmarking firm; respondents self-selected."
+  limitations: "Median NRR 101%, median GRR ~88%, blended CAC ratio $1.40 (2024 data, 500+ companies) known only from search summaries of secondary write-ups (Maxio, blogs); primary not retrieved."
+  workstreams: [EC]
+
+- id: SRC-EC-023
+  title: "Optimal free-to-paid conversion in open-source SaaS (Monetizely)"
+  url: https://www.getmonetizely.com/articles/whats-the-optimal-conversion-rate-from-free-to-paid-in-open-source-saas
+  author: Monetizely
+  publisher: Monetizely
+  published: unknown
+  accessed: 2026-12-06
+  source_type: other
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: very-low
+  conflicts_of_interest: "Pricing consultancy content marketing."
+  limitations: "Claims open-source SaaS conversion 'often 0.5-3%' with no named data; company examples (HashiCorp ~1.5%) uncited. Known via search summary only. No authoritative open-core benchmark was found."
+  workstreams: [EC]
+
+- id: SRC-EC-024
+  title: "Hinge Marketing 2026 High Growth Study (press release)"
+  url: https://www.globenewswire.com/news-release/2026/01/13/3217907/0/en/High-Growth-in-Any-Economy.html
+  author: Hinge Marketing
+  publisher: GlobeNewswire
+  published: 2026-01-13
+  accessed: 2026-12-06
+  source_type: company-statement
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Professional-services marketing agency."
+  limitations: "Direct fetch returned 403; claim that referrals plus direct outreach produce ~2/3 of new business known only from search summary. Methodology not visible."
+  workstreams: [EC]
+
+- id: SRC-EC-025
+  title: "Kit pricing 2026 (Email Vendor Selection) and third-party beehiiv pricing summaries"
+  url: https://www.emailvendorselection.com/kit-pricing/
+  author: Email Vendor Selection
+  publisher: Email Vendor Selection
+  published: 2026
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: independent
+  quality: D
+  relevance: low
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Affiliate-revenue review site."
+  limitations: "Kit Creator ~$39/mo at 1k subscribers, ~$139 at 10k; beehiiv paid plans from ~$49/mo with free tier to 2.5k (search summaries; live pricing pages not read)."
+  workstreams: [EC]
+
+- id: SRC-EC-026
+  title: "Sales conversion rate benchmarks (Cirrus Insight, citing Dreamdata)"
+  url: https://www.cirrusinsight.com/blog/sales-conversion-rate-benchmarks
+  author: Cirrus Insight
+  publisher: Cirrus Insight
+  published: unknown
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: E
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Sales-tool vendor."
+  limitations: "Average SQL->closed-won duration ~95 days attributed to Dreamdata; known via search summary only."
+  workstreams: [EC]
+
+- id: SRC-EC-027
+  title: "Facebook ads benchmarks 2025 (WordStream / LocaliQ)"
+  url: https://www.wordstream.com/blog/facebook-ads-benchmarks-2025
+  author: WordStream
+  publisher: WordStream (LocaliQ)
+  published: 2025
+  accessed: 2026-12-06
+  source_type: trade-press
+  independence: affiliated
+  quality: D
+  relevance: medium
+  verification: partially-verified
+  confidence: low
+  conflicts_of_interest: "Ad-management vendor."
+  limitations: "Traffic-campaign CPC $0.70, lead-campaign CPC $1.92 known via search summary; page not read."
+  workstreams: [EC]

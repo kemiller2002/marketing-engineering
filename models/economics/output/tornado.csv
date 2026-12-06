@@ -12,7 +12,7 @@ b2b_saas,1000,net_economic,stock_conversion,0.0005,0.005,-40775.980598,-69654.03
 b2b_saas,1000,net_economic,founder_hours_month,20.0,80.0,-40775.980598,-23772.781898,-85067.865881,61295.083983,assumption
 b2b_saas,1000,net_economic,hours_per_customer,5.0,40.0,-40775.980598,-40775.980598,-69903.760384,29127.779786,assumption
 b2b_saas,1000,net_economic,ai_quality_penalty,0.0,0.25,-40775.980598,-35394.80811,-62381.767075,26986.958965,assumption
-b2b_saas,1000,net_economic,churn_monthly,0.007,0.04,-40775.980598,-36008.911586,-62469.406419,26460.494833,assumption (informed by SRC-EC-023: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22)
+b2b_saas,1000,net_economic,churn_monthly,0.007,0.04,-40775.980598,-36008.911586,-62469.406419,26460.494833,assumption (informed by SRC-EC-022: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22)
 b2b_saas,1000,net_economic,gross_margin,0.7,0.85,-40775.980598,-52057.213357,-30904.901934,21152.311423,assumption
 b2b_saas,1000,net_economic,freelance_per_word,0.05,0.4,-40775.980598,-29430.510781,-44425.792342,14995.281561,"SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"
 b2b_saas,1000,net_economic,cpc,5.26,11.02,-40775.980598,-36311.940064,-41617.290393,5305.350329,"SRC-EC-002, SRC-EC-006 (Google Ads avg $5.26; B2B LinkedIn median $9.39, Google $9.76 in B2B sample); high is assumption"
@@ -37,7 +37,7 @@ b2b_saas,10000,net_economic,hours_per_unit_manual,2.0,8.0,-241661.783234,-177691
 b2b_saas,10000,net_economic,ai_time_multiplier,0.3,0.9,-241661.783234,-198364.433756,-272412.332596,74047.89884,assumption
 b2b_saas,10000,net_economic,founder_hours_month,20.0,80.0,-241661.783234,-219008.404583,-292459.860178,73451.455596,assumption
 b2b_saas,10000,net_economic,cpc,5.26,11.02,-241661.783234,-192772.347433,-250901.826923,58129.47949,"SRC-EC-002, SRC-EC-006 (Google Ads avg $5.26; B2B LinkedIn median $9.39, Google $9.76 in B2B sample); high is assumption"
-b2b_saas,10000,net_economic,churn_monthly,0.007,0.04,-241661.783234,-231266.210427,-288762.656763,57496.446336,assumption (informed by SRC-EC-023: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22)
+b2b_saas,10000,net_economic,churn_monthly,0.007,0.04,-241661.783234,-231266.210427,-288762.656763,57496.446336,assumption (informed by SRC-EC-022: median GRR ~88%/yr ~= 1.1%/mo; SRC-EC-014: Recurly B2B monthly churn 4.91% 2021-22)
 b2b_saas,10000,net_economic,creator_cost_per_1k,2.0,40.0,-241661.783234,-194882.037692,-250460.394471,55578.356778,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
 b2b_saas,10000,net_economic,creator_follower_to_visit,0.0005,0.01,-241661.783234,-250460.394471,-194882.037692,55578.356778,assumption
 b2b_saas,10000,net_economic,gross_margin,0.7,0.85,-241661.783234,-265570.113158,-220741.994549,44828.118609,assumption
@@ -58,7 +58,7 @@ consumer_app,1000,net_economic,organic_yield,11.10425,144.088979,-142363.751915,
 consumer_app,1000,net_economic,churn_monthly,0.08,0.3,-142363.751915,-137842.129334,-146077.262551,8235.133217,assumption (informed by SRC-EC-001: year-1 realized LTV per payer median $23 vs $8/mo median price)
 consumer_app,1000,net_economic,content_returns_exponent,0.5,1.0,-142363.751915,-144699.462124,-138360.855915,6338.60621,assumption
 consumer_app,1000,net_economic,hours_per_unit_manual,2.0,8.0,-142363.751915,-139726.288004,-143873.311341,4147.023337,assumption
-consumer_app,1000,net_economic,cpc,0.7,1.92,-142363.751915,-140039.867439,-144171.419774,4131.552334,"SRC-EC-008, SRC-EC-030 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92)"
+consumer_app,1000,net_economic,cpc,0.7,1.92,-142363.751915,-140039.867439,-144171.419774,4131.552334,"SRC-EC-008, SRC-EC-027 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92)"
 consumer_app,1000,net_economic,evergreen_yield,0.555212,7.204449,-142363.751915,-143183.288713,-139418.627616,3764.661097,assumption
 consumer_app,1000,net_economic,ai_time_multiplier,0.3,0.9,-142363.751915,-140567.262794,-143694.86312,3127.600326,assumption
 consumer_app,1000,net_economic,creator_cost_per_1k,2.0,40.0,-142363.751915,-140847.513896,-142648.358921,1800.845024,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
@@ -78,7 +78,7 @@ consumer_app,10000,net_economic,founder_wage,30.0,120.0,-419961.421046,-348393.4
 consumer_app,10000,net_economic,price_monthly,5.0,15.0,-419961.421046,-440513.888154,-372005.664461,68508.223693,SRC-EC-001 (median monthly price $8; weekly $5-5.90; yearly $34.80)
 consumer_app,10000,net_economic,capture_rate,0.2,0.6,-419961.421046,-442991.566434,-383045.412408,59946.154026,assumption
 consumer_app,10000,net_economic,churn_monthly,0.08,0.3,-419961.421046,-389670.841761,-444448.53746,54777.695699,assumption (informed by SRC-EC-001: year-1 realized LTV per payer median $23 vs $8/mo median price)
-consumer_app,10000,net_economic,cpc,0.7,1.92,-419961.421046,-395897.125931,-439162.71359,43265.587659,"SRC-EC-008, SRC-EC-030 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92)"
+consumer_app,10000,net_economic,cpc,0.7,1.92,-419961.421046,-395897.125931,-439162.71359,43265.587659,"SRC-EC-008, SRC-EC-027 (Meta link CPC $1.09 Oct-2026 US; WordStream 2025 traffic $0.70, lead $1.92)"
 consumer_app,10000,net_economic,creator_cost_per_1k,2.0,40.0,-419961.421046,-404182.361984,-422956.266753,18773.904769,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
 consumer_app,10000,net_economic,creator_follower_to_visit,0.0005,0.01,-419961.421046,-422956.266753,-404182.361984,18773.904769,assumption
 consumer_app,10000,net_economic,organic_yield,11.10425,144.088979,-419961.421046,-422548.620158,-410712.839922,11835.780236,assumption
@@ -107,7 +107,7 @@ consumer_dtc,1000,net_economic,hours_per_unit_manual,2.0,8.0,-112842.948739,-100
 consumer_dtc,1000,net_economic,price_monthly,4.0,15.0,-112842.948739,-119786.898147,-100691.037273,19095.860874,assumption
 consumer_dtc,1000,net_economic,evergreen_yield,0.555212,7.204449,-112842.948739,-116793.552397,-98626.261622,18167.290774,assumption
 consumer_dtc,1000,net_economic,churn_monthly,0.1,0.35,-112842.948739,-101410.472277,-119067.771438,17657.299161,assumption
-consumer_dtc,1000,net_economic,cpc,0.7,1.92,-112842.948739,-102916.827339,-120552.004257,17635.176918,"SRC-EC-008, SRC-EC-030"
+consumer_dtc,1000,net_economic,cpc,0.7,1.92,-112842.948739,-102916.827339,-120552.004257,17635.176918,"SRC-EC-008, SRC-EC-027"
 consumer_dtc,1000,net_economic,ai_time_multiplier,0.3,0.9,-112842.948739,-104377.488366,-119107.833002,14730.344637,assumption
 consumer_dtc,1000,net_economic,customer_referral,0.0,0.2,-112842.948739,-115522.569378,-101974.531229,13548.038149,assumption
 consumer_dtc,1000,net_economic,creator_cost_per_1k,2.0,40.0,-112842.948739,-104368.295457,-114432.805446,10064.509989,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
@@ -122,7 +122,7 @@ consumer_dtc,1000,net_economic,market_size,138803.120926,1801112.23964,-112842.9
 consumer_dtc,1000,net_economic,sales_hour_cost,40.0,100.0,-112842.948739,-112842.948739,-112842.948739,0.0,assumption
 consumer_dtc,10000,net_economic,capture_rate,0.03,0.12,-229570.243096,-351354.944454,9210.601427,360565.545881,assumption
 consumer_dtc,10000,net_economic,new_audience_conversion,0.15,0.5,-229570.243096,-333301.9276,-81891.997327,251409.930272,assumption
-consumer_dtc,10000,net_economic,cpc,0.7,1.92,-229570.243096,-122094.068662,-313842.91953,191748.850868,"SRC-EC-008, SRC-EC-030"
+consumer_dtc,10000,net_economic,cpc,0.7,1.92,-229570.243096,-122094.068662,-313842.91953,191748.850868,"SRC-EC-008, SRC-EC-027"
 consumer_dtc,10000,net_economic,upfront_revenue,40.0,100.0,-229570.243096,-281181.501018,-126347.727251,154833.773767,assumption
 consumer_dtc,10000,net_economic,founder_hours_month,20.0,80.0,-229570.243096,-178395.083956,-332960.805202,154565.721246,assumption
 consumer_dtc,10000,net_economic,gross_margin,0.4,0.7,-229570.243096,-296442.358615,-162698.127576,133744.231039,assumption
@@ -149,10 +149,10 @@ open_core,1000,net_economic,founder_hours_month,20.0,80.0,-122652.685355,-74457.
 open_core,1000,net_economic,founder_wage,30.0,120.0,-122652.685355,-51084.685355,-180684.685355,129600.0,"SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption"
 open_core,1000,net_economic,capture_rate,0.02,0.15,-122652.685355,-139501.02542,-66939.672389,72561.353031,assumption
 open_core,1000,net_economic,price_monthly,500.0,3000.0,-122652.685355,-136710.342678,-66422.056066,70288.286612,assumption
-open_core,1000,net_economic,stock_paid_share,0.005,0.03,-122652.685355,-136703.956231,-66575.034742,70128.921489,assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good')
+open_core,1000,net_economic,stock_paid_share,0.005,0.03,-122652.685355,-136703.956231,-66575.034742,70128.921489,assumption (informed by SRC-EC-023: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good')
 open_core,1000,net_economic,organic_yield,22.208499,288.177958,-122652.685355,-134113.397546,-81581.701722,52531.695824,assumption
 open_core,1000,net_economic,content_returns_exponent,0.5,1.0,-122652.685355,-139294.10486,-93685.163811,45608.941049,assumption
-open_core,1000,net_economic,churn_monthly,0.007,0.03,-122652.685355,-136862.245112,-100087.304124,36774.940988,assumption (informed by SRC-EC-023)
+open_core,1000,net_economic,churn_monthly,0.007,0.03,-122652.685355,-136862.245112,-100087.304124,36774.940988,assumption (informed by SRC-EC-022)
 open_core,1000,net_economic,evergreen_yield,2.776062,36.022245,-122652.685355,-130030.694119,-96198.06102,33832.633099,assumption
 open_core,1000,net_economic,hours_per_unit_manual,2.0,8.0,-122652.685355,-106342.710093,-131841.08663,25498.376537,assumption
 open_core,1000,net_economic,ai_time_multiplier,0.3,0.9,-122652.685355,-111563.313801,-130765.764728,19202.450927,assumption
@@ -171,12 +171,12 @@ open_core,1000,net_economic,sales_hour_cost,40.0,100.0,-122652.685355,-122652.68
 open_core,1000,net_economic,hours_per_customer,5.0,40.0,-122652.685355,-122652.685355,-122652.685355,0.0,assumption
 open_core,10000,net_economic,capture_rate,0.02,0.15,-396571.81794,-443331.796301,-244049.789816,199282.006485,assumption
 open_core,10000,net_economic,price_monthly,500.0,3000.0,-396571.81794,-435669.90897,-240179.453821,195490.455149,assumption
-open_core,10000,net_economic,stock_paid_share,0.005,0.03,-396571.81794,-435651.855864,-240611.880125,195039.975739,assumption (informed by SRC-EC-025: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good')
+open_core,10000,net_economic,stock_paid_share,0.005,0.03,-396571.81794,-435651.855864,-240611.880125,195039.975739,assumption (informed by SRC-EC-023: open-source free->paid often 0.5-3%; SRC-EC-015: B2B freemium self-serve 3-5% 'good')
 open_core,10000,net_economic,founder_hours_month,20.0,80.0,-396571.81794,-346436.243089,-497525.995498,151089.752409,assumption
 open_core,10000,net_economic,founder_wage,30.0,120.0,-396571.81794,-325003.81794,-454603.81794,129600.0,"SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption"
 open_core,10000,net_economic,content_returns_exponent,0.5,1.0,-396571.81794,-437369.916959,-310271.285496,127098.631463,assumption
 open_core,10000,net_economic,organic_yield,22.208499,288.177958,-396571.81794,-421141.936769,-309045.86652,112096.070249,assumption
-open_core,10000,net_economic,churn_monthly,0.007,0.03,-396571.81794,-436049.657781,-334084.510534,101965.147247,assumption (informed by SRC-EC-023)
+open_core,10000,net_economic,churn_monthly,0.007,0.03,-396571.81794,-436049.657781,-334084.510534,101965.147247,assumption (informed by SRC-EC-022)
 open_core,10000,net_economic,freelance_per_word,0.05,0.4,-396571.81794,-341872.69903,-416549.799394,74677.100364,"SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"
 open_core,10000,net_economic,evergreen_yield,2.776062,36.022245,-396571.81794,-412360.444234,-340261.374727,72099.069507,assumption
 open_core,10000,net_economic,cpc,1.0,9.39,-396571.81794,-366587.142514,-406815.050976,40227.908462,assumption (informed by SRC-EC-006)
@@ -246,7 +246,7 @@ professional_services,1000,net_economic,ai_quality_penalty,0.0,0.25,247460.90951
 professional_services,1000,net_economic,freelance_per_word,0.05,0.4,247460.909513,256489.574749,245001.632359,11487.94239,"SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"
 professional_services,1000,net_economic,cpc,5.0,15.25,247460.909513,251881.858002,245223.194315,6658.663686,assumption (informed by SRC-EC-002: legal-services CPC $8.58; secondary report of $15.25 LinkedIn CPC for professional services)
 professional_services,1000,net_economic,stock_conversion,0.0005,0.006,247460.909513,246586.585871,250572.813094,3986.227223,assumption
-professional_services,1000,net_economic,customer_referral,0.05,0.4,247460.909513,246776.352955,250309.143628,3532.790672,assumption (informed by SRC-EC-026: referrals + direct outreach ~2/3 of new business)
+professional_services,1000,net_economic,customer_referral,0.05,0.4,247460.909513,246776.352955,250309.143628,3532.790672,assumption (informed by SRC-EC-024: referrals + direct outreach ~2/3 of new business)
 professional_services,1000,net_economic,audience_referral,0.0,0.005,247460.909513,247325.283571,248012.679088,687.395517,assumption
 professional_services,1000,net_economic,ai_cost_per_unit,0.05,3.0,247460.909513,247560.603442,246906.870444,653.732998,"assumption (informed by SRC-EC-004: Sonnet 5 $2/$10, Opus 5.5 $4/$20, Haiku 5.5 $0.10/$0.50 per MTok in/out; ~100k in + 20k out tokens per unit assumed)"
 professional_services,1000,net_economic,market_size,2776.062419,36022.244793,247460.909513,247110.642741,247558.635304,447.992563,assumption
@@ -275,14 +275,14 @@ professional_services,10000,net_economic,cpc,5.0,15.25,-48529.842523,-48529.8425
 professional_services,10000,net_economic,stock_conversion,0.0005,0.006,-48529.842523,-48529.842523,-48529.842523,0.0,assumption
 professional_services,10000,net_economic,audience_decay,0.015,0.03,-48529.842523,-48529.842523,-48529.842523,0.0,assumption (informed by SRC-EC-016)
 professional_services,10000,net_economic,audience_referral,0.0,0.005,-48529.842523,-48529.842523,-48529.842523,0.0,assumption
-professional_services,10000,net_economic,customer_referral,0.05,0.4,-48529.842523,-48529.842523,-48529.842523,0.0,assumption (informed by SRC-EC-026: referrals + direct outreach ~2/3 of new business)
+professional_services,10000,net_economic,customer_referral,0.05,0.4,-48529.842523,-48529.842523,-48529.842523,0.0,assumption (informed by SRC-EC-024: referrals + direct outreach ~2/3 of new business)
 professional_services,10000,net_economic,organic_yield,8.328187,108.066734,-48529.842523,-48529.842523,-48529.842523,0.0,assumption
 professional_services,10000,net_economic,evergreen_yield,1.110425,14.408898,-48529.842523,-48529.842523,-48529.842523,0.0,assumption
 professional_services,10000,net_economic,market_size,2776.062419,36022.244793,-48529.842523,-48529.842523,-48529.842523,0.0,assumption
 research_publication,1000,net_economic,founder_hours_month,20.0,80.0,-145864.923824,-89680.35569,-258527.529846,168847.174155,assumption
 research_publication,1000,net_economic,founder_wage,30.0,120.0,-145864.923824,-74296.923824,-203896.923824,129600.0,"SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption"
-research_publication,1000,net_economic,stock_paid_share,0.003,0.0285,-145864.923824,-147702.991205,-133274.867667,14428.123538,"SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%)"
-research_publication,1000,net_economic,price_monthly,7.0,27.0,-145864.923824,-147335.846677,-137529.694325,9806.152352,"SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27)"
+research_publication,1000,net_economic,stock_paid_share,0.003,0.0285,-145864.923824,-147702.991205,-133274.867667,14428.123538,"SRC-EC-018, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%)"
+research_publication,1000,net_economic,price_monthly,7.0,27.0,-145864.923824,-147335.846677,-137529.694325,9806.152352,"SRC-EC-018, SRC-EC-020 (beehiiv median $10/mo; travel $7; investing $27)"
 research_publication,1000,net_economic,organic_yield,13.880312,180.111224,-145864.923824,-147443.425956,-140288.195478,7155.230478,assumption
 research_publication,1000,net_economic,capture_rate,0.1,0.45,-145864.923824,-148790.513415,-142038.511924,6752.00149,assumption
 research_publication,1000,net_economic,new_audience_conversion,0.0,0.01,-145864.923824,-147191.733661,-140560.566602,6631.167059,assumption
@@ -292,8 +292,8 @@ research_publication,1000,net_economic,hours_per_unit_manual,2.0,8.0,-145864.923
 research_publication,1000,net_economic,ai_time_multiplier,0.3,0.9,-145864.923824,-144430.686346,-146923.311939,2492.625593,assumption
 research_publication,1000,net_economic,creator_cost_per_1k,2.0,40.0,-145864.923824,-144760.605023,-146072.71805,1312.113026,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
 research_publication,1000,net_economic,creator_follower_to_visit,0.0005,0.01,-145864.923824,-146072.71805,-144760.605023,1312.113026,assumption
-research_publication,1000,net_economic,cpc,0.7,1.92,-145864.923824,-145158.587104,-146414.834632,1256.247529,"SRC-EC-008, SRC-EC-030"
-research_publication,1000,net_economic,churn_monthly,0.05,0.133,-145864.923824,-146395.34838,-145317.919161,1077.429219,SRC-EC-019 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI)
+research_publication,1000,net_economic,cpc,0.7,1.92,-145864.923824,-145158.587104,-146414.834632,1256.247529,"SRC-EC-008, SRC-EC-027"
+research_publication,1000,net_economic,churn_monthly,0.05,0.133,-145864.923824,-146395.34838,-145317.919161,1077.429219,SRC-EC-018 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI)
 research_publication,1000,net_economic,audience_referral,0.0,0.02,-145864.923824,-146076.795467,-145133.826476,942.96899,assumption
 research_publication,1000,net_economic,freelance_per_word,0.05,0.4,-145864.923824,-145186.382848,-146084.624214,898.241367,"SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"
 research_publication,1000,net_economic,ai_quality_penalty,0.0,0.25,-145864.923824,-145691.922815,-146558.681902,866.759087,assumption
@@ -304,18 +304,18 @@ research_publication,1000,net_economic,ai_cost_per_unit,0.05,3.0,-145864.923824,
 research_publication,1000,net_economic,sales_hour_cost,40.0,100.0,-145864.923824,-145864.923824,-145864.923824,0.0,assumption
 research_publication,10000,net_economic,founder_hours_month,20.0,80.0,-451915.543668,-395411.565467,-565028.022375,169616.456908,assumption
 research_publication,10000,net_economic,founder_wage,30.0,120.0,-451915.543668,-380347.543668,-509947.543668,129600.0,"SRC-EC-017 (mode = BLS May-2025 median hourly wage, advertising/promotions/marketing managers); range is assumption"
-research_publication,10000,net_economic,stock_paid_share,0.003,0.0285,-451915.543668,-460620.310609,-392329.205037,68291.105572,"SRC-EC-019, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%)"
-research_publication,10000,net_economic,price_monthly,7.0,27.0,-451915.543668,-458771.280568,-413066.367904,45704.912664,"SRC-EC-019, SRC-EC-021 (beehiiv median $10/mo; travel $7; investing $27)"
+research_publication,10000,net_economic,stock_paid_share,0.003,0.0285,-451915.543668,-460620.310609,-392329.205037,68291.105572,"SRC-EC-018, SRC-EC-003 (beehiiv median 0.62%; Substack sample median 0.83%, top quartile >=2.85%)"
+research_publication,10000,net_economic,price_monthly,7.0,27.0,-451915.543668,-458771.280568,-413066.367904,45704.912664,"SRC-EC-018, SRC-EC-020 (beehiiv median $10/mo; travel $7; investing $27)"
 research_publication,10000,net_economic,capture_rate,0.1,0.45,-451915.543668,-465269.623251,-435632.302455,29637.320797,assumption
 research_publication,10000,net_economic,new_audience_conversion,0.0,0.01,-451915.543668,-457830.3695,-428268.148621,29562.220879,assumption
 research_publication,10000,net_economic,creator_cost_per_1k,2.0,40.0,-451915.543668,-441127.522699,-454017.527728,12890.005028,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
 research_publication,10000,net_economic,creator_follower_to_visit,0.0005,0.01,-451915.543668,-454017.527728,-441127.522699,12890.005028,assumption
 research_publication,10000,net_economic,organic_yield,13.880312,180.111224,-451915.543668,-454743.888482,-442102.628305,12641.260177,assumption
-research_publication,10000,net_economic,cpc,0.7,1.92,-451915.543668,-444942.432413,-457529.652253,12587.21984,"SRC-EC-008, SRC-EC-030"
+research_publication,10000,net_economic,cpc,0.7,1.92,-451915.543668,-444942.432413,-457529.652253,12587.21984,"SRC-EC-008, SRC-EC-027"
 research_publication,10000,net_economic,content_returns_exponent,0.5,1.0,-451915.543668,-456125.587739,-443562.777703,12562.810036,assumption
 research_publication,10000,net_economic,freelance_per_word,0.05,0.4,-451915.543668,-446633.437417,-453854.161209,7220.723792,"SRC-EC-010, SRC-EC-011 (EFA 2026 blog $0.25-0.40/word; 2025 survey: ~half of writers $0.05-0.10/word); mode is assumption"
 research_publication,10000,net_economic,evergreen_yield,1.110425,14.408898,-451915.543668,-453340.485376,-446908.980231,6431.505144,assumption
-research_publication,10000,net_economic,churn_monthly,0.05,0.133,-451915.543668,-454366.271576,-449447.045839,4919.225738,SRC-EC-019 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI)
+research_publication,10000,net_economic,churn_monthly,0.05,0.133,-451915.543668,-454366.271576,-449447.045839,4919.225738,SRC-EC-018 (median monthly paid churn by vertical 5.06% food & drink to 13.33% AI)
 research_publication,10000,net_economic,market_size,55521.24837,720444.895856,-451915.543668,-455231.859021,-450832.965762,4398.893259,assumption
 research_publication,10000,net_economic,audience_referral,0.0,0.02,-451915.543668,-452839.759825,-448799.121298,4040.638527,assumption
 research_publication,10000,net_economic,audience_decay,0.012,0.03,-451915.543668,-450638.295276,-453328.698719,2690.403443,"assumption (informed by SRC-EC-016, SRC-EC-005: unsubscribe 0.22%/send)"
@@ -337,7 +337,7 @@ subscription,1000,net_economic,stock_conversion,0.002,0.01,-111265.676084,-12015
 subscription,1000,net_economic,evergreen_yield,0.832819,10.806673,-111265.676084,-115975.033565,-94329.930912,21645.102653,assumption
 subscription,1000,net_economic,churn_monthly,0.04,0.12,-111265.676084,-101572.62419,-122426.971184,20854.346995,"SRC-EC-014 (Recurly B2C average monthly churn 6.77%, 2021-22); range is assumption"
 subscription,1000,net_economic,hours_per_unit_manual,2.0,8.0,-111265.676084,-98356.682323,-118627.158336,20270.476013,assumption
-subscription,1000,net_economic,cpc,0.7,1.92,-111265.676084,-100629.41116,-119528.36213,18898.950969,"SRC-EC-008, SRC-EC-030"
+subscription,1000,net_economic,cpc,0.7,1.92,-111265.676084,-100629.41116,-119528.36213,18898.950969,"SRC-EC-008, SRC-EC-027"
 subscription,1000,net_economic,ai_time_multiplier,0.3,0.9,-111265.676084,-102477.317055,-117758.698432,15281.381377,assumption
 subscription,1000,net_economic,creator_cost_per_1k,2.0,40.0,-111265.676084,-105714.84117,-112306.89395,6592.05278,"assumption (informed by SRC-EC-009: Instagram nano 500-10k followers $20-100/post; micro 10k-100k $100-5,000/post)"
 subscription,1000,net_economic,creator_follower_to_visit,0.0005,0.01,-111265.676084,-112306.89395,-105714.84117,6592.05278,assumption
@@ -352,7 +352,7 @@ subscription,1000,net_economic,sales_hour_cost,40.0,100.0,-111265.676084,-111265
 subscription,10000,net_economic,price_monthly,8.0,30.0,-220358.006381,-339082.67007,34051.987239,373134.657308,assumption
 subscription,10000,net_economic,capture_rate,0.05,0.2,-220358.006381,-346517.288654,25841.156461,372358.445115,assumption
 subscription,10000,net_economic,new_audience_conversion,0.03,0.15,-220358.006381,-314421.098237,-85377.118338,229043.979899,assumption
-subscription,10000,net_economic,cpc,0.7,1.92,-220358.006381,-105954.856869,-310314.509048,204359.652179,"SRC-EC-008, SRC-EC-030"
+subscription,10000,net_economic,cpc,0.7,1.92,-220358.006381,-105954.856869,-310314.509048,204359.652179,"SRC-EC-008, SRC-EC-027"
 subscription,10000,net_economic,gross_margin,0.4,0.8,-220358.006381,-305161.337587,-135554.675174,169606.662413,assumption
 subscription,10000,net_economic,founder_hours_month,20.0,80.0,-220358.006381,-169216.202081,-323580.282375,154364.080294,assumption
 subscription,10000,net_economic,stock_conversion,0.002,0.01,-220358.006381,-278942.009038,-128173.438663,150768.570375,assumption

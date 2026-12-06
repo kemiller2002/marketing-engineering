@@ -237,9 +237,9 @@
   claim: "Illustrative scenario: model inference for an AI-native marketing operation costs roughly $45-$6,500 per month (500-10,000 agent tasks at stated token assumptions), one to two orders of magnitude below the wage cost of the human governance it still requires (0.5-1.0 FTE, ~$39k-$167k/yr wages), so labor for review and approval, not compute, dominates AI-native operating cost."
   kind: model-output
   sources: [SRC-AI-020, SRC-AI-021, SRC-AI-022]
-  supports: [HY-ME-2026-004]
+  supports: []
   contradicts: []
-  qualifies: []
+  qualifies: [HY-ME-2026-004]
   confidence: low
   limitations: "Scenario with labeled assumptions (research/ai-native-marketing/operating-models-comparison.md). Excludes engineering setup, tooling, ad spend, creator fees, error costs. Not validation of equal quality."
   date_observed: 2026-12-06

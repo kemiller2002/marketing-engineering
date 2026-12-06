@@ -57,7 +57,7 @@ not yet validated by `tools/validate.py`.
 | Experiment protocol | `EX-ME-2026-NNN` | `experiments/*.md` front matter | Praxis experiment schema (shape) | adopted | Praxis `EX-`; Mercatus Experiment (DSM-14) |
 | Experiment result | `RES-ME-2026-NNN` | `data/results/<ws>.yaml` or `experiments/<EX>/RESULT.md` | `schemas/experiment-result.schema.json` | proposed | Praxis evidence with `evidence_type: test-result`; Mercatus Outcome and LearningRecord |
 | Decision | `DEC-ME-2026-NNN` | `decisions/*.md` front matter | — | adopted | Praxis `DF-`; Mercatus Decision (DSM-21) |
-| Content artifact | `ART-<WS>-NNN` | `data/artifacts/<ws>.yaml` | `schemas/artifact.schema.json` | adopted id, proposed schema | Mercatus Asset (DSM-16), canonical and variant (PRD-12) |
+| Content artifact | `ART-<WS>-NNN` | `data/artifacts/<ws>.yaml` | `schemas/artifact.schema.json` (accepts the BC field set; adds optional normalized fields) | adopted id, proposed schema | Mercatus Asset (DSM-16), canonical and variant (PRD-12) |
 | Distribution asset | `DA-<WS>-NNN` | `data/distribution-assets/<ws>.yaml` | `schemas/distribution-asset.schema.json` | proposed | none yet (REQ-ME-MERCATUS-01) |
 | Economic assumption | `EA-<WS>-NNN` | `data/economic-assumptions/<ws>.yaml` | `schemas/economic-assumption.schema.json` | proposed | none yet (REQ-ME-MERCATUS-06) |
 | Company | `company:<slug>` | `data/entities/companies.yaml` (slug, name, public URL, type, sources) | — | proposed | Mercatus Organization (PRD-08) |
@@ -237,8 +237,8 @@ proposals, in priority order:
    Normalize YAML `date` objects to ISO strings first. Bare-year integers are accepted by
    the schemas.
 2. **Enforce P7.** Reject `model-output` evidence with non-empty `supports`. The schemas
-   already encode this rule. At the time of writing it flags one record in another
-   workstream (EV-AI-022).
+   already encode this rule. At the time of writing it flags two records in other
+   workstreams (EV-AI-022, EV-CM-025).
 3. **Load the proposed record kinds**: `data/artifacts`, `data/distribution-assets`,
    `data/economic-assumptions`, `data/results`. Add their ids to `known` and check their
    references.
