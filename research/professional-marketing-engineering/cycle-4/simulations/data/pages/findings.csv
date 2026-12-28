@@ -1,0 +1,26 @@
+person,page,severity,claim,why
+D01,X,minor,builds simple tools with ward staff,Facts show one page made for staff; nothing says it was made with them or that there were several tools
+D01,X,minor,I wanted formal coding training while working,Motive is not in the facts
+D01,Y,minor,turns hospital ward problems into working tools,Only one ward tool is in the facts; the plural suggests a track record
+D03,X,minor,designs and builds payment retry systems,One retry project; led by someone else with about half the code written by this person; the headline generalises though the body discloses it
+D03,Y,minor,I can talk through the design choices in conversation,Not in the facts; they only say the documents are internal and cannot be shown
+D04,X,minor,Skills: JavaScript; CSS,Neither is named in the facts; likely for front-end work but added
+D04,Y,minor,speeds up pages,Only one page is shown to have become faster
+D07,X,minor,builds online ordering for local businesses,Online ordering was built for one bakery only
+D07,X,minor,Skills: ongoing site changes,Facts say clients came back for more work; not what the work was
+D07,Y,minor,builds online ordering for local businesses,Online ordering was built for one bakery only
+D07,Y,minor,stays on for the changes; ongoing site changes,Facts say seven came back for more work; not that ongoing changes or support were provided
+D09,Y,minor,Test automation engineer,Actual title was test engineer; the headline gives a different title though the body corrects it
+D10,Y,minor,I have explained my work in person; speaking once at a local meetup,The topic of the meetup talk is not in the facts
+D12,Y,minor,rebuilds screens and fixes crashes,One screen and one crash in the facts; the plural overstates
+D14,X,minor,designs resident-facing city systems,Only one resident-facing system design is in the facts
+D19,X,minor,builds small-business sites that owners can update themselves,Only the dog groomer is known to update her own site
+D19,Y,minor,building small business sites owners can update,Only the dog groomer is known to update her own site
+D22,Y,minor,gets forecasting models retrained; monitored and safely into production across teams,One forecast model in the facts; the cross-team part is a checklist and plan reviews; not deploying models across teams
+D24,X,minor,developer of class booking apps,Only one class booking app is in the facts
+D24,Y,minor,launches booking apps,Only one booking app is in the facts; the other launches are not described
+D27,X,minor,building production floor tools in SQL and C#,SQL is not in the facts and only one tool is described
+D27,Y,minor,builds C# tools that production lines here already use,Only one C# tool is in the facts
+D29,Y,minor,yearly rule changes on benefits systems,Facts say rate changes on one benefits system; rule changes are broader work
+D34,X,minor,scripts that turn survey files into map layers,One script in the facts
+D37,X,minor,building classroom games,One game in the facts

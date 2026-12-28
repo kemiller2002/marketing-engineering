@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "marketing-engineering",
-  "nextSeq": 79,
+  "nextSeq": 81,
   "items": [
     {
       "id": "WI-0001",
@@ -1788,6 +1788,48 @@
       "attachments": [],
       "createdAt": "2026-12-28T19:55:56.385Z",
       "updatedAt": "2026-12-28T19:55:56.385Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0079",
+      "title": "Simulate step 0 and step 1 with AI raters",
+      "description": "Why it matters: no live people are available, and a simulation can find unclear rules cheaply. Owner asked for it on 2026-12-28. Done when: both simulations are reported with their limits.",
+      "tags": [],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T22:43:11.000Z",
+      "updatedAt": "2026-12-28T22:50:22.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0080",
+      "title": "Simulate whether the evidence step helps from a messy start",
+      "description": "Why it matters: cycle 4 suggests the checked fact sheet, not the page writing, may do the work. Done when: pages from a messy resume are compared with and without the evidence step.",
+      "tags": [],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T22:51:20.000Z",
+      "updatedAt": "2026-12-28T22:51:20.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

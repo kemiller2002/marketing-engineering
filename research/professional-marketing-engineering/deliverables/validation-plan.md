@@ -21,6 +21,8 @@ So we ask cheaper questions first, and only pay for the expensive one if the che
 
 Costs are planning guesses. Steps 0 and 1 have [ready test kits](../cycle-3/test-kits/README.md), not run. Results between "go" and "stop" are inconclusive, and we would say so. Steps 4 and 5 were enlarged after the adversarial review: at their first sizes (300 and 865), a program that works would have passed only about 30% of the time. Step 4 grew again in cycle 2, from 1,140, once we had [measured rates](../cycle-2/developer-base-rates.md): a few people get most of the interviews, which makes gains harder to see. Its plausible range is 1,400 to 4,200, and it rises to about 3,000 if two extreme answers are counted in full. Steps 4 and 5 are now close in size, so one trial could answer both. Enroll only people who are searching now.
 
+**Simulated first.** AI agents have tried steps 0 and 1 ([report](../cycle-4/simulation-report.md)). Step 0's cases were too easy: raters agreed 90% of the time without the method. **Before paying anyone, switch to the harder cases and add two raters who do not have the method.** That roughly doubles the cost to $1,800. In step 1, method pages did not beat free ones. We suggest not paying for step 1 until the offer changes.
+
 **If steps 4 and 5 are unaffordable, career benefit may never be proven.** Then the honest claim stays at "better materials" or "people finish it", and nothing more.
 
 ## The 90-day pilot (step 3)

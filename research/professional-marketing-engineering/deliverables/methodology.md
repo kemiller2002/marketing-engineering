@@ -64,6 +64,7 @@ In words: set a goal, gather proof, check demand, choose a position, make the fe
 
 - **Do:** write "I help [audience] with [problem], in [context], shown by [proof]." Draft three. Test each for demand, rivals, durability and whether strangers understand it.
 - **Default for developers:** problem first, industry or context second, technology as proof. This is a proposal to test.
+- **Do not turn one project into many.** Write "built a booking app", not "builds booking apps", unless you did it more than once. This was the most common false claim in our [simulation](../cycle-4/simulation-report.md).
 - **Output:** one headline, plus one neighbor position kept warm.
 - **Reject it when:** you cannot prove it, or most rivals could truthfully say the same. The full nine steps are in the [positioning report](../reports/positioning.md).
 

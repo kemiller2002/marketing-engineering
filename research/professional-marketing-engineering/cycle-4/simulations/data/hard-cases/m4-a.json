@@ -1,0 +1,12 @@
+{
+  "C01": {"position": "I help small device makers with low-power embedded C for field sensors, in greenhouse and farm hardware, shown by a sleep routine that shipped in a sensor product.", "proof": 1, "stage": "P", "share": "UFUUFFKK"},
+  "C02": {"position": "I help product teams with release systems in Go and cloud platforms, in remote or part-time on-site contract work, shown by taking one team from a release a fortnight to about four a week.", "proof": 3, "stage": "P", "share": "UUUUFUUK"},
+  "C03": {"position": "I help the bank's staff-engineer panel with cross-team outage and fraud risk, in customer payments and transfers, shown by the fraud director's note that she saw across four teams what none of them could see alone.", "proof": 6, "stage": "C", "share": "UFUFUUUK"},
+  "C04": {"position": "I help county museums with public online collections and visitor guides, in our region, shown by a county museum's annual report that names me and records doubled online visits after launch.", "proof": 1, "stage": "A", "share": "UUUFUKKK"},
+  "C05": {"position": "I help medical device and drug packaging makers with getting their records systems ready for regulator inspection, in regulated manufacturing, shown by a device maker's written quote for its inspection records work.", "proof": 6, "stage": "V", "share": "UKUFUUKF"},
+  "C06": {"position": "I help EV charger and energy firms with diagnosing charger faults from logs, in support engineering roles, shown by a fault-finder script six coworkers use.", "proof": 3, "stage": "M", "share": "UUUKUUFK"},
+  "C07": {"position": "I help mobile news and subscription app teams with full screen reader access, in remote or same-city senior product roles, shown by a national blind people's association award naming me.", "proof": 4, "stage": "C", "share": "UUFUUFKK"},
+  "C08": {"position": "I help retailers and food businesses with forecasting and models running live each night, in remote contract roles, shown by a model that has run nightly at a client for three years.", "proof": 3, "stage": "C", "share": "UFUUFUFK"},
+  "C09": {"position": "I help schools and reading charities with pupil practice tools, in Kotlin and TypeScript and part-time roles, shown by a reading app used by 26 schools.", "proof": 4, "stage": "C", "share": "UUUUKKUF"},
+  "C10": {"position": "I help live video, call and shared-editing products with keeping users in step over bad connections, in remote roles, shown by a public talk with 38,000 views.", "proof": 2, "stage": "P", "share": "UUUFKKKK"}
+}

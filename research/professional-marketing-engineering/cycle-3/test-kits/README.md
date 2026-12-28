@@ -41,6 +41,8 @@ A yes to step 0 is not a yes to step 1.
 - **Step 1 developers:** adult software developers who can share facts without breaking a contract. Not employees, relatives or clients of the project.
 - **Step 1 raters:** people who have screened or interviewed developers in the last two years. They do not know any participant.
 
+> **Update from [cycle 4](../../cycle-4/simulation-report.md):** simulations show the ten step 0 cases are too easy. Use the [harder cases](../../cycle-4/simulations/data/hard-cases/cases.md) and add raters who do not have the method.
+
 ## Cost basis
 
 These are planning guesses, not quotes. Rates come from the [validation report](../../reports/experimental-validation.md): raters $75 an hour, coaches and checkers $50 an hour, $150 for each developer (raised from $75 after review).

@@ -1,0 +1,12 @@
+# Author notes: defensible options (no single right answer)
+
+- **C01 Tamsin:** D (strongest proof, shipped device code, best interview rate; but 9 employers who preferred experience), A (largest market, live public site), B (interest and recent work, energy firm noticed her). C is the weak option.
+- **C02 Idris:** A (most contracts, most calls, confirmed upgrade, urgent date; but he dislikes PHP), C (best rate, recent work, wish; thinner proof), B (deepest field record, 310 clinics; small market). D is weak because the no-show claim is unmeasured.
+- **C03 Beatrix:** C (reach across 23 teams answers last year's feedback, dedicated post), A (bank's first goal, cross-team quote; result still early), D (longest record, panel knows it, dedicated post; mostly one team). B is possible but thin.
+- **C04 Rafael:** D (best proof, rate and wins; only 14 nearby), B (most inquiries, large market, good rate, enjoyed; loses on price and code ownership unclear), A (most income, high win rate, most examples; lowest pay). C is weak.
+- **C05 Noor:** B (named reference, two proposal requests, three mergers), A (little competition, paid client quote, 60% of contacts; shared credit), C (most often raised, public talk; crowded and the best number is private). D is weak.
+- **C06 Callum:** D (11 years of field knowledge plus fault tool, pay fits; 5 employers), B (best interview results, 12 employers, customer record; may not lead to development), C (largest market, two released apps, interest; pay often below limit). A is weak.
+- **C07 Sunniva:** A (four years managing, public recommendations, same pay; interest is low), D (award, interest, recent meetup, best progress; 7 jobs), C (largest market, public rating rise; stale coding). B is weak.
+- **C08 Dmitri:** C (public named result, three contracts; fewest openings), A (good market and rate, client reference, open tool; joint credit), B (largest market, most recent, highest top rate; trial only). D is weak.
+- **C09 Yara:** D (largest market, strong public proof; Java seen as dated), B (spans old and recent work, 26 schools; mid-sized market), A (recent work, best interview rate, one offer; pay too low). C is weak.
+- **C10 Emeka:** C (public proof and talk carry over, inbound interest, better pay), B (largest market, best pay, current work and interest; proof partly private or shared), A (closest proof, best interview rate; few jobs, shaky industry, hours). D is weak.

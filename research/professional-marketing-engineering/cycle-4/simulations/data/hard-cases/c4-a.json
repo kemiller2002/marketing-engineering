@@ -1,0 +1,12 @@
+{
+  "C01": {"position": "I help device makers with low-power firmware, in embedded sensor products, shown by the C code that shipped in a sensor.", "proof": 1, "stage": "P", "share": "UFUUUFKF"},
+  "C02": {"position": "I help companies with faster, safer software releases, in Go and cloud release systems, shown by releases going from one a fortnight to about four a week.", "proof": 3, "stage": "P", "share": "FUFUKUUK"},
+  "C03": {"position": "I help the bank's engineering and fraud teams with outages and scam losses, in payments and transfers, shown by the fraud director's note on work across four teams.", "proof": 6, "stage": "C", "share": "FFUKFUUK"},
+  "C04": {"position": "I help small museums with online collections and visitor guides, in the region within 90 minutes, shown by a 48,000-object search that doubled online visits.", "proof": 1, "stage": "A", "share": "UUUFUKKF"},
+  "C05": {"position": "I help medicine and device makers with getting systems through regulator inspections, in regulated batch records, shown by four inspections with no major finding.", "proof": 3, "stage": "V", "share": "UKUFUUKF"},
+  "C06": {"position": "I help energy and EV-charging firms with field software, in installation work, shown by a cable-sizing app with 2,300 downloads.", "proof": 1, "stage": "M", "share": "UUFKUUFK"},
+  "C07": {"position": "I help news and media apps with accessible design for screen-reader users, in mobile product teams, shown by a national award for screen reader work.", "proof": 4, "stage": "C", "share": "UUFUUKKK"},
+  "C08": {"position": "I help data teams get models into nightly use, in retail operations, shown by a model that has run every night for three years.", "proof": 3, "stage": "C", "share": "UKUUFUFK"},
+  "C09": {"position": "I help public bodies with online services that cannot fail, in tax services, shown by a public blog post naming me among four senior developers.", "proof": 1, "stage": "C", "share": "UUUUKKFF"},
+  "C10": {"position": "I help live video and online game teams with keeping users in step over bad connections, in network design, shown by a talk that engineers at two video call firms wrote to me about.", "proof": 2, "stage": "P", "share": "UUFFFKKK"}
+}

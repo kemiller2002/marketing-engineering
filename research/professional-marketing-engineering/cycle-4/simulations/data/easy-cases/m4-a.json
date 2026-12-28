@@ -1,0 +1,12 @@
+{
+"C01":{"position":"I help ward and clinic staff cut scheduling calls with simple web tools, in my local area or remote, shown by a shift-swap page one ward used for five months.","proof":1,"stage":"P","share":"FKUFKUFK"},
+"C02":{"position":"I help regional transport operators send timely alerts to their operations staff, in local or remote roles, shown by a script my internship supervisor confirmed was live at three depots.","proof":1,"stage":"M","share":"UKUUFUKK"},
+"C03":{"position":"I help payments teams make back-end failure handling more reliable, in remote roles, shown by a written reference from a former colleague.","proof":5,"stage":"C","share":"FKFUUKKK"},
+"C04":{"position":"I help travel and booking sites make pages faster and easier to use, in any industry, remote or local, shown by a public release note crediting my rebuilt booking form.","proof":1,"stage":"R","share":"UUKFKKUF"},
+"C05":{"position":"I help our billing and operations teams keep nightly runs safe through system change, in my company, shown by moving nightly billing to a new service with no missed run.","proof":1,"stage":"A","share":"UUKUFFKK"},
+"C06":{"position":"I help medical-device and regulated software teams roll out updates safely across many devices, in staff or principal roles, shown by two former managers who will act as references.","proof":4,"stage":"C","share":"UKFUKKKU"},
+"C07":{"position":"I help local small shops take online orders and bookings, in my town, shown by a bakery owner's published review.","proof":1,"stage":"P","share":"UFFKKUFK"},
+"C08":{"position":"I help online retailers keep stock data current, on contract, shown by a signed case study that moved updates from daily to every 15 minutes.","proof":1,"stage":"V","share":"UKKUFKKU"},
+"C09":{"position":"I help hotel booking product teams cut manual release testing, in remote part-time roles, shown by a former manager's letter on about 600 automated tests I built.","proof":1,"stage":"T","share":"UFUKKKUF"},
+"C10":{"position":"I help companies hiring remote contractors from my country with JavaScript date handling, in remote contract work, shown by co-maintaining a widely used open-source date library.","proof":1,"stage":"M","share":"UKUKKKFU"}
+}
