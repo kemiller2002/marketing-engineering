@@ -3,7 +3,7 @@
 | ID | Work | Status | Tags | Priority |
 |---|---|---|---|---|
 | ROS-INSTALL-3-27-1 | ROS-INSTALL-3-27-1 | complete |  |  |
-| WI-0001 | Professional Marketing Engineering deep research campaign (parent) | active | pme,research,parent | high |
+| WI-0001 | Professional Marketing Engineering deep research campaign (parent) | complete | pme,research,parent | high |
 | WI-0002 | PME stream A: Software developer marketing | complete | pme,research,stream-a | high |
 | WI-0003 | PME stream B: Cross-profession research | complete | pme,research,stream-b | high |
 | WI-0004 | PME stream C: Hiring and buyer psychology | complete | pme,research,stream-c | high |

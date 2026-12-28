@@ -11,10 +11,10 @@
         "pme,research,parent"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:58:59.283Z",
-      "updatedAt": "2026-12-28T18:59:14.000Z",
+      "updatedAt": "2026-12-28T19:26:38.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
