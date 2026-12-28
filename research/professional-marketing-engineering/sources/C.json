@@ -1,0 +1,698 @@
+[
+  {
+    "key": "C-01",
+    "title": "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range",
+    "author": "Sackett, Zhang, Berry, Lievens",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2022-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/apl0000994",
+    "method": "re-analysis of meta-analyses",
+    "population": "selection procedures and rated job performance",
+    "sample": null,
+    "findings": "Most prior validity estimates were overcorrected; many means fall by .10 to .20. Structured interviews rank first.",
+    "limitations": "Validity of methods, not evidence about persuasion. Corrections are disputed (C-03).",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "C-02",
+    "title": "Revisiting the design of selection systems in light of new findings regarding the validity of widely used predictors",
+    "author": "Sackett, Zhang, Berry, Lievens",
+    "publisher": "Industrial and Organizational Psychology",
+    "published": "2023-05-09",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1017/iop.2023.24",
+    "method": "meta-analytic summary table and commentary",
+    "population": "selection procedures and rated job performance",
+    "sample": null,
+    "findings": "Mean validity: structured interviews .42 (80% credibility .18 to .66), job knowledge .40, work samples .33, general mental ability .31 (updated .23), unstructured interviews .19, years of experience .07.",
+    "limitations": "Introduction, Table 1 and selected sections read. Means hide wide variation.",
+    "bias": "authors defend their own earlier estimates",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-03",
+    "title": "Critique of the Sackett et al. (2022) advice on range restriction corrections in concurrent validation studies",
+    "author": "Oh, Le, Roth",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2023",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/apl0001078",
+    "method": "methodological critique",
+    "population": "validation studies",
+    "sample": null,
+    "findings": "Argues that range restriction in concurrent studies is underestimated by Sackett et al.",
+    "limitations": "Article not opened; seen through search results only.",
+    "bias": "authors of earlier competing estimates may have a stake",
+    "kind": "peer-reviewed",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "C-04",
+    "title": "Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis",
+    "author": "Ambady, Rosenthal",
+    "publisher": "Psychological Bulletin",
+    "published": "1992-03-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/0033-2909.111.2.256",
+    "method": "meta-analysis",
+    "population": "observers of short behavior samples",
+    "sample": "38 results",
+    "findings": "Overall effect size r = .39 for predictions from observations under 5 minutes; longer observation did not add accuracy.",
+    "limitations": "Old, small literature on social and clinical outcomes, not hiring or written profiles.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-05",
+    "title": "Initial evaluations in the interview: Relationships with subsequent interviewer evaluations and employment offers",
+    "author": "Barrick, Swider, Stewart",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2010-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/a0019918",
+    "method": "observational field study of interviews",
+    "population": "internship candidates",
+    "sample": null,
+    "findings": "Early impressions correlated with internship offers (r = .22) and interviewer ratings (r = .42). Perceived competence carried across interviewers; liking and similarity did not.",
+    "limitations": "Correlational; internships; sample size not in the abstract.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-06",
+    "title": "Are recruiters better than a coin flip at judging resumes?",
+    "author": "interviewing.io with Learning Collider",
+    "publisher": "interviewing.io",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://interviewing.io/blog/are-recruiters-better-than-a-coin-flip-at-judging-resumes",
+    "method": "incentivized rating study compared with mock interview outcomes",
+    "population": "technical recruiters and software engineers",
+    "sample": "76 recruiters; about 2,200 evaluations of over 1,000 resumes",
+    "findings": "Recruiters were right 55% of the time and agreed with each other 64% of the time. Median 31 seconds per resume. Stated top rejection reason was a missing skill; the strongest predictor was no top firm.",
+    "limitations": "Outcome is a mock interview, not a job. Rejection reason field optional. Observational regression.",
+    "bias": "vendor sells interview practice and has an interest in discrediting resumes",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H05",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-07",
+    "title": "Is the 6-Second Resume Scan a Myth?",
+    "author": "Susan Gygax",
+    "publisher": "ERE",
+    "published": "2020-10-20",
+    "accessed": "2026-12-28",
+    "url": "https://www.ere.net/articles/is-the-6-second-resume-scan-a-myth",
+    "method": "practitioner critique of a vendor study",
+    "population": "readers of the Ladders eye-tracking reports",
+    "sample": null,
+    "findings": "Reports the Ladders figures (about 6 seconds in 2012, 7.4 seconds in 2018) and notes that the report omits the number of recruiters, their experience, the job types and the instructions.",
+    "limitations": "Opinion article. The original Ladders PDF could not be retrieved here.",
+    "bias": "none identified in the critique; the underlying study is from a job site vendor",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-08",
+    "title": "Impression Management and Interview and Job Performance Ratings: A Meta-Analysis of Research Design with Tactics in Mind",
+    "author": "Peck, Levashina",
+    "publisher": "Frontiers in Psychology",
+    "published": "2017-02-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3389/fpsyg.2017.00201",
+    "method": "meta-analysis",
+    "population": "interview and job performance raters",
+    "sample": "self-focused interview tactics: 20 samples, n = 2,515",
+    "findings": "Self-focused tactics relate to interview ratings (corrected r = .24) more than other-focused tactics (.17). For job performance ratings, other-focused tactics relate at .25; the self-focused link (.18) is not significant. Self-focused effect is .28 in the lab and .16 in the field.",
+    "limitations": "Mostly correlational; few studies in some cells.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H05",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-09",
+    "title": "What you see may not be what you get: Relationships among self-presentation tactics and ratings of interview and job performance",
+    "author": "Barrick, Shaffer, DeGrassi",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2009-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/a0016532",
+    "method": "meta-analysis",
+    "population": "interview candidates",
+    "sample": null,
+    "findings": "Self-presentation affects interview ratings more than it tracks later job performance (impression management r = .47 versus .15, as quoted in C-08), and matters most in unstructured interviews.",
+    "limitations": "Effect sizes are not in the abstract. They are quoted from C-08.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-10",
+    "title": "The subtle suspension of backlash: A meta-analysis of penalties for women's implicit and explicit dominance behavior",
+    "author": "Williams, Tiedens",
+    "publisher": "Psychological Bulletin",
+    "published": "2016-02-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/bul0000039",
+    "method": "meta-analysis",
+    "population": "evaluators of people behaving dominantly",
+    "sample": "likability 63 effects; hireability 20 effects",
+    "findings": "Dominance hurts women relative to men on likability (d = -0.19) and hireability (d = -0.58). Explicit dominance costs likability (d = -0.28); implicit does not (d = 0.03). No gap on perceived competence (d = 0.02).",
+    "limitations": "Dominance is broader than self-promotion; many lab studies.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "C-11",
+    "title": "The Gender Gap in Self-Promotion",
+    "author": "Exley, Kessler",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2022-01-21",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjac003",
+    "method": "online experiments",
+    "population": "online adults and school-aged youth",
+    "sample": "over 4,000 online participants; over 10,000 youth",
+    "findings": "Women rate their own performance lower than men on math and science tasks, including when employers will see it. No gap on a more female-typed task.",
+    "limitations": "Online setting, not real job search.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H05",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-12",
+    "title": "A Comment On: The Gender Gap in Self-Promotion (Exley and Kessler, QJE 2022)",
+    "author": "Cameron, Chadim, Heine, Palut",
+    "publisher": "Institute for Replication, Zenodo",
+    "published": "2026-08-27",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.5281/zenodo.24894832",
+    "method": "replication report",
+    "population": "same data as C-11",
+    "sample": null,
+    "findings": "Replicates the main result: about 13 points lower on a 100-point scale for math and science. Suggests the gap may extend to verbal tasks on a deservingness measure.",
+    "limitations": "Abstract and introduction read. The original authors did not respond.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H05",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-13",
+    "title": "Backlash for high self-promotion at hiring depends on candidates' gender and age",
+    "author": "Krings, Manoharan, Mendes de Oliveira",
+    "publisher": "International Journal of Selection and Assessment",
+    "published": "2022-11-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1111/ijsa.12410",
+    "method": "experiment",
+    "population": "evaluators of hypothetical candidates",
+    "sample": null,
+    "findings": "Older women and younger men who self-promoted strongly were seen as competent but less warm and were less likely to be hired.",
+    "limitations": "Single experimental study.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "C-14",
+    "title": "Humblebragging: A distinct and ineffective self-presentation strategy",
+    "author": "Sezer, Gino, Norton",
+    "publisher": "Journal of Personality and Social Psychology",
+    "published": "2018-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/pspi0000108",
+    "method": "9 studies including a diary study and a field experiment",
+    "population": "general samples",
+    "sample": "9 studies",
+    "findings": "Humblebragging reduced liking and perceived competence compared with plain bragging, because it seemed insincere.",
+    "limitations": "Mostly not hiring. Independent replication and any later corrections were not checked.",
+    "bias": "treat with caution pending independent replication",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "C-15",
+    "title": "Overcoming the Self-Promotion Dilemma: Interpersonal Attraction and Extra Help as a Consequence of Who Sings One's Praises",
+    "author": "Pfeffer, Fong, Cialdini, Portnoy",
+    "publisher": "Personality and Social Psychology Bulletin",
+    "published": "2006-10-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0146167206290337",
+    "method": "three experiments",
+    "population": "experimental participants",
+    "sample": "3 studies",
+    "findings": "Praise from an intermediary produced better perceptions than self-praise, even when the intermediary was paid.",
+    "limitations": "Hypothetical scenarios; no retrieved field replication.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-16",
+    "title": "Systemic Discrimination Among Large U.S. Employers",
+    "author": "Kline, Rose, Walters",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2022-06-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjac024",
+    "method": "correspondence audit experiment",
+    "population": "jobs at 108 large U.S. employers",
+    "sample": "more than 83,000 applications",
+    "findings": "Distinctively Black names cut contact by 2.1 percentage points. The top fifth of firms account for nearly half of lost contacts.",
+    "limitations": "Large firms; first contact only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "C-17",
+    "title": "Trends in racial and ethnic discrimination in hiring in six Western countries",
+    "author": "Quillian, Lee",
+    "publisher": "PNAS",
+    "published": "2023-01-31",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.2212875120",
+    "method": "meta-analysis of field experiments",
+    "population": "six Western countries",
+    "sample": "90 studies; more than 170,000 applications",
+    "findings": "Callback discrimination did not fall in five of six countries.",
+    "limitations": "Callbacks only; data end in 2017.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "C-18",
+    "title": "Hiring as Cultural Matching: The Case of Elite Professional Service Firms",
+    "author": "Rivera",
+    "publisher": "American Sociological Review",
+    "published": "2012-11-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0003122412463213",
+    "method": "interviews and participant observation",
+    "population": "elite professional service firms",
+    "sample": "120 interviews",
+    "findings": "Evaluators sought cultural similarity, and this often outweighed concerns about productivity.",
+    "limitations": "Elite firms; qualitative; not software.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-19",
+    "title": "Incentivized Resume Rating: Eliciting Employer Preferences without Deception",
+    "author": "Kessler, Low, Sullivan",
+    "publisher": "American Economic Review",
+    "published": "2019-10-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20181714",
+    "method": "incentivized rating experiment",
+    "population": "employers recruiting seniors at a prestigious school",
+    "sample": null,
+    "findings": "Separates how much an employer likes a candidate from the belief that the candidate would accept an offer.",
+    "limitations": "Used here for method only; effect sizes were not read.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-20",
+    "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+    "author": "Wiles, Munyikwa, Horton",
+    "publisher": "Management Science",
+    "published": "2025-04-18",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.04528",
+    "method": "randomized field experiment",
+    "population": "new entrants to an online labor market",
+    "sample": "nearly half a million jobseekers",
+    "findings": "Non-generative writing help raised hiring by 8% and wages by 10%. No evidence of lower employer satisfaction.",
+    "limitations": "Platform freelancers; not generative AI; not experienced salaried developers.",
+    "bias": "two authors received funding from the platform",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-21",
+    "title": "Signaling in the Age of AI: Evidence from Cover Letters",
+    "author": "Cui, Dias, Ye",
+    "publisher": "arXiv",
+    "published": "2026-11-10",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2509.25054",
+    "method": "difference-in-differences",
+    "population": "Freelancer.com PHP and internet marketing jobs",
+    "sample": "5 million cover letters; over 100,000 jobs",
+    "findings": "AI tool access raised callbacks by 5.2%, yet the link between tailoring and callbacks fell by 52%. The link between callbacks and reputation scores rose by 22%.",
+    "limitations": "Introduction read. One platform, two categories.",
+    "bias": "data supplied by the platform, which reviewed for confidentiality only",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-22",
+    "title": "Making Talk Cheap: Generative AI and Labor Market Signaling",
+    "author": "Galdin, Silbert",
+    "publisher": "arXiv",
+    "published": "2025-11-11",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2511.08785",
+    "method": "reduced-form demand model and structural simulation",
+    "population": "Freelancer.com applicants and employers",
+    "sample": null,
+    "findings": "Before generative AI, one standard deviation more tailoring was worth a $26 lower bid. The value then fell sharply. In simulation without written signals, top-quintile workers are hired 19% less often and bottom-quintile workers 14% more.",
+    "limitations": "Selected sections read. The 19% and 14% figures come from a model, not observed outcomes. Shares a platform with C-21.",
+    "bias": "platform collaboration",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-23",
+    "title": "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights",
+    "author": "Xu, Li, Jiang",
+    "publisher": "arXiv; earlier version in AAAI/ACM AIES 2025",
+    "published": "2026-06-06",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2509.00462",
+    "method": "controlled resume experiment and simulation",
+    "population": "commercial and open-source language models",
+    "sample": "2,245 human-written resumes",
+    "findings": "Models preferred their own resume text over human text 67% to 82% of the time. Simulated shortlisting was 23% to 60% more likely for same-model users.",
+    "limitations": "Simulation, not an employer's system. The published 2025 version reported 68% to 92%, so estimates moved between versions.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "C-24",
+    "title": "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval",
+    "author": "Wilson, Caliskan",
+    "publisher": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "published": "2024-10-16",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1609/aies.v7i1.31748",
+    "method": "simulated resume audit",
+    "population": "text embedding models, nine occupations",
+    "sample": "over 500 resumes and 500 job descriptions",
+    "findings": "White-associated names favored in 85.1% of cases; female-associated names in 11.1%.",
+    "limitations": "Simulation of retrieval models; not deployed hiring tools.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-25",
+    "title": "Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews",
+    "author": "Jabarian, Henkel",
+    "publisher": "arXiv",
+    "published": "2026-09-11",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2607.28222",
+    "method": "natural field experiment",
+    "population": "entry-level customer service applicants, Philippines",
+    "sample": "70,884 applications",
+    "findings": "AI-led interviews, judged by human recruiters, led to 12% more job offers with no fall in productivity. When given a choice, 78% chose the AI interviewer.",
+    "limitations": "Entry-level service work, not software. Selected sections read.",
+    "bias": "run with a recruitment firm partner",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-26",
+    "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+    "author": "Colquitt, Scott, LePine",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2007-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/0021-9010.92.4.909",
+    "method": "meta-analysis",
+    "population": "leaders and coworkers",
+    "sample": "132 independent samples",
+    "findings": "Trustworthiness (ability, benevolence, integrity) and the disposition to trust explained risk taking and performance beyond trust itself.",
+    "limitations": "Working relationships, not first purchases; abstract gives no effect sizes.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-27",
+    "title": "Discretion in Hiring",
+    "author": "Hoffman, Kahn, Li",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2017-10-10",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjx042",
+    "method": "observational study of job test introduction",
+    "population": "15 firms, low-skilled service workers",
+    "sample": "15 firms",
+    "findings": "Managers who overruled test recommendations more often made worse hires on average.",
+    "limitations": "Low-skilled service jobs.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "C-28",
+    "title": "Inefficient Hiring in Entry-Level Labor Markets",
+    "author": "Pallais",
+    "publisher": "American Economic Review",
+    "published": "2014-10-27",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.104.11.3565",
+    "method": "randomized field experiment",
+    "population": "inexperienced workers on an online marketplace",
+    "sample": "952 workers hired",
+    "findings": "Being hired once and receiving a detailed public evaluation each improved later employment.",
+    "limitations": "Low-wage online tasks.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-29",
+    "title": "Gartner Sales Survey Finds 74% of B2B Buyer Teams Demonstrate Unhealthy Conflict During the Decision Process",
+    "author": "Gartner",
+    "publisher": "Gartner",
+    "published": "2025-05-07",
+    "accessed": "2026-12-28",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process",
+    "method": "vendor survey",
+    "population": "B2B buyers",
+    "sample": "632 buyers, August to September 2024",
+    "findings": "74% of buyer teams showed unhealthy conflict. Groups reaching consensus were 2.5 times more likely to report a high-quality deal. Content focused on individual relevance had a 59% negative impact on consensus.",
+    "limitations": "Page returned 403; seen in search results only. Self-reported and correlational.",
+    "bias": "vendor sells sales advice",
+    "kind": "vendor",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "C-30",
+    "title": "2025 B2B Thought Leadership Impact Report",
+    "author": "Edelman and LinkedIn",
+    "publisher": "Edelman",
+    "published": "2025",
+    "accessed": "2026-12-28",
+    "url": "https://www.edelman.com/expertise/Business-Marketing/2025-b2b-thought-leadership-report",
+    "method": "vendor survey",
+    "population": "U.S. business decision makers",
+    "sample": "1,934 respondents, March to April 2025",
+    "findings": "95% of hidden buyers said strong thought leadership makes them more receptive to outreach; 79% said they are more likely to back a proposal from a consistent publisher.",
+    "limitations": "Page returned 403; seen in search results only. Stated attitudes, not purchases. Sample descriptions differ across pages.",
+    "bias": "both sponsors sell thought leadership services or distribution",
+    "kind": "vendor",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "C-31",
+    "title": "Criteria used to select management consultants",
+    "author": "Dawes, Dowling, Patterson",
+    "publisher": "Industrial Marketing Management",
+    "published": "1992-08-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/0019-8501(92)90015-l",
+    "method": "survey",
+    "population": "organizations that bought consulting",
+    "sample": "253 organizations; 17 criteria",
+    "findings": "Reputation of the consultant and experience in the client's industry ranked as the two most important criteria.",
+    "limitations": "Record confirmed in OpenAlex; findings seen in search results only. Old, and stated rather than observed.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  }
+]

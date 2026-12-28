@@ -1,0 +1,672 @@
+[
+  {
+    "key": "D-01",
+    "title": "The Categorical Imperative: Securities Analysts and the Illegitimacy Discount",
+    "author": "Zuckerman",
+    "publisher": "American Journal of Sociology",
+    "published": "1999-03-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/210178",
+    "method": "observational panel",
+    "population": "public American firms, 1985 to 1994",
+    "sample": null,
+    "findings": "Firms not covered by the analysts who specialize in their industries traded at a discount.",
+    "limitations": "Firms and stocks, not people.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "D-02",
+    "title": "Robust Identities or Nonentities? Typecasting in the Feature-Film Labor Market",
+    "author": "Zuckerman, Kim, Ukanwa, von Rittmann",
+    "publisher": "American Journal of Sociology",
+    "published": "2003-03-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/377518",
+    "method": "observational career data and interviews",
+    "population": "film actors",
+    "sample": null,
+    "findings": "Argues that a focused identity helps people enter a field and later limits them.",
+    "limitations": "Abstract gives no effect sizes; film acting.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-03",
+    "title": "Dilettante or Renaissance Person? How the Order of Job Experiences Affects Hiring in an External Labor Market",
+    "author": "Leung",
+    "publisher": "American Sociological Review",
+    "published": "2014-01-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0003122413518638",
+    "method": "observational platform data",
+    "population": "Elance freelancers",
+    "sample": null,
+    "findings": "Employers prefer freelancers who move step by step between similar jobs over those who never move and those with erratic histories.",
+    "limitations": "Correlational; one platform; no effect size in the abstract.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-04",
+    "title": "The Specialist Discount: Negative Returns for MBAs with Focused Profiles in Investment Banking",
+    "author": "Merluzzi, Phillips",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2015-09-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839215610365",
+    "method": "observational cohort data",
+    "population": "MBA graduates of one top U.S. school",
+    "sample": "two graduating cohorts",
+    "findings": "MBAs focused on investment banking were less likely to receive multiple offers and got smaller starting bonuses than less focused peers.",
+    "limitations": "One elite school and one industry; unobserved ability possible.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "D-05",
+    "title": "Generalists versus specialists: Lifetime work experience and chief executive officer pay",
+    "author": "Custodio, Ferreira, Matos",
+    "publisher": "Journal of Financial Economics",
+    "published": "2013-01-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.jfineco.2013.01.001",
+    "method": "observational panel with fixed effects",
+    "population": "CEOs of S&P 1,500 firms, 1993 to 2007",
+    "sample": null,
+    "findings": "Generalist CEOs earned about 19% more per year than specialist CEOs, with a larger premium for complex tasks such as restructurings.",
+    "limitations": "Selected sample of people who already became CEOs.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "D-06",
+    "title": "Creativity at the Knowledge Frontier: The Impact of Specialization in Fast- and Slow-paced Domains",
+    "author": "Teodoridis, Bikard, Vakili",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2018-07-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839218793384",
+    "method": "natural experiment",
+    "population": "theoretical mathematicians",
+    "sample": null,
+    "findings": "Generalists did better when the field changed slowly; specialists gained when it changed fast and became more sought after as collaborators.",
+    "limitations": "Selected sections of the accepted manuscript read. Research output, not jobs or pay.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-07",
+    "title": "Career Specialization, Involuntary Worker-Firm Separations, and Employment Outcomes: Why Generalists Outperform Specialists When Their Jobs Are Displaced",
+    "author": "Byun, Raffiee",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2023-01-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/00018392221143762",
+    "method": "regression discontinuity",
+    "population": "U.S. congressional staff",
+    "sample": null,
+    "findings": "After forced job loss, generalists had better employment outcomes than specialists. Correlational evidence suggests the reverse when moves are voluntary.",
+    "limitations": "Political staff; the voluntary-move result is correlational.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-08",
+    "title": "Specialization and Career Dynamics: Evidence from the Indian Administrative Service",
+    "author": "Ferguson, Hasan",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2013-04-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839213486759",
+    "method": "observational longitudinal data",
+    "population": "Indian Administrative Service officers, 1974 to 2008",
+    "sample": null,
+    "findings": "Specialization helped promotion throughout the career: early as a signal of ability, later through skill.",
+    "limitations": "Internal government career ladder.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "D-09",
+    "title": "Leveraging who you know by what you know: Specialization and returns to relational capital",
+    "author": "Byun, Frake, Agarwal",
+    "publisher": "Strategic Management Journal",
+    "published": "2018-04-14",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1002/smj.2790",
+    "method": "observational panel",
+    "population": "U.S. lobbyists",
+    "sample": null,
+    "findings": "Specialists were buffered when powerful contacts lost power. Generalists gained more when contacts gained power.",
+    "limitations": "Lobbying; relationship-heavy field.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-10",
+    "title": "Skill networks and measures of complex human capital",
+    "author": "Anderson",
+    "publisher": "PNAS",
+    "published": "2017-11-13",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.1706597114",
+    "method": "observational network analysis",
+    "population": "workers on an online freelance site",
+    "sample": null,
+    "findings": "Workers with diverse skills earned more than specialized workers. Those whose skills combine to fill a gap earned more than jacks-of-all-trades.",
+    "limitations": "Correlational; platform wages.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-11",
+    "title": "Skill Spanning in the Online Labor Market: A Double-Edged Sword?",
+    "author": "Fu, Feng, Ye",
+    "publisher": "Journal of the Association for Information Systems",
+    "published": "2022-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.17705/1jais.00739",
+    "method": "observational platform data",
+    "population": "freelancers on a leading platform",
+    "sample": "12,428 high-skill and 19,875 low-skill jobs",
+    "findings": "For high-skill jobs, displaying skills across categories lowered the chance of winning. For low-skill jobs the relation was an inverted U. Matching the job's skills softened the high-skill penalty.",
+    "limitations": "Correlational; displayed skills, not true ability.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "D-12",
+    "title": "What is the price of a skill? The value of complementarity",
+    "author": "Stephany, Teutloff",
+    "publisher": "Research Policy",
+    "published": "2023-10-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.respol.2023.104898",
+    "method": "observational platform wage analysis",
+    "population": "online freelancers",
+    "sample": "962 skills",
+    "findings": "A skill's value depends on what it can be combined with. AI skills were linked to 21% higher wages on average.",
+    "limitations": "Correlational; early AI demand may have faded.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-13",
+    "title": "Specialization, Firms, and Markets: The Division of Labor within and between Law Firms",
+    "author": "Garicano, Hubbard",
+    "publisher": "Journal of Law, Economics, and Organization",
+    "published": "2008-05-07",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/jleo/ewn003",
+    "method": "observational census microdata",
+    "population": "U.S. law firms",
+    "sample": null,
+    "findings": "The share of lawyers in field-specialized firms rises as market size and lawyer specialization rise.",
+    "limitations": "Law firms; not individual marketing results.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-14",
+    "title": "The Paradox of Breadth: The Tension between Experience and Legitimacy in the Transition to Entrepreneurship",
+    "author": "Kacperczyk, Younkin",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2017-03-13",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839217700352",
+    "method": "observational career data",
+    "population": "recording artists founding labels, 1990 to 2013",
+    "sample": null,
+    "findings": "Founding was most likely with broad functional skills and narrow market experience. Status and typical prior work reduced the need for narrowness.",
+    "limitations": "Music industry; outcome is founding, not income.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-15",
+    "title": "Industry-Specific Human Capital: Evidence from Displaced Workers",
+    "author": "Neal",
+    "publisher": "Journal of Labor Economics",
+    "published": "1995-10-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/298388",
+    "method": "observational survey data",
+    "population": "U.S. displaced workers",
+    "sample": null,
+    "findings": "The wage cost of switching industry after job loss rises with prior experience and tenure.",
+    "limitations": "Old data; all occupations.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-16",
+    "title": "How General Is Human Capital? A Task-Based Approach",
+    "author": "Gathmann, Schoenberg",
+    "publisher": "Journal of Labor Economics",
+    "published": "2010-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/649786",
+    "method": "observational administrative data",
+    "population": "workers changing occupations",
+    "sample": null,
+    "findings": "Skills are more portable than assumed. People move to occupations with similar tasks. Task-specific skill explains up to 52% of wage growth.",
+    "limitations": "Not software specific.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-17",
+    "title": "Earnings Dynamics, Changing Job Skills, and STEM Careers",
+    "author": "Deming, Noray",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2020-06-16",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjaa021",
+    "method": "job postings and earnings analysis with a model",
+    "population": "U.S. college graduates; postings 2007 to 2019",
+    "sample": null,
+    "findings": "The earnings premium for technology-intensive majors declines rapidly with experience as skills become obsolete.",
+    "limitations": "Descriptive and model based; ends before generative AI.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-18",
+    "title": "The Death of a Technical Skill",
+    "author": "Horton, Tambe",
+    "publisher": "Information Systems Research",
+    "published": "2025-03-19",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/isre.2022.0709",
+    "method": "observational platform data",
+    "population": "online IT workers",
+    "sample": null,
+    "findings": "Workers avoid projects with declining future skill value unless paid substantially more. Older workers are less sensitive to this decline.",
+    "limitations": "One technology (Flash); wage effects not read in the paper itself.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-19",
+    "title": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market",
+    "author": "Hui, Reshef, Zhou",
+    "publisher": "Organization Science",
+    "published": "2024-09-24",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/orsc.2023.18441",
+    "method": "quasi-experimental platform study (design not named in the abstract)",
+    "population": "freelancers on a large platform",
+    "sample": null,
+    "findings": "Freelancers in exposed occupations lost work and earnings. Past quality did not protect them; suggestive evidence that top freelancers were hit harder.",
+    "limitations": "Short term; platform work.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "D-20",
+    "title": "Who Is AI Replacing? The Impact of Generative AI on Online Freelancing Platforms",
+    "author": "Demirci, Hannane, Zhu",
+    "publisher": "Management Science",
+    "published": "2025-01-24",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.05420",
+    "method": "quasi-experimental platform study (design not named in the abstract)",
+    "population": "job posts on a global freelance platform",
+    "sample": null,
+    "findings": "Posts for automation-prone writing and coding work fell 21% relative to manual-intensive work within eight months of ChatGPT. Remaining posts were more complex and paid more.",
+    "limitations": "Posts, not workers; eight months.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-21",
+    "title": "AI and Job Postings: From Destruction to Creation?",
+    "author": "Guillermo Gallacher",
+    "publisher": "Indeed Hiring Lab",
+    "published": "2026-07-08",
+    "accessed": "2026-12-28",
+    "url": "https://hiringlab.indeed.com/?p=20708",
+    "method": "descriptive job posting analysis",
+    "population": "U.S. Indeed postings",
+    "sample": null,
+    "findings": "Software postings rose almost 15% from late February 2025 to June 2026 but stayed about 27.5% below February 2020. Senior roles made up 71% of the May 2025 to May 2026 increase and AI-titled roles 37% (overlapping).",
+    "limitations": "Uncontrolled and preliminary by its own account; postings are not hires.",
+    "bias": "job site operator",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "D-22",
+    "title": "Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Resume and Job Posting Data",
+    "author": "Hosseini Maasoum, Lichtinger",
+    "publisher": "SSRN",
+    "published": "2025-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.2139/ssrn.5425555",
+    "method": "difference-in-differences",
+    "population": "U.S. firms and workers",
+    "sample": "about 62 million workers",
+    "findings": "Junior employment fell at firms adopting generative AI relative to others, while senior employment kept growing.",
+    "limitations": "Paper not opened; seen in search results.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "D-23",
+    "title": "National Wage Setting",
+    "author": "Hazell, Patterson, Sarsons, Taska",
+    "publisher": "NBER",
+    "published": "2022-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w30623",
+    "method": "vacancy data and HR manager survey",
+    "population": "U.S. multi-location firms",
+    "sample": null,
+    "findings": "Within a firm, 40% to 50% of a job's posted wages are identical across locations.",
+    "limitations": "All occupations; posted wages.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "D-24",
+    "title": "The Effect of Working from Home on the Agglomeration Economies of Cities: Evidence from Advertised Wages",
+    "author": "Liu, Su",
+    "publisher": "Working paper",
+    "published": "2023-08-09",
+    "accessed": "2026-12-28",
+    "url": "https://ies.keio.ac.jp/upload/20240524appliedpaper.pdf",
+    "method": "observational job posting wages",
+    "population": "U.S. job postings",
+    "sample": null,
+    "findings": "The big-city wage premium fell substantially for occupations with high work-from-home adoption.",
+    "limitations": "Abstract page read; magnitude not recorded.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "D-25",
+    "title": "Home Sweet Home: How Much Do Employees Value Remote Work?",
+    "author": "Cullen, Pakzad-Hurson, Perez-Truglia",
+    "publisher": "AEA Papers and Proceedings",
+    "published": "2025-05-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/pandp.20251029",
+    "method": "revealed preference analysis of job offers",
+    "population": "U.S. tech employees",
+    "sample": "over 3,000 employees",
+    "findings": "Workers would give up 25% of pay for remote or hybrid work, yet companies offered similar pay for remote and in-person jobs at the same level.",
+    "limitations": "U.S. tech sector only; short conference paper.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "D-26",
+    "title": "The global polarisation of remote work",
+    "author": "Braesemann, Stephany, Teutloff, Kassi, Graham",
+    "publisher": "PLoS ONE",
+    "published": "2022-10-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1371/journal.pone.0274630",
+    "method": "descriptive platform data",
+    "population": "online platform workers worldwide",
+    "sample": null,
+    "findings": "Remote platform jobs concentrate in some world regions and in large cities. Workers without in-demand skills face intense competition and low pay.",
+    "limitations": "Platform work, not salaried remote work.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "D-27",
+    "title": "WorldatWork geographic pay survey",
+    "author": "WorldatWork",
+    "publisher": "WorldatWork",
+    "published": "2022",
+    "accessed": "2026-12-28",
+    "url": "https://worldatwork.org/media/CDN/dist/CDN2/documents/pdf/resources/research/WAW0622_Survey_GeoPay-FNL.pdf",
+    "method": "practitioner survey",
+    "population": "U.S. employers",
+    "sample": "858 respondents",
+    "findings": "Over half of full-time remote workers' pay was tied to where they live.",
+    "limitations": "Seen in search results only; stated policy; dated.",
+    "bias": "membership body for pay professionals",
+    "kind": "independent-industry",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "D-28",
+    "title": "Criteria used to select management consultants",
+    "author": "Dawes, Dowling, Patterson",
+    "publisher": "Industrial Marketing Management",
+    "published": "1992-08-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/0019-8501(92)90015-l",
+    "method": "survey",
+    "population": "organizations that bought consulting",
+    "sample": "253 organizations; 17 criteria",
+    "findings": "Reputation and experience in the client's industry ranked as the two most important criteria.",
+    "limitations": "Findings seen in search results only; old; stated preference.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "D-29",
+    "title": "The Growing Importance of Social Skills in the Labor Market",
+    "author": "Deming",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2017-06-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjx022",
+    "method": "observational survey and occupation data",
+    "population": "U.S. workers, 1980 to 2012",
+    "sample": null,
+    "findings": "Employment and wage growth were strongest in jobs needing both high math and high social skills.",
+    "limitations": "Ends in 2012; broad occupations.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  }
+]

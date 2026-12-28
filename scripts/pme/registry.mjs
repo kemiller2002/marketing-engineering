@@ -10,7 +10,7 @@ export const fileName = source => `${recordId(source.key)}--${slug(source.title)
 const required = ['key', 'title', 'url', 'method', 'findings', 'limitations', 'kind', 'verification', 'confidence'];
 const verifications = ['full-text', 'abstract', 'secondary', 'search-snippet'];
 const confidences = ['high', 'medium', 'low'];
-const kinds = ['peer-reviewed', 'working-paper', 'official-statistics', 'independent-industry', 'vendor', 'practitioner', 'product-page', 'echelon-internal'];
+const kinds = ['peer-reviewed', 'working-paper', 'official-statistics', 'legal-text', 'independent-industry', 'vendor', 'practitioner', 'product-page', 'echelon-internal'];
 
 export const problems = source => [
   ...required.filter(field => !source[field]).map(field => `${source.key}: missing ${field}`),
@@ -113,3 +113,11 @@ ${Object.entries(streamTitles).map(([stream, title]) => [title, sources.filter(s
 |---|---|---|---|---|---|---|---|
 ${rows.map(row).join('\n')}
 `).join('')}`;
+
+const sections = ['Executive summary', 'Important findings', 'Practical implications', 'Supporting evidence', 'Contradictory evidence', 'Examples', 'Limitations', 'Recommendations', 'Outstanding questions', 'Sources', 'Praxis work items'];
+
+export const reportProblems = (keys, needsSections) => markdown => [
+  ...(needsSections ? sections.filter(name => !new RegExp(`^## ${name}\\s*$`, 'm').test(markdown)).map(name => `missing section ${name}`) : []),
+  ...(/\u2014| \u2013 /.test(markdown) ? ['contains an em dash or spaced en dash'] : []),
+  ...[...new Set(markdown.match(/\b(?:[A-R]|B[12])-\d{2}\b/g) ?? [])].filter(key => !keys.includes(key)).map(key => `unknown source ${key}`),
+];

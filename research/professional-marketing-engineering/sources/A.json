@@ -1,0 +1,886 @@
+[
+ {
+  "key": "A-01",
+  "title": "Effective and Scalable Programs to Facilitate Labor Market Transitions for Women in Technology",
+  "author": "Susan Athey; Emil Palikot",
+  "publisher": "arXiv (also NBER w34750)",
+  "published": "2026-01-19",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2211.09968",
+  "method": "two randomized experiments among oversubscribed applicants",
+  "population": "women in Poland seeking technology jobs, 2021 to 2023",
+  "sample": "Mentoring: 151 treated, 147 control. Challenges: 183 treated, 225 control",
+  "findings": "Technology employment at 12 months rose 15 points with mentoring (SE 5.7, control 46%) and 11 points with structured work samples (SE 4.8, control 27%). By total professional experience: work samples +28 points under 5 years and about 0 over 5 years; mentoring about 0 under 5 years and +20 points over 5 years. Provider cost of work-sample program about $15 per participant.",
+  "limitations": "Subgroup estimates are imprecise; UX, management and data roles count as well as development; outcomes from LinkedIn profiles; first program cohort; market predates the later junior slump; cannot isolate mechanism.",
+  "bias": "authors designed one program and worked with the program operator",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H06",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-02",
+  "title": "Big Data and Bigger Firms: A Labor Market Channel",
+  "author": "Abhinav Gupta; Naman Nishesh; Elena Simintzi",
+  "publisher": "Working paper (SSRN 4994837)",
+  "published": "2026-08-31",
+  "accessed": "2026-12-28",
+  "url": "https://www.hhs.se/contentassets/81903e30d0954d92aad4e5f5fefb5c62/simintzi_ssrn-4994837.pdf",
+  "method": "natural experiment (May 2016 GitHub option to show private contribution counts)",
+  "population": "US employees with GitHub accounts matched to online resumes",
+  "sample": "about 300,000 people, more than 36,000 firms",
+  "findings": "One standard deviation higher private contributions was followed by a 5.2% (relative to the mean) rise in moves to firms with over 1,000 employees after visibility changed. Large firms also raised internal promotions. Effects stronger for less experience, less schooling, or non-elite degrees. Placebos on always-visible measures were null.",
+  "limitations": "Relative, not percentage-point, effect; mean effect of real employer work being visible, not of starting side projects; predates AI coding tools; outcome is moves to large firms, not all offers.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-03",
+  "title": "Career Concerns As Public Good: The Role of Signaling for Open Source Software Development",
+  "author": "Lena Abou El-Komboz; Moritz Goldbeck",
+  "publisher": "Labour Economics (2025); ifo Working Paper 405; AEA 2025 version read",
+  "published": "2025",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.labeco.2025.102800",
+  "method": "difference-in-differences, job movers versus other movers",
+  "population": "GitHub users who changed location, 2015 to 2021",
+  "sample": "about 22,900 developers, about one third job movers",
+  "findings": "Open source activity rose during job search: about 16% in the ifo abstract, about 12% in the December 2024 version. The extra work favored visibility and marketable languages, with lower direct value to the community. No signaling effect for moves to big tech.",
+  "limitations": "Shows that developers believe in the signal, not that it works. Only location changers. Estimate changed between versions.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-04",
+  "title": "All Are Not Equal: An Examination of the Economic Returns to Different Forms of Participation in Open Source Software Communities",
+  "author": "Il-Horn Hann; Jeffrey A. Roberts; Sandra A. Slaughter",
+  "publisher": "Information Systems Research",
+  "published": "2013-04-12",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/isre.2013.0474",
+  "method": "six-year cohort with individual and wage controls",
+  "population": "contributors to three Apache projects",
+  "sample": null,
+  "findings": "Merit-based rank within Apache was associated with as much as 18% higher wages. Project management roles paid extra only when they matched the person's IT management job. A 2002 preliminary report by the same team found that contribution volume by itself did not raise wages.",
+  "limitations": "Observational; elite, early-2000s community; abstract only, sample size not seen.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-05",
+  "title": "Activity Traces and Signals in Software Developer Recruitment and Hiring",
+  "author": "Jennifer Marlow; Laura Dabbish",
+  "publisher": "ACM CSCW",
+  "published": "2013",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1145/2441776.2441794",
+  "method": "semi-structured interviews with think-aloud",
+  "population": "employers and job seekers who already used GitHub in hiring",
+  "sample": "7 employers, 6 job seekers",
+  "findings": "Employers inferred skill and motivation from profiles. They rated contributions accepted by high-status projects as reliable but hard to verify, and watcher or fork counts as unreliable.",
+  "limitations": "Very small; sampled only people who used GitHub for hiring; dated before AI coding tools.",
+  "bias": "selection on GitHub users",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-06",
+  "title": "Task Efficiency and Signaling in the Age of GenAI: Effort Reallocation and Firm Value Effects",
+  "author": "Shiwei Ye",
+  "publisher": "AEA 2026 conference paper, Rotterdam School of Management",
+  "published": "2025-12-26",
+  "accessed": "2026-12-28",
+  "url": "https://www.aeaweb.org/conference/2026/program/paper/t8AnaAf9",
+  "method": "difference-in-differences around GitHub Copilot launch, matched to LinkedIn",
+  "population": "developers on US public firms' open source projects",
+  "sample": null,
+  "findings": "Juniors with more AI exposure became 1.44 points more likely to change employer per quarter. Among movers, more innovative juniors were promoted while pure coders were demoted. No effect for seniors or for internal moves. Author reads this as AI eroding the signal value of coding.",
+  "limitations": "Single-author job market paper; the signaling interpretation is inferred; not peer reviewed; public-firm open source developers only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-07",
+  "title": "What Makes Geeks Tick? A Study of Stack Overflow Careers",
+  "author": "Lei Xu; Tingting Nian; Luis Cabral",
+  "publisher": "Management Science",
+  "published": "2019-08-06",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/mnsc.2018.3264",
+  "method": "before-and-after comparison around finding a new job",
+  "population": "Stack Overflow users",
+  "sample": null,
+  "findings": "After finding a job, users cut reputation-generating activity by 23.7%, against 7.4% for activity that earns no reputation.",
+  "limitations": "Shows motive, not payoff; predates the rise of AI assistants.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-08",
+  "title": "Missing Women in Tech: The Labor Market for Highly Skilled Software Engineers",
+  "author": "Raviv Murciano-Goroff",
+  "publisher": "Management Science",
+  "published": "2021-09-16",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/mnsc.2021.4077",
+  "method": "observational analysis of recruiter messages matched to code history",
+  "population": "software engineers on a recruiting platform",
+  "sample": null,
+  "findings": "Self-reported skills strongly predicted recruiter interest. Women with prior experience in a language were 11.07% less likely than men to list it. Recruiters were predicted to be 6.47% less likely to show interest in a comparable woman.",
+  "limitations": "Interest, not hires; one platform; abstract only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H05",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-09",
+  "title": "Are recruiters better than a coin flip at judging resumes? Here's the data",
+  "author": "Aline Lerner; Peter Bergman; Tushar Kundu; Kadeem Noray",
+  "publisher": "interviewing.io with Learning Collider",
+  "published": "2024-05-01",
+  "accessed": "2026-12-28",
+  "url": "https://interviewing.io/blog/are-recruiters-better-than-a-coin-flip-at-judging-resumes",
+  "method": "evaluation study comparing recruiter ratings with mock-interview results",
+  "population": "technical recruiters rating real engineers' resumes",
+  "sample": "76 recruiters, nearly 2,200 evaluations, over 1,000 resumes",
+  "findings": "Recruiters were right 55% of the time and two recruiters agreed 64% of the time. Median review 31 seconds. Top-company experience made selection 35% more likely. Recruiters said they rejected for a missing skill; the strongest actual predictor was no top firm.",
+  "limitations": "Truth measure is one mock interview; users of an interview-practice site; not peer reviewed.",
+  "bias": "publisher sells an alternative to resume screening",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H05",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-10",
+  "title": "How to get in the door at top companies, part 1",
+  "author": "interviewing.io",
+  "publisher": "interviewing.io",
+  "published": "2024-07-24",
+  "accessed": "2026-12-28",
+  "url": "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1",
+  "method": "self-selected user survey",
+  "population": "mostly experienced engineers (average about 8 years)",
+  "sample": "about 500 responses",
+  "findings": "Net effective, in order: warm referrals, in-house recruiters making contact, online applications, cold outreach to hiring managers. Net ineffective: cold outreach to recruiters, referrals from strangers, agency recruiters.",
+  "limitations": "No response rates or denominators; perceived effectiveness; few juniors.",
+  "bias": "vendor audience and commercial interest",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-11",
+  "title": "Developer Survey Results 2017",
+  "author": "Stack Overflow",
+  "publisher": "Stack Overflow",
+  "published": "2017",
+  "accessed": "2026-12-28",
+  "url": "https://survey.stackoverflow.co/2017",
+  "method": "self-selected online survey",
+  "population": "developers worldwide",
+  "sample": "23,737 answers to the job-discovery question",
+  "findings": "How current job was found: friend, family or former colleague 26.8%; contacted by someone at the company 17.9%; general job board 13.9%; external recruiter 13.4%; company website 8.5%; career fair or campus 7.7%; tech job board 4.0%; other 7.7%.",
+  "limitations": "Nearly ten years old; stock of current jobs; no split by career stage shown; no attempts denominator.",
+  "bias": "respondents skew to Stack Overflow users; firm then sold job listings",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-12",
+  "title": "How many hires really come from inbound?",
+  "author": "Ashby Talent Trends",
+  "publisher": "Ashby",
+  "published": "2025-10-17",
+  "accessed": "2026-12-28",
+  "url": "https://www.ashbyhq.com/talent-trends-report/reports/inbound",
+  "method": "vendor hiring-system telemetry",
+  "population": "Ashby customers, January 2021 to June 2025",
+  "sample": "about 250,000 hires",
+  "findings": "Inbound was 43% to 52% of all hires over four years; referrals about 18%, sourced about 16%. Sourcing was 24% of tech hires against 18% of business hires. Executive roles were about 35% inbound.",
+  "limitations": "Customers skew to venture-backed firms; an earlier network contact may still be recorded as inbound; tech referral share not given.",
+  "bias": "vendor",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-13",
+  "title": "Are referred candidates more likely to get hired?",
+  "author": "Ashby Talent Trends",
+  "publisher": "Ashby",
+  "published": "2025-05-16",
+  "accessed": "2026-12-28",
+  "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals?read=full",
+  "method": "vendor hiring-system telemetry",
+  "population": "Ashby customers, January 2021 to December 2024",
+  "sample": "over 38 million applications, 93,000 jobs",
+  "findings": "Referrals were 1% of applications; 40% went from application to interview and 16% of those interviewed reached an offer. Inbound offers fell from 7 to 2 per 1,000 applications.",
+  "limitations": "All job types; referred candidates are preselected; not causal.",
+  "bias": "vendor",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-14",
+  "title": "Talent Intelligence Report 2026 (tech hiring guide)",
+  "author": "Gem",
+  "publisher": "Gem",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://www.gem.com/resource/tech-hiring-guide",
+  "method": "vendor hiring-system telemetry",
+  "population": "Gem customers",
+  "sample": "165 million applicants and 1.2 million hires across four years, all functions",
+  "findings": "Engineering application-to-hire rate 0.2%. Engineering channels, share of applications then hires: direct sourcing about 4% and 17.2%; referrals about 2% and 18.7%; company marketing about 38% and 31.6%; job boards about 40% and 21.9%.",
+  "limitations": "Selected highlights from a gated report; engineering sample size not shown; not causal.",
+  "bias": "vendor sells sourcing software",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-15",
+  "title": "The Value of Hiring through Employee Referrals",
+  "author": "Stephen Burks; Bo Cowgill; Mitchell Hoffman; Michael Housman",
+  "publisher": "Quarterly Journal of Economics",
+  "published": "2015",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/qje/qjv010",
+  "method": "observational personnel data",
+  "population": "nine large firms in call centers, trucking and high-tech",
+  "sample": null,
+  "findings": "Referred applicants were more likely to be hired despite similar skill characteristics. They quit less and earned slightly more. In high-tech they produced more patents.",
+  "limitations": "Not developer-only; abstract only; not random assignment.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-16",
+  "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+  "author": "Erik Brynjolfsson; Bharat Chandar; Ruyu Chen",
+  "publisher": "Stanford Digital Economy Lab",
+  "published": "2026-08",
+  "accessed": "2026-12-28",
+  "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+  "method": "administrative payroll panel, descriptive",
+  "population": "US workers in ADP payroll through June 2026",
+  "sample": "millions of workers",
+  "findings": "Workers aged 22 to 25 in AI-exposed occupations stood 19% below the path of less-exposed peers. The gap came mainly from less hiring, not more separations. Experienced workers showed no comparable gap.",
+  "limitations": "Authors call it descriptive, not causal; weaker with education controls and in national surveys; some earlier trends; covers exposed occupations as a group, not only developers.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-17",
+  "title": "The Future of Junior Software Developers in an AI-Driven Industry: An Evidence Audit of Entry and Progression",
+  "author": "Miroslav Todorovski",
+  "publisher": "Zenodo preprint",
+  "published": "2026-12-09",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.5281/zenodo.25013367",
+  "method": "trend analysis of posting indices in four countries plus evidence appraisal",
+  "population": "software postings, US graduates, developer surveys",
+  "sample": "four countries, 73 majors, two surveys",
+  "findings": "In all four markets the relative decline in software postings started or steepened before ChatGPT. In October 2026 the relative index was 12% to 31% below February 2020.",
+  "limitations": "Single-author preprint, AI-assisted; postings are not hires; abstract only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-18",
+  "title": "The Labor Market Is Tilting Toward Seniority",
+  "author": "Indeed Hiring Lab",
+  "publisher": "Indeed",
+  "published": "2026-07-23",
+  "accessed": "2026-12-28",
+  "url": "https://www.hiringlab.org/2026/07/23/the-labor-market-is-tilting-toward-seniority/",
+  "method": "job posting classification",
+  "population": "US postings on Indeed",
+  "sample": null,
+  "findings": "In Q1 2026, 4.5% of software development postings were entry-level and 69.3% senior. Software had the highest senior share of any sector.",
+  "limitations": "Postings, not hires; campus hiring may not be posted; new classification method, so not comparable with older Indeed figures.",
+  "bias": "publisher is a job board",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-19",
+  "title": "Software development job postings are rebounding",
+  "author": "Indeed Hiring Lab",
+  "publisher": "Indeed",
+  "published": "2026-07-08",
+  "accessed": "2026-12-28",
+  "url": "https://hiringlab.indeed.com/?p=20708",
+  "method": "job posting index",
+  "population": "US postings on Indeed to June 2026",
+  "sample": null,
+  "findings": "Software postings rose almost 15% after late February 2025 but remained about 27.5% below the pre-pandemic level. Senior roles made up 71% of the rise from May 2025 to May 2026.",
+  "limitations": "Postings, not hires; coincidence in time with AI tools is not causation.",
+  "bias": "publisher is a job board",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-20",
+  "title": "What Do Tech Companies Want From New Hires? 2025 Early-Career Hiring Survey",
+  "author": "CodePath",
+  "publisher": "CodePath",
+  "published": "2025-12-17",
+  "accessed": "2026-12-28",
+  "url": "https://www.codepath.org/news/what-do-tech-companies-want-from-new-hires",
+  "method": "stated-preference survey",
+  "population": "engineering leaders hiring early-career engineers",
+  "sample": "222",
+  "findings": "Top readiness signals outside interviews: side projects or portfolios 38%, internships 35%, public code 34%, school prestige 17%, credentialing programs 4%. 38% had cut entry-level hiring and 13% had paused it.",
+  "limitations": "Stated, not observed, behavior; recruitment method for respondents not given.",
+  "bias": "publisher trains early-career engineers",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H06",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-21",
+  "title": "AI Skills Improve Job Prospects: Causal Evidence from a Hiring Experiment",
+  "author": "Fabian Stephany; Ole Teutloff; Angelo Leone",
+  "publisher": "arXiv 2601.13286",
+  "published": "2026-03",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2601.13286",
+  "method": "paired conjoint survey experiment",
+  "population": "recruiters in the UK, US and Germany judging fictional resumes",
+  "sample": "1,725 recruiters",
+  "findings": "AI skills raised interview choice by about 8 to 15 points across three occupations. For software engineers, choice probability ran from about 0.60 (self-reported) to 0.71 (LinkedIn certificate) against a 0.50 baseline. Older software candidates without AI skills were at about 0.38; company or university certificates brought them to 0.44 to 0.50.",
+  "limitations": "Hypothetical choices; does not test real skill or job offers; value may fall as the claim becomes common.",
+  "bias": "funded by Microsoft AI Economy Institute",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H05",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-22",
+  "title": "The Power of Proximity to Coworkers",
+  "author": "Natalia Emanuel; Emma Harrington; Amanda Pallais",
+  "publisher": "Quarterly Journal of Economics (NBER w31880 for the 2023 version)",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/qje/qjag027",
+  "method": "difference-in-differences around office closure and return",
+  "population": "software engineers at one Fortune 500 firm, 2019 to 2024",
+  "sample": null,
+  "findings": "Sitting near teammates raised coding feedback by 18.3% and improved code quality, mainly for newer and younger staff. Experienced engineers wrote less code. The 2023 version found smaller pay raises in the short run and larger ones in the long run.",
+  "limitations": "One firm; pay path result is from the 2023 version; abstracts only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-23",
+  "title": "Onward and Upward? An Empirical Investigation of Gender and Promotions in Information Technology Services",
+  "author": "Nishtha Langer; Ram Gopal; Ravi Bapna",
+  "publisher": "Information Systems Research",
+  "published": "2020-04-28",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/isre.2019.0892",
+  "method": "econometric analysis of personnel records",
+  "population": "one leading IT services firm",
+  "sample": "7,004 employees, 2002 to 2007 (from secondary summary)",
+  "findings": "Women were more likely to be promoted overall, but gained less than men from better performance and tenure and more from training.",
+  "limitations": "One firm; lower levels only; old data; abstract plus university news summary.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-24",
+  "title": "Potential and the Gender Promotion Gap",
+  "author": "Alan Benson; Danielle Li; Kelly Shue",
+  "publisher": "American Economic Review",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/aer.20220831",
+  "method": "analysis of ratings and promotion records",
+  "population": "management-track staff at a large retail chain",
+  "sample": "29,809",
+  "findings": "Women got higher performance ratings but lower potential ratings. Potential ratings explained about half of the gender promotion gap, though women later outperformed.",
+  "limitations": "Retail, not software; transfer to engineering is inferred.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-25",
+  "title": "Reducing discrimination against job seekers with and without employment gaps",
+  "author": "Ariella Kristal; Leonie Nicks; Jamie Gloor; Oliver Hauser",
+  "publisher": "Nature Human Behaviour",
+  "published": "2022-12-05",
+  "accessed": "2026-12-28",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614241",
+  "method": "preregistered audit field experiment plus lab studies",
+  "population": "real UK employers",
+  "sample": "9,022 applications; 2,650 lab participants",
+  "findings": "Listing years worked in each job in place of dates raised callbacks by about 8% compared with resumes that had no gap.",
+  "limitations": "Not software-specific; UK only; callbacks, not hires; screening software may expect dates.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-26",
+  "title": "Who's coding? An analysis of UK bootcamp experiences and outcomes",
+  "author": "Kate Miltner; Gitit Kadar-Satat; Emily Ashton; Lauren Scorer",
+  "publisher": "Big Data and Society",
+  "published": "2026-01-29",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1177/20539517251412373",
+  "method": "study of attendees, motivations and outcomes",
+  "population": "UK coding and data science bootcamp students",
+  "sample": null,
+  "findings": "Benefits went mostly to younger, non-disabled, native British people with stable finances and no caring duties. This contradicts the claim of an accessible gateway.",
+  "limitations": "No counterfactual; abstract only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H09",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-27",
+  "title": "Codesmith entry, bootcamp directory (reporting CIRR data)",
+  "author": "techinterview.org",
+  "publisher": "techinterview.org",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.techinterview.org/bootcamp_directory/p/codesmith/",
+  "method": "secondary report of audited school outcomes",
+  "population": "2023 graduates of one full-time remote program",
+  "sample": "865 graduates",
+  "findings": "43.6% working in the field at 180 days and 70.1% at 360 days for 2023 graduates, against roughly 80% within six months for January to June 2022.",
+  "limitations": "CIRR original not retrieved; one school; earlier figure is itself a summary of another summary.",
+  "bias": "directory says it takes no lead fees but some links may be affiliate",
+  "kind": "independent-industry",
+  "verification": "secondary",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-28",
+  "title": "Who Is AI Replacing? The Impact of Generative AI on Online Freelancing Platforms",
+  "author": "Ozge Demirci; Jonas Hannane; Xinrong Zhu",
+  "publisher": "CESifo Working Paper 11276; later Management Science",
+  "published": "2024",
+  "accessed": "2026-12-28",
+  "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_11276",
+  "method": "difference-in-differences on job posts",
+  "population": "one large global freelance platform",
+  "sample": null,
+  "findings": "Posts for automation-prone writing and coding work fell 21% within eight months of ChatGPT, relative to manual-intensive work. Remaining jobs were more complex, better paid, and more contested.",
+  "limitations": "Early period; writing and coding pooled; platform work only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-29",
+  "title": "Winners and losers of generative AI: Early Evidence of Shifts in Freelancer Demand",
+  "author": "Ole Teutloff; Johanna Einsiedler; Otto Kassi; Fabian Braesemann; Pamela Mishkin; R. Maria del Rio-Chanona",
+  "publisher": "Journal of Economic Behavior and Organization",
+  "published": "2025-01-28",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.jebo.2024.106845",
+  "method": "difference-in-differences on 116 skill clusters",
+  "population": "one leading freelance platform",
+  "sample": null,
+  "findings": "Machine learning programming demand rose 24% and chatbot development nearly tripled. Demand for novice workers declined in general.",
+  "limitations": "Early period; one platform; clusters labeled by a language model.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-30",
+  "title": "The IT Freelance Market in Germany: Market Insights 2026",
+  "author": "Natalia Campana, freelancermap",
+  "publisher": "freelancermap",
+  "published": "2026-08-05",
+  "accessed": "2026-12-28",
+  "url": "https://www.freelancermap.com/blog/freelance-market-study-germany/",
+  "method": "platform member survey",
+  "population": "IT freelancers in Germany, Austria and Switzerland",
+  "sample": "over 5,000",
+  "findings": "Average hourly rate 103 euros in 2026 (104 in 2025). Development 91 euros (94 in 2025). Management and IT consulting 121 euros.",
+  "limitations": "Self-reported asking rates; platform users; no win rates or idle time.",
+  "bias": "platform sells access to projects",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-31",
+  "title": "2024 Open Source Software Developer Report",
+  "author": "Stephen Hendrick; Bianca Trinkenreich",
+  "publisher": "Linux Foundation Research",
+  "published": "2024",
+  "accessed": "2026-12-28",
+  "url": "https://www.linuxfoundation.org/hubfs/LF%20Research/OSS_Developer_Report_2024.pdf?hsLang=en",
+  "method": "self-selected survey",
+  "population": "open source developers and event attendees",
+  "sample": "332",
+  "findings": "For finding new jobs, 30% rated open source events of high or extremely high value, while 40% rated them of slight or no value.",
+  "limitations": "Perceived value; attendees, not speakers only; no outcomes.",
+  "bias": "sponsor runs events; survey funded by Intel",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H03",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-32",
+  "title": "Is Conference Speaking Worthwhile?",
+  "author": "Jonathan Maltz",
+  "publisher": "Personal blog",
+  "published": "2019-05-11",
+  "accessed": "2026-12-28",
+  "url": "https://maltzj.github.io/posts/is-speaking-useful",
+  "method": "first-person account",
+  "population": "one mobile developer",
+  "sample": "1 person, eight conferences and about ten posts in two years",
+  "findings": "Speaking produced no job offers and no speaking invitations. It did produce contacts whose referrals sped entry to interviews. About 25% to 30% of proposals were accepted.",
+  "limitations": "One case; author chose to report.",
+  "bias": "none identified",
+  "kind": "practitioner",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H03",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "A-33",
+  "title": "Generative AI and Posted Labor Demand: Volume, Seniority and Timing",
+  "author": "Fabio Cerina; S. Nobili; Marco Rosso",
+  "publisher": "Institutional repository (working paper)",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://hdl.handle.net/11585/1083670",
+  "method": "difference-in-differences",
+  "population": "US job postings, 2016 to 2025",
+  "sample": "368 million postings",
+  "findings": "Postings in highly exposed occupations fell about 8.6% after ChatGPT. The junior versus senior gap opened in 2021 to 2022 with no break at the ChatGPT release.",
+  "limitations": "Postings, not hires; all exposed occupations; abstract only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-34",
+  "title": "Returnships Can Help Unemployed Ease Back into Workforce",
+  "author": "SHRM",
+  "publisher": "SHRM",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.shrm.org/mena/topics-tools/news/organizational-employee-development/returnships-can-help-unemployed-ease-back-workforce",
+  "method": "trade news report of provider figures",
+  "population": "returnship participants in the tech sector",
+  "sample": null,
+  "findings": "iRelaunch reported that 85% of tech-sector returners converted to full-time jobs over two years.",
+  "limitations": "No sample size, admission rate or comparison group; not engineers only.",
+  "bias": "figure comes from a firm that promotes returnships",
+  "kind": "practitioner",
+  "verification": "secondary",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "A-35",
+  "title": "Blogging developer knowledge: Motivations, challenges, and future directions",
+  "author": "Chris Parnin; Christoph Treude; Margaret-Anne Storey",
+  "publisher": "IEEE ICPC",
+  "published": "2013",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1109/icpc.2013.6613850",
+  "method": "interviews and blog content analysis",
+  "population": "developers who blog",
+  "sample": null,
+  "findings": "Developers cited personal branding, retention of knowledge and feedback as motives. Many said the benefits did not carry over directly to corporate settings.",
+  "limitations": "Motives, not outcomes; small initial study; dated.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ }
+]
