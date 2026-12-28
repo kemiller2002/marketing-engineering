@@ -9,6 +9,10 @@ Status: proposed research, not implementation authorization.
 5. **Experiment design:** develop bounded pilot protocols with segment-specific outcomes, baselines, holdouts or matched comparisons, attribution windows, uncertainty, stopping rules and negative-result reporting.
 6. **Methodology:** develop an evidence schema, reusable playbook, channel-selection guide, measurement framework and integration requirements for existing commercial systems without creating competing authorities.
 
+## Research initiatives
+
+- [Professional Marketing Engineering](professional-marketing-engineering/README.md): developer-first research into evidence-based professional positioning, reputation, relationships, cross-career marketing, AI-assisted workflows, commercial validation and Clarity reassessment.
+
 ## Evidence record
 
 For each observation capture stable ID, source URL, access date, publication date, source type, exact claim or permitted paraphrase, limitations, confidence and verification status. For experiments record hypothesis, audience, baseline, treatment, comparison, cost, time, outcomes, confounders, uncertainty, result and decision.
