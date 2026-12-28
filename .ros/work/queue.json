@@ -1805,10 +1805,10 @@
       "description": "Why it matters: no live people are available, and a simulation can find unclear rules cheaply. Owner asked for it on 2026-12-28. Done when: both simulations are reported with their limits.",
       "tags": [],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T22:43:11.000Z",
-      "updatedAt": "2026-12-28T22:50:22.000Z",
+      "updatedAt": "2026-12-28T22:51:27.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
