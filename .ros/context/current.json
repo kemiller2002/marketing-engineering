@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-28T19:35:09.000Z",
+  "updatedAt": "2026-12-28T19:56:23.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -854,189 +854,648 @@
     {
       "id": "WI-0040",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:34:57.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/independents-and-buyers.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:56.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193458040Z-23e607b1"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "ee110cc78f82d6f37371d705",
+        "recordedAt": "2026-12-28T19:55:54.000Z",
+        "executionId": "EXE-20261228T193458040Z-23e607b1",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Evidence table done. No study of small firms choosing software consultants; interview guide drafted.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:56.000Z",
+      "conclusion": "Evidence table done. No study of small firms choosing software consultants; interview guide drafted."
     },
     {
       "id": "WI-0032",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:34:58.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/institutions-and-claims.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:13.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193458745Z-ed448804"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "b9064fd971e0ad1bae04db9f",
+        "recordedAt": "2026-12-28T19:56:12.000Z",
+        "executionId": "EXE-20261228T193458745Z-ed448804",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Effects tabulated. No clear average gain in speed; no software sample; two papers stay paywalled.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:13.000Z",
+      "conclusion": "Effects tabulated. No clear average gain in speed; no software sample; two papers stay paywalled."
     },
     {
       "id": "WI-0046",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:34:58.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/independents-and-buyers.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:00.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193459392Z-5dd02630"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "407e0b75eebb54765053315f",
+        "recordedAt": "2026-12-28T19:55:59.000Z",
+        "executionId": "EXE-20261228T193459392Z-5dd02630",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Observational studies lean positive; none proves cause. Choice experiment drafted.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:00.000Z",
+      "conclusion": "Observational studies lean positive; none proves cause. Choice experiment drafted."
     },
     {
       "id": "WI-0069",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:34:59.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/career-economics-model.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:45.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193500069Z-575aa8eb"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "c9c07a26d111fb82ca28e2e1",
+        "recordedAt": "2026-12-28T19:55:44.000Z",
+        "executionId": "EXE-20261228T193500069Z-575aa8eb",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Model rebuilt. Quick against tailored is unresolved; the switch point is published.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:45.000Z",
+      "conclusion": "Model rebuilt. Quick against tailored is unresolved; the switch point is published."
     },
     {
       "id": "WI-0034",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:00.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/institutions-and-claims.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:16.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193500722Z-e42acefa"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "e97b59115c7c033335d84212",
+        "recordedAt": "2026-12-28T19:56:15.000Z",
+        "executionId": "EXE-20261228T193500722Z-e42acefa",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Fifteen awards tabulated. Few renewals are visible.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:16.000Z",
+      "conclusion": "Fifteen awards tabulated. Few renewals are visible."
     },
     {
       "id": "WI-0047",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:01.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/independents-and-buyers.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:03.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193501436Z-8c6bc74c"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "e81dfc915c132136911763a0",
+        "recordedAt": "2026-12-28T19:56:02.000Z",
+        "executionId": "EXE-20261228T193501436Z-8c6bc74c",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Current UK consumer data found. Gap confirmed for corporate law and consulting.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:03.000Z",
+      "conclusion": "Current UK consumer data found. Gap confirmed for corporate law and consulting."
     },
     {
       "id": "WI-0052",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:01.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/career-economics-model.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:49.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193502140Z-57ec8e71"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "4367e9b0bbe983466ded804e",
+        "recordedAt": "2026-12-28T19:55:47.000Z",
+        "executionId": "EXE-20261228T193502140Z-57ec8e71",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "One set of figures confirmed from the November 2026 revision.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:49.000Z",
+      "conclusion": "One set of figures confirmed from the November 2026 revision."
     },
     {
       "id": "WI-0043",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:02.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/institutions-and-claims.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:20.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193502885Z-4ffa71b8"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "bef3a4cc4fdb281531743a5b",
+        "recordedAt": "2026-12-28T19:56:18.000Z",
+        "executionId": "EXE-20261228T193502885Z-4ffa71b8",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "No published method found. Marked do not use.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:20.000Z",
+      "conclusion": "No published method found. Marked do not use."
     },
     {
       "id": "WI-0021",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:03.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/public-code-and-platform-rules.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:30.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193503626Z-f09cd9ab"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "198d317ab377b93fe93933b6",
+        "recordedAt": "2026-12-28T19:55:29.000Z",
+        "executionId": "EXE-20261228T193503626Z-f09cd9ab",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "No hiring experiment since AI tools spread varies public code. Gap confirmed; a blinded protocol is ready.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:30.000Z",
+      "conclusion": "No hiring experiment since AI tools spread varies public code. Gap confirmed; a blinded protocol is ready."
     },
     {
       "id": "WI-0054",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:03.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/independents-and-buyers.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:06.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193504289Z-7a890384"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "6ccd9289e8b1279e468f0c81",
+        "recordedAt": "2026-12-28T19:56:05.000Z",
+        "executionId": "EXE-20261228T193504289Z-7a890384",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Billed time sourced. Gap confirmed for solo win rates.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:06.000Z",
+      "conclusion": "Billed time sourced. Gap confirmed for solo win rates."
     },
     {
       "id": "WI-0066",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:04.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/developer-base-rates.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:42.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193504983Z-00762f9a"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "94a36fbf52300ffcda7c1567",
+        "recordedAt": "2026-12-28T19:55:41.000Z",
+        "executionId": "EXE-20261228T193504983Z-00762f9a",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Interview, offer and job-finding rates sourced. Qualified conversations are not measured anywhere found.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:42.000Z",
+      "conclusion": "Interview, offer and job-finding rates sourced. Qualified conversations are not measured anywhere found."
     },
     {
       "id": "WI-0051",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:05.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/career-economics-model.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:52.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193505688Z-36594876"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "d536d4ea39e6c884045724a4",
+        "recordedAt": "2026-12-28T19:55:51.000Z",
+        "executionId": "EXE-20261228T193505688Z-36594876",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Effect size sourced. Return per hour cannot be computed because hours were not measured.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:52.000Z",
+      "conclusion": "Effect size sourced. Return per hour cannot be computed because hours were not measured."
     },
     {
       "id": "WI-0062",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:05.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/institutions-and-claims.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:23.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193506457Z-e4a642ed"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "ce64fbdf7de6837e4c6a7b8e",
+        "recordedAt": "2026-12-28T19:56:22.000Z",
+        "executionId": "EXE-20261228T193506457Z-e4a642ed",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "The authors replied without a new estimate. The tactic stays unresolved.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:23.000Z",
+      "conclusion": "The authors replied without a new estimate. The tactic stays unresolved."
     },
     {
       "id": "WI-0029",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:06.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/public-code-and-platform-rules.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:33.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193507163Z-c329a62c"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "902c1a7d7e7219fddd862c86",
+        "recordedAt": "2026-12-28T19:55:32.000Z",
+        "executionId": "EXE-20261228T193507163Z-c329a62c",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Eleven platforms have a sourced rule. Seven refused access and count as no.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:33.000Z",
+      "conclusion": "Eleven platforms have a sourced rule. Seven refused access and count as no."
     },
     {
       "id": "WI-0057",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:07.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/independents-and-buyers.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:56:10.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193507906Z-3a7c4f28"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "704b461a4e970abd64f9856d",
+        "recordedAt": "2026-12-28T19:56:08.000Z",
+        "executionId": "EXE-20261228T193507906Z-3a7c4f28",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Independent and vendor reply rates separated. Nothing covers former coworkers.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:56:10.000Z",
+      "conclusion": "Independent and vendor reply rates separated. Nothing covers former coworkers."
     },
     {
       "id": "WI-0022",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:08.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/developer-base-rates.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:39.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193508686Z-222b8fcf"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "20c71bdf9468ef97ed1e2fec",
+        "recordedAt": "2026-12-28T19:55:38.000Z",
+        "executionId": "EXE-20261228T193508686Z-222b8fcf",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Channel by career stage tabulated from 2017 raw data, with 2022 and 2023 checks. Nothing newer exists in the datasets checked.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:39.000Z",
+      "conclusion": "Channel by career stage tabulated from 2017 raw data, with 2022 and 2023 checks. Nothing newer exists in the datasets checked."
     },
     {
       "id": "WI-0031",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:35:09.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-2/public-code-and-platform-rules.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T19:55:36.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T193509498Z-bda1fb06"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "e52f3cd2c5a4bf270e1a1118",
+        "recordedAt": "2026-12-28T19:55:35.000Z",
+        "executionId": "EXE-20261228T193509498Z-bda1fb06",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "eae236257c59d584b9d9fb73a72838af61203289",
+        "summary": "Smallest rule set, checks and test cases designed.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T19:55:36.000Z",
+      "conclusion": "Smallest rule set, checks and test cases designed."
     }
   ]
 }
