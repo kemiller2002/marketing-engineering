@@ -1472,6 +1472,1079 @@
     "verification": "abstract"
   },
   {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0036",
+    "path": "research/evidence/EV-PME-A-2026-0036--not-worth-the-effort-generative-ai-and-effort.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:54.930Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Sahiba Chopra",
+    "source_date": "2026-11-30",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv",
+    "source_title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+    "source_uri": "https://arxiv.org/abs/2612.00544",
+    "supports": [
+      "HY-PME-2026-0002"
+    ],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0037",
+    "path": "research/evidence/EV-PME-A-2026-0037--where-ai-use-is-normalized-author-seniority-but.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:55.444Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0002",
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Jenna Butler; Emerson Murphy-Hill; Constance Hadley; Alexa Tipton; Nancy Baym; Sankeerti Haniyur; Jina Suh",
+    "source_date": "2026-07-24",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv",
+    "source_title": "Where AI Use Is Normalized, Author Seniority but Not AI Disclosure Biases Code Review",
+    "source_uri": "https://arxiv.org/abs/2611.18572",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Where AI Use Is Normalized, Author Seniority but Not AI Disclosure Biases Code Review",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0038",
+    "path": "research/evidence/EV-PME-A-2026-0038--the-open-source-resume-how-open-source-contributions.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:55.986Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Utsab Saha; Jeffrey D'Andria; Tyler Menezes",
+    "source_date": "2025-10-29",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv; accepted at SIGCSE 2026 per search listing",
+    "source_title": "The Open Source Resume: How Open Source Contributions Help Students Demonstrate Alignment with Employer Needs",
+    "source_uri": "https://arxiv.org/abs/2510.25180",
+    "supports": [
+      "HY-PME-2026-0002"
+    ],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "The Open Source Resume: How Open Source Contributions Help Students Demonstrate Alignment with Employer Needs",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0039",
+    "path": "research/evidence/EV-PME-A-2026-0039--the-impact-of-generative-ai-powered-code-generation.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:56.521Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Alyssia Chen; Timothy Huo; Y. Nam; Dan Port; Anthony Peruma",
+    "source_date": "2024-09-02",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "arXiv; HICSS-58",
+    "source_title": "The Impact of Generative AI-Powered Code Generation Tools on Software Engineer Hiring: Recruiters' Experiences, Perceptions, and Strategies",
+    "source_uri": "https://arxiv.org/abs/2409.00875",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "The Impact of Generative AI-Powered Code Generation Tools on Software Engineer Hiring: Recruiters' Experiences, Perceptions, and Strategies",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0040",
+    "path": "research/evidence/EV-PME-A-2026-0040--2026-state-of-tech-talent-report.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:56.967Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Linux Foundation Research",
+    "source_date": "2026-05",
+    "source_kind": "independent-industry",
+    "source_publisher": "Linux Foundation",
+    "source_title": "2026 State of Tech Talent Report",
+    "source_uri": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFTraining_Tech_Talent_Report_Global_2026_web.pdf?hsLang=en",
+    "supports": [
+      "HY-PME-2026-0002"
+    ],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "2026 State of Tech Talent Report",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0041",
+    "path": "research/evidence/EV-PME-A-2026-0041--navigating-open-source-software-development-in-the-generative.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:57.505Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Linux Foundation Research",
+    "source_date": "2026-10",
+    "source_kind": "independent-industry",
+    "source_publisher": "Linux Foundation",
+    "source_title": "Navigating Open Source Software Development in the Generative AI Era",
+    "source_uri": "https://www.linuxfoundation.org/hubfs/Research%20Reports/Navigating-Open-Source-Software-Development-in-the-Generative-AI-Era.pdf?hsLang=en",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Navigating Open Source Software Development in the Generative AI Era",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0042",
+    "path": "research/evidence/EV-PME-A-2026-0042--state-of-tech-hiring-2026.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:58.172Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0002"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "CoderPad",
+    "source_date": "2026",
+    "source_kind": "vendor",
+    "source_publisher": "CoderPad",
+    "source_title": "State of Tech Hiring 2026",
+    "source_uri": "https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "State of Tech Hiring 2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0043",
+    "path": "research/evidence/EV-PME-A-2026-0043--evidence-of-a-social-evaluation-penalty-for-using.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:58.808Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Jessica A. Reif; Richard P. Larrick; Jack B. Soll",
+    "source_date": "2025-05-08",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "PNAS",
+    "source_title": "Evidence of a social evaluation penalty for using AI",
+    "source_uri": "https://doi.org/10.1073/pnas.2426766122",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Evidence of a social evaluation penalty for using AI",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "secondary",
+    "id": "EV-PME-A-2026-0044",
+    "path": "research/evidence/EV-PME-A-2026-0044--research-the-hidden-penalty-of-using-ai-at.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193503626Z-f09cd9ab": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:59.385Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Oguz A. Acar; Phyliss Jia Gai; Yanping Tu; Jiayi Hou",
+    "source_date": "2025-08-01",
+    "source_kind": "working-paper",
+    "source_publisher": "Harvard Business Review",
+    "source_title": "Research: The Hidden Penalty of Using AI at Work",
+    "source_uri": "https://hbr.org/2025/08/research-the-hidden-penalty-of-using-ai-at-work",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Research: The Hidden Penalty of Using AI at Work",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0045",
+    "path": "research/evidence/EV-PME-A-2026-0045--we-permit-the-use-of-ai-but-the.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:59.963Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0010"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Andre Hora; Romain Robbes; Stefano Zacchiroli",
+    "source_date": "2026-09-07",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv",
+    "source_title": "\\\"We Permit the Use of AI, but [...]\\\": The Landscape of AI Policies in Popular Open Source Projects",
+    "source_uri": "https://arxiv.org/abs/2609.07542",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "\\\"We Permit the Use of AI, but [...]\\\": The Landscape of AI Policies in Popular Open Source Projects",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0046",
+    "path": "research/evidence/EV-PME-A-2026-0046--indeed-terms-of-service.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:00.462Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Indeed",
+    "source_date": "2026-09-29",
+    "source_kind": "product-page",
+    "source_publisher": "Indeed",
+    "source_title": "Indeed Terms of Service",
+    "source_uri": "https://www.indeed.com/legal?hl=en",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Indeed Terms of Service",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0047",
+    "path": "research/evidence/EV-PME-A-2026-0047--dice-terms-and-conditions-of-service.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:01.147Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Dice",
+    "source_date": "2025-12-03",
+    "source_kind": "product-page",
+    "source_publisher": "Dice",
+    "source_title": "Dice Terms and Conditions of Service",
+    "source_uri": "https://www.dice.com/about/terms-and-conditions",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Dice Terms and Conditions of Service",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0048",
+    "path": "research/evidence/EV-PME-A-2026-0048--wellfound-talent-general-terms.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:01.682Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Wellfound",
+    "source_date": "2020-06-05",
+    "source_kind": "product-page",
+    "source_publisher": "Wellfound",
+    "source_title": "Wellfound Talent General Terms",
+    "source_uri": "https://wellfound.com/terms",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Wellfound Talent General Terms",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0049",
+    "path": "research/evidence/EV-PME-A-2026-0049--github-acceptable-use-policies.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:02.132Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "GitHub",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "GitHub",
+    "source_title": "GitHub Acceptable Use Policies",
+    "source_uri": "https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "GitHub Acceptable Use Policies",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0050",
+    "path": "research/evidence/EV-PME-A-2026-0050--github-terms-of-service.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:02.655Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "GitHub",
+    "source_date": "2026-04-27",
+    "source_kind": "product-page",
+    "source_publisher": "GitHub",
+    "source_title": "GitHub Terms of Service",
+    "source_uri": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "GitHub Terms of Service",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0051",
+    "path": "research/evidence/EV-PME-A-2026-0051--gmail-program-policies.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:03.197Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Google",
+    "source_date": "2026-10-20",
+    "source_kind": "product-page",
+    "source_publisher": "Google",
+    "source_title": "Gmail Program Policies",
+    "source_uri": "https://support.google.com/mail/answer/16734397",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Gmail Program Policies",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0052",
+    "path": "research/evidence/EV-PME-A-2026-0052--workspace-api-user-data-and-developer-policy.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:03.739Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Google",
+    "source_date": "2026-09-03",
+    "source_kind": "product-page",
+    "source_publisher": "Google",
+    "source_title": "Workspace API User Data and Developer Policy",
+    "source_uri": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Workspace API User Data and Developer Policy",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0053",
+    "path": "research/evidence/EV-PME-A-2026-0053--email-sender-guidelines.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:04.265Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Google",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "Google",
+    "source_title": "Email sender guidelines",
+    "source_uri": "https://support.google.com/mail/answer/81126?hl=en",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Email sender guidelines",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0054",
+    "path": "research/evidence/EV-PME-A-2026-0054--microsoft-services-agreement.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:04.742Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Microsoft",
+    "source_date": "2026-09-30",
+    "source_kind": "product-page",
+    "source_publisher": "Microsoft",
+    "source_title": "Microsoft Services Agreement",
+    "source_uri": "https://www.microsoft.com/en-us/servicesagreement",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Microsoft Services Agreement",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0055",
+    "path": "research/evidence/EV-PME-A-2026-0055--stack-overflow-acceptable-use-policy.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:05.242Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Stack Exchange",
+    "source_date": "2025-11-17",
+    "source_kind": "product-page",
+    "source_publisher": "Stack Exchange",
+    "source_title": "Stack Overflow Acceptable Use Policy",
+    "source_uri": "https://policies.stackoverflow.co/stack-overflow/acceptable-use-policy",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Stack Overflow Acceptable Use Policy",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0056",
+    "path": "research/evidence/EV-PME-A-2026-0056--x-developer-guidelines.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:05.865Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "X",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "X",
+    "source_title": "X Developer Guidelines",
+    "source_uri": "https://docs.x.com/developer-guidelines",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "X Developer Guidelines",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0057",
+    "path": "research/evidence/EV-PME-A-2026-0057--x-developer-policy.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:06.469Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "X",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "X",
+    "source_title": "X Developer Policy",
+    "source_uri": "https://docs.x.com/developer-terms/policy",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "X Developer Policy",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0058",
+    "path": "research/evidence/EV-PME-A-2026-0058--hacker-news-guidelines.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:07.092Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Y Combinator",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "Y Combinator",
+    "source_title": "Hacker News Guidelines",
+    "source_uri": "https://news.ycombinator.com/newsguidelines.html",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Hacker News Guidelines",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0059",
+    "path": "research/evidence/EV-PME-A-2026-0059--luma-terms-of-service.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507163Z-c329a62c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:07.743Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Luma",
+    "source_date": "",
+    "source_kind": "product-page",
+    "source_publisher": "Luma",
+    "source_title": "Luma Terms of Service",
+    "source_uri": "https://luma.com/terms",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Luma Terms of Service",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-developer",
+    "evidence_type": "primary",
+    "id": "EV-PME-A-2026-0060",
+    "path": "research/evidence/EV-PME-A-2026-0060--privacy-review-eks-compiler-integration-research.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193509498Z-bda1fb06": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:08.364Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Echelon Foundry",
+    "source_date": "2026-11-17",
+    "source_kind": "echelon-internal",
+    "source_publisher": "Echelon Knowledge Store repository, commit 8305b8b",
+    "source_title": "Privacy review, EKS compiler integration research",
+    "source_uri": "https://github.com/kemiller2002/echelon-knowledge-store/blob/main/research/2026-compiler-integration/security/privacy-review.md",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-a"
+    ],
+    "title": "Privacy review, EKS compiler integration research",
+    "verification": "full-text"
+  },
+  {
     "confidence": "high",
     "contradicts": [],
     "created_by_agent": "pme-professions-1",
@@ -9974,6 +11047,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T193507906Z-3a7c4f28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:49.758Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -11784,6 +12870,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T193502140Z-57ec8e71": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:50.259Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -12030,6 +13129,1025 @@
     "contradicts": [],
     "created_by_agent": "pme-economics",
     "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0029",
+    "path": "research/evidence/EV-PME-I-2026-0029--understanding-technology-adoption-among-uk-smes.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458040Z-23e607b1": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:08.929Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Stratton, Whelan, Bristow, Clarke (Ipsos)",
+    "source_date": "2025-07-31",
+    "source_kind": "official-statistics",
+    "source_publisher": "UK Department for Business and Trade",
+    "source_title": "Understanding technology adoption among UK SMEs",
+    "source_uri": "https://assets.publishing.service.gov.uk/media/688a438aff8c05468cb7b0f0/sme_tech_adoption_dbt_report.pdf",
+    "supports": [
+      "HY-PME-2026-0002"
+    ],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Understanding technology adoption among UK SMEs",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0030",
+    "path": "research/evidence/EV-PME-I-2026-0030--cyber-security-breaches-survey-2025-2026.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458040Z-23e607b1": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:09.506Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Department for Science, Innovation and Technology and Home Office",
+    "source_date": "2026-04-30",
+    "source_kind": "official-statistics",
+    "source_publisher": "UK Government",
+    "source_title": "Cyber security breaches survey 2025/2026",
+    "source_uri": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026/cyber-security-breaches-survey-20252026",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Cyber security breaches survey 2025/2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0031",
+    "path": "research/evidence/EV-PME-I-2026-0031--what-prevents-more-small-firms-from-using-professional.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458040Z-23e607b1": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:10.213Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0002"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Anderson, McKenzie",
+    "source_date": "2021-04-08",
+    "source_kind": "working-paper",
+    "source_publisher": "World Bank Policy Research Working Paper 9614",
+    "source_title": "What Prevents More Small Firms from Using Professional Business Services? An Information and Quality-Rating Experiment in Nigeria",
+    "source_uri": "https://doi.org/10.1596/1813-9450-9614",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "What Prevents More Small Firms from Using Professional Business Services? An Information and Quality-Rating Experiment in Nigeria",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0032",
+    "path": "research/evidence/EV-PME-I-2026-0032--partner-selection-in-b2b-information-service-markets.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458040Z-23e607b1": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:10.902Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Wuyts, Verhoef, Prins",
+    "source_date": "2009-02-18",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "International Journal of Research in Marketing",
+    "source_title": "Partner selection in B2B information service markets",
+    "source_uri": "https://doi.org/10.1016/j.ijresmar.2008.07.008",
+    "supports": [
+      "HY-PME-2026-0002",
+      "HY-PME-2026-0004"
+    ],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Partner selection in B2B information service markets",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "secondary",
+    "id": "EV-PME-I-2026-0033",
+    "path": "research/evidence/EV-PME-I-2026-0033--b2b-content-marketing-for-professional-services-in-person.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193459392Z-5dd02630": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:11.436Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0006"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Wang, Malthouse, Calder, Uzunoglu",
+    "source_date": "2017-11-26",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Industrial Marketing Management",
+    "source_title": "B2B content marketing for professional services: In-person versus digital contacts",
+    "source_uri": "https://doi.org/10.1016/j.indmarman.2017.11.006",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "B2B content marketing for professional services: In-person versus digital contacts",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0034",
+    "path": "research/evidence/EV-PME-I-2026-0034--how-does-physicians-educational-knowledge-sharing-influence-patients.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193459392Z-5dd02630": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:11.935Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Ma, Zhang, Meng, Lai",
+    "source_date": "2022-11-07",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Frontiers in Public Health",
+    "source_title": "How does physicians' educational knowledge-sharing influence patients' engagement? An empirical examination in online health communities",
+    "source_uri": "https://doi.org/10.3389/fpubh.2022.1036332",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "How does physicians' educational knowledge-sharing influence patients' engagement? An empirical examination in online health communities",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0035",
+    "path": "research/evidence/EV-PME-I-2026-0035--more-knowledge-more-choices-how-peer-recognition-of.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193459392Z-5dd02630": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:12.470Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Xu, Liu, Meng, Lyu",
+    "source_date": "2024-10-18",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Frontiers in Public Health",
+    "source_title": "More knowledge, more choices? How peer recognition of physicians' knowledge sharing affect patients' consultation in online health communities",
+    "source_uri": "https://doi.org/10.3389/fpubh.2024.1376887",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "More knowledge, more choices? How peer recognition of physicians' knowledge sharing affect patients' consultation in online health communities",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0036",
+    "path": "research/evidence/EV-PME-I-2026-0036--patient-centered-healthcare-marketing-the-impact-of-physicians.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193459392Z-5dd02630": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:13.064Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "He, Liu",
+    "source_date": "2025-01-01",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Hawaii International Conference on System Sciences",
+    "source_title": "Patient-Centered Healthcare Marketing: The Impact of Physicians' Proactive Knowledge Contribution on Patients' Paid Consultation",
+    "source_uri": "https://doi.org/10.24251/hicss.2025.417",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Patient-Centered Healthcare Marketing: The Impact of Physicians' Proactive Knowledge Contribution on Patients' Paid Consultation",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "secondary",
+    "id": "EV-PME-I-2026-0037",
+    "path": "research/evidence/EV-PME-I-2026-0037--how-consumers-are-choosing-legal-services-tracker-survey.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:13.614Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Legal Services Consumer Panel",
+    "source_date": "2025-07-14",
+    "source_kind": "official-statistics",
+    "source_publisher": "Legal Services Consumer Panel, reported by Today's Conveyancer",
+    "source_title": "How consumers are choosing legal services: Tracker Survey 2025",
+    "source_uri": "https://todaysconveyancer.co.uk/lscp-urges-regulators-act-unbundling-tracker-survey-finds-numbers-record-high/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "How consumers are choosing legal services: Tracker Survey 2025",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "secondary",
+    "id": "EV-PME-I-2026-0038",
+    "path": "research/evidence/EV-PME-I-2026-0038--tracker-survey-2026.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:14.175Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Legal Services Consumer Panel (fieldwork by MEL Research)",
+    "source_date": "2026-07-08",
+    "source_kind": "official-statistics",
+    "source_publisher": "Legal Services Consumer Panel, reported by Legal Futures",
+    "source_title": "Tracker Survey 2026",
+    "source_uri": "https://www.legalfutures.co.uk/latest-news/most-consumers-think-they-should-keep-interest-from-client-accounts",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Tracker Survey 2026",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0039",
+    "path": "research/evidence/EV-PME-I-2026-0039--financial-lives-2024-survey-financial-advice-and-support.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:14.797Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Financial Conduct Authority",
+    "source_date": "2025",
+    "source_kind": "official-statistics",
+    "source_publisher": "Financial Conduct Authority",
+    "source_title": "Financial Lives 2024 survey: Financial advice and support",
+    "source_uri": "https://www.fca.org.uk/publication/financial-lives/fls-2024-financial-advice-support.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Financial Lives 2024 survey: Financial advice and support",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "secondary",
+    "id": "EV-PME-I-2026-0040",
+    "path": "research/evidence/EV-PME-I-2026-0040--small-business-legal-needs-survey-fifth-wave.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:15.265Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Legal Services Board (fieldwork by YouGov)",
+    "source_date": "2026-11-09",
+    "source_kind": "official-statistics",
+    "source_publisher": "Legal Services Board, reported by Legal Futures",
+    "source_title": "Small business legal needs survey, fifth wave",
+    "source_uri": "https://www.legalfutures.co.uk/latest-news/lsb-small-businesses-not-getting-the-legal-help-they-need",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Small business legal needs survey, fifth wave",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0041",
+    "path": "research/evidence/EV-PME-I-2026-0041--americans-canadians-turn-to-these-sources-for-financial.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:15.747Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Gallup",
+    "source_date": "2026-08-05",
+    "source_kind": "independent-industry",
+    "source_publisher": "Gallup with Edward Jones",
+    "source_title": "Americans, Canadians Turn to These Sources for Financial Guidance",
+    "source_uri": "https://news.gallup.com/poll/712952/americans-canadians-turn-financial-guidance.aspx",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Americans, Canadians Turn to These Sources for Financial Guidance",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0042",
+    "path": "research/evidence/EV-PME-I-2026-0042--investors-in-the-united-states-a-report-of.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193501436Z-8c6bc74c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:16.297Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "FINRA Investor Education Foundation",
+    "source_date": "2025-12",
+    "source_kind": "official-statistics",
+    "source_publisher": "FINRA Investor Education Foundation",
+    "source_title": "Investors in the United States: A Report of the National Financial Capability Study",
+    "source_uri": "https://www.finrafoundation.org/sites/finrafoundation/files/2025-11/NFCS_Investor_Survey_Report_White_Paper.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Investors in the United States: A Report of the National Financial Capability Study",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0043",
+    "path": "research/evidence/EV-PME-I-2026-0043--freelancer-kompass-2026.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504289Z-7a890384": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:16.829Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "freelancermap",
+    "source_date": "2026",
+    "source_kind": "vendor",
+    "source_publisher": "freelancermap",
+    "source_title": "Freelancer-Kompass 2026",
+    "source_uri": "https://freelancermap.de/files/survey/freelancer-kompass-2026.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Freelancer-Kompass 2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0044",
+    "path": "research/evidence/EV-PME-I-2026-0044--world-employment-and-social-outlook-2021-the-role.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504289Z-7a890384": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:17.446Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "International Labour Organization",
+    "source_date": "2021",
+    "source_kind": "official-statistics",
+    "source_publisher": "International Labour Organization",
+    "source_title": "World Employment and Social Outlook 2021: The role of digital labour platforms in transforming the world of work",
+    "source_uri": "https://www.ilo.org/publications/flagship-reports/role-digital-labour-platforms-transforming-world-work",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "World Employment and Social Outlook 2021: The role of digital labour platforms in transforming the world of work",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0045",
+    "path": "research/evidence/EV-PME-I-2026-0045--more-than-1-in-5-self-employed-in.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504289Z-7a890384": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:18.082Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Eurostat",
+    "source_date": "2018-12-11",
+    "source_kind": "official-statistics",
+    "source_publisher": "Eurostat, Labour Force Survey ad hoc module",
+    "source_title": "More than 1 in 5 self-employed in the EU had seized a suitable opportunity to run their own business",
+    "source_uri": "https://ec.europa.eu/eurostat/documents/2995521/9440081/3-11122018-AP-EN.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "More than 1 in 5 self-employed in the EU had seized a suitable opportunity to run their own business",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0046",
+    "path": "research/evidence/EV-PME-I-2026-0046--a-little-too-personal-effects-of-standardization-versus.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504289Z-7a890384": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:18.712Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Hsieh, Hong, Burtch, Zhu",
+    "source_date": "2022-04-29",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "ACM CHI Conference on Human Factors in Computing Systems",
+    "source_title": "A Little Too Personal: Effects of Standardization versus Personalization on Job Acquisition, Work Completion, and Revenue for Online Freelancers",
+    "source_uri": "https://par.nsf.gov/servlets/purl/10375776",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "A Little Too Personal: Effects of Standardization versus Personalization on Job Acquisition, Work Completion, and Revenue for Online Freelancers",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0047",
+    "path": "research/evidence/EV-PME-I-2026-0047--consulting-fees-and-pricing-benchmark-study-2027.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504289Z-7a890384": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:19.206Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Consulting Success",
+    "source_date": "2026-12",
+    "source_kind": "vendor",
+    "source_publisher": "Consulting Success",
+    "source_title": "Consulting Fees and Pricing Benchmark Study 2027",
+    "source_uri": "https://www.consultingsuccess.com/wp-content/uploads/2026/12/consulting-fees-pricing-benchmark-study-2027.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Consulting Fees and Pricing Benchmark Study 2027",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0048",
+    "path": "research/evidence/EV-PME-I-2026-0048--informed-choices-gender-gaps-in-career-advice.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507906Z-3a7c4f28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:19.628Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Gallen, Wasserman",
+    "source_date": "2026-09",
+    "source_kind": "working-paper",
+    "source_publisher": "Becker Friedman Institute Working Paper 2021-23 (updated September 2026)",
+    "source_title": "Informed Choices: Gender Gaps in Career Advice",
+    "source_uri": "https://bfi.uchicago.edu/wp-content/uploads/2021/02/BFI_WP_2021-23-1.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Informed Choices: Gender Gaps in Career Advice",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0049",
+    "path": "research/evidence/EV-PME-I-2026-0049--are-you-my-mentor-a-field-experiment-on.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507906Z-3a7c4f28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:20.081Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Kalla, Rosenbluth, Teele",
+    "source_date": "2017-10-17",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "The Journal of Politics",
+    "source_title": "Are You My Mentor? A Field Experiment on Gender, Ethnicity, and Political Self-Starters",
+    "source_uri": "https://doi.org/10.1086/693984",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Are You My Mentor? A Field Experiment on Gender, Ethnicity, and Political Self-Starters",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0050",
+    "path": "research/evidence/EV-PME-I-2026-0050--when-seeking-help-women-and-racial-ethnic-minorities.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507906Z-3a7c4f28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:20.639Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Kirgios, Rai, Chang, Milkman",
+    "source_date": "2022-01-20",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Nature Human Behaviour",
+    "source_title": "When seeking help, women and racial/ethnic minorities benefit from explicitly stating their identity",
+    "source_uri": "https://doi.org/10.1038/s41562-021-01253-y",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "When seeking help, women and racial/ethnic minorities benefit from explicitly stating their identity",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0051",
+    "path": "research/evidence/EV-PME-I-2026-0051--gender-race-and-entrepreneurship-a-randomized-field-experiment.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193507906Z-3a7c4f28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:21.202Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Gornall, Strebulaev",
+    "source_date": "2025-06",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Management Science (2020 conference version read)",
+    "source_title": "Gender, Race, and Entrepreneurship: A Randomized Field Experiment on Venture Capitalists and Angels",
+    "source_uri": "https://doi.org/10.1287/mnsc.2024.4990",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Gender, Race, and Entrepreneurship: A Randomized Field Experiment on Venture Capitalists and Angels",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-I-2026-0052",
+    "path": "research/evidence/EV-PME-I-2026-0052--business-advice-by-accountants-to-smes-relationships-and.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458040Z-23e607b1": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:21.806Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Blackburn, Carey, Tanewski",
+    "source_date": "2018-04-11",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Qualitative Research in Accounting and Management",
+    "source_title": "Business advice by accountants to SMEs: relationships and trust",
+    "source_uri": "https://doi.org/10.1108/qram-04-2017-0022",
+    "supports": [
+      "HY-PME-2026-0003"
+    ],
+    "tags": [
+      "pme",
+      "stream-i"
+    ],
+    "title": "Business advice by accountants to SMEs: relationships and trust",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
     "id": "EV-PME-J-2026-0001",
     "path": "research/evidence/EV-PME-J-2026-0001--wage-growth-tracker-job-switcher-and-job-stayer.md",
     "provenance": {
@@ -12263,6 +14381,19 @@
           "at": "2026-12-28T19:24:09.110Z",
           "operations": [
             "created"
+          ]
+        },
+        "EXE-20261228T193500069Z-575aa8eb": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:50.757Z",
+          "operations": [
+            "modified"
           ]
         }
       }
@@ -12652,6 +14783,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T193505688Z-36594876": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:51.284Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -12883,6 +15027,174 @@
       "stream-j"
     ],
     "title": "2026 Recruiting Benchmarking Data Brief",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0030",
+    "path": "research/evidence/EV-PME-J-2026-0030--job-search-emotional-well-being-and-job-finding.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500069Z-575aa8eb": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:22.386Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Krueger; Mueller",
+    "source_date": "2011-03",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Brookings Papers on Economic Activity",
+    "source_title": "Job Search, Emotional Well-Being, and Job Finding in a Period of Mass Unemployment: Evidence from High-Frequency Longitudinal Data",
+    "source_uri": "https://doi.org/10.1353/eca.2011.0001",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Job Search, Emotional Well-Being, and Job Finding in a Period of Mass Unemployment: Evidence from High-Frequency Longitudinal Data",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0031",
+    "path": "research/evidence/EV-PME-J-2026-0031--job-hunters-can-expect-to-spend-51-hours.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500069Z-575aa8eb": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:22.905Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Kathy Morris",
+    "source_date": "2023-01-23, fact checked 2026-01-20",
+    "source_kind": "vendor",
+    "source_publisher": "Zippia",
+    "source_title": "Job Hunters Can Expect To Spend 51 Hours Just Filling Out Applications",
+    "source_uri": "https://www.zippia.com/advice/job-hunters-51-hours-applying/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Job Hunters Can Expect To Spend 51 Hours Just Filling Out Applications",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0032",
+    "path": "research/evidence/EV-PME-J-2026-0032--differential-returns-from-networking-behaviours-for-men-and.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193505688Z-36594876": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:23.419Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Hans-Georg Wolff; Klaus Moser",
+    "source_date": "2026-02-09",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Journal of Occupational and Organizational Psychology",
+    "source_title": "Differential returns from networking behaviours for men and women: A longitudinal study",
+    "source_uri": "https://doi.org/10.1111/joop.70090",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Differential returns from networking behaviours for men and women: A longitudinal study",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0033",
+    "path": "research/evidence/EV-PME-J-2026-0033--competition-avoidance-vs-herding-in-job-search-evidence.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500069Z-575aa8eb": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:23.902Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Fradkin; Bhole; Horton",
+    "source_date": "2026-02",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Management Science",
+    "source_title": "Competition Avoidance vs. Herding in Job Search: Evidence from Large-Scale Field Experiments on an Online Job Board",
+    "source_uri": "https://doi.org/10.1287/mnsc.2023.02483",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Competition Avoidance vs. Herding in Job Search: Evidence from Large-Scale Field Experiments on an Online Job Board",
     "verification": "full-text"
   },
   {
@@ -16691,6 +19003,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:51.813Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -16735,6 +19060,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:52.334Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -16778,6 +19116,19 @@
           "at": "2026-12-28T19:24:46.568Z",
           "operations": [
             "created"
+          ]
+        },
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:52.852Z",
+          "operations": [
+            "modified"
           ]
         }
       }
@@ -17558,6 +19909,1360 @@
       "stream-n"
     ],
     "title": "Partisan funding bill proposes deep cuts to workforce and education programs in FY27",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0036",
+    "path": "research/evidence/EV-PME-N-2026-0036--how-do-severance-pay-and-job-search-assistance.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:24.445Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Wiljan van den Berge",
+    "source_date": "2016-08-22",
+    "source_kind": "working-paper",
+    "source_publisher": "CPB Netherlands Bureau for Economic Policy Analysis",
+    "source_title": "How do severance pay and job search assistance jointly affect unemployment duration and job quality? (CPB Discussion Paper 334)",
+    "source_uri": "https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-334-severance-pay-and-job-search-assistance.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "How do severance pay and job search assistance jointly affect unemployment duration and job quality? (CPB Discussion Paper 334)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0037",
+    "path": "research/evidence/EV-PME-N-2026-0037--massaontslag-en-de-effecten-van-outplacement.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:24.932Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Marloes de Graaf-Zijl; Wiljan van den Berge",
+    "source_date": "2013-11-08",
+    "source_kind": "practitioner",
+    "source_publisher": "ESB",
+    "source_title": "Massaontslag en de effecten van outplacement",
+    "source_uri": "https://esb.nu/massaontslag-en-de-effecten-van-outplacement/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Massaontslag en de effecten van outplacement",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0039",
+    "path": "research/evidence/EV-PME-N-2026-0039--the-impact-of-outplacement-on-speed-and-quality.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:25.400Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Tracy A. Lambert",
+    "source_date": "2003-12",
+    "source_kind": "working-paper",
+    "source_publisher": "University of Georgia",
+    "source_title": "The Impact of Outplacement on Speed and Quality of Reemployment (MS thesis)",
+    "source_uri": "https://openscholar.uga.edu/record/18035/files/lambert_tracy_a_200312_ms.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "The Impact of Outplacement on Speed and Quality of Reemployment (MS thesis)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "secondary",
+    "id": "EV-PME-N-2026-0040",
+    "path": "research/evidence/EV-PME-N-2026-0040--training-programs-for-displaced-workers-what-do-they.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193458745Z-ed448804": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:25.932Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Yolanda K. Kodrzycki",
+    "source_date": "1997-05",
+    "source_kind": "independent-industry",
+    "source_publisher": "Federal Reserve Bank of Boston, New England Economic Review",
+    "source_title": "Training Programs for Displaced Workers: What Do They Accomplish?",
+    "source_uri": "https://www.bostonfed.org/-/media/Documents/neer/neer397c.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Training Programs for Displaced Workers: What Do They Accomplish?",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0041",
+    "path": "research/evidence/EV-PME-N-2026-0041--response-to-a-comment-on-reducing-discrimination-against.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193506457Z-e4a642ed": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:26.515Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Ariella Kristal; Leonie Nicks; Jamie Gloor; Oliver Hauser",
+    "source_date": "2026-06-17",
+    "source_kind": "working-paper",
+    "source_publisher": "Institute for Replication, Zenodo",
+    "source_title": "Response to a comment on Reducing discrimination against job seekers with and without employment gaps",
+    "source_uri": "https://zenodo.org/api/records/24894410/files/i4r-24894410-response.pdf/content",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Response to a comment on Reducing discrimination against job seekers with and without employment gaps",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0042",
+    "path": "research/evidence/EV-PME-N-2026-0042--board-report-34985-handshake-career-services-platform.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:27.023Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "City Colleges of Chicago",
+    "source_date": "2023-12",
+    "source_kind": "official-statistics",
+    "source_publisher": "City Colleges of Chicago",
+    "source_title": "Board report 34985: Handshake career services platform",
+    "source_uri": "https://apps.ccc.edu/brpublic/2023/dec/34985.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Board report 34985: Handshake career services platform",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0043",
+    "path": "research/evidence/EV-PME-N-2026-0043--board-report-34831-symplicity-career-network.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:27.564Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "City Colleges of Chicago",
+    "source_date": "2023-06",
+    "source_kind": "official-statistics",
+    "source_publisher": "City Colleges of Chicago",
+    "source_title": "Board report 34831: Symplicity Career Network",
+    "source_uri": "https://apps.ccc.edu/brpublic/2023/jun/34831.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Board report 34831: Symplicity Career Network",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0044",
+    "path": "research/evidence/EV-PME-N-2026-0044--board-report-35721-career-coach-software.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:28.076Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "City Colleges of Chicago",
+    "source_date": "2025-12-04",
+    "source_kind": "official-statistics",
+    "source_publisher": "City Colleges of Chicago",
+    "source_title": "Board report 35721: Career Coach software",
+    "source_uri": "https://apps.ccc.edu/brpublic/2025/dec/35721.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Board report 35721: Career Coach software",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0045",
+    "path": "research/evidence/EV-PME-N-2026-0045--board-report-34416-emsi-career-coach-and-economic.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:28.617Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "City Colleges of Chicago",
+    "source_date": "2022-02",
+    "source_kind": "official-statistics",
+    "source_publisher": "City Colleges of Chicago",
+    "source_title": "Board report 34416: Emsi Career Coach and economic impact reports",
+    "source_uri": "https://apps.ccc.edu/brpublic/2022/feb/34416.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Board report 34416: Emsi Career Coach and economic impact reports",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0046",
+    "path": "research/evidence/EV-PME-N-2026-0046--vmock-smart-career-platform-uniform-access.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:29.061Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "University of Washington Student Technology Fee Committee",
+    "source_date": "",
+    "source_kind": "official-statistics",
+    "source_publisher": "University of Washington",
+    "source_title": "VMock SMART Career Platform, Uniform Access",
+    "source_uri": "https://techfee.uw.edu/proposal/vmock-smart-career-platform-uniform-access-block/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "VMock SMART Career Platform, Uniform Access",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0047",
+    "path": "research/evidence/EV-PME-N-2026-0047--career-web-platform-proposal-2021-49.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:29.558Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "University of Washington Student Technology Fee Committee",
+    "source_date": "2021",
+    "source_kind": "official-statistics",
+    "source_publisher": "University of Washington",
+    "source_title": "Career web platform, proposal 2021-49",
+    "source_uri": "https://techfee.uw.edu/proposal/2021-49/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Career web platform, proposal 2021-49",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0048",
+    "path": "research/evidence/EV-PME-N-2026-0048--information-technology-council-funding-decision-fy26.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:30.179Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Missouri State University IT Council",
+    "source_date": "2025-03-24",
+    "source_kind": "official-statistics",
+    "source_publisher": "Missouri State University",
+    "source_title": "Information Technology Council funding decision, FY26",
+    "source_uri": "https://www.missouristate.edu/ITCouncil/_Files/03242025FundingDecision.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Information Technology Council funding decision, FY26",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0049",
+    "path": "research/evidence/EV-PME-N-2026-0049--contract-award-rfp-1452-moore-school-career-services.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:30.712Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "University of South Carolina Purchasing",
+    "source_date": "2009",
+    "source_kind": "official-statistics",
+    "source_publisher": "University of South Carolina",
+    "source_title": "Contract award, RFP 1452, Moore School career services",
+    "source_uri": "https://sc.edu/purchasing/solicitations/documents/USC-RFP-1452-CJ-award.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Contract award, RFP 1452, Moore School career services",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0050",
+    "path": "research/evidence/EV-PME-N-2026-0050--sole-source-justification-chronus-mentoring-software.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:31.197Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "The Citadel",
+    "source_date": "2023-10",
+    "source_kind": "official-statistics",
+    "source_publisher": "The Citadel",
+    "source_title": "Sole-source justification: Chronus mentoring software",
+    "source_uri": "https://www.citadel.edu/procurement/wp-content/uploads/sites/74/Chronus-Department-Signed.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Sole-source justification: Chronus mentoring software",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0051",
+    "path": "research/evidence/EV-PME-N-2026-0051--approval-of-adult-and-dislocated-worker-workforce-contract.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:31.642Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "County of Orange, California",
+    "source_date": "2026",
+    "source_kind": "official-statistics",
+    "source_publisher": "County of Orange, California",
+    "source_title": "Approval of Adult and Dislocated Worker Workforce Contract with Career Team, LLC",
+    "source_uri": "https://ocagendaext.oc.gov/ExtDocViewer/6313c929-3ad3-4031-b231-d58573ce5c75",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Approval of Adult and Dislocated Worker Workforce Contract with Career Team, LLC",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0052",
+    "path": "research/evidence/EV-PME-N-2026-0052--dislocated-worker-program-contract-with-career-path-services.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:32.105Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Benton-Franklin Workforce Development Council",
+    "source_date": "2023-09-27",
+    "source_kind": "official-statistics",
+    "source_publisher": "Franklin County, Washington",
+    "source_title": "Dislocated Worker Program contract with Career Path Services",
+    "source_uri": "https://content.franklincountywa.gov/commissioners/pdf/agenda/20230927/20230927%20-%2005%20Consent%2005%20Benton%20Franklin%20Workforce%20Development%20Council%20WIOA%20Dislocated%20Worker%20Program%20Contract%20with%20Career%20Path%20Services.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Dislocated Worker Program contract with Career Path Services",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0053",
+    "path": "research/evidence/EV-PME-N-2026-0053--olympic-workforce-development-council-contracts.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:32.668Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Kitsap County, Washington",
+    "source_date": "2026",
+    "source_kind": "official-statistics",
+    "source_publisher": "Kitsap County, Washington",
+    "source_title": "Olympic Workforce Development Council contracts",
+    "source_uri": "https://www.kitsap.gov/hs/Pages/OWDC-Contracts.aspx",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Olympic Workforce Development Council contracts",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0054",
+    "path": "research/evidence/EV-PME-N-2026-0054--sole-source-contract-for-job-readiness-career-planning.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:33.155Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Los Angeles County Department of Public Social Services",
+    "source_date": "2024-05-07",
+    "source_kind": "official-statistics",
+    "source_publisher": "County of Los Angeles",
+    "source_title": "Sole source contract for job readiness, career planning and vocational assessment services",
+    "source_uri": "https://file.lacounty.gov/SDSInter/bos/supdocs/190845.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Sole source contract for job readiness, career planning and vocational assessment services",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0055",
+    "path": "research/evidence/EV-PME-N-2026-0055--contract-with-bloom-consulting-under-rfq-3120003211-pre.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:33.752Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Mississippi Department of Rehabilitation Services",
+    "source_date": "2025-11",
+    "source_kind": "official-statistics",
+    "source_publisher": "State of Mississippi",
+    "source_title": "Contract with Bloom Consulting under RFQ 3120003211, pre-employment transition services",
+    "source_uri": "https://www.mdrs.ms.gov/sites/default/files/2025-11/Bloom%20Consulting.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Contract with Bloom Consulting under RFQ 3120003211, pre-employment transition services",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0056",
+    "path": "research/evidence/EV-PME-N-2026-0056--outplacement-services-contract-95332a19c0017-connexus-hub.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:34.384Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Corporation for National and Community Service",
+    "source_date": "2019",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Outplacement services contract 95332A19C0017 (Connexus Hub)",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_95332A19C0017_9577_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Outplacement services contract 95332A19C0017 (Connexus Hub)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0057",
+    "path": "research/evidence/EV-PME-N-2026-0057--outplacement-purchase-72049725p00016-usaid-indonesia.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:34.861Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "U.S. Agency for International Development",
+    "source_date": "2025",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Outplacement purchase 72049725P00016, USAID Indonesia",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_72049725P00016_7200_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Outplacement purchase 72049725P00016, USAID Indonesia",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0058",
+    "path": "research/evidence/EV-PME-N-2026-0058--outplacement-purchase-72030625p00004-usaid-afghanistan-mission.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:35.476Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "U.S. Agency for International Development",
+    "source_date": "2025",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Outplacement purchase 72030625P00004, USAID Afghanistan mission",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_72030625P00004_7200_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Outplacement purchase 72030625P00004, USAID Afghanistan mission",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0059",
+    "path": "research/evidence/EV-PME-N-2026-0059--outplacement-hours-purchase-72051425p00012-head-global.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:36.021Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "U.S. Agency for International Development",
+    "source_date": "2025",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Outplacement hours purchase 72051425P00012 (Head Global)",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_72051425P00012_7200_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Outplacement hours purchase 72051425P00012 (Head Global)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0060",
+    "path": "research/evidence/EV-PME-N-2026-0060--early-career-talent-recruitment-platform-47qaca26c0036-stryder-handshake.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:36.547Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "General Services Administration",
+    "source_date": "2026",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Early career talent recruitment platform 47QACA26C0036 (Stryder, Handshake)",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_47QACA26C0036_4732_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Early career talent recruitment platform 47QACA26C0036 (Stryder, Handshake)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0061",
+    "path": "research/evidence/EV-PME-N-2026-0061--talent-engagement-suite-w9124d24c0024-stryder-handshake.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193500722Z-e42acefa": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:37.074Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Department of the Army",
+    "source_date": "2024",
+    "source_kind": "official-statistics",
+    "source_publisher": "USAspending.gov",
+    "source_title": "Talent engagement suite W9124D24C0024 (Stryder, Handshake)",
+    "source_uri": "https://www.usaspending.gov/award/CONT_AWD_W9124D24C0024_9700_-NONE-_-NONE-",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Talent engagement suite W9124D24C0024 (Stryder, Handshake)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0062",
+    "path": "research/evidence/EV-PME-N-2026-0062--lifelong-learning-for-engineers-riding-the-whirlwind.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:37.539Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Ernest T. Smerdon",
+    "source_date": "",
+    "source_kind": "practitioner",
+    "source_publisher": "National Academy of Engineering committee; course copy at Stevens Institute of Technology",
+    "source_title": "Lifelong Learning for Engineers: Riding the Whirlwind",
+    "source_uri": "https://personal.stevens.edu/~ffisher/me345/Smerdon-WhirlwindOfChange.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Lifelong Learning for Engineers: Riding the Whirlwind",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0063",
+    "path": "research/evidence/EV-PME-N-2026-0063--the-enterprise-guide-to-closing-the-skills-gap.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:38.112Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Annette LaPrade; Janet Mertens; Tanya Moore; Amy Wright",
+    "source_date": "2019-09",
+    "source_kind": "vendor",
+    "source_publisher": "IBM Institute for Business Value",
+    "source_title": "The enterprise guide to closing the skills gap",
+    "source_uri": "https://www.ibm.com/downloads/documents/us-en/10a99803f8afda48",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "The enterprise guide to closing the skills gap",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0064",
+    "path": "research/evidence/EV-PME-N-2026-0064--skills-transformation-for-the-2021-workplace.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:38.593Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "IBM Training",
+    "source_date": "2021",
+    "source_kind": "vendor",
+    "source_publisher": "IBM",
+    "source_title": "Skills Transformation for the 2021 Workplace",
+    "source_uri": "https://www.ibm.com/new/training/skills-transformation-2021-workplace",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Skills Transformation for the 2021 Workplace",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0065",
+    "path": "research/evidence/EV-PME-N-2026-0065--skills-aren-t-soft-or-hard-they-re.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:39.213Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Matthew J. Daniel",
+    "source_date": "2020-10-29",
+    "source_kind": "practitioner",
+    "source_publisher": "Chief Learning Officer",
+    "source_title": "Skills aren't soft or hard, they're durable or perishable",
+    "source_uri": "https://www.chieflearningofficer.com/2020/10/29/skills-arent-soft-or-hard-theyre-durable-or-perishable/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Skills aren't soft or hard, they're durable or perishable",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0066",
+    "path": "research/evidence/EV-PME-N-2026-0066--let-s-not-obsess-about-disappearing-skills.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:39.735Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Matthew J. Daniel",
+    "source_date": "2024-06-25",
+    "source_kind": "practitioner",
+    "source_publisher": "ERE Media, TLNT",
+    "source_title": "Let's not obsess about disappearing skills",
+    "source_uri": "https://ere.net/articles/lets-not-obsess-about-disappearing-skills-we-need-to-plan-for-the-ones-thatll-remain",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Let's not obsess about disappearing skills",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0067",
+    "path": "research/evidence/EV-PME-N-2026-0067--an-engineering-career-only-a-young-person-s.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:40.359Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Robert N. Charette",
+    "source_date": "2013-09-04",
+    "source_kind": "practitioner",
+    "source_publisher": "IEEE Spectrum",
+    "source_title": "An Engineering Career: Only a Young Person's Game?",
+    "source_uri": "https://spectrum.ieee.org/riskfactor/computing/it/an-engineering-career-only-a-young-persons-game",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "An Engineering Career: Only a Young Person's Game?",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-market",
+    "evidence_type": "primary",
+    "id": "EV-PME-N-2026-0068",
+    "path": "research/evidence/EV-PME-N-2026-0068--letters-to-the-editor-september-1969-on-zelikoff.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193502885Z-4ffa71b8": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:40.964Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Robert E. Boynton and others",
+    "source_date": "1969-09",
+    "source_kind": "practitioner",
+    "source_publisher": "Training and Development Journal",
+    "source_title": "Letters to the Editor, September 1969 (on Zelikoff, On the Obsolescence and Retraining of Engineering Personnel)",
+    "source_uri": "https://assets.td.org/m/391bc892e2797e01/original/LETTERS-TO-THE-EDITOR-September-1969.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-n"
+    ],
+    "title": "Letters to the Editor, September 1969 (on Zelikoff, On the Obsolescence and Retraining of Engineering Personnel)",
     "verification": "full-text"
   },
   {
@@ -19582,6 +23287,484 @@
     "verification": "abstract"
   },
   {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0027",
+    "path": "research/evidence/EV-PME-P-2026-0027--developer-ecosystem-survey-2022-raw-data.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:41.545Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "JetBrains",
+    "source_date": "2023-02-28",
+    "source_kind": "independent-industry",
+    "source_publisher": "JetBrains",
+    "source_title": "Developer Ecosystem Survey 2022 raw data",
+    "source_uri": "https://blog.jetbrains.com/blog/2023/02/28/developer-ecosystem-survey-2022-discover-raw-data/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Developer Ecosystem Survey 2022 raw data",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0028",
+    "path": "research/evidence/EV-PME-P-2026-0028--developer-ecosystem-survey-2023-raw-data.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:42.108Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "JetBrains",
+    "source_date": "2023",
+    "source_kind": "independent-industry",
+    "source_publisher": "JetBrains",
+    "source_title": "Developer Ecosystem Survey 2023 raw data",
+    "source_uri": "https://www.jetbrains.com/lp/devecosystem-2023/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Developer Ecosystem Survey 2023 raw data",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0029",
+    "path": "research/evidence/EV-PME-P-2026-0029--sce-job-search-survey-microdata-2013-to-2024.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504983Z-00762f9a": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:42.588Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Federal Reserve Bank of New York",
+    "source_date": "",
+    "source_kind": "official-statistics",
+    "source_publisher": "Federal Reserve Bank of New York",
+    "source_title": "SCE Job Search Survey microdata, 2013 to 2024",
+    "source_uri": "https://www.newyorkfed.org/microeconomics/databank.html",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "SCE Job Search Survey microdata, 2013 to 2024",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0030",
+    "path": "research/evidence/EV-PME-P-2026-0030--sce-labor-market-survey-microdata-march-2014-to.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504983Z-00762f9a": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:43.173Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Federal Reserve Bank of New York",
+    "source_date": "",
+    "source_kind": "official-statistics",
+    "source_publisher": "Federal Reserve Bank of New York",
+    "source_title": "SCE Labor Market Survey microdata, March 2014 to March 2025",
+    "source_uri": "https://www.newyorkfed.org/microeconomics/sce/labor",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "SCE Labor Market Survey microdata, March 2014 to March 2025",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0031",
+    "path": "research/evidence/EV-PME-P-2026-0031--current-population-survey-basic-monthly-public-use-files.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504983Z-00762f9a": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:43.733Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "US Census Bureau and US Bureau of Labor Statistics",
+    "source_date": "",
+    "source_kind": "official-statistics",
+    "source_publisher": "US Census Bureau",
+    "source_title": "Current Population Survey basic monthly public use files, January 2024 to November 2026",
+    "source_uri": "https://www2.census.gov/programs-surveys/cps/datasets/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Current Population Survey basic monthly public use files, January 2024 to November 2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0032",
+    "path": "research/evidence/EV-PME-P-2026-0032--current-population-survey-unemployment-insurance-nonfilers-supplement-may.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504983Z-00762f9a": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:44.284Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "US Census Bureau and US Bureau of Labor Statistics",
+    "source_date": "",
+    "source_kind": "official-statistics",
+    "source_publisher": "US Census Bureau",
+    "source_title": "Current Population Survey Unemployment Insurance Nonfilers Supplement, May and September 2018 and February and May 2022",
+    "source_uri": "https://www2.census.gov/programs-surveys/cps/techdocs/cpsfebmay22.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Current Population Survey Unemployment Insurance Nonfilers Supplement, May and September 2018 and February and May 2022",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0033",
+    "path": "research/evidence/EV-PME-P-2026-0033--stack-overflow-developer-survey-2016-raw-file.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:44.864Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Stack Overflow",
+    "source_date": "2016",
+    "source_kind": "independent-industry",
+    "source_publisher": "Stack Overflow",
+    "source_title": "Stack Overflow Developer Survey 2016 raw file",
+    "source_uri": "https://survey.stackoverflow.co/2016",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Stack Overflow Developer Survey 2016 raw file",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0034",
+    "path": "research/evidence/EV-PME-P-2026-0034--stack-overflow-developer-survey-question-lists-2018-to.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:45.334Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Stack Overflow",
+    "source_date": "2026",
+    "source_kind": "independent-industry",
+    "source_publisher": "Stack Overflow",
+    "source_title": "Stack Overflow Developer Survey question lists, 2018 to 2026",
+    "source_uri": "https://github.com/StackExchange/Survey",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Stack Overflow Developer Survey question lists, 2018 to 2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0035",
+    "path": "research/evidence/EV-PME-P-2026-0035--understanding-developers-well-being-and-productivity-a-2.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193504983Z-00762f9a": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:45.745Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Russo, Hanel, van Berkel",
+    "source_date": "2021",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv",
+    "source_title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+    "source_uri": "https://arxiv.org/abs/2111.10349",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0036",
+    "path": "research/evidence/EV-PME-P-2026-0036--jetbrains-developer-ecosystem-question-lists-2021-2024-and.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:46.130Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "JetBrains",
+    "source_date": "2025",
+    "source_kind": "independent-industry",
+    "source_publisher": "JetBrains",
+    "source_title": "JetBrains Developer Ecosystem question lists, 2021, 2024 and 2025",
+    "source_uri": "https://www.jetbrains.com/lp/devecosystem-2025/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "JetBrains Developer Ecosystem question lists, 2021, 2024 and 2025",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0037",
+    "path": "research/evidence/EV-PME-P-2026-0037--piaac-background-questionnaire-ireland-cycle-2-2023-parts.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T193508686Z-222b8fcf": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:54:46.576Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Central Statistics Office Ireland",
+    "source_date": "2023",
+    "source_kind": "official-statistics",
+    "source_publisher": "Central Statistics Office Ireland",
+    "source_title": "PIAAC Background Questionnaire, Ireland, Cycle 2 (2023), parts 1 and 2",
+    "source_uri": "https://www.cso.ie/en/media/csoie/methods/programmefortheinternationalassessmentofadultcompetencies/piaac2023cycle2/PIAAC_Background_Questionnaire_Part1.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "PIAAC Background Questionnaire, Ireland, Cycle 2 (2023), parts 1 and 2",
+    "verification": "full-text"
+  },
+  {
     "confidence": "high",
     "contradicts": [],
     "created_by_agent": "pme-adversary",
@@ -19601,6 +23784,19 @@
           "at": "2026-12-28T19:24:53.898Z",
           "operations": [
             "created"
+          ]
+        },
+        "EXE-20261228T193506457Z-e4a642ed": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:53:53.422Z",
+          "operations": [
+            "modified"
           ]
         }
       }

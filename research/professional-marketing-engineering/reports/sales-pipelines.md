@@ -40,7 +40,7 @@ Sales teams track opportunities through stages, measure conversion and stop work
 4. **Track hours as well as counts.** A method that doubles conversion but triples time is a loss. The companion report, career-economics.md, sets out the arithmetic.
 5. **Return to former employers.** The same people got interviews on 17.6% of applications to former employers, against 8.6% elsewhere (350 job seekers) [I-06].
 6. **Prepare for structured interviews with organized examples.** Structured interviews were the top-ranked selection method in a major review [I-11], so well-run employers have reason to use them.
-7. **Negotiate every serious offer once.** In a tech study, 48.2% of control subjects who tried got an improvement [I-20].
+7. **Negotiate every serious offer once.** In a tech study, 42% of control subjects who tried got an improvement [J-02].
 
 ## Supporting evidence
 
@@ -68,7 +68,7 @@ One U.S. company gives the clearest independent picture. Referred people were 6%
 
 ### Outreach
 
-Recruiter email campaigns to candidates averaged a 19.6% reply rate across 500,000 sequences. Replies plateaued after three emails [I-03]. This is outreach **from** employers offering jobs. A person asking a stranger for a job should expect different results, and we found no good public rate for that.
+Recruiter email campaigns to candidates averaged a 19.6% reply rate across 500,000 sequences. Replies plateaued after three emails [I-03]. This is outreach **from** employers offering jobs. A person asking a stranger for a job should expect different results, and in field experiments strangers asking professionals for career advice got replies 12% of the time [I-48], while investors answered 6.5% of cold pitches [I-51]. We found no rate for asking a stranger for a job.
 
 ### Consulting and freelance
 

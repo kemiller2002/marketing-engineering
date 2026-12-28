@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193500069Z-575aa8eb:
+      operations: [modified]
+      at: 2026-12-28T19:53:50.757Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # Job Search Behavior Among the Employed and Non-Employed
@@ -53,3 +62,10 @@ Only the abstract was read; groups differ in unobserved ways
 ## Potential biases
 
 none identified
+
+## Update, cycle 2 (key J-07)
+
+- **Version read:** 2022, https://doi.org/10.3982/ECTA18582
+- **Verification:** full-text
+- **Findings:** Employed are at least three times more effective in search than unemployed and receive better offers. 2017 working paper, Table 3: employed people looking for work searched 4.35 hours in the last 7 days and sent 4.63 applications in the last 4 weeks; unemployed people 8.46 hours and 8.14 applications
+- **Limitations:** Published abstract plus key sections of the 2017 working paper (https://business.columbia.edu/sites/default/files-efs/pubfiles/20320/FMST_WP.pdf) read; only 163 unemployed; groups differ in unobserved ways; hours cover all search activity, not applications alone

@@ -458,7 +458,7 @@
     "method": "two-stage field experiment with fictitious profiles",
     "population": "LinkedIn users across the United States",
     "sample": "more than 400 profiles",
-    "findings": "Connection requests from Black profiles, varied by photo only, were 13% less likely to be accepted. Given equal networks, there was no direct discrimination in advice given.",
+    "findings": "Connection requests from Black profiles, varied by photo only, were 13% less likely to be accepted. Given equal networks, there was no direct discrimination in advice given. In the working paper, 23% of requests from Black profiles were accepted against 26% from White profiles, and 21% of 3,319 later messages asking for career advice were answered.",
     "limitations": "Fictitious profiles, AI-generated photos; abstract read",
     "bias": "none identified",
     "kind": "peer-reviewed",

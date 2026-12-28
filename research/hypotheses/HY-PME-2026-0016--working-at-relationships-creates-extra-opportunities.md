@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193505688Z-36594876:
+      operations: [modified]
+      at: 2026-12-28T19:53:54.442Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # HY-PME-2026-0016: Working at relationships creates extra opportunities
@@ -92,3 +101,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Prompted contact trial (WI-0056), once authorized.
+
+## Update, cycle 2
+
+- **Statement:** Developers prompted to contact five former coworkers get more referrals within 60 days than developers given the same time for extra applications.
+- **Confidence:** low
+- **Reason:** One networking course raised activity but not job finding. Training on a networking site helped young job seekers, but it taught more than networking. No trial tests asking former coworkers. In one German study, keeping up internal contacts went with faster pay growth; a follow-up of the same people found this for men only.
+- **Supporting keys:** G-16, J-17
+- **Contradicting keys:** G-15, G-20, J-32
+- **Next step:** Prompted contact trial (WI-0056), once authorized.

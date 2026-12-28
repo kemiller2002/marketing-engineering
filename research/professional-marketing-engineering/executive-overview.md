@@ -1,6 +1,6 @@
 # Executive overview
 
-Status: end of research cycle 1, 2026-12-28. Read time: about five minutes.
+Status: end of research cycle 2, 2026-12-28. Read time: about five minutes.
 
 ## The question
 
@@ -16,6 +16,7 @@ What actually helps a professional, first a software developer, show their value
 4. **AI is a good editor and a risky author.** Help with clear writing raised freelance hires 8% [L-01]. Unchecked AI rewriting added unsupported claims in 97% of outputs in one benchmark [L-05].
 5. **Popular advice is mostly untested.** We found no outcome evidence for developer blogs, talks or personal brands. A website is optional for a salaried developer.
 6. **Real effects are small, and partly taken from others.** Good programs add about 1 to 8 points to employment. Some do nothing or harm. Gains shrink when many people get the same help [L-11] [P-15].
+7. **How to spend search time is partly open.** Careful applications beat quick ones only when finding a job and filling in the form takes longer than about 35 minutes, and that time has not been measured. Recruiter and company contact grows with experience, so mid-level developers should be easy for recruiters to find [A-11].
 
 ## What we now believe
 
@@ -32,7 +33,7 @@ What actually helps a professional, first a software developer, show their value
 | The method transfers to other fields (H09) | Unvalidated | **Low;** patterns recur, transfer untested |
 | Real evidence gains value as AI text spreads (H10) | Unvalidated | **Low** |
 
-Most ratings went **down**. That is the main result of this cycle. Six new beliefs were added. See [all sixteen](hypotheses.md).
+Most ratings went **down**. That is the main result of this cycle. Seven new beliefs were added. See [all seventeen](hypotheses.md).
 
 ## What to do with this
 
@@ -50,7 +51,7 @@ Most ratings went **down**. That is the main result of this cycle. Six new belie
 
 ## How much to trust this
 
-- 452 distinct sources. 200 were opened in full, though often only key sections were read; 226 as abstracts; 26 only through others' descriptions or search results.
-- Separate agents checked 133 records and corrected 20. No invented source was found.
+- 548 distinct sources. 288 were opened directly, though often only key sections were read; 228 as abstracts; 32 only through others' descriptions or search results.
+- Separate agents checked 133 records in cycle 1 and corrected 20, then checked 40 claims in cycle 2 and corrected 10. No invented source was found.
 - Every researcher and reviewer was an AI agent. No outside person has reviewed the work.
 - Echelon Foundry may one day sell something here. Read the hopeful parts with that in mind.

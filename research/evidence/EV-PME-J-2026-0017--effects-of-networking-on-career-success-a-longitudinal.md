@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193505688Z-36594876:
+      operations: [modified]
+      at: 2026-12-28T19:53:51.284Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # Effects of networking on career success: A longitudinal study
@@ -53,3 +62,10 @@ Only the abstract was read; not randomized; effect size not retrieved
 ## Potential biases
 
 none identified
+
+## Update, cycle 2 (key J-17)
+
+- **Version read:** 2009-01-01, https://laser.uni-erlangen.de/papers/paper/72.pdf
+- **Verification:** full-text
+- **Findings:** Outcome is the natural log of yearly salary. Only maintaining internal contacts predicted salary growth: 0.045 log points a year per point on a 4-point scale entered alone (standard error 0.017), 0.051 (0.020) with all six scales. The scale standard deviation is 0.46. Maintaining external contacts went with a higher salary level (0.198 alone, standard error 0.055) but not growth (-0.003 alone)
+- **Limitations:** Author version read, not the typeset article; a 2017 correction changes only one fit statistic. Not randomized; authors say cause is not proven. No measure of hours, so no return per hour. German data from 2000 to 2003; self-reported pay with very wide spread

@@ -66,7 +66,7 @@ This is a proposed default. A person may tighten it. "Never" items should not ha
 |---|---|---|---|
 | Read approved evidence | Allowed, logged | Allowed, logged | Owns |
 | Read private or restricted evidence | Not by default | Only for a named task | Grants and revokes |
-| Search public sources within site terms | Allowed | Allowed | Sets scope |
+| Search public sources where the site's terms allow automated access (Indeed does not without permission [A-46]) | Allowed | Allowed | Sets scope |
 | Create a private draft | No | Allowed | Reviews |
 | Add or raise the strength of a claim | No | Propose only | Must confirm |
 | Mark a claim verified | No | Propose only | Must confirm, with a source |

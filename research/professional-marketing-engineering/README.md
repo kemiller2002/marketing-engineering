@@ -1,6 +1,6 @@
 # Professional Marketing Engineering
 
-Status: research cycle 1 complete, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
+Status: research cycles 1 and 2 complete, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
 
 **New here? Read the [executive overview](executive-overview.md).** It takes five minutes.
 
@@ -18,7 +18,8 @@ Status: research cycle 1 complete, 2026-12-28. Not implementation, spending, pub
 | AI and the evidence repository | [System concept](deliverables/ai-marketing-system-concept.md), [AI research](reports/ai-and-automation.md), [repository design](reports/evidence-repository-design.md) |
 | Business questions | [Commercial assessment](deliverables/commercial-opportunity-assessment.md), [competitors](reports/competitive-landscape.md), [institutions](reports/institutional-opportunities.md) |
 | How to test it | [Validation plan](deliverables/validation-plan.md), [full design](reports/experimental-validation.md) |
-| What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md) and [2](reviews/source-verification-2.md) |
+| What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md), [2](reviews/source-verification-2.md) and [3](reviews/source-verification-3.md) |
+| What cycle 2 added | [Cycle 2 summary](cycle-2/README.md) |
 | What is left to do | [Open questions](open-questions.md), [Praxis index](praxis-index.md), [final handoff](final-handoff.md) |
 
 **All topic reports:** [developers](reports/software-developers.md), [hiring and buyer psychology](reports/hiring-and-buyer-psychology.md), [positioning](reports/positioning.md), [evidence-based marketing](reports/evidence-based-marketing.md), [websites](reports/websites-and-portfolios.md), [relationships](reports/relationships.md), [reputation](reports/reputation-and-authority.md), [pipelines](reports/sales-pipelines.md), [career economics](reports/career-economics.md), [competitors](reports/competitive-landscape.md), [AI](reports/ai-and-automation.md), [evidence repository](reports/evidence-repository-design.md), [institutions](reports/institutional-opportunities.md), [inclusion](reports/accessibility-and-inclusivity.md), [experiments](reports/experimental-validation.md).
@@ -63,7 +64,7 @@ Source access date for the following initial literature review: 2026-12-28. Thes
 |---|---|---|
 | PME-E01 | Rajkumar et al., *Science* (2022), [A causal test of the strength of weak ties](https://doi.org/10.1126/science.abl4476), [Stanford summary](https://www.gsb.stanford.edu/faculty-research/publications/causal-test-strength-weak-ties) | Randomized LinkedIn experiments involving over 20 million members support a nonlinear relationship between weaker connections and mobility; effects differ by industry. Strong causal evidence for that intervention, not proof that unsolicited networking works. |
 | PME-E02 | Hinge Research Institute, [Referral Marketing Report](https://www.hingemarketing.com/uploads/hinge-referral-marketing-study.pdf) | Professional-services survey associates visible expertise, relationships and referral generation. Vendor research; referral mechanisms may not carry over to salaried hiring. |
-| PME-E03 | Marlow and Dabbish (2013), [Activity traces and signals in software developer recruitment and hiring](https://doi.org/10.1145/2441776.2441794) | Interviews suggest public GitHub behavior communicates motivation, ability and working practices. Qualitative, dated, subject to selection bias and changes in AI-assisted development; public activity is not a universal competency proxy. |
+| PME-E03 | Marlow and Dabbish (2013), [Activity traces and signals in software developer recruitment and hiring](https://doi.org/10.1145/2441776.2441794) | Interviews suggest public GitHub behavior communicates motivation, ability and working practices. Qualitative, dated, subject to selection bias and changes in AI-assisted development; public activity is not a universal competency proxy. *Cycle 2 rating: moderate for 2013 practice, low for current judgment.* |
 | PME-E04 | [Visual Resume: Exploring developers' online contributions for hiring](https://doi.org/10.1016/j.infsof.2021.106633) (2021) | Investigates aggregating developer contribution evidence for hiring. Does not establish that building a new profile improves job placement. |
 | PME-E05 | Nielsen Norman Group, [User Experience Careers, second edition](https://media.nngroup.com/media/reports/free/UserExperienceCareers_2nd_Edition.pdf), [UX portfolios](https://www.nngroup.com/articles/ux-design-portfolios/) | Hiring-related UX research and guidance emphasize explanation of process, contribution and business outcomes. Transfer to developers requires testing. |
 | PME-E06 | NACE, [Employer Use of Skills-Based Hiring Practices Grows](https://www.naceweb.org/job-market/trends-and-predictions/employer-use-of-skills-based-hiring-practices-grows) (2026) | 70% of surveyed employers reported using skills-based hiring. Survey concerns graduate hiring and reported behavior, not proof of all employers' actual decisions. |

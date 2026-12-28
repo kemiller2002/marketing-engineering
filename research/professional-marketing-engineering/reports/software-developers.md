@@ -43,7 +43,7 @@ Source: Gem customers, 2025 [A-14]. The engineering application-to-hire rate was
 
 Ashby data agree. Inbound was 43% to 52% of all hires, and tech roles used recruiter sourcing more than business roles did (24% against 18%) [A-12]. Across all jobs, 40% of referred candidates reached an interview, and 16% of those reached an offer. Offers per 1,000 inbound applications fell from 7 to 2 [A-13].
 
-An older worker-side view came from 23,737 developers in 2017. Friends, family or former colleagues led to 26.8% of current jobs. Contact from inside the company led to 17.9%, and external recruiters to 13.4% [A-11]. So **about 58% of those jobs began with a person, not a listing** (our sum). This is old, and we found no current equivalent.
+An older worker-side view came from 23,737 developers in 2017. Friends, family or former colleagues led to 26.8% of current jobs. Contact from inside the company led to 17.9%, and external recruiters to 13.4% [A-11]. So **about 58% of those jobs began with a person, not a listing** (our sum). The share was 46% for recent hires with under two years of paid coding and 68% for those with ten or more; most of the growth came from recruiters and company contact. JetBrains surveys from 2022 and 2023 show the same direction [P-28]. See [the cycle 2 analysis](../cycle-2/developer-base-rates.md).
 
 Academic data from nine firms, some in high-tech, show referred applicants were more likely to be hired even with similar skill characteristics [A-15]. The referral gives access and trust, not only information about skill.
 
@@ -100,7 +100,7 @@ We found no trial of promotion packets, brag documents or sponsorship among engi
 | Stage | Likely best channel | Evidence | What to avoid |
 |---|---|---|---|
 | Junior, no paid experience | Employer-designed work samples, internships, campus routes, and direct contact with teams that hire juniors | Moderate for work samples [A-01]; low for the rest [A-20] | Mass applications alone; piles of similar tutorial projects; star counts |
-| Mid-level | Former colleagues, recruiter search visibility, selective applications | Moderate [A-08] [A-14] | Leaving real skills off a profile; asking strangers for referrals [A-10] |
+| Mid-level | Recruiter search visibility, former colleagues, selective applications | Moderate [A-08] [A-11] [A-14] | Leaving real skills off a profile; asking strangers for referrals [A-10] |
 | Senior and staff | Warm referrals and recruiter contact, backed by brief evidence of outcomes | Moderate [A-01] [A-14] | Large side projects built only for hiring |
 | Architect | Former colleagues and clients, plus specific decision case studies | Low, inferred: no architect data found | Certificates or diagrams with no result attached |
 | Engineering manager | Network and recruiter contact; evidence of team results | Low, inferred: no manager data found | Leading with GitHub activity |

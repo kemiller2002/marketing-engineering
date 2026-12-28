@@ -373,10 +373,12 @@
  {
   "n": 13,
   "title": "Long tailoring lowers results per hour",
-  "statement": "Tailoring that more than doubles the time per application yields fewer interviews per hour than short, accurate applications.",
+  "statement": "Tailoring lowers interviews per hour when finding the role plus filling in the form takes less time than the tailoring minutes divided by (interview uplift minus 1).",
   "mechanism": "The lift in interview rate is smaller than the lift in time.",
   "supports": [
-   "J-29"
+   "J-29",
+   "J-30",
+   "J-31"
   ],
   "contradicts": [
    "I-06"
@@ -387,15 +389,15 @@
   ],
   "before": "New",
   "after": "low",
-  "justification": "It rests on vendor rates and guessed times. The adversarial review showed that the ranking reverses once finding a job takes about 26 minutes per application (R-O04).",
+  "justification": "The model was rebuilt in cycle 2. At base the switch point is 35 minutes of finding and form time, and published time data fall on both sides of it. The uplift is a vendor figure, not a causal effect.",
   "applies": "Online applications.",
   "unknowns": [
    "Real times and rates within one person (WI-0053)"
   ],
   "reconsider": "A within-person randomized test shows equal or more interviews per hour for long tailoring.",
   "review": "2027-06-30",
-  "changed": "New in this cycle, and weakened by the adversarial review.",
-  "next": "Rebuild the model with discovery time (WI-0069), then a within-person test (WI-0053)."
+  "changed": "Restated in cycle 2 as a conditional rule. The first version left out discovery time (R-O04).",
+  "next": "A within-person test that logs real times (WI-0053), once authorized."
  },
  {
   "n": 14,
@@ -453,11 +455,13 @@
   "statement": "Developers prompted to contact five former coworkers get more referrals within 60 days than developers given the same time for extra applications.",
   "mechanism": "Many contacts would help but do not know the person is open to change.",
   "supports": [
-   "G-16"
+   "G-16",
+   "J-17"
   ],
   "contradicts": [
    "G-15",
-   "G-20"
+   "G-20",
+   "J-32"
   ],
   "assumptions": [
    "Contacts are willing and hiring.",
@@ -465,7 +469,7 @@
   ],
   "before": "Part of PME-H03",
   "after": "low",
-  "justification": "One networking course raised activity but not job finding. Training on a networking site helped young job seekers, but it taught more than networking. No trial tests asking former coworkers.",
+  "justification": "One networking course raised activity but not job finding. Training on a networking site helped young job seekers, but it taught more than networking. No trial tests asking former coworkers. In one German study, keeping up internal contacts went with faster pay growth; a follow-up of the same people found this for men only.",
   "applies": "Untested for developers.",
   "unknowns": [
    "Effect of asking (WI-0056)",
@@ -475,5 +479,32 @@
   "review": "2027-06-30",
   "changed": "Split from PME-H03 in this cycle.",
   "next": "Prompted contact trial (WI-0056), once authorized."
+ },
+ {
+  "n": 17,
+  "title": "Explaining public code raises interview ratings",
+  "statement": "At equal length, a truthful explanation of public code raises interview ratings by at least 0.25 standard deviations, whether or not AI use is stated.",
+  "mechanism": "An explanation shows understanding, which code alone no longer proves now that AI can write it.",
+  "supports": [
+   "A-36"
+  ],
+  "contradicts": [
+   "A-37"
+  ],
+  "assumptions": [
+   "What moves code reviewers also moves people who hire.",
+   "The gain comes from the reasoning, not from longer text."
+  ],
+  "before": "New",
+  "after": "low",
+  "justification": "One experiment with 83 programmers found an effect on review order, but the better description was also longer. Another found that AI labels changed no hiring recommendation. Neither studied hiring.",
+  "applies": "Developers with public code they can defend live.",
+  "unknowns": [
+   "Any effect in hiring (WI-0021 protocol, not run)"
+  ],
+  "reconsider": "The whole 95% interval sits below 0.25 in the blinded rating protocol.",
+  "review": "2027-06-30",
+  "changed": "New in cycle 2.",
+  "next": "Blinded rating protocol in cycle-2/public-code-and-platform-rules.md, once authorized."
  }
 ]
