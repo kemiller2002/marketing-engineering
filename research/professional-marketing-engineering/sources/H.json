@@ -1,0 +1,630 @@
+[
+  {
+    "key": "H-01",
+    "title": "Social media promotion improves job market outcomes",
+    "author": "Jingyi Qiu; Yan Chen; Alain Cohn; Alvin Roth",
+    "publisher": "PNAS",
+    "published": "2026-05-04",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.2528289123",
+    "method": "randomized field experiment",
+    "population": "economics job market candidates",
+    "sample": "519",
+    "findings": "Being quote-posted by an established economist gave 441 percent more views and one more flyout on a control mean of 5.4. Women got 0.9 more offers on a mean of 3. Effects were stronger with highly cited endorsers and for candidates from top institutions.",
+    "limitations": "Only the abstract was read. One small, concentrated labor market. The gain for women is a subgroup result.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-02",
+    "title": "Controlled experiment finds no detectable citation bump from Twitter promotion",
+    "author": "Trevor Branch; Isabelle Cote; Solomon David; Joshua Drew; Michelle LaRue; and others",
+    "publisher": "PLoS ONE",
+    "published": "2024-03-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1371/journal.pone.0292201",
+    "method": "randomized experiment",
+    "population": "research articles in 11 journals",
+    "sample": "110 tweeted articles with four controls each; 11 tweeters with a mean of 15,257 followers at the start",
+    "findings": "Tweeted papers were downloaded 2.6 to 3.9 times more right away. After three years citations were up 7 to 12 percent, not statistically significant (p > .15). Also reports that an earlier positive trial (3.1 versus 0.7 citations) is disputed.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Cannot rule out a small gain.",
+    "bias": "authors are active science communicators, which would favor a positive result",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-03",
+    "title": "A Randomized Trial of Social Media From Circulation",
+    "author": "Caroline Fox; Marc Bonaca; John Ryan; Joseph Massaro; Karen Barry; and others",
+    "publisher": "Circulation",
+    "published": "2014-11-19",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1161/circulationaha.114.013509",
+    "method": "randomized trial",
+    "population": "cardiology articles",
+    "sample": "243 articles",
+    "findings": "No difference in 30-day page views: median 409 with social media, 392 without (P = .80).",
+    "limitations": "Only the abstract was read. Journal account, early platform period.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "H-04",
+    "title": "The Impact of Economics Blogs",
+    "author": "David McKenzie; Berk Ozler",
+    "publisher": "World Bank Policy Research Working Paper 5783",
+    "published": "2011-08-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1596/1813-9450-5783",
+    "method": "event study, surveys and an experiment",
+    "population": "economics papers and economists",
+    "sample": "94 papers linked from 6 blogs in the download analysis",
+    "findings": "Links from big blogs added about 70 to 470 abstract views in the month. Bloggers had more standing than peers with similar publication records.",
+    "limitations": "Only the abstract was read. Figures come from the authors' LSE summary (eprints.lse.ac.uk/51854). The reputation result is a comparison, not an experiment. Blogging was new.",
+    "bias": "authors are bloggers",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-05",
+    "title": "The role of conferences on the pathway to academic impact: Evidence from a natural experiment",
+    "author": "Fernanda Leite Lopez de Leon; Ben McQuillin",
+    "publisher": "Accepted manuscript; Journal of Human Resources 55(1), 2020",
+    "published": "2018-03-20",
+    "accessed": "2026-12-28",
+    "url": "https://ueaeprints.uea.ac.uk/id/eprint/67085/",
+    "method": "natural experiment, conference canceled by a hurricane",
+    "population": "political science papers",
+    "sample": "29,142 papers; 15,144 in the main sample",
+    "findings": "Presenting raised the chance of being cited at all by about 3 points at two years (7.1 percent of the canceled papers were cited by then) and by about 5 points at four years (14.5 percent). Less-established authors seemed to gain by improving the paper. For better-known authors there were indications of citations gained from people in the same session.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. One discipline and one canceled meeting. The mechanism results are the authors' interpretation of subgroups. Same study as B2-20.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-06",
+    "title": "Scientists Popularizing Science: Characteristics and Impact of TED Talk Presenters",
+    "author": "Cassidy Sugimoto; Mike Thelwall; Vincent Lariviere; and others",
+    "publisher": "PLoS ONE",
+    "published": "2013-04-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1371/journal.pone.0062403",
+    "method": "observational bibliometrics",
+    "population": "TED presenters",
+    "sample": null,
+    "findings": "Giving a TED talk appeared to have no impact on later citations. Most academic presenters were already senior and highly cited.",
+    "limitations": "Only the abstract was read. Measures standing among scholars only, not fees or offers.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-07",
+    "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+    "author": "Matthew Salganik; Peter Dodds; Duncan Watts",
+    "publisher": "Science",
+    "published": "2006-02-09",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.1121066",
+    "method": "randomized online experiment",
+    "population": "music listeners",
+    "sample": "14,341",
+    "findings": "Seeing others' choices made success more unequal and less predictable. The best songs rarely did poorly and the worst rarely did well, but any other result was possible.",
+    "limitations": "Only the abstract was read. Songs, not professional work.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-08",
+    "title": "Field experiments of success-breeds-success dynamics",
+    "author": "Arnout van de Rijt; Soong Moon Kang; Michael Restivo; Akshay Patil",
+    "publisher": "PNAS",
+    "published": "2014-04-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.1316836111",
+    "method": "randomized field experiments",
+    "population": "funding, status, endorsement and reputation systems",
+    "sample": "four settings",
+    "findings": "Early success given at random raised later success. Larger initial boosts added little more.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-09",
+    "title": "The Matthew effect in science funding",
+    "author": "Thijs Bol; Mathijs de Vaan; Arnout van de Rijt",
+    "publisher": "PNAS",
+    "published": "2018-04-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.1719557115",
+    "method": "regression discontinuity",
+    "population": "recent PhDs applying to one large grant program",
+    "sample": null,
+    "findings": "Winners just above the line gained more than twice the later funding (180,000 euros over eight years) of those just below. Part of the gap arose because losers applied less often.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-10",
+    "title": "Matthew: Effect or Fable?",
+    "author": "Pierre Azoulay; Toby Stuart; Yanbo Wang",
+    "publisher": "Management Science",
+    "published": "2013-08-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2013.1755",
+    "method": "matched quasi-experiment",
+    "population": "life scientists appointed as Howard Hughes investigators",
+    "sample": null,
+    "findings": "Citations to earlier papers rose after the award, but the effect was small and short. It was larger when quality was uncertain and the winner had lower standing.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-11",
+    "title": "Status Spillovers: The Effect of Status-conferring Prizes on the Allocation of Attention",
+    "author": "Brian Reschke; Pierre Azoulay; Toby Stuart",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2017-09-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839217731997",
+    "method": "difference in differences",
+    "population": "life science articles, 1984 to 2003",
+    "sample": null,
+    "findings": "Papers near a prize winner's topic lost citations after the prize, so attention shifted away from neighbors.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-12",
+    "title": "Prizes and Productivity: How Winning the Fields Medal Affects Scientific Output",
+    "author": "George Borjas; Kirk Doran",
+    "publisher": "Journal of Human Resources",
+    "published": "2015-07-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3368/jhr.50.3.728",
+    "method": "matched comparison",
+    "population": "Fields Medal winners and contenders",
+    "sample": null,
+    "findings": "Winners' output fell below that of similar contenders after the award.",
+    "limitations": "Only the abstract was read. Extreme elite.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-13",
+    "title": "Social Influence Bias: A Randomized Experiment",
+    "author": "Lev Muchnik; Sinan Aral; Sean Taylor",
+    "publisher": "Science",
+    "published": "2013-08-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.1240466",
+    "method": "randomized experiment",
+    "population": "users of a social news site",
+    "sample": null,
+    "findings": "One fake up-vote raised the chance of further positive votes by 32 percent and final ratings by 25 percent on average. Fake down-votes were corrected.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-14",
+    "title": "All Are Not Equal: An Examination of the Economic Returns to Different Forms of Participation in Open Source Software Communities",
+    "author": "Il-Horn Hann; Jeffrey Roberts; Sandra Slaughter",
+    "publisher": "Information Systems Research",
+    "published": "2013-04-12",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/isre.2013.0474",
+    "method": "six-year panel, observational",
+    "population": "contributors to three Apache projects",
+    "sample": null,
+    "findings": "Rank earned through peer review was associated with as much as 18 percent higher wages.",
+    "limitations": "Only the abstract was read. Elite projects, before AI coding tools, association only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-15",
+    "title": "Career concerns as a public good: The role of signaling for open source software development",
+    "author": "Lena Abou El-Komboz; Moritz Goldbeck",
+    "publisher": "Labour Economics",
+    "published": "2025-09-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.labeco.2025.102800",
+    "method": "difference in differences",
+    "population": "GitHub developers",
+    "sample": "about 22,900",
+    "findings": "Activity ran about 16 percent higher during job search, aimed at visible projects and valued languages with less direct use to the community.",
+    "limitations": "Only the abstract was read. Abstract is from the 2023 working paper on RePEc. Shows what developers do, not that it pays.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-16",
+    "title": "What Makes Geeks Tick? A Study of Stack Overflow Careers",
+    "author": "Lei Xu; Tingting Nian; Luis Cabral",
+    "publisher": "Management Science",
+    "published": "2019-08-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2018.3264",
+    "method": "before and after comparison",
+    "population": "Stack Overflow users who changed jobs",
+    "sample": null,
+    "findings": "After finding a job, reputation-building activity fell 23.7 percent; other activity fell 7.4 percent.",
+    "limitations": "Only the abstract was read. Shows motive, not payoff. Predates AI assistants.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-17",
+    "title": "Six Million (Suspected) Fake Stars on GitHub",
+    "author": "Hao He; Haoqin Yang; Philipp Burckhardt; Alexandros Kapravelos; Bogdan Vasilescu",
+    "publisher": "ICSE",
+    "published": "2026-04-12",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1145/3744916.3764531",
+    "method": "large-scale measurement",
+    "population": "GitHub repositories, 2019 to 2024",
+    "sample": null,
+    "findings": "Fake stars surged in 2024. They helped promotion for under two months, then became a liability.",
+    "limitations": "Only the abstract was read. Detection is heuristic.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-18",
+    "title": "Rich-get-richer? Platform attention and earnings inequality using Patreon earnings data",
+    "author": "Ilan Strauss; Jangho Yang; Mariana Mazzucato",
+    "publisher": "Industrial and Corporate Change",
+    "published": "2026-07-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/icc/dtag044",
+    "method": "distribution analysis",
+    "population": "Patreon creators",
+    "sample": "three cross-sections: 2018, 2021, 2024",
+    "findings": "Earnings follow a power law with an exponent near 2 and became more concentrated over time. More concentrated platforms had lower median earnings.",
+    "limitations": "Only the abstract was read. Creators already on Patreon; general audiences.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-19",
+    "title": "Authors' Earnings in the UK (policy briefing on the 2022 ALCS and CREATe survey)",
+    "author": "Creative Industries Policy and Evidence Centre",
+    "publisher": "Creative PEC",
+    "published": "2023-08-17",
+    "accessed": "2026-12-28",
+    "url": "https://pec.ac.uk/policy-briefings/authors-earnings-in-the-uk",
+    "method": "survey",
+    "population": "UK writers",
+    "sample": "over 2,700",
+    "findings": "The top 10 percent of earners take almost half of all income. Median pay for full-time writers fell 11 percent in real terms from 2019 to 2021.",
+    "limitations": "Self-selected survey. Counts writing income, not the indirect career value of a book.",
+    "bias": "the survey was funded by an authors' collecting society",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-20",
+    "title": "Quantifying reputation and success in art",
+    "author": "Samuel Fraiberger; Roberta Sinatra; Magnus Resch; Christoph Riedl; Albert-Laszlo Barabasi",
+    "publisher": "Science",
+    "published": "2018-11-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.aau7224",
+    "method": "observational network analysis",
+    "population": "visual artists",
+    "sample": "half a million exhibition histories",
+    "findings": "Early access to respected institutions went with lifelong access and less dropout. Starting at the edge of the network went with high dropout.",
+    "limitations": "Only the abstract was read. Early access may partly reflect talent.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-21",
+    "title": "The Old Boys' Club: Schmoozing and the Gender Gap",
+    "author": "Zoe Cullen; Ricardo Perez-Truglia",
+    "publisher": "American Economic Review",
+    "published": "2023-06-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20210863",
+    "method": "quasi-experiment, manager rotation",
+    "population": "one large financial institution",
+    "sample": null,
+    "findings": "More face-to-face time with managers led to faster promotion.",
+    "limitations": "Only the abstract was read. One firm. Same source as G-25.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-22",
+    "title": "Tweet to the Top? Social Media Personal Branding and Career Outcomes",
+    "author": "Yanzhen Chen; Huaxia Rui; Andrew Whinston",
+    "publisher": "MIS Quarterly",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://news.mccombs.utexas.edu/?p=693",
+    "method": "matched observational study using platform upgrades",
+    "population": "senior executives at S&P 500 firms, 2010 to 2013",
+    "sample": null,
+    "findings": "Executives who promoted their expertise on Twitter were reported as 32 percent more likely to receive higher-paying offers.",
+    "limitations": "Seen only through a university press summary. Not randomized; elite and dated.",
+    "bias": "press release from an author's university",
+    "kind": "peer-reviewed",
+    "verification": "secondary",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-23",
+    "title": "Get Noticed to Get Ahead: The Impact of Personal Branding on Career Success",
+    "author": "Sergey Gorbatov; Svetlana Khapova; Evgenia Lysova",
+    "publisher": "Frontiers in Psychology",
+    "published": "2019-12-09",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3389/fpsyg.2019.02662",
+    "method": "surveys",
+    "population": "workers in Western and Asian samples",
+    "sample": "477",
+    "findings": "Personal branding went with career satisfaction, through people's own sense of being employable.",
+    "limitations": "Only the abstract was read. Self-reported on both sides, so it cannot show cause.",
+    "bias": "self-report",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "H-24",
+    "title": "Superstars and Mediocrities: Market Failure in the Discovery of Talent",
+    "author": "Marko Tervio",
+    "publisher": "Review of Economic Studies",
+    "published": "2009-03-31",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1111/j.1467-937x.2008.00522.x",
+    "method": "economic theory",
+    "population": null,
+    "sample": null,
+    "findings": "When talent is revealed only on the job and then becomes public, firms overbid for known people and try too few new ones.",
+    "limitations": "Only the abstract was read. A model, not data.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "H-25",
+    "title": "Interventions for Improving Professional Networking for Women: Experimental Evidence from the IT Sector",
+    "author": "Sofia Bapna; Russell Funk",
+    "publisher": "MIS Quarterly",
+    "published": "2021-06-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.25300/misq/2021/15620",
+    "method": "randomized field experiment",
+    "population": "attendees at an IT conference",
+    "sample": null,
+    "findings": "Helping women find relevant people raised new contacts by 57 percent and odds of changing jobs by a factor of 1.6. Men's outcomes did not improve.",
+    "limitations": "Only the abstract was read. One conference. Same source as G-17.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  }
+]

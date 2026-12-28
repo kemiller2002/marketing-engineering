@@ -1,6 +1,33 @@
 # Professional Marketing Engineering
 
-Status: initial research charter and preliminary evidence review, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
+Status: research cycle 1 complete, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
+
+**New here? Read the [executive overview](executive-overview.md).** It takes five minutes.
+
+## Find your way
+
+| You want | Go to |
+|---|---|
+| The findings in brief | [Executive overview](executive-overview.md) |
+| The method | [Methodology](deliverables/methodology.md), [diagnostic](deliverables/diagnostic-framework.md), [30, 60 and 90-day plans](deliverables/action-plans.md) |
+| Advice for developers | [Developer handbook](deliverables/developer-marketing-handbook.md), [developer research](reports/software-developers.md) |
+| Other professions | [Playbooks](playbooks.md), [transfer matrix](deliverables/cross-profession-transfer-matrix.md), [profession research](professions/) |
+| Real examples, including failures | [Case studies](case-studies.md) |
+| What we believe and why | [Hypotheses and Clarity reassessment](hypotheses.md) |
+| Sources | [Evidence register](evidence-register.md) |
+| AI and the evidence repository | [System concept](deliverables/ai-marketing-system-concept.md), [AI research](reports/ai-and-automation.md), [repository design](reports/evidence-repository-design.md) |
+| Business questions | [Commercial assessment](deliverables/commercial-opportunity-assessment.md), [competitors](reports/competitive-landscape.md), [institutions](reports/institutional-opportunities.md) |
+| How to test it | [Validation plan](deliverables/validation-plan.md), [full design](reports/experimental-validation.md) |
+| What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md) and [2](reviews/source-verification-2.md) |
+| What is left to do | [Open questions](open-questions.md), [Praxis index](praxis-index.md), [final handoff](final-handoff.md) |
+
+**All topic reports:** [developers](reports/software-developers.md), [hiring and buyer psychology](reports/hiring-and-buyer-psychology.md), [positioning](reports/positioning.md), [evidence-based marketing](reports/evidence-based-marketing.md), [websites](reports/websites-and-portfolios.md), [relationships](reports/relationships.md), [reputation](reports/reputation-and-authority.md), [pipelines](reports/sales-pipelines.md), [career economics](reports/career-economics.md), [competitors](reports/competitive-landscape.md), [AI](reports/ai-and-automation.md), [evidence repository](reports/evidence-repository-design.md), [institutions](reports/institutional-opportunities.md), [inclusion](reports/accessibility-and-inclusivity.md), [experiments](reports/experimental-validation.md).
+
+---
+
+# The original charter
+
+Everything below was written before the research and is kept as a record. Two parts are out of date: the confidence ratings (see [hypotheses](hypotheses.md)) and the validation plan, which a small pilot cannot carry out (see the [validation plan](deliverables/validation-plan.md)).
 
 ## Executive understanding
 

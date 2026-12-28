@@ -1,0 +1,1734 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "marketing-engineering",
+  "nextSeq": 76,
+  "items": [
+    {
+      "id": "WI-0001",
+      "title": "Professional Marketing Engineering deep research campaign (parent)",
+      "description": "Owner: lead research agent. Parent for streams A to R. Done when the eight final deliverables exist, an independent adversarial review is answered, open questions are captured as work items, and Praxis validation passes on the pushed branch.",
+      "tags": [
+        "pme,research,parent"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.283Z",
+      "updatedAt": "2026-12-28T19:26:38.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0002",
+      "title": "PME stream A: Software developer marketing",
+      "description": "Owner: pme-developer. Scope: How developers at each career stage generate jobs, promotions, consulting, referrals, speaking and inbound opportunities. Output: research/professional-marketing-engineering/reports/software-developers.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-a"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.625Z",
+      "updatedAt": "2026-12-28T19:25:31.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0003",
+      "title": "PME stream B: Cross-profession research",
+      "description": "Owner: pme-professions-1 and pme-professions-2. Scope: Marketing mechanisms, evidence and failures in 13 professions and what transfers to developers. Output: research/professional-marketing-engineering/professions/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-b"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.983Z",
+      "updatedAt": "2026-12-28T19:25:44.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0004",
+      "title": "PME stream C: Hiring and buyer psychology",
+      "description": "Owner: pme-psychology. Scope: What influences recruiters, hiring managers, executives and clients; stated versus actual behavior. Output: research/professional-marketing-engineering/reports/hiring-and-buyer-psychology.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-c"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:00.323Z",
+      "updatedAt": "2026-12-28T19:25:47.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0005",
+      "title": "PME stream D: Professional positioning",
+      "description": "Owner: pme-psychology. Scope: When specialization helps or limits; a method for finding a defensible position. Output: research/professional-marketing-engineering/reports/positioning.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-d"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:00.676Z",
+      "updatedAt": "2026-12-28T19:25:49.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0006",
+      "title": "PME stream E: Evidence-based marketing",
+      "description": "Owner: pme-evidence. Scope: Which demonstrations of capability work, confidential-work alternatives, and AI effects on signals. Output: research/professional-marketing-engineering/reports/evidence-based-marketing.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-e"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.015Z",
+      "updatedAt": "2026-12-28T19:25:51.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0007",
+      "title": "PME stream F: Professional websites and portfolios",
+      "description": "Owner: pme-websites. Scope: What makes websites generate opportunities, using existing Visual Engineering research. Output: research/professional-marketing-engineering/reports/websites-and-portfolios.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-f"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.337Z",
+      "updatedAt": "2026-12-28T19:25:53.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0008",
+      "title": "PME stream G: Professional relationships",
+      "description": "Owner: pme-relationships. Scope: Referrals, ties, communities, reciprocity, maintenance and ethical AI assistance. Output: research/professional-marketing-engineering/reports/relationships.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-g"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.666Z",
+      "updatedAt": "2026-12-28T19:25:56.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0009",
+      "title": "PME stream H: Reputation and authority",
+      "description": "Owner: pme-relationships. Scope: Which authority-building activities return value for time, including without social media. Output: research/professional-marketing-engineering/reports/reputation-and-authority.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-h"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.009Z",
+      "updatedAt": "2026-12-28T19:25:58.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0010",
+      "title": "PME stream I: Professional sales pipelines",
+      "description": "Owner: pme-economics. Scope: Pipelines for employment, advancement, consulting and freelance work. Output: research/professional-marketing-engineering/reports/sales-pipelines.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-i"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.344Z",
+      "updatedAt": "2026-12-28T19:26:00.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0011",
+      "title": "PME stream J: Career economics",
+      "description": "Owner: pme-economics. Scope: Return on time and money spent on professional marketing; where to invest first. Output: research/professional-marketing-engineering/reports/career-economics.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-j"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.675Z",
+      "updatedAt": "2026-12-28T19:26:03.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0012",
+      "title": "PME stream K: Competitive landscape",
+      "description": "Owner: pme-market. Scope: Products, prices, complaints, independent evidence of outcomes and unmet needs. Output: research/professional-marketing-engineering/reports/competitive-landscape.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-k"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.010Z",
+      "updatedAt": "2026-12-28T19:26:05.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0013",
+      "title": "PME stream L: AI and automation",
+      "description": "Owner: pme-ai. Scope: Feasibility, risk and approval boundaries for agent roles against human baselines. Output: research/professional-marketing-engineering/reports/ai-and-automation.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-l"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.340Z",
+      "updatedAt": "2026-12-28T19:26:07.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0014",
+      "title": "PME stream M: Professional evidence repository",
+      "description": "Owner: pme-ai. Scope: Conceptual record structure and integration with Echelon Knowledge Store and other components. Output: research/professional-marketing-engineering/reports/evidence-repository-design.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-m"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.636Z",
+      "updatedAt": "2026-12-28T19:26:10.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0015",
+      "title": "PME stream N: Institutional opportunities",
+      "description": "Owner: pme-market. Scope: Universities, bootcamps, associations, employers, outplacement, workforce bodies: who benefits, who pays. Output: research/professional-marketing-engineering/reports/institutional-opportunities.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-n"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.950Z",
+      "updatedAt": "2026-12-28T19:26:12.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0016",
+      "title": "PME stream O: Accessibility and inclusivity",
+      "description": "Owner: pme-inclusion. Scope: Alternatives for people with disabilities, limited time, gaps, few connections or no public work. Output: research/professional-marketing-engineering/reports/accessibility-and-inclusivity.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-o"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.275Z",
+      "updatedAt": "2026-12-28T19:26:14.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0017",
+      "title": "PME stream P: Experimental validation",
+      "description": "Owner: pme-inclusion. Scope: Baselines, comparison groups, outcomes, power, confounders, stopping rules and a 90-day pilot design. Output: research/professional-marketing-engineering/reports/experimental-validation.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-p"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.601Z",
+      "updatedAt": "2026-12-28T19:26:17.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0018",
+      "title": "PME stream Q: Cross-disciplinary synthesis and final deliverables",
+      "description": "Owner: lead research agent. Scope: Unified methodology, handbook, transfer matrix, diagnostic, action plans, AI concept, commercial assessment. Output: research/professional-marketing-engineering/deliverables/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-q"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.948Z",
+      "updatedAt": "2026-12-28T19:26:26.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0019",
+      "title": "PME stream R: Adversarial research and claim verification",
+      "description": "Owner: pme-adversary and pme-verifier. Scope: Independent challenge of methods, causality, bias and demand, plus source verification. Output: research/professional-marketing-engineering/reviews/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-r"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:05.291Z",
+      "updatedAt": "2026-12-28T19:26:19.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0020",
+      "title": "Replicate the portfolio-challenge trial with software developers after 2023",
+      "description": "Why it matters. The only randomized evidence found that structured work samples and mentoring raise tech employment comes from women in Poland, two small programs, before the current junior market. Next action: write a one-page trial protocol comparing six employer-designed work samples with a mentor-introduction arm and usual search, with sample size from the published effects. Done when: protocol has primary endpoint, power calculation and recruitment route, or a post-2023 replication is found and recorded.",
+      "tags": [
+        "pme,discovered,stream-a"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:02:56.329Z",
+      "updatedAt": "2026-12-28T19:02:56.329Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0021",
+      "title": "Find or create post-2023 evidence on whether employers still trust GitHub and public code",
+      "description": "Why it matters. The best evidence that visible GitHub activity changes careers uses a 2016 policy change, before AI coding tools made activity cheap. Next action: search for 2024 to 2026 evaluator experiments; if none, draft a small blinded hiring-manager rating study varying explanation, review history and AI disclosure. Done when: a dated finding or a ready protocol exists and PME-E03 is re-rated.",
+      "tags": [
+        "pme,discovered,stream-a"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:02:56.700Z",
+      "updatedAt": "2026-12-28T19:22:44.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0022",
+      "title": "Obtain current developer channel-of-hire shares by career stage with denominators",
+      "description": "Why it matters. The last large developer self-report found is from 2017; current vendor data splits tech from business roles but not juniors from seniors. Next action: check Stack Overflow raw survey files, JetBrains raw data, and CPS or PIAAC microdata for how-found-job items by experience. Done when: a table of channel by stage exists, or the absence is documented by dataset.",
+      "tags": [
+        "pme,discovered,stream-a"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:02:57.050Z",
+      "updatedAt": "2026-12-28T19:22:35.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0023",
+      "title": "Test whether promotion write-ups and sponsorship change engineer promotion decisions",
+      "description": "Why it matters. Practitioner advice on promotion packets is universal but no controlled evidence was found. Next action: search internal-promotion process studies in engineering organizations and design a matched comparison of evidence logs against usual practice. Done when: a study is recorded or a feasible design with endpoints is reviewed.",
+      "tags": [
+        "pme,discovered,stream-a"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:02:57.427Z",
+      "updatedAt": "2026-12-28T19:02:57.427Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0024",
+      "title": "Measure how often developer résumé links to a personal site are opened",
+      "description": "Why it matters. No observed (non self-report) open rate for portfolio links in developer hiring was found; every figure is stated intention or vendor data, and PME-H06 depends on it. Next action: design a consent-based pilot with a unique link per application and server-side counting that filters bots. Done when: at least 200 real applications have open rate, page reached, and interview outcome recorded with denominators.",
+      "tags": [
+        "pme,discovered,stream-F"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:34.553Z",
+      "updatedAt": "2026-12-28T19:03:34.553Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0025",
+      "title": "Randomize résumé with versus without a personal site link in a developer callback test",
+      "description": "Why it matters. No experiment isolates the effect of a personal site on developer callbacks, so PME-H06 rests on correlation and opinion. Next action: write an ethics and power memo comparing a correspondence test with a paid evaluator panel. Done when: a chosen design has effect threshold, sample size, ethics position and cost.",
+      "tags": [
+        "pme,discovered,stream-F"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:34.899Z",
+      "updatedAt": "2026-12-28T19:03:34.899Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0026",
+      "title": "Build a lead-source ledger of independent technical consultants with denominators",
+      "description": "Why it matters. Published accounts of sites producing clients come from survivors who kept publishing; only one found account reports enquiries that did not convert. Next action: seek 20 or more consenting independents, including people who abandoned a site, and record enquiries, source, wins, revenue band and hours. Done when: the ledger covers successes and failures and reports wins per 100 hours by channel.",
+      "tags": [
+        "pme,discovered,stream-F"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:35.264Z",
+      "updatedAt": "2026-12-28T19:03:35.264Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0027",
+      "title": "Test the combined control: prompt guardrail plus source-diff review for AI-written career claims",
+      "description": "Why it matters: the closest study found a guardrail alone left fabrication in 50 percent of outputs and one human reviewer alone left it in 75 percent; the combined condition was not tested. Next action: design a small consented or synthetic test with several reviewers and claim-level ground truth. Done when: residual unsupported-claim rate and review minutes per page are reported for guardrail, review, and both.",
+      "tags": [
+        "pme,discovered,stream-L"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:41.368Z",
+      "updatedAt": "2026-12-28T19:03:41.368Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0028",
+      "title": "Measure human review minutes per AI-assisted marketing artifact",
+      "description": "Why it matters: in the cost model, review time dominates model cost by one to two orders of magnitude, yet no source gives review minutes per resume, post or message. Next action: time review of 20 artifacts of each type with a fixed checklist. Done when: median and spread per artifact type replace the assumed minutes in ai-and-automation.md.",
+      "tags": [
+        "pme,discovered,stream-L"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:41.719Z",
+      "updatedAt": "2026-12-28T19:03:41.719Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0029",
+      "title": "Check platform terms for each channel an agent would touch, beyond LinkedIn",
+      "description": "Why it matters: LinkedIn permits authorized agentic tools but bars AI agents that copy data or automate its website; other job boards, GitHub and mail providers were not reviewed. Next action: open current terms for major job boards, GitHub and Gmail and record dated permissions. Done when: the permission matrix has a sourced row per platform.",
+      "tags": [
+        "pme,discovered,stream-L"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:42.056Z",
+      "updatedAt": "2026-12-28T19:22:35.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0030",
+      "title": "Test whether buyers use provenance attached to a career claim",
+      "description": "Why it matters: the evidence record design assumes that visible support, contribution splits and claim limits raise trust; no retrieved study tests this for software hiring. Next action: preregister a within-subject comparison of the same case study with and without provenance and scope notes for hiring managers. Done when: effect on trust, interview choice and reading time is reported, including a null.",
+      "tags": [
+        "pme,discovered,stream-M"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:42.399Z",
+      "updatedAt": "2026-12-28T19:03:42.399Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0031",
+      "title": "Design record-level disclosure labels for an evidence store",
+      "description": "Why it matters: Echelon Knowledge Store visibility is per repository (Public or Private), while a career record needs field-level and audience-level limits, consent and expiry. Next action: propose the smallest extension, with test cases for private-to-public leaks. Done when: a written rule set shows which existing diagnostics can be reused and which are new.",
+      "tags": [
+        "pme,discovered,stream-M"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:03:42.761Z",
+      "updatedAt": "2026-12-28T19:23:41.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0032",
+      "title": "Full-text review of outplacement evaluations and any developer-specific outplacement study",
+      "description": "Why it matters: outplacement is a possible channel, but quasi-experimental studies from Sweden and Spain show no faster reemployment and were read mainly as abstracts. Next action: obtain full texts (including the unretrieved Dutch study by van den Berge) and search for software-worker samples. Done when: effect sizes, populations and quality limits are tabulated and the channel ranking is confirmed or changed.",
+      "tags": [
+        "pme,discovered,stream-N"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:18.946Z",
+      "updatedAt": "2026-12-28T19:22:36.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0033",
+      "title": "Test whether job seekers value verified delivery, review control and clear cancellation over application volume",
+      "description": "Why it matters: refund, cancellation and wrong-application complaints recur across vendors, but complaints do not prove willingness to pay for a fix. Next action: draft a discrete-choice study using price, volume, approval control and refund terms. Done when: a pre-registered instrument with sample size, falsification threshold and consent plan exists.",
+      "tags": [
+        "pme,discovered,stream-K"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:19.309Z",
+      "updatedAt": "2026-12-28T19:04:19.309Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0034",
+      "title": "Collect published institutional contract values for career coaching and career software",
+      "description": "Why it matters: only three public contract or request prices were found (two campuses, one workforce board), too few for a budget benchmark. Next action: search state, university and workforce-board procurement records for at least 15 awards. Done when: a table of buyer, scope, term, price per eligible person and renewal status exists.",
+      "tags": [
+        "pme,discovered,stream-N"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:19.641Z",
+      "updatedAt": "2026-12-28T19:22:37.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0035",
+      "title": "Measure congestion: does professional marketing help add jobs or only reorder the queue",
+      "description": "Why it matters: trials in France and Denmark found that gains to assisted job seekers shrink or displace others when many are treated in one market. Next action: add saturation or same-employer overlap checks to the campaign validation plan. Done when: the validation plan states how displacement will be detected or explicitly bounds the claim.",
+      "tags": [
+        "pme,discovered,stream-N"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:20.010Z",
+      "updatedAt": "2026-12-28T19:04:20.010Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0036",
+      "title": "Test which developer evidence formats change recruiter and hiring manager decisions",
+      "description": "Why it matters: controlled studies show screeners agree weakly and stated reasons differ from predictors of their choices, but no retrieved experiment isolates outcome statements, verified proof or problem-first summaries for developers. Next action: design a preregistered randomized resume and profile rating study with separate recruiter and hiring manager arms. Done when: a protocol with primary endpoint, sample size calculation, incentive and ethics plan is reviewed.",
+      "tags": [
+        "pme,discovered,stream-C"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:20.600Z",
+      "updatedAt": "2026-12-28T19:04:20.600Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0037",
+      "title": "Test whether a first verified testimonial lifts conversion for developers who have none",
+      "description": "Why it matters: on a US home-services platform hiring rates jumped about 10 percentage points around a professional's first review (B1-01, event study), while license verification had no significant effect. If the cold-start effect holds for developers, the first reference is the cheapest asset to build. Next action: search freelance-platform literature on first-review effects, then design a matched-profile test (zero, one, five verified references). Done when: an effect estimate for software work exists or a documented null or gap is recorded.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:20.960Z",
+      "updatedAt": "2026-12-28T19:04:20.960Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0038",
+      "title": "Replicate cover letter signal collapse outside Freelancer.com",
+      "description": "Why it matters: both studies showing tailored text lost hiring signal after generative AI use Freelancer.com data, so transfer to salaried software hiring is unknown. Next action: search for ATS or job board studies of tailoring and callbacks after 2023, and specify a data request. Done when: at least one independent non-Freelancer dataset is assessed, or a documented null search is recorded.",
+      "tags": [
+        "pme,discovered,stream-C"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:21.335Z",
+      "updatedAt": "2026-12-28T19:04:21.335Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0039",
+      "title": "What does a referrer need before risking a developer referral, and how do referral penalties differ by group",
+      "description": "Why it matters: medical referral data show referrers learn from outcomes but persist from habit, trade fit for trust, favor their own gender and punish women more after bad outcomes (B1-09, B1-10, B1-11, B1-12). A referral-first method could reproduce these biases. Next action: find audit or administrative evidence on employee referral outcomes by gender and race in software hiring, and interview referrers about perceived risk. Done when: the methodology states a referrer-support step and an equity caveat backed by sources.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:21.666Z",
+      "updatedAt": "2026-12-28T19:04:21.666Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0040",
+      "title": "Find independent evidence on how small firms choose software consultants",
+      "description": "Why it matters: buying committee evidence retrieved is mostly vendor surveys of large purchases; the best independent selection criteria study is from 1992 and general consulting. Next action: search procurement and conjoint literature, then draft a buyer interview guide for recent real purchases. Done when: a sourced evidence table or an approved interview protocol exists.",
+      "tags": [
+        "pme,discovered,stream-C"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:22.019Z",
+      "updatedAt": "2026-12-28T19:22:37.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0041",
+      "title": "Do recruiters and staffing intermediaries steer clients or developers on fee size",
+      "description": "Why it matters: homes offering buyer agents low commissions were 5 percent less likely to sell and took 12 percent longer (B1-15). Contingency recruiters face a similar incentive and developers rarely see the fee. Next action: search for administrative or experimental evidence on contingency-fee steering in technical recruiting. Done when: guidance on using recruiters cites direct evidence or labels the risk as analogy only.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:22.362Z",
+      "updatedAt": "2026-12-28T19:04:22.362Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0042",
+      "title": "Estimate specialist versus generalist outcomes for salaried software developers",
+      "description": "Why it matters: PME-H04 rests on actors, MBAs, bureaucrats, congressional staff and freelancers; no retrieved study measures positioning breadth and outcomes for salaried developers. Next action: scope a longitudinal resume dataset analysis separating actual skill breadth from displayed breadth. Done when: a feasible design with identification strategy and data source is documented, or infeasibility is recorded.",
+      "tags": [
+        "pme,discovered,stream-D"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:22.714Z",
+      "updatedAt": "2026-12-28T19:04:22.714Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0043",
+      "title": "Trace the origin of the 2.5 year technical skill half-life claim",
+      "description": "Why it matters: the figure is repeated by vendors to sell reskilling, and no method was found. Next action: locate the original IBM or other primary document and its definition. Done when: the primary method is cited or the figure is formally marked do-not-use.",
+      "tags": [
+        "pme,discovered,stream-D"
+      ],
+      "priority": "low",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:23.056Z",
+      "updatedAt": "2026-12-28T19:22:38.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0044",
+      "title": "Pilot the stepwise market position test with real developers",
+      "description": "Why it matters: the positioning method is a synthesis with no outcome validation. Next action: run it with 5 to 8 consenting developers and record inter-rater agreement, time cost and whether the disconfirming checks ever reject a position. Done when: results and a revise or keep decision are recorded.",
+      "tags": [
+        "pme,discovered,stream-D"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:23.403Z",
+      "updatedAt": "2026-12-28T19:04:23.403Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0045",
+      "title": "Test borrowed-reputation amplification for developers (endorsed vs self-posted work)",
+      "description": "Why it matters: a randomized trial in the economics PhD market found that promotion by an established scholar raised campus visits (early interviews did not change significantly). No equivalent trial was found for developers. Next action: design a randomized test in which respected engineers share half of a set of developer case studies. Done when: a preregistered protocol names the outcome (qualified conversations or interviews), sample size, and stop rule.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:28.659Z",
+      "updatedAt": "2026-12-28T19:08:27.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0046",
+      "title": "Measure whether published expertise changes selection of independent software consultants",
+      "description": "Why it matters: evidence that thought leadership wins clients is mostly vendor surveys of stated behavior, while policy report downloads show most output is unused. Next action: search for observed-behavior studies, then design a buyer choice experiment comparing article, matched case result, and referral. Done when: one independent behavioral estimate exists or the design is ready to run.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:29.065Z",
+      "updatedAt": "2026-12-28T19:22:39.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0047",
+      "title": "Find a current independent survey of how legal, consulting and advisory buyers discover individuals",
+      "description": "Why it matters: the best independent data on corporate legal buying predates 2008, before widespread online search and AI assistants. Next action: check regulator tracker surveys (UK Legal Services Consumer Panel, SRA, FINRA Foundation) for 2023 to 2026 data. Done when: source table lists current channel shares with sample and method.",
+      "tags": [
+        "pme,discovered,stream-B"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:29.477Z",
+      "updatedAt": "2026-12-28T19:22:39.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0048",
+      "title": "Test whether a verified reference or proxy reference raises interview rates for experienced software developers",
+      "description": "The causal evidence on reference letters comes from South African low-skill workers and New York City youth. Nothing found covers experienced developers. Next action: design an incentivized resume-rating or audit-style test that randomizes a contactable reference with a specific scope statement. Done when: a pre-registered design with sample size, endpoint and ethics review exists.",
+      "tags": [
+        "pme,discovered,stream-E"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:45.730Z",
+      "updatedAt": "2026-12-28T19:04:45.730Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0049",
+      "title": "Test sanitized case studies against named-project descriptions with hiring managers",
+      "description": "No experiment was found on whether redacting employer, product or metrics lowers credibility. This decides the advice for people with confidential work. Next action: blind-rate matched versions at several sanitization levels, with and without a proxy referee. Done when: credibility and interview-intent differences are reported with intervals, including nulls.",
+      "tags": [
+        "pme,discovered,stream-E"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:46.056Z",
+      "updatedAt": "2026-12-28T19:04:46.056Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0050",
+      "title": "Replicate the GitHub private-contribution visibility finding in the AI coding era",
+      "description": "Contribution counts had measurable mobility effects after a 2016 change, but AI coding tools may have made volume cheap. Next action: look for post-2022 data or an updated version of Gupta, Nishesh and Simintzi, or test recruiter reactions to counts. Done when: there is a dated verdict on whether contribution counts still inform decisions.",
+      "tags": [
+        "pme,discovered,stream-E"
+      ],
+      "priority": "medium",
+      "status": "abandoned",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:04:46.390Z",
+      "updatedAt": "2026-12-28T19:22:34.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null,
+      "abandonedReason": "Duplicate of WI-0021 (same question about public code after AI). Continue there."
+    },
+    {
+      "id": "WI-0051",
+      "title": "Extract Wolff and Moser salary-growth effect size and internal versus external split from full text",
+      "description": "Why it matters: the career-economics model has no sourced dollar return to networking; only the abstract was retrievable and secondary sources say only internal networking predicts salary growth. Next action: obtain the 2009 JAP article or a 2026 follow-up by the same group through library access and record coefficients and units. Done when: the networking parameter in reports/career-economics.md is sourced or confirmed unquantifiable.",
+      "tags": [
+        "pme,discovered,stream-J"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:00.954Z",
+      "updatedAt": "2026-12-28T19:22:40.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0052",
+      "title": "Resolve inconsistency in average negotiation gain in NBER WP 33903",
+      "description": "The June 2025 version gives two different gains (36.8% in the text, 36.0% in Figure 4). NBER lists a November 2026 revision that could not be opened; its abstract has one experiment and does not mention coaching. Next action: obtain the revision and update J-02, I-20 and R-01. Done when: one set of figures is confirmed.",
+      "tags": [
+        "pme,discovered,stream-J"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:01.322Z",
+      "updatedAt": "2026-12-28T19:23:05.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0053",
+      "title": "Test same-person effect of application volume and tailoring",
+      "description": "Why it matters: vendor data show tailored applications and low-volume applicants convert better, but tool users and picky applicants self-select. This is the central claim behind targeted search. Next action: design a within-person randomized tailoring test (each eligible posting randomly assigned base or tailored resume, minutes logged) for the pilot. Done when: a protocol with sample size, primary endpoint interviews per hour, and stopping rule exists.",
+      "tags": [
+        "pme,discovered,stream-I"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:01.714Z",
+      "updatedAt": "2026-12-28T19:06:01.714Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0054",
+      "title": "Find independent win-rate and utilization data for solo consultants",
+      "description": "Why it matters: available proposal win rates (39 to 47 percent) and utilization (66.4 percent) come from firms with bid teams, not solo sellers, so consulting and freelance workflows lack a valid baseline. Next action: search tax microdata studies, ILO and Eurofound platform-work surveys, and professional association fee surveys; else collect loss logs in the pilot. Done when: one independent source with a disclosed denominator is recorded or the gap is confirmed.",
+      "tags": [
+        "pme,discovered,stream-I"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:02.090Z",
+      "updatedAt": "2026-12-28T19:22:41.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0055",
+      "title": "Measure whether candidate follow-up changes hiring decisions",
+      "description": "Why it matters: follow-up is universal advice, yet the search found only recruiter opinion polls and no field experiment. Next action: search selection journals for post-interview contact, then randomize follow-up at 7 days in the pilot. Done when: a causal estimate exists or the gap is documented with search strings.",
+      "tags": [
+        "pme,discovered,stream-I"
+      ],
+      "priority": "low",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:02.454Z",
+      "updatedAt": "2026-12-28T19:06:02.454Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0056",
+      "title": "Trial: prompted outreach to former colleagues versus usual job search for developers",
+      "description": "Why it matters: administrative data show former-coworker links double or triple hiring odds at a linked firm, but no experiment tests whether prompting a person to contact former colleagues produces interviews or offers. Next action: write a pre-specified randomized design (prompt plus contact list versus usual search) with qualified conversations, referrals and interviews as endpoints and a power calculation. Done when: a reviewed protocol with sample size, consent text and stop rule is in the repository.",
+      "tags": [
+        "pme,discovered,stream-G"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:16.012Z",
+      "updatedAt": "2026-12-28T19:06:16.012Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0057",
+      "title": "Find independent response-rate baselines for one-to-one professional outreach by individuals",
+      "description": "Why it matters: the published reply rates come from outreach software vendors and mix recruiters, sales and job seekers. Next action: search audit studies and registered trials for reply rates to informational-interview, advice and referral requests, then log a small consented baseline in the pilot. Done when: a table separates independent from vendor rates by sender type and relationship, or the gap is confirmed.",
+      "tags": [
+        "pme,discovered,stream-G"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:16.418Z",
+      "updatedAt": "2026-12-28T19:22:42.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0058",
+      "title": "Test recipient reactions to AI-assisted relationship messages among technical professionals",
+      "description": "Why it matters: experiments show trust penalties when AI use is suspected or disclosed, but a workplace crossover trial found no reply-rate effect; neither studied developer referral or reconnection messages. Next action: design a vignette plus field comparison of human-written, AI-edited and AI-drafted messages with and without disclosure. Done when: a protocol with trust and reply endpoints and a disclosure rule exists.",
+      "tags": [
+        "pme,discovered,stream-G"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:16.808Z",
+      "updatedAt": "2026-12-28T19:06:16.808Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0059",
+      "title": "Estimate career returns to developer talks, blog posts and teaching per hour invested",
+      "description": "Why it matters: searches found no causal estimate for these activities in software careers; advice relies on survivors. Next action: test feasibility of using conference proposal scores near the acceptance cutoff, or conference cancellations, linked to later job changes. Done when: a data-access and identification memo says whether the study is feasible.",
+      "tags": [
+        "pme,discovered,stream-H"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:17.172Z",
+      "updatedAt": "2026-12-28T19:06:17.172Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0060",
+      "title": "Test whether an expert endorsement transfers from economics hiring to developer hiring",
+      "description": "Why it matters: a 2026 PNAS field experiment found that quote-posts by established economists raised campus interviews, with stronger effects from highly cited endorsers; the software market lacks that structure. Next action: read the full paper and appendix, then draft a small endorsement experiment for developer case studies. Done when: transfer assumptions are listed and a pilot design is approved or rejected.",
+      "tags": [
+        "pme,discovered,stream-H"
+      ],
+      "priority": "high",
+      "status": "abandoned",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:17.527Z",
+      "updatedAt": "2026-12-28T19:22:34.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null,
+      "abandonedReason": "Duplicate of WI-0045 (same endorsement test). Continue there."
+    },
+    {
+      "id": "WI-0061",
+      "title": "Compare internal reputation with public reputation as a route to developer advancement",
+      "description": "Why it matters: evidence for private and internal visibility is stronger than for public posting, yet the programme leans toward public assets. Next action: collect evidence on work allocation, manager exposure and internal documentation or talks in engineering firms. Done when: a short evidence table states which internal practices have causal support.",
+      "tags": [
+        "pme,discovered,stream-H"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:17.889Z",
+      "updatedAt": "2026-12-28T19:06:17.889Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0062",
+      "title": "Read the 2026 I4R comment and author response on the years-instead-of-dates resume experiment",
+      "description": "The 2026 replication report was read in stream R (EV record for R-02 and O-03): counting only interviews and offers, no comparison is significant, and the advice was withdrawn. Remaining: find the original authors' response. Next action: search the journal page and the authors' sites. Done when: the response is read, or a dated search shows none exists.",
+      "tags": [
+        "pme,discovered,stream-O"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:21.543Z",
+      "updatedAt": "2026-12-28T19:23:04.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0063",
+      "title": "Find or design a test of non-public proof for developers who cannot publish proprietary work",
+      "description": "Why it matters: no study was found that compares sanitized case studies, reference letters or private walkthroughs against public repositories for developers under confidentiality limits, so advice for this large group rests on inference. Next action: search recruiting, software engineering and records literature; if empty, specify a recruiter vignette arm with four proof formats. Done when: either a direct source is registered or a vignette arm is written into the validation design.",
+      "tags": [
+        "pme,discovered,stream-O"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:21.904Z",
+      "updatedAt": "2026-12-28T19:06:21.904Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0064",
+      "title": "Test when software candidates should disclose a disability or request an accommodation",
+      "description": "Why it matters: audit evidence shows a callback penalty for disclosure in applications, but no field evidence for software roles or for disclosing after an interview invitation was found, and AI screens may require an earlier request. Next action: search for field experiments on disclosure timing and accommodation requests since 2020 and consult disability-led organizations on question framing. Done when: a sourced timing decision table exists with confidence labels.",
+      "tags": [
+        "pme,discovered,stream-O"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:22.273Z",
+      "updatedAt": "2026-12-28T19:06:22.273Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0065",
+      "title": "Replace the charter pilot success criterion with a feasibility-only gate and staged powered tests",
+      "description": "Why it matters: the charter lists offers, interview conversion and compensation as endpoints and matched trials with no practical improvement as the test that would overturn PME-H01, but 20 to 30 people over 90 days cannot detect any plausible effect on these. Next action: lead reviews reports/experimental-validation.md and amends the charter validation plan and the PME-H01 reconsideration criterion. Done when: the charter names a feasibility gate, a powered artifact test and a separate outcome trial with a minimum effect of interest.",
+      "tags": [
+        "pme,discovered,stream-P"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:22.636Z",
+      "updatedAt": "2026-12-28T19:26:21.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0066",
+      "title": "Obtain measured base rates and variance for developer interviews, offers and qualified conversations over 90 days",
+      "description": "Why it matters: sample sizes swing several-fold with the base rate and overdispersion, and the available trials cover young or long-term unemployed people rather than developers. Next action: seek independent panel or administrative data, or plan a consented no-treatment diary cohort (not authorized yet). Done when: a sourced base rate, dispersion estimate and attrition rate replace the scenarios in the power table.",
+      "tags": [
+        "pme,discovered,stream-P"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:22.996Z",
+      "updatedAt": "2026-12-28T19:22:43.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0067",
+      "title": "Check congestion and displacement risk before any scaled marketing service claims net benefit",
+      "description": "Why it matters: two two-stage randomized trials found gains shrinking or partly displaced as more job seekers were treated, so individual gains may not be net gains. Next action: extract full-text estimates from Crepon et al. 2013 and Altmann et al. 2026 and set a reporting rule for private versus social benefit. Done when: the commercial and validation reports state which benefit is claimed and what saturation design would test it.",
+      "tags": [
+        "pme,discovered,stream-P"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:06:23.339Z",
+      "updatedAt": "2026-12-28T19:06:23.339Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0068",
+      "title": "Measure real developer demand by paid take-up, not stated interest",
+      "description": "Why it matters: in the closest tech-worker experiment, only 1.1% bought full-price coaching and 2.9% bought at 80% or more off, and stated willingness to pay overpredicted purchases. No PME report has demand data. Next action: design (not run) an authorized price test with a free checklist as the alternative. Done when: a design with a pre-set stop threshold is reviewed, or existing paid conversion and renewal data are found.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:42.969Z",
+      "updatedAt": "2026-12-28T19:17:42.969Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0069",
+      "title": "Rebuild the career economics model with discovery time per application",
+      "description": "Why it matters: the finding that quick applications beat tailored ones reverses once finding and screening a role takes about 26 minutes. Next action: add a discovery-time input to every channel, publish the break-even, and seek measured hours by step. Done when: channel rankings are reported with the range of discovery times over which they hold.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:43.315Z",
+      "updatedAt": "2026-12-28T19:22:44.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0070",
+      "title": "Test whether career marketing advice increases self-blame when results do not improve",
+      "description": "Why it matters: interview research links U.S. job search practices to self-blame, and the program diagnoses the individual. No report measures this harm. Next action: choose a short validated measure and add it to the harm outcomes in the pilot design. Done when: the measure, timing and stop rule are written into the validation plan.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:43.680Z",
+      "updatedAt": "2026-12-28T19:17:43.680Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0071",
+      "title": "Count independent studies, not citations, in the PME source register",
+      "description": "Why it matters: 527 source records cover about 447 titles; one freelance resume experiment appears under seven keys, so reports look like they corroborate each other when they share a study. Next action: add a shared study identifier across sources/*.json. Done when: synthesis tables report distinct studies and distinct datasets per hypothesis.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:44.043Z",
+      "updatedAt": "2026-12-28T19:26:24.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0072",
+      "title": "Appoint an accountable owner for the PME hypotheses and any future experiment",
+      "description": "Why it matters: the charter requires a named owner for every hypothesis before experiments. None is named. Next action: the repository owner names a person and confirms the review dates in hypotheses.md. Done when: each HY-PME record names an accountable owner.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:20:52.071Z",
+      "updatedAt": "2026-12-28T19:20:52.071Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0073",
+      "title": "Get outside human review from a developer recruiter and a labor economist",
+      "description": "Why it matters: every review so far was done by AI agents that may share blind spots. Next action: the owner names two people outside Echelon and approves contact; send them executive-overview.md, hypotheses.md and reviews/. Done when: both have answered in writing and each objection is accepted or answered.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:32.198Z",
+      "updatedAt": "2026-12-28T19:22:32.198Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0074",
+      "title": "Find or design a test of whether interview practice raises offers for developers",
+      "description": "Why it matters: practice is widely sold, and the economics model assumes a 10 percent lift with no causal source. Next action: search for randomized or matched studies of mock interviews. Done when: a causal estimate is found and added to the model, or a test design is written.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:32.871Z",
+      "updatedAt": "2026-12-28T19:22:32.871Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0075",
+      "title": "Time real people preparing evidence, resumes and applications",
+      "description": "Why it matters: reports disagree on preparation time (4 hours against 11 to 17) and all hours in the plans are estimates. Next action: design a small timed exercise for owner approval. Done when: measured minutes per task replace the estimates in the action plans.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:33.570Z",
+      "updatedAt": "2026-12-28T19:22:33.570Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    }
+  ]
+}

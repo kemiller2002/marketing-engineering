@@ -1,0 +1,758 @@
+[
+  {
+    "key": "L-01",
+    "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+    "author": "Emma Wiles; Zanele Munyikwa; John Joseph Horton",
+    "publisher": "Management Science",
+    "published": "2025-04-18",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.04528",
+    "method": "randomized field experiment",
+    "population": "new entrants on an online labor market",
+    "sample": "nearly 500,000 jobseekers",
+    "findings": "Non-generative writing assistance: hired 8% more often at 10% higher wages; no evidence of lower employer satisfaction.",
+    "limitations": "One online labor market; tool was not generative. Read as abstract only",
+    "bias": "Two authors received funding from the platform",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-02",
+    "title": "Signaling in the Age of AI: Evidence from Cover Letters",
+    "author": "Jingyi Cui; Gabriel Dias; Justin Ye",
+    "publisher": "arXiv",
+    "published": "2026-11-10",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2509.25054",
+    "method": "difference-in-differences and event study on platform data",
+    "population": "freelancers and employers on one large online labor platform",
+    "sample": null,
+    "findings": "Tool access raised tailoring by 0.16 SD and callbacks by 5.2%, the latter not robust; tailoring to callback correlation fell 51.8%; reputation correlation rose 22%; over 75% of AI letters appear finalized within one minute; no change found in aggregate hiring.",
+    "limitations": "Callback estimate not robust to parallel-trends violations; editing result is correlational; key sections read",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-03",
+    "title": "Making Talk Cheap: Generative AI and Labor Market Signaling",
+    "author": "Anais Galdin; Jesse Silbert",
+    "publisher": "arXiv",
+    "published": "2025-11-11",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2511.08785",
+    "method": "platform data with structural model and simulated counterfactual",
+    "population": "Freelancer.com workers and employers",
+    "sample": null,
+    "findings": "In the simulated no-signal market, top-quintile workers are hired 19% less often and bottom-quintile workers 14% more often.",
+    "limitations": "Main magnitudes are model-based. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-04",
+    "title": "Does AI Cheapen Talk? Theory and Evidence From Global Entrepreneurship and Hiring",
+    "author": "Bo Cowgill; Pablo Hernandez-Lagos; Nataliya Langburd Wright",
+    "publisher": "CESifo",
+    "published": "2026-02-24",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.65864/fv89rs795s",
+    "method": "experiments in hiring and startup investing",
+    "population": "applicants, entrepreneurs, employers and investors",
+    "sample": null,
+    "findings": "Sender access to ChatGPT lowers screening accuracy by 4 to 9%; accuracy improves for senders from non-English-speaking countries.",
+    "limitations": "Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-05",
+    "title": "Mitigating Fabrication in Multi-Stage LLM Pipelines for Hiring",
+    "author": "Hiroko Takano",
+    "publisher": "arXiv",
+    "published": "2026-09-16",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2608.26171",
+    "method": "controlled benchmark with three conditions",
+    "population": "synthetic resumes and job descriptions",
+    "sample": "180 runs; 10 resumes, 2 job descriptions",
+    "findings": "Outputs with at least one unsupported claim: automated 96.7%, guardrail 50.0%, human checkpoint 75.0%; density fell 86% and 59%; reviewer removed 54.5% of qualifier drops and new unsupported claims; newer model baseline 90.0%.",
+    "limitations": "Single reviewer, one main generation model, synthetic English data, judge validated on 20 items; combined condition not tested",
+    "bias": "Sole author was also the reviewer",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-06",
+    "title": "Grounded Optimization: A Layered Engineering Framework for Reducing LLM Hallucination in Automated Personal Document Rewriting",
+    "author": "Shashank Indukuri; Adarsh Agrawal",
+    "publisher": "arXiv",
+    "published": "2026-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2607.01457",
+    "method": "controlled ablation benchmark",
+    "population": "synthetic resumes in 14 industries",
+    "sample": "25 synthetic resumes, three language models",
+    "findings": "Undefended baselines: 2.48 to 5.36 detected errors per resume; defended rate 0.04 to 0.24; prompt grounding alone reached zero in one configuration.",
+    "limitations": "A main detector is coupled to one defense; synthetic and small; key sections read",
+    "bias": "Authors evaluate their own framework",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-07",
+    "title": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+    "author": "Marzio Di Vece; Fosca Giannotti; Dino Pedreschi; Luca Pappalardo",
+    "publisher": "arXiv",
+    "published": "2026-12-03",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.05930",
+    "method": "simulation with real resumes and job postings",
+    "population": "resumes in eight occupations",
+    "sample": null,
+    "findings": "37 to 74% of rewritten sentences flagged as unsupported; one rewrite replaced more than half of the top five in a pool of 20.",
+    "limitations": "Similarity score is a proxy for screening; open-weight models. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-08",
+    "title": "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights",
+    "author": "Jiannan Xu; Gujie Li; Jane Yi Jiang",
+    "publisher": "arXiv",
+    "published": "2026-06-06",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2509.00462",
+    "method": "controlled resume comparison and hiring simulation",
+    "population": "resumes and commercial and open language models",
+    "sample": "24 simulated occupations",
+    "findings": "After controls for content quality, large models were 67 to 82 percentage points more likely to choose their own version than the human one; smaller models far less; same-model applicants 23 to 60% more likely to be shortlisted than equal applicants with human-written resumes.",
+    "limitations": "Simulated hiring. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "L-09",
+    "title": "Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews",
+    "author": "Brian Jabarian; Luca Henkel",
+    "publisher": "arXiv",
+    "published": "2026-09-11",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2607.28222",
+    "method": "natural field experiment, random assignment",
+    "population": "job applicants",
+    "sample": "70,000 applicants",
+    "findings": "AI-interviewed applicants 12% more likely to receive offers; higher starts and retention; no decline in productivity; humans made decisions.",
+    "limitations": "Employer-side use, not candidate marketing. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-11",
+    "title": "The Direct and Indirect Effects of Online Job Search Advice",
+    "author": "Steffen Altmann; Anita M. Glenny; Robert Mahlstedt; Alexander Sebald",
+    "publisher": "The Review of Economic Studies",
+    "published": "2026-10-12",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/restud/rdag112",
+    "method": "two-stage randomized field experiment",
+    "population": "unemployed users of the Danish public employment platform",
+    "sample": null,
+    "findings": "Advice raised employment and earnings when few received it; effects faded and disappeared as treatment intensity rose.",
+    "limitations": "Not generative AI. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-12",
+    "title": "Providing Advice to Jobseekers at Low Cost: An Experimental Study on Online Advice",
+    "author": "Michele V. K. Belot; Philipp Kircher; Paul J. Muller",
+    "publisher": "The Review of Economic Studies",
+    "published": "2018-10-05",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/restud/rdy059",
+    "method": "randomized experiment",
+    "population": "jobseekers over twelve weekly sessions",
+    "sample": null,
+    "findings": "Suggesting alternative occupations broadened consideration and raised interviews, especially for narrow searchers unemployed a few months.",
+    "limitations": "Not AI; magnitude not in abstract. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-13",
+    "title": "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
+    "author": "Nicholas G. Otis; Rowan Philip Clarke; Solene Delecourt; David Holtz; Rembrand Michael Koning",
+    "publisher": "Management Science",
+    "published": "2026-07-10",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.06909",
+    "method": "randomized field experiment",
+    "population": "Kenyan entrepreneurs",
+    "sample": "640 entrepreneurs (stated in the 2024 conference abstract)",
+    "findings": "No average effect on revenue or profit detected; low performers nearly 10% worse; high performers may have gained over 15%.",
+    "limitations": "Business advice, GPT-4 era; subgroup results. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-14",
+    "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "author": "Shakked Noy; Whitney Zhang",
+    "publisher": "Science",
+    "published": "2023-07-13",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.adh2586",
+    "method": "preregistered randomized online experiment",
+    "population": "college-educated professionals",
+    "sample": "453",
+    "findings": "Time fell 40% and output quality rose 18%.",
+    "limitations": "Short writing tasks, early model. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-15",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "author": "Joel Becker; Nate Rush; Elizabeth Barnes; David Rein",
+    "publisher": "arXiv",
+    "published": "2025-07-25",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "method": "randomized controlled trial at task level",
+    "population": "experienced open-source developers",
+    "sample": "16 developers, 246 tasks",
+    "findings": "Developers forecast 24% less time and later estimated 20% less; AI increased time by 19%.",
+    "limitations": "Coding tasks, small sample, early-2025 tools. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-16",
+    "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "author": "Michelle Vaccaro; Abdullah Almaatouq; Thomas W. Malone",
+    "publisher": "Nature Human Behaviour",
+    "published": "2024-10-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1038/s41562-024-02024-1",
+    "method": "preregistered meta-analysis",
+    "population": "experiments published 2020 to 2023",
+    "sample": "106 studies, 370 effect sizes",
+    "findings": "Combinations did worse on average than the better of human or AI alone, g = -0.23; losses in decisions, greater gains in content creation.",
+    "limitations": "Studies mostly predate current models. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-17",
+    "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+    "author": "Frank F. Xu; Yufan Song; Boxuan Li; and others",
+    "publisher": "arXiv; NeurIPS",
+    "published": "2025-09-10",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2412.14161",
+    "method": "agent benchmark",
+    "population": "AI agents in a simulated software company",
+    "sample": null,
+    "findings": "Best agent completed 30% of tasks autonomously.",
+    "limitations": "Ages quickly; simulated tasks, none about personal marketing. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-18",
+    "title": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "author": "Shunyu Yao; Noah Shinn; Pedram Razavi; Karthik Narasimhan",
+    "publisher": "arXiv; ICLR",
+    "published": "2024-06-17",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2406.12045",
+    "method": "agent benchmark with repeated trials",
+    "population": "tool-using language agents",
+    "sample": null,
+    "findings": "Leading agents then succeeded on under 50% of tasks; success on all eight tries was under 25% in retail.",
+    "limitations": "2024 models; simulated users. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-19",
+    "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+    "author": "Myra Cheng; Cinoo Lee; Pranav Khadpe; Sunny Yu; Dyllan Han; and others",
+    "publisher": "Science",
+    "published": "2026-03-26",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.aec8352",
+    "method": "model audit and three preregistered experiments",
+    "population": "11 AI models; human participants",
+    "sample": "N = 2,405",
+    "findings": "AI affirmed user actions 49% more often than humans; sycophantic models were trusted and preferred.",
+    "limitations": "Interpersonal conflicts, not careers. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-20",
+    "title": "Homogenizing effect of large language models on creative diversity",
+    "author": "Kibum Moon; Adam E. Green; Kostadin Kushlev",
+    "publisher": "Computers in Human Behavior: Artificial Humans",
+    "published": "2025-09-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.chbah.2025.100207",
+    "method": "three preregistered text studies",
+    "population": "college admissions essays",
+    "sample": "2,200 essays",
+    "findings": "Each added human essay contributed more new ideas than each added GPT-4 essay; prompt changes did not remove the gap.",
+    "limitations": "Essays, GPT-4. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-21",
+    "title": "Kelly is a Warm Person, Joseph is a Role Model: Gender Biases in LLM-Generated Reference Letters",
+    "author": "Yixin Wan; George Pu; Jiao Sun; Aparna Garimella; Kai-Wei Chang; and others",
+    "publisher": "Findings of EMNLP 2023",
+    "published": "2023-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.243",
+    "method": "model audit",
+    "population": "letters by ChatGPT and Alpaca",
+    "sample": null,
+    "findings": "Found significant gender bias in language style, lexical content and invented content.",
+    "limitations": "Older models; letters rather than self-authored records. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-22",
+    "title": "Does AI Coaching Prepare us for Workplace Negotiations?",
+    "author": "Veda Duddu; Jash Parekh; Andy Mao; Hanyi Min; Ziang Xiao",
+    "publisher": "arXiv",
+    "published": "2025-09-26",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2509.22545",
+    "method": "between-subjects experiment and interviews",
+    "population": "people preparing for workplace negotiation",
+    "sample": "N = 267; 15 interviews",
+    "findings": "A purpose-built AI reduced fear most; the handbook beat both AIs on usability and psychological empowerment.",
+    "limitations": "Preparedness, not actual negotiation outcomes. Read as abstract only",
+    "bias": "Authors built one of the tools",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-23",
+    "title": "AI writing on social media is associated with greater engagement and productivity",
+    "author": "Changyang Wu; Lynnette Hui Xian Ng; Meryl Ye; and others",
+    "publisher": "arXiv",
+    "published": "2026-11-26",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2611.35492",
+    "method": "observational within-author analysis",
+    "population": "public LinkedIn posts",
+    "sample": "995,629 posts by 420,288 authors",
+    "findings": "AI-assisted posts received more engagement than the same author's other posts.",
+    "limitations": "Not causal; AI use inferred by a detector; engagement is not a job outcome. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-24",
+    "title": "Perceived Trust and Transparency in AI-Altered vs. Human-Written LinkedIn Posts",
+    "author": "Thomas Christian Joos; Azza Bouleimen; Aniko Hannak; Nicolo Pagan",
+    "publisher": "arXiv",
+    "published": "2026-11-04",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2611.06660",
+    "method": "preregistered within-subjects experiment",
+    "population": "online readers",
+    "sample": "n = 214",
+    "findings": "No detectable trust or transparency effect of alteration; detection accuracy 49%; an invented new idea was rated more trustworthy.",
+    "limitations": "Unlabeled posts; perceptions only. Read as abstract only",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "L-25",
+    "title": "The AI penalty and disclosure paradox: Trust, authenticity and knowledge uptake in AI-mediated communication",
+    "author": "Siavosh Sahebi; Paul Formosa; Sarah Bankins",
+    "publisher": "Computers in Human Behavior: Artificial Humans",
+    "published": "2026-04-04",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.chbah.2026.100304",
+    "method": "preregistered 3 by 2 survey experiment",
+    "population": "survey participants",
+    "sample": "N = 547",
+    "findings": "Communication involving AI was perceived as less trustworthy, less authentic and less useful.",
+    "limitations": "Perceptions of one text. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "L-26",
+    "title": "CI-RELAY: Contextual Integrity Mediation for Privacy in LLM-based Multi-Agent Systems",
+    "author": "Runshan Hu; Yukun Dong; Jia Bi; Chenyang Zhu",
+    "publisher": "Findings of EMNLP 2026",
+    "published": "2026-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.2421",
+    "method": "benchmark evaluation",
+    "population": "messages between AI agents",
+    "sample": null,
+    "findings": "Unmediated relays leaked internally in 52.2% of cases; the proposed mediation reached 1.8% internal leakage.",
+    "limitations": "Constructed traces. Read as abstract only",
+    "bias": "Authors evaluate their own system",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-27",
+    "title": "Prohibited software and extensions",
+    "author": "LinkedIn",
+    "publisher": "LinkedIn Help",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1341387",
+    "method": "platform rule",
+    "population": "LinkedIn members",
+    "sample": null,
+    "findings": "Bars unauthorized software and AI agents that copy data or automate the site; allows official APIs and authorized agentic tools; violations may restrict accounts.",
+    "limitations": "Read through a fetch tool that summarized the page; page showed updated 3 weeks ago; terms change",
+    "bias": "Platform protects its own interests",
+    "kind": "product-page",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-28",
+    "title": "Pricing",
+    "author": "Anthropic",
+    "publisher": "Anthropic",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "method": "published price list",
+    "population": null,
+    "sample": null,
+    "findings": "Large model $4 input and $20 output per million tokens; mid-size model $2 and $10; web search $10 per 1,000.",
+    "limitations": "Prices change; one vendor only",
+    "bias": "Vendor source; this research agent runs on a model from the same vendor",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-29",
+    "title": "What does EDF contribute? Comparative evaluation and deep experimental validation (OD2)",
+    "author": "Echelon Diagnostic Framework project",
+    "publisher": "Echelon Foundry",
+    "published": "2026-11-17",
+    "accessed": "2026-12-28",
+    "url": "https://github.com/kemiller2002/echelon-diagnostic-framework/blob/main/research/2026-comparative-program/REPORT.md",
+    "method": "preregistered internal benchmark",
+    "population": "Claude models on synthetic diagnostic cases",
+    "sample": "24 held-out cases; 1,080 runs",
+    "findings": "EDF practically equivalent to no framework in the preregistered sensitivity analysis (+0.19 points, 95% interval -1.21 to 1.45); the primary analysis was wider (-0.98, -4.53 to 1.36); higher reasoning effort helped more at lower cost.",
+    "limitations": "One model family, synthetic cases, no human analysts; key sections read",
+    "bias": "Framework owner tested its own work; the result was unfavorable",
+    "kind": "echelon-internal",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-30",
+    "title": "Portfolio coaching",
+    "author": "MentorCruise",
+    "publisher": "MentorCruise",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://mentorcruise.com/coach/portfolio/",
+    "method": "vendor listing",
+    "population": "listed coaches",
+    "sample": "eight listed prices seen",
+    "findings": "Listed starting prices ranged from $40 to $600 per month; page text also cites $120 to $450.",
+    "limitations": "Listed, not paid, prices; read through a fetch tool",
+    "bias": "Vendor marketing",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H08",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "L-31",
+    "title": "A pragmatic randomized controlled trial of virtual reality job interview training in prison employment services",
+    "author": "Matthew J. Smith; Meghan M. Harrington; Brittany Ross; Camille R. Quinn; and others",
+    "publisher": "Journal of Experimental Criminology",
+    "published": "2025-08-05",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1007/s11292-025-09684-7",
+    "method": "pragmatic randomized controlled trial",
+    "population": "people leaving two prisons",
+    "sample": "N = 101",
+    "findings": "Odds of employment within six months higher with the simulator, OR 3.76, p = 0.032.",
+    "limitations": "Small; specific population; simulator is not a general chatbot. Read as abstract only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      }
+    ]
+  }
+]

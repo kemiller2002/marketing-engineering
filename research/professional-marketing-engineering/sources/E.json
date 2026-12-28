@@ -1,0 +1,674 @@
+[
+ {
+  "key": "E-01",
+  "title": "The Value of Reference Letters: Experimental Evidence from South Africa",
+  "author": "Martin Abel, Rulof Burger, Patrizio Piraino",
+  "publisher": "American Economic Journal: Applied Economics",
+  "published": "2020-06-29",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/app.20180666",
+  "method": "resume audit study plus a second randomized encouragement experiment",
+  "population": "job seekers in a low-skill labor market, South Africa",
+  "sample": null,
+  "findings": "Adding a former employer's reference letter raised callbacks by 60 percent. Women drove the effect. In the second experiment letters raised interviews and employment for women.",
+  "limitations": "Low-skill, single-country setting. Abstract read only, so sample sizes were not checked.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-02",
+  "title": "Job Search and Hiring with Limited Information about Workseekers' Skills",
+  "author": "Eliana Carranza, Robert Garlick, Kate Orkin, Neil Rankin",
+  "publisher": "American Economic Review",
+  "published": "2022-10-26",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/aer.20200961",
+  "method": "field experiments (public certificate, private certificate, control) plus an audit study",
+  "population": "unemployed or underemployed young workseekers in urban South Africa",
+  "sample": "6,891 assessed workseekers",
+  "findings": "Branded, identity-linked certificates raised employment 17 percent (5 points), weekly earnings 34 percent and hourly wages 20 percent. Certificates without branding or identity had no employment effect, though they raised earnings by a smaller amount. In the audit study a lone certificate made an interview 11 percent more likely (1 point, significant only at the 10 percent level), and the gain vanished as more applicants to the same vacancy had one.",
+  "limitations": "Three to four month follow-up; young, low-experience workers; audit covers online applications and interviews only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-03",
+  "title": "Inefficient Hiring in Entry-Level Labor Markets",
+  "author": "Amanda Pallais",
+  "publisher": "American Economic Review",
+  "published": "2014-10-27",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/aer.104.11.3565",
+  "method": "field experiment",
+  "population": "workers in an online marketplace",
+  "sample": "952 randomly selected workers hired",
+  "findings": "Hiring inexperienced workers and giving more detailed public evaluations both substantially improved later employment outcomes.",
+  "limitations": "Online marketplace with a built-in public record. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-04",
+  "title": "Screening and Signalling Non-Cognitive Skills: Experimental Evidence from Uganda",
+  "author": "Vittorio Bassi, Aisha Nansamba",
+  "publisher": "The Economic Journal",
+  "published": "2021-10-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/ej/ueab071",
+  "method": "field experiment varying certificate disclosure in interviews",
+  "population": "young workers and small firms in Uganda",
+  "sample": null,
+  "findings": "Certificates of non-cognitive skills raised workers' expectations and high-ability managers' assessments. They increased assortative matching and earnings conditional on employment.",
+  "limitations": "Gains are conditional on employment. The reaction depended on the manager. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-05",
+  "title": "Information Frictions and Skill Signaling in the Youth Labor Market",
+  "author": "Sara Heller, Judd Kessler",
+  "publisher": "National Bureau of Economic Research",
+  "published": "2021-12-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.3386/w29579",
+  "method": "randomized experiment",
+  "population": "participants in New York City's summer jobs program",
+  "sample": "43,409 participants",
+  "findings": "Recommendation letters based on supervisor feedback raised next-year employment 3 percentage points (4.5 percent) and cumulative four-year earnings $1,349 (4.9 percent). No evidence of more search or confidence. On-time graduation suffered, mostly among low-achieving students.",
+  "limitations": "Young workers with thin records. Abstract read; a journal version (AEJ: Economic Policy, 2024) was seen only in search results.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-06",
+  "title": "The Value of Non-Traditional Credentials in the Labor Market",
+  "author": "Susan Athey, Emil Palikot",
+  "publisher": "arXiv",
+  "published": "2025-11-06",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2405.00247",
+  "method": "randomized encouragement experiment",
+  "population": "Coursera certificate earners who lack degrees or come from developing countries",
+  "sample": "over 800,000 learners; employment tracked for about 40,000",
+  "findings": "Making certificates easy to share on LinkedIn raised new employment 6 percent (1.0 point) and certificate-related jobs 9 percent (1.2 points). Bottom tercile of baseline employability gained 12 percent; top tercile gained almost nothing.",
+  "limitations": "Employment is self-reported on LinkedIn. Tests visibility of an earned certificate, not the value of earning one.",
+  "bias": "Run in collaboration with Coursera staff; funded by a Stanford lab",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-07",
+  "title": "Do Microcredentials Help New Workers Enter the Market? Evidence from an Online Labor Platform",
+  "author": "Otto Kassi, Vili Lehdonvirta",
+  "publisher": "The Journal of Human Resources",
+  "published": "2022-03-09",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.3368/jhr.0519-10226r3",
+  "method": "observational transaction-level panel",
+  "population": "freelancers on an online labor platform",
+  "sample": null,
+  "findings": "Obtaining a microcredential raised earnings through higher-value projects, not more projects, and through lower employer uncertainty, not higher productivity. The effect was lower for more experienced workers.",
+  "limitations": "Voluntary uptake, not randomized. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-08",
+  "title": "Skill certifications and migrant labor market integration: Experimental evidence from Colombia",
+  "author": "Matias Busso, Carolina Gonzalez-Velosa, Juan Munoz-Morales, Juanita Ruiz, Juan Valencia",
+  "publisher": "Journal of Development Economics",
+  "published": "2026-09-28",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.jdeveco.2026.103949",
+  "method": "randomized offer of occupation-specific certification",
+  "population": "local and migrant workers in Colombia",
+  "sample": null,
+  "findings": "Among locals the offer increased employment and hours. Among migrants there was no evidence of effects on employment, hours or wages.",
+  "limitations": "Migrant estimates are less precise, so this is absence of evidence, not proof of zero. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-09",
+  "title": "Deepfakes and Stolen PII Utilized to Apply for Remote Work Positions",
+  "author": "FBI Internet Crime Complaint Center",
+  "publisher": "Federal Bureau of Investigation",
+  "published": "2022-06-28",
+  "accessed": "2026-12-28",
+  "url": "https://www.ic3.gov/PSA/2022/PSA220628",
+  "method": "public service announcement based on complaints",
+  "population": "employers hiring for remote work",
+  "sample": null,
+  "findings": "Reported more complaints about deepfakes and stolen identities used to apply for remote jobs, including programming, database and software roles. Some background checks found that the identity belonged to someone else.",
+  "limitations": "Complaint-based, gives no rate, and dates from 2022.",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-10",
+  "title": "Revisiting meta-analytic estimates of validity in personnel selection",
+  "author": "Paul Sackett, Charlene Zhang, Christopher Berry, Filip Lievens",
+  "publisher": "Journal of Applied Psychology",
+  "published": "2022-11-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1037/apl0000994",
+  "method": "re-analysis of meta-analyses",
+  "population": "job applicants and employees in published validity studies",
+  "sample": null,
+  "findings": "Estimated validity for job performance: structured interviews .42, job knowledge tests .40, work sample tests .33, years of job experience .07. The older work sample estimate was .54. Reference checks were excluded for insufficient information.",
+  "limitations": "Shows what predicts performance, not what persuades employers. Correction choices are disputed. Not software-specific.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-11",
+  "title": "Big Data and Bigger Firms: A Labor Market Channel",
+  "author": "Abhinav Gupta, Naman Nishesh, Elena Simintzi",
+  "publisher": "SSRN 4994837, copy hosted by Stockholm School of Economics",
+  "published": "2026-08-31",
+  "accessed": "2026-12-28",
+  "url": "https://www.hhs.se/contentassets/81903e30d0954d92aad4e5f5fefb5c62/simintzi_ssrn-4994837.pdf",
+  "method": "natural experiment (difference-in-differences around GitHub's May 2016 change)",
+  "population": "US employees with GitHub profiles",
+  "sample": "about 300,000 individuals and more than 36,000 firms",
+  "findings": "After GitHub let users show anonymized counts of private contributions, employees with 1 standard deviation higher contributions moved to large firms 5.2 percent more (relative to the mean). Within-firm promotions rose 5.8 percent. Effects were 2.7 times larger for people without an elite degree. Placebo tests on information that was already visible showed nothing.",
+  "limitations": "Working paper. Period precedes AI coding tools. Effects are relative to small base rates and concern already productive employees.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-12",
+  "title": "Career Concerns As Public Good: The Role of Signaling for Open Source Software Development",
+  "author": "Lena Abou El-Komboz, Moritz Goldbeck",
+  "publisher": "Rationality and Competition Discussion Paper 453; later in Labour Economics",
+  "published": "2023",
+  "accessed": "2026-12-28",
+  "url": "https://ideas.repec.org/p/rco/dpaper/453.html",
+  "method": "difference-in-differences",
+  "population": "GitHub developers who move for a job or for other reasons",
+  "sample": "about 22,900 developers",
+  "findings": "Open source activity rose about 16 percent during job search, mainly in visible projects, employer-valued languages and work of lower direct use to the community.",
+  "limitations": "Shows that developers signal, not that signaling gets them hired. Abstract read only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-13",
+  "title": "Skills, Signals, and Employability: An Experimental Investigation",
+  "author": "Marc Piopiunik, Guido Schwerdt, Lisa Simon, Ludger Woessmann",
+  "publisher": "LMU Munich; later in European Economic Review",
+  "published": "2018-01-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.5282/ubm/epub.58075",
+  "method": "randomized paired-resume choice experiment",
+  "population": "German human-resource managers",
+  "sample": null,
+  "findings": "Signals of cognitive skills, social skills and maturity each significantly affected interview invitations. Which signal worked depended on its relevance, expectedness and credibility.",
+  "limitations": "Fictitious applicants, labor-market entrants, stated choices. Abstract read only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-14",
+  "title": "Are recruiters better than a coin flip at judging resumes?",
+  "author": "interviewing.io with Learning Collider",
+  "publisher": "interviewing.io",
+  "published": "2024-05-01",
+  "accessed": "2026-12-28",
+  "url": "https://interviewing.io/blog/are-recruiters-better-than-a-coin-flip-at-judging-resumes",
+  "method": "incentivized resume judgment task compared with mock interview results",
+  "population": "technical recruiters judging engineers' resumes",
+  "sample": "76 recruiters; nearly 2,200 evaluations of over 1,000 resumes",
+  "findings": "Decisions were right 55 percent of the time and two recruiters agreed 64 percent of the time. Median review took 31 seconds. Top-company experience raised selection by about 35 percent.",
+  "limitations": "Outcome is mock interviews on the vendor's platform, not hiring. The sample is platform users.",
+  "bias": "Vendor sells interview practice and benefits from distrust of resumes",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-15",
+  "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+  "author": "Emma Wiles, Zanele Munyikwa, John Horton",
+  "publisher": "Management Science",
+  "published": "2025-04-18",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/mnsc.2024.04528",
+  "method": "field experiment",
+  "population": "new job seekers in an online labor market",
+  "sample": "nearly half a million job seekers",
+  "findings": "Non-generative writing help raised hiring 8 percent at 10 percent higher wages. No evidence that employers were less satisfied.",
+  "limitations": "The tool fixed errors; it did not generate content. Abstract of the published version plus the 2023 preprint's introduction read.",
+  "bias": "Two authors received funding from the labor platform",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-16",
+  "title": "Making Talk Cheap: Generative AI and Labor Market Signaling",
+  "author": "Anais Galdin, Jesse Silbert",
+  "publisher": "arXiv",
+  "published": "2025-11-11",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2511.08785",
+  "method": "before-and-after platform data plus a structural model",
+  "population": "coding jobs on Freelancer.com",
+  "sample": null,
+  "findings": "Before LLMs a one standard deviation more tailored proposal was worth a $26 lower bid. Afterward the premium fell sharply and tailoring stopped predicting job completion. In a simulated market with no writing signal, top-quintile workers are hired 19 percent less and bottom-quintile workers 14 percent more.",
+  "limitations": "The 19 and 14 percent figures are model output, not observed changes. Freelance platform only.",
+  "bias": "Data supplied by Freelancer.com",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-17",
+  "title": "Signaling in the Age of AI: Evidence from Cover Letters",
+  "author": "Jingyi Cui, Gabriel Dias, Justin Ye",
+  "publisher": "arXiv",
+  "published": "2026-11-10",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2509.25054",
+  "method": "difference-in-differences around an AI tool's rollout",
+  "population": "PHP and internet marketing jobs on Freelancer.com",
+  "sample": "5 million cover letters to over 100,000 jobs",
+  "findings": "The link between tailoring and callbacks fell 52 percent after launch, and the link with offers fell below zero. The link between callbacks and platform reputation rose 22 percent. Access raised callbacks 5.2 percent, but that estimate is not robust. No change in total hiring.",
+  "limitations": "The signal-value results are correlations. One platform, eight months.",
+  "bias": "Freelancer.com supplied data and reviewed the draft for confidentiality only",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-18",
+  "title": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+  "author": "Bo Cowgill, Pablo Hernandez-Lagos, Nataliya Langburd Wright",
+  "publisher": "CESifo Working Paper 12508",
+  "published": "2026-02",
+  "accessed": "2026-12-28",
+  "url": "https://www.ifo.de/sites/default/files/docbase/docs/cesifo1_wp12508.pdf",
+  "method": "preregistered online experiment",
+  "population": "Prolific participants writing and judging cover letters or startup pitches",
+  "sample": "801 evaluators; 3,192 hiring and 3,248 startup observations",
+  "findings": "ChatGPT access lowered screening accuracy 4 to 9 percent and shrank the spread of rated quality by 54 percent. Evaluators would pay 8 percent more for extra information. Accuracy improved for senders from non-English-speaking countries.",
+  "limitations": "Run in 2023 with online participants, not real hires.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-19",
+  "title": "The transparency dilemma: How AI disclosure erodes trust",
+  "author": "Oliver Schilke, Martin Reimann",
+  "publisher": "Organizational Behavior and Human Decision Processes",
+  "published": "2025-04-23",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.obhdp.2025.104405",
+  "method": "thirteen experiments",
+  "population": "evaluators of varied actors and tasks",
+  "sample": "13 experiments",
+  "findings": "People who disclosed AI use were trusted less than those who did not, across tasks, roles and disclosure wordings.",
+  "limitations": "Not a hiring study. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-20",
+  "title": "Assessing Trustworthiness in Research: A Pilot Study on CV Verification",
+  "author": "Trisha Phillips, R. Kyle Saunders, Jeralynn Cossman, Elizabeth Heitman",
+  "publisher": "Journal of Empirical Research on Human Research Ethics",
+  "published": "2019-07-10",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1177/1556264619857843",
+  "method": "document verification of a 10 percent sample",
+  "population": "applicants for faculty positions at one large research university",
+  "sample": "180 applicants, 141 claiming a publication",
+  "findings": "79 of the 141 (56 percent) listed at least one publication that was unverifiable or inaccurate in a self-promoting way.",
+  "limitations": "One university, pilot study; unverifiable is not the same as false. Abstract read only.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "E-21",
+  "title": "Skill Assessments: no longer available",
+  "author": "LinkedIn",
+  "publisher": "LinkedIn Help",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.linkedin.com/help/learning/answer/a1690529",
+  "method": "product notice",
+  "population": "LinkedIn members",
+  "sample": null,
+  "findings": "LinkedIn retired its skill quizzes and said it would remove earned badges in 2024. Its stated reason was that hirers find examples of applied skills increasingly valuable.",
+  "limitations": "Company explanation with no data. Other motives are possible.",
+  "bias": "Platform describing its own decision",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-22",
+  "title": "Bridging the Gap: Aligning Education and Workforce Adoption of Digital Credentials",
+  "author": "1EdTech",
+  "publisher": "1EdTech",
+  "published": "2026-05",
+  "accessed": "2026-12-28",
+  "url": "https://www.1edtech.org/sites/default/files/media/docs/2026/Bridging%20the%20Gap_May%202026.pdf",
+  "method": "synthesis of published research, focus groups, interviews and workshops",
+  "population": "employers, issuers and workforce groups",
+  "sample": null,
+  "findings": "Employer adoption of digital credentials remains limited. Reviewers struggle to interpret and trust them, applicant systems are not built for them, and employers fall back on degrees and resumes.",
+  "limitations": "No sample size or adoption rate given.",
+  "bias": "Standards body that promotes digital credentials; the finding runs against its interest",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-23",
+  "title": "Verifying Provenance of Digital Media: Why the C2PA Specifications Fall Short",
+  "author": "Enis Golaszewski et al.",
+  "publisher": "arXiv",
+  "published": "2026-04-27",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2604.24890",
+  "method": "security analysis with formal methods",
+  "population": "the C2PA specifications",
+  "sample": null,
+  "findings": "Found that current C2PA specifications do not meet their claimed security goals and should not yet be relied on for high-stakes uses.",
+  "limitations": "Not peer reviewed as far as checked. Specifications may change. Abstract read only.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-24",
+  "title": "The 2026 State of Screening Report",
+  "author": "iprospectcheck",
+  "publisher": "iprospectcheck",
+  "published": "2026-07-29",
+  "accessed": "2026-12-28",
+  "url": "https://iprospectcheck.com/2026-employer-hiring-survey/",
+  "method": "online panel survey",
+  "population": "US business managers and owners with a view of hiring",
+  "sample": "1,500 respondents",
+  "findings": "39.0 percent verify past employment for every hire and 35.2 percent verify education every time. 40.3 percent have withdrawn an offer over fraud or credentials they could not verify.",
+  "limitations": "Fraud figures conflict: 18.5 percent report encountering fraud, yet 22.9 percent report interviewing a proxy or suspected deepfake. No margin of error.",
+  "bias": "Vendor of background checks",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H10",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "E-25",
+  "title": "18 U.S. Code 1839: Definitions",
+  "author": "United States Congress",
+  "publisher": "Cornell Legal Information Institute",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.law.cornell.edu/uscode/text/18/1839",
+  "method": "statute",
+  "population": "United States",
+  "sample": null,
+  "findings": "A trade secret can be business, technical or engineering information, including code and methods, in any form, if the owner takes reasonable measures to keep it secret and secrecy gives it economic value. Disclosure in breach of a duty of secrecy can be misappropriation. Independent derivation is not improper means.",
+  "limitations": "Federal text only; state law and contracts also apply.",
+  "bias": "none identified",
+  "kind": "legal-text",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "E-26",
+  "title": "Circular 30: Works Made for Hire",
+  "author": "U.S. Copyright Office",
+  "publisher": "U.S. Copyright Office",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.copyright.gov/circs/circ30.pdf",
+  "method": "official guidance",
+  "population": "United States",
+  "sample": null,
+  "findings": "When an employee creates a work within the scope of employment, the employer is the author and copyright owner.",
+  "limitations": "General guidance; scope of employment depends on the facts.",
+  "bias": "none identified",
+  "kind": "legal-text",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "E-27",
+  "title": "California Labor Code section 2870",
+  "author": "California Legislature",
+  "publisher": "California Public Law",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://california.public.law/codes/labor_code_section_2870",
+  "method": "statute",
+  "population": "employees in California",
+  "sample": null,
+  "findings": "Assignment clauses cannot reach inventions made entirely on the employee's own time without employer equipment, supplies, facilities or trade secrets, unless they relate to the employer's business or result from work for the employer.",
+  "limitations": "California only; read on an unofficial mirror.",
+  "bias": "none identified",
+  "kind": "legal-text",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "E-28",
+  "title": "Skill or Secret? The Line Between Trade Secrets and Employee General Skills and Knowledge",
+  "author": "Kurt Saunders, Nina Golden",
+  "publisher": "SSRN",
+  "published": "2018",
+  "accessed": "2026-12-28",
+  "url": "https://papers.ssrn.com/abstract=3399277",
+  "method": "study of court decisions",
+  "population": "US trade secret cases",
+  "sample": null,
+  "findings": "Former employees may use general knowledge, skills and experience gained on the job, but the line with trade secrets is unclear and courts have been inconsistent.",
+  "limitations": "Abstract read only, through OpenAlex.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": []
+ }
+]

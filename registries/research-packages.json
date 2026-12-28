@@ -1,0 +1,61 @@
+[
+  {
+    "author_agent": "pme-synthesis",
+    "completion": "complete",
+    "confidence": "medium",
+    "created": "2026-12-28",
+    "discipline": [
+      "marketing",
+      "labor economics",
+      "industrial psychology"
+    ],
+    "id": "RP-PME-2026-0001",
+    "keywords": [
+      "careers",
+      "hiring",
+      "referrals",
+      "positioning",
+      "portfolios"
+    ],
+    "path": "research/packages/RP-PME-2026-0001--professional-marketing-engineering-cycle-1.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:20.141Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_documents": [
+      "research/professional-marketing-engineering/README.md"
+    ],
+    "related_projects": [
+      "praxis",
+      "echelon-diagnostic-framework",
+      "echelon-knowledge-store",
+      "communication-engineering",
+      "visual-engineering",
+      "forma",
+      "folio"
+    ],
+    "research_area": "professional-marketing-engineering",
+    "superseded_by": [],
+    "supersedes": [],
+    "tags": [
+      "pme"
+    ],
+    "title": "Professional Marketing Engineering, research cycle 1",
+    "updated": "2026-12-28",
+    "version": "1.0.0"
+  }
+]

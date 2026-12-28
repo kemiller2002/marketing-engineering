@@ -1,0 +1,55 @@
+---
+id: EV-PME-I-2026-0013
+title: "Relationship of coaching with performance in situational employment interviews"
+research_area: professional-marketing-engineering
+evidence_type: primary
+source_title: "Relationship of coaching with performance in situational employment interviews"
+source_author: "Maurer; Solamon; Troxtel"
+source_publisher: "Journal of Applied Psychology"
+source_uri: "https://doi.org/10.1037/0021-9010.83.1.128"
+source_date: "1998-02-01"
+retrieved: 2026-12-28
+created_by_agent: pme-economics
+source_kind: peer-reviewed
+verification: abstract
+confidence: medium
+supports: []
+contradicts: []
+qualifies: []
+related_theories: []
+tags: [pme, stream-i]
+provenance:
+  contributions:
+    EXE-20261228T190105645Z-b2fcee6c:
+      operations: [created]
+      at: 2026-12-28T19:24:02.988Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+---
+
+# Relationship of coaching with performance in situational employment interviews
+
+Report citation keys: I-13
+
+## Evidence summary
+
+Coaching attendance related to performance in 3 of 4 jobs, with controls
+
+## Source provenance
+
+- **Method:** observational field study
+- **Population:** police and fire promotion candidates
+- **Sample size:** Not established from the material retrieved.
+- **Verification:** abstract. The agent read the abstract or bibliographic record only, not the full paper.
+
+## Limitations
+
+Only the abstract was read; voluntary attendance
+
+## Potential biases
+
+none identified

@@ -1,0 +1,12 @@
+{
+  "schema": "praxis.instance/1",
+  "instanceId": "pxi-ea3f45c11f80426da1716a2f15a6557d",
+  "createdAt": "2026-12-28T18:58:08.590Z",
+  "createdWith": "3.27.1",
+  "repository": {
+    "provider": "github",
+    "repositoryId": null,
+    "repository": "kemiller2002/marketing-engineering"
+  },
+  "predecessors": []
+}

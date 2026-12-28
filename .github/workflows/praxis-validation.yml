@@ -1,0 +1,43 @@
+name: Praxis validation
+
+# One run per ref: a pull request's pushes run through `pull_request` only,
+# and a newer push cancels the superseded run. Pushing to every branch as well
+# ran each pull-request push twice, with no group, and no timeout; Rehearsal 6
+# started 144 of these runs in seven hours (Indy-init R7-REM-004,
+# `conditor ci-policy check` rules CIP-002, CIP-005 and CIP-006).
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# One group per event and ref, main included (WI-0129, GV-CI-BATCH-001).
+# Branch and pull-request runs cancel superseded ones. Main is never cancelled:
+# one run proceeds and at most one, the newest, waits; GitHub replaces older
+# pending runs, so not every main commit gets its own run. A group per main
+# commit ran them all at once: about 40 main runs in Rehearsal 6 and 124
+# minutes without a result on main (Indy-init R7-REM-004, `conditor ci-policy
+# check` rule CIP-001).
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # ./praxis installs and runs the Praxis version this project pins; it
+      # needs only a POSIX shell and curl (no Node.js, npm or .NET).
+      - run: ./praxis registry check
+      - run: ./praxis validate
+        env:
+          PRAXIS_BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+          # Compatibility: Praxis releases pinned from before the rename read
+          # only the legacy name (DF-ROS-2026-A050).
+          ROS_BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}

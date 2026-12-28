@@ -1,0 +1,750 @@
+[
+  {
+    "key": "B1-01",
+    "title": "Consumer Protection in an Online World: An Analysis of Occupational Licensing",
+    "author": "Chiara Farronato, Andrey Fradkin, Bradley J. Larsen, Erik Brynjolfsson",
+    "publisher": "American Economic Journal: Applied Economics (2024); 2019 conference draft and NBER w26601",
+    "published": "2024-06-26",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/app.20210716",
+    "method": "event study around license verification and first review; choice regressions with fixed effects and instruments; consumer survey",
+    "population": "US consumers hiring home service professionals",
+    "sample": "over 1 million platform requests; 2,603,635 bids in choice regressions; 5,219 validated survey respondents",
+    "findings": "No statistically significant change in hiring when a license is shown as verified. About a 10 percentage point jump in hiring around the first review. Survey: 53% found the provider by word of mouth from a friend, 25% used Google or Yelp, 16% a platform; fewer than 1% listed licensing in top 3 reasons. Stricter licensing associated with less competition and higher prices, not higher satisfaction.",
+    "limitations": "Numbers come from the 2019 draft (https://conference.nber.org/conf_papers/f125378/f125378.pdf); published version seen as abstract only. Draft read in its main sections, not cover to cover. First-review estimate shows a pre-trend. Rare safety harms are not measured. Consumers may assume everyone is licensed. A re-timed check with much less pre-trend found a jump of similar size, on a smaller sample.",
+    "bias": "platform supplied the data",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-02",
+    "title": "Fake It Till You Make It: Reputation, Competition, and Yelp Review Fraud",
+    "author": "Michael Luca, Georgios Zervas",
+    "publisher": "Management Science",
+    "published": "2016-02-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2015.2304",
+    "method": "observational analysis of platform-filtered reviews",
+    "population": "US restaurants on Yelp",
+    "sample": null,
+    "findings": "Roughly 16% of restaurant reviews were filtered as suspicious. Fraud is more likely when reputation is weak (few or recent bad reviews) and unfavorable fakes rise with competition.",
+    "limitations": "Filtered reviews are a proxy for fraud. Restaurants, not professionals.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-03",
+    "title": "FTC Order Requires HomeAdvisor to Pay Up to $7.2 Million and Stop Deceptively Marketing its Leads for Home Improvement Projects",
+    "author": "US Federal Trade Commission",
+    "publisher": "US Federal Trade Commission",
+    "published": "2023-01-23",
+    "accessed": "2026-12-28",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-order-requires-homeadvisor-pay-72-million-stop-deceptively-marketing-its-leads-home-improvement",
+    "method": "regulator press release on a consent order",
+    "population": "US home service providers buying leads",
+    "sample": null,
+    "findings": "FTC alleged that since at least mid-2014 leads were misdescribed on quality, source and conversion to jobs. Providers generally paid a $287.99 annual fee plus a fee per lead. Redress up to $7.2 million.",
+    "limitations": "Allegations settled by consent order, not findings after trial. No conversion rate given.",
+    "bias": "enforcement agency describing its own case",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-04",
+    "title": "Pinning Down Abuse on Google Maps",
+    "author": "Danny Yuxing Huang, Doug Grundman, Kurt Thomas, Abhishek Kumar, Elie Bursztein, Kirill Levchenko, Alex C. Snoeren",
+    "publisher": "International World Wide Web Conference (WWW)",
+    "published": "2017-04-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1145/3038912.3052590",
+    "method": "measurement study of suspended listings",
+    "population": "business listings on Google Maps",
+    "sample": "over 100,000 listings suspended for abuse",
+    "findings": "Documents fake local listings that siphon search traffic to deceptive services such as unaccredited locksmiths, bypassing checks such as postcard verification.",
+    "limitations": "Covers only listings that were caught. Prevalence figures not seen.",
+    "bias": "some authors may have platform affiliation; not checked",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-05",
+    "title": "Which Firms Gain from Digital Advertising? Evidence from a Field Experiment",
+    "author": "Weijia Dai, Hyunjin Kim, Michael Luca",
+    "publisher": "NBER Working Paper 30925; Marketing Science (2023)",
+    "published": "2023-02-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w30925",
+    "method": "randomized field experiment",
+    "population": "restaurants on Yelp",
+    "sample": "18,294 firms; 7,209 given free ads for three months",
+    "findings": "Ads raised purchase intention outcomes 7 to 19% and reviews 5%. Gains were larger for independent, higher-rated and more-reviewed firms.",
+    "limitations": "Restaurants, not professionals. Outcomes are intentions, not sales. The ads were free to recipients, so return on spend is not shown.",
+    "bias": "run in collaboration with Yelp",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-06",
+    "title": "Nearly Half of Real Estate Agents Sold No or One House This Past Year",
+    "author": "Consumer Federation of America",
+    "publisher": "Consumer Federation of America",
+    "published": "2024-01-26",
+    "accessed": "2026-12-28",
+    "url": "https://consumerfed.org/nearly-half-of-real-estate-agents-sold-no-or-one-house-this-past-year/",
+    "method": "descriptive count of sales by sampled agents",
+    "population": "agents at major companies in four US urban areas",
+    "sample": "2,000 randomly selected agents",
+    "findings": "49% sold zero or one home in the prior year; 70% sold five or fewer.",
+    "limitations": "Four areas only. Data collection is not described on the page.",
+    "bias": "consumer advocacy organization",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-07",
+    "title": "Word of mouth and physician referrals still drive health care provider choice",
+    "author": "Ha T. Tu, Johanna R. Lauer",
+    "publisher": "Center for Studying Health System Change",
+    "published": "2008-12-01",
+    "accessed": "2026-12-28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19054900/",
+    "method": "national survey",
+    "population": "US adults, 2007",
+    "sample": null,
+    "findings": "For a new primary care physician, half relied on friends and relatives, 38% on doctor recommendations and 35% on health plan information. For specialists and procedures most relied exclusively on physician referral. Online information use ranged from 3 to 11%.",
+    "limitations": "Data from 2007, before mass use of online reviews. Self-report.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-08",
+    "title": "Online physician ratings fail to predict actual performance on measures of quality, value, and peer review",
+    "author": "Timothy J. Daskivich, Justin Houman, Garth Fuller, Jeanne T. Black, Hyung Lae Kim, Brennan Mason Ross Spiegel",
+    "publisher": "Journal of the American Medical Informatics Association",
+    "published": "2017-09-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/jamia/ocx083",
+    "method": "observational association study",
+    "population": "specialist physicians",
+    "sample": "78 physicians, 8 specialties, 5 rating platforms",
+    "findings": "No significant association between consumer ratings and specialty performance, peer review or administrator scores.",
+    "limitations": "Small sample. Critics say the metrics capture things patients cannot observe (B1-17).",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-09",
+    "title": "Learning and the Efficiency of Expert Referrals",
+    "author": "Ian McCarthy, Seth Richards-Shubik",
+    "publisher": "NBER Working Paper 35486",
+    "published": "2026-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w35486",
+    "method": "design-based estimates plus structural learning model",
+    "population": "primary care physicians referring Medicare joint replacement patients",
+    "sample": "4.5 million surgeries",
+    "findings": "Referrers adjust referrals to the outcomes of their own patients. About one quarter of patients would go to a different specialist without informational frictions. Habit and capacity also limit reallocation.",
+    "limitations": "Counterfactual rests on model assumptions. Working paper.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-10",
+    "title": "Referral Triads",
+    "author": "Mathijs de Vaan, Toby E. Stuart",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2024-12-10",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/00018392241296140",
+    "method": "observational analysis of full-population claims data",
+    "population": "Massachusetts patients, primary care physicians and specialists",
+    "sample": null,
+    "findings": "Strong referrer-specialist ties raise patient confidence in the specialist's recommendations but reduce the match between condition and specialist experience.",
+    "limitations": "Observational; one state; medicine.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-11",
+    "title": "Gender Homophily in Referral Networks: Consequences for the Medicare Physician Earnings Gap",
+    "author": "Dan Zeltzer",
+    "publisher": "American Economic Journal: Applied Economics",
+    "published": "2020-03-26",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/app.20180201",
+    "method": "observational analysis of administrative referral data",
+    "population": "US Medicare physicians",
+    "sample": "100 million patient referrals",
+    "findings": "Doctors refer more to specialists of their own gender. Because most referrers are men, demand for female specialists is lower.",
+    "limitations": "Medicine only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-12",
+    "title": "Interpreting Signals in the Labor Market: Evidence from Medical Referrals",
+    "author": "Heather Sarsons",
+    "publisher": "Job market paper (author manuscript)",
+    "published": "2017-11",
+    "accessed": "2026-12-28",
+    "url": "https://wpcarey.asu.edu/sites/default/files/documents/sarsons_jmp.pdf",
+    "method": "matched event study",
+    "population": "Medicare referrals to surgeons",
+    "sample": "20% random sample of the Medicare Carrier file",
+    "findings": "After a patient death, referrals to a female surgeon fell 34% versus a slight stagnation for a male surgeon. After an unanticipated survival, referrals doubled for men and rose 70% for women. Physicians also became less likely to form ties with other women in the specialty.",
+    "limitations": "Working paper; later versions may differ. Effects concentrate in new referral relationships. Good outcomes are inferred from risk models.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-13",
+    "title": "Star Ratings and Willingness to Travel for Hospital Care",
+    "author": "Kaylyn R. Sanbower, Ian M. McCarthy, Leonardo Sanchez-Aragon",
+    "publisher": "Health Economics",
+    "published": "2026-07-25",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1002/hec.70138",
+    "method": "quasi-experimental use of exogenous rating variation with falsification tests",
+    "population": "Florida elective inpatients, 2012 to 2017",
+    "sample": null,
+    "findings": "A one standard deviation rise in rating rank (about half a star) made patients willing to travel 7.9% farther for labor and delivery and 33.5% farther for orthopedic surgery. Null for emergencies.",
+    "limitations": "Hospitals, not individual clinicians. One state.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-14",
+    "title": "2025 Home Buyers and Sellers Generational Trends",
+    "author": "National Association of REALTORS",
+    "publisher": "National Association of REALTORS",
+    "published": "2025-04-01",
+    "accessed": "2026-12-28",
+    "url": "https://cms.nar.realtor/sites/default/files/2025-03/2025-home-buyers-and-sellers-generational-trends-report-04-01-2025.pdf",
+    "method": "mail and online survey",
+    "population": "US recent home buyers, July 2023 to June 2024",
+    "sample": "5,390 responses from 167,750 mailed (3.2% adjusted response rate)",
+    "findings": "Buyers: 40% by personal referral, 17% prior agent. Sellers: 38% and 28% (66% combined); 81% contacted only one agent. An agent's social media page without a connection: 1%. Commission was the top factor for 4% of sellers; reputation 35%.",
+    "limitations": "Very low response rate. Self-report. Asks how the agent was found, not which marketing helped.",
+    "bias": "trade association of agents",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-15",
+    "title": "Conflicts of Interest and Steering in Residential Brokerage",
+    "author": "Panle Jia Barwick, Parag A. Pathak, Maisy Wong",
+    "publisher": "American Economic Journal: Applied Economics",
+    "published": "2017-06-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/app.20160214",
+    "method": "observational transaction data with tests of rival explanations",
+    "population": "residential listings, eastern Massachusetts, 1998 to 2011",
+    "sample": "653,475 listings",
+    "findings": "Listings offering buyer agents lower commissions were 5% less likely to sell and took 12% longer. Attributed to steering.",
+    "limitations": "One region. Predates later US commission rule changes.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-16",
+    "title": "Market Distortions When Agents Are Better Informed: The Value of Information in Real Estate Transactions",
+    "author": "Steven D. Levitt, Chad Syverson",
+    "publisher": "Review of Economics and Statistics",
+    "published": "2008-10-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1162/rest.90.4.599",
+    "method": "observational comparison with controls",
+    "population": "US home sales",
+    "sample": null,
+    "findings": "Homes owned by agents sold for 3.7% more and stayed on the market 9.5 days longer than client homes.",
+    "limitations": "Unobserved differences between homes may remain.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-17",
+    "title": "Letter to the Editor in response to 'Online physician ratings fail to predict actual performance'",
+    "author": "Naomi S. Bardach",
+    "publisher": "Journal of the American Medical Informatics Association",
+    "published": "2017-12-11",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/jamia/ocx143",
+    "method": "critical commentary",
+    "population": "readers of B1-08",
+    "sample": null,
+    "findings": "Argues the quality metrics used are orthogonal to what patients can observe, so the null does not show ratings are useless.",
+    "limitations": "Argument, not new data.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-18",
+    "title": "Can Free Entry Be Inefficient? Fixed Commissions and Social Waste in the Real Estate Industry",
+    "author": "Chang-Tai Hsieh, Enrico Moretti",
+    "publisher": "Journal of Political Economy; NBER w9208",
+    "published": "2003-09-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w9208",
+    "method": "cross-city observational comparison",
+    "population": "US real estate agents",
+    "sample": null,
+    "findings": "Where land prices rise, more agents enter, homes sold per hour fall, and the typical agent's real wage is unchanged.",
+    "limitations": "Authors cannot fully rule out differences in service quality.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-19",
+    "title": "Association Between Physician Online Rating and Quality of Care",
+    "author": "Kanu M. Okike, Taylor K. Peter-Bibb, Kristal C. Xie, Okike N. Okike",
+    "publisher": "Journal of Medical Internet Research",
+    "published": "2016-12-13",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.2196/jmir.6612",
+    "method": "observational association study",
+    "population": "cardiac surgeons in five US states",
+    "sample": "614 surgeons; 590 rated online",
+    "findings": "No correlation between online rating and risk-adjusted mortality (P=.13). Average rating 4.4 of 5; median 4 reviews per rating.",
+    "limitations": "One procedure. Few reviews per rating reduce power.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-20",
+    "title": "I'm a Journalist. Apparently, I'm Also One of America's 'Top Doctors.'",
+    "author": "Marshall Allen",
+    "publisher": "ProPublica",
+    "published": "2019-02-28",
+    "accessed": "2026-12-28",
+    "url": "https://www.propublica.org/article/top-doctors-award-journalist",
+    "method": "investigative journalism",
+    "population": "vendors of physician awards",
+    "sample": "one award obtained; several vendors described",
+    "findings": "A journalist with no medical training was offered a Top Doctor award, first at $289 and then $99.",
+    "limitations": "Single case. Some award firms do screen nominees.",
+    "bias": "none identified",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-21",
+    "title": "Seventy-One Percent of All Architecture Firm Billings Come From Repeat Clients",
+    "author": null,
+    "publisher": "Architect Magazine",
+    "published": "2019-02-02",
+    "accessed": "2026-12-28",
+    "url": "https://www.architectmagazine.com/?p=346330",
+    "method": "trade summary of the 2018 AIA Firm Survey Report",
+    "population": "US architecture firms",
+    "sample": null,
+    "findings": "71% of billings came from repeat clients. 43% of billings came without competitive selection; 56% in commercial work.",
+    "limitations": "Underlying report not opened. Method and sample not stated in the article. Billings are weighted to large firms.",
+    "bias": "professional association",
+    "kind": "independent-industry",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-22",
+    "title": "The Cost of Competing",
+    "author": "Fred A. Bernstein",
+    "publisher": "Architectural Record",
+    "published": "2012-11-15",
+    "accessed": "2026-12-28",
+    "url": "https://www.architecturalrecord.com/articles/6868-the-cost-of-competing",
+    "method": "journalistic interviews",
+    "population": "small US architecture practices",
+    "sample": "three firms",
+    "findings": "One firm spent about $16,000 plus an estimated $50,000 in lost time on a lost entry. Another spent about $25,000 on a lost entry against about 50 firms and about $25,000 on one it won.",
+    "limitations": "Anecdotal, old, self-reported.",
+    "bias": "none identified",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-23",
+    "title": "Creativity Under Fire: The Effects of Competition on Creative Production",
+    "author": "Daniel P. Gross",
+    "publisher": "Review of Economics and Statistics",
+    "published": "2019-04-05",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1162/rest_a_00831",
+    "method": "empirical analysis of contest data",
+    "population": "designers in commercial logo competitions",
+    "sample": null,
+    "findings": "Some competition induces original work, but heavy competition drives designers to stop investing effort.",
+    "limitations": "Measures effort and originality, not career outcomes.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-24",
+    "title": "Promoting Architectural Firms in the Netherlands",
+    "author": "Yoni Roberti, John L. Heintz",
+    "publisher": "Gestao & Tecnologia de Projetos",
+    "published": "2010-12-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.4237/gtp.v5i3.174",
+    "method": "member survey, case studies and interviews with architects and clients",
+    "population": "Dutch architecture firms and their clients",
+    "sample": null,
+    "findings": "40% of firms had a long-term strategy and 42% a promotion plan. Clients said reputation and name familiarity play a large role. The authors could not say which practices succeed.",
+    "limitations": "Descriptive; abstract omits sample size; one country.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-25",
+    "title": "State of the Photography Industry 2026",
+    "author": "ShootProof",
+    "publisher": "ShootProof",
+    "published": "2026-04",
+    "accessed": "2026-12-28",
+    "url": "https://www.shootproof.com/sopi-2026-april",
+    "method": "vendor survey",
+    "population": "photographers in 90+ countries, mostly US",
+    "sample": "4,916",
+    "findings": "85% rely on referrals and 95% call them effective. Instagram ranks second for discovery, yet 85% find it difficult. 35% booked more jobs year over year, 28% fewer. Over 60% work alone.",
+    "limitations": "Self-selected, self-reported. The page also words the 85% figure as a share of clients, which conflicts.",
+    "bias": "vendor of photography software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-26",
+    "title": "How professional photographers engage with and resist digital platform work",
+    "author": "Paula K. McDonald, Penny Williams, Robyn Mayes",
+    "publisher": "New Media & Society",
+    "published": "2020-05-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/1461444820917905",
+    "method": "interviews",
+    "population": "Australian photographers",
+    "sample": "51",
+    "findings": "Engagement with platforms depends on how far the platform controls price, service and product quality, and client relationships.",
+    "limitations": "Qualitative; one country.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B1-27",
+    "title": "Portfolio Literacy and the Transition to Work for Graphic Design Graduates",
+    "author": "Carolyn Barnes, Nicole Wragg, Emma Fisher, Shivani Tyagi, Alison de Kruiff",
+    "publisher": "International Journal of Art & Design Education",
+    "published": "2022-05-07",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1111/jade.12407",
+    "method": "employer survey",
+    "population": "Australian employers of graphic design graduates",
+    "sample": "53 employers",
+    "findings": "Argues graduates need skill in curating a portfolio and in using it in interviews to show communication, collaboration and problem solving, not only craft.",
+    "limitations": "Small, stated preferences, graduates only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-28",
+    "title": "5 Steps to Creating a UX-Design Portfolio",
+    "author": "Rachel Krause",
+    "publisher": "Nielsen Norman Group",
+    "published": "2019-08-04",
+    "accessed": "2026-12-28",
+    "url": "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "method": "practitioner survey reported as quotes",
+    "population": "UX professionals in charge of hiring",
+    "sample": "204",
+    "findings": "Hiring managers ask for the problem, role, constraints and iterations. They rarely read a portfolio in full. Advises 3 to 5 projects as detailed case studies.",
+    "limitations": "No percentages or outcomes reported. The project count is advice, not a tested result.",
+    "bias": "sells UX training",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-29",
+    "title": "Why Do Men Get More Attention? Exploring Factors Behind Success in An Online Design Community",
+    "author": "Johannes Wachs, Aniko Hannak, Andras Voros, Balint Daroczy",
+    "publisher": "International AAAI Conference on Web and Social Media",
+    "published": "2017-05-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1609/icwsm.v11i1.14888",
+    "method": "observational platform and network analysis",
+    "population": "design professionals on Dribbble",
+    "sample": null,
+    "findings": "Men reach a larger audience and receive more likes, partly because of output, skill mix and network position. Women have smaller, more clustered networks.",
+    "limitations": "Likes are not jobs. One exclusive community.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B1-30",
+    "title": "Business Results Survey: Repeats and Referrals",
+    "author": "Professional Remodeler",
+    "publisher": "Professional Remodeler",
+    "published": "2009-04-01",
+    "accessed": "2026-12-28",
+    "url": "https://www.proremodeler.com/business-results-survey-repeats-and-referrals",
+    "method": "trade magazine survey",
+    "population": "US remodeling companies",
+    "sample": null,
+    "findings": "Repeats and referrals made up almost 80% of leads: client referrals 35%, repeat business 32%, referrals from other professionals 12%.",
+    "limitations": "Old. Sample and method not stated.",
+    "bias": "trade publication",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  }
+]

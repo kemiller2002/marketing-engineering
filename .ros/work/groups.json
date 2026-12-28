@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "groups": [
+    {
+      "id": "GROUP-PME-0001",
+      "members": [
+        "WI-0001",
+        "WI-0002",
+        "WI-0003",
+        "WI-0004",
+        "WI-0005",
+        "WI-0006",
+        "WI-0007",
+        "WI-0008",
+        "WI-0009",
+        "WI-0010",
+        "WI-0011",
+        "WI-0012",
+        "WI-0013",
+        "WI-0014",
+        "WI-0015",
+        "WI-0016",
+        "WI-0017",
+        "WI-0018",
+        "WI-0019"
+      ],
+      "kind": null,
+      "origin": "human-declared",
+      "sharedContext": [
+        "WI-0001 is the parent; WI-0002 to WI-0019 are streams A to R"
+      ],
+      "executionRepository": "marketing-engineering",
+      "crossRepository": false,
+      "architectureNotes": [],
+      "homeRepository": "kemiller2002/marketing-engineering",
+      "dependencies": [
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0002",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0003",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0004",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0005",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0006",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0007",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0008",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0009",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0010",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0011",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0012",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0013",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0014",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0015",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0016",
+          "milestone": "complete"
+        },
+        {
+          "consumer": "WI-0018",
+          "producer": "WI-0017",
+          "milestone": "complete"
+        }
+      ],
+      "verifications": [],
+      "createdAt": "2026-12-28T18:59:20.000Z",
+      "createdBy": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "history": [
+        {
+          "operation": "created",
+          "member": null,
+          "at": "2026-12-28T18:59:20.000Z",
+          "actor": {
+            "kind": "agent",
+            "id": "anthropic/claude-code",
+            "provider": "anthropic",
+            "model": "unknown",
+            "runtime": "claude-code"
+          },
+          "reason": "Research campaign structure",
+          "executionId": "EXE-20261228T185920076Z-03a2643e",
+          "memberState": null
+        }
+      ],
+      "checkpoints": [],
+      "executions": []
+    }
+  ],
+  "references": []
+}

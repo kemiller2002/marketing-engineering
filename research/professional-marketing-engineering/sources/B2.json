@@ -1,0 +1,774 @@
+[
+  {
+    "key": "B2-01",
+    "title": "Bridging Uncertainty in Management Consulting: The Mechanisms of Trust and Networked Reputation",
+    "author": "Johannes Glückler; Thomas Armbrüster",
+    "publisher": "Organization Studies",
+    "published": "2003-02-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0170840603242004",
+    "method": "theory with reinterpreted secondary data",
+    "population": "German consulting market",
+    "sample": null,
+    "findings": "Argues that the main drivers of competitiveness in consulting are experience-based trust and networked reputation, not price or measurable quality.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Reinterprets existing data; not a causal test.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-02",
+    "title": "Professional purchasing provides professional projects and removes personal bias. Doesn't it?",
+    "author": "Olga Matthias",
+    "publisher": "Management Consulting Journal",
+    "published": "2018",
+    "accessed": "2026-12-28",
+    "url": "https://shura.shu.ac.uk/23620/",
+    "method": "semi-structured interviews",
+    "population": "Corporate buyers of consulting in the UK, Germany and US",
+    "sample": "60 interviewees: 20 procurement professionals and 40 senior executives",
+    "findings": "Buying is formal and two-stage: preferred supplier list, then a scored contest with usually no more than 3 or 4 firms. Listing rests on past joint work, reputation or recommendation. Expertise is assumed; people fit and grasp of the brief are discussed most. Example weights: 70% technical and 30% price; or 30% people, 30% experience, 40% cost.",
+    "limitations": "Volunteer participants, stated behavior, and the paper describes its sample inconsistently (utilities in one passage, several sectors in another).",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-03",
+    "title": "What Does Consulting Do?",
+    "author": "Gert Bijnens; Simon Jäger; Benjamin Schoefer",
+    "publisher": "NBER",
+    "published": "2025-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w34072",
+    "method": "difference-in-differences on administrative transaction data",
+    "population": "Firms in Belgium",
+    "sample": null,
+    "findings": "New clients spend on average 3% of payroll on consulting, typically in episodes of less than one year. Labor productivity rises 3.6% over five years. Take-up is concentrated among large, high-productivity firms.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Covers firms, not individual consultants.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-04",
+    "title": "Which World Bank Reports Are Widely Read?",
+    "author": "Doerte Doemeland; James Trevino",
+    "publisher": "World Bank",
+    "published": "2014-05-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1596/1813-9450-6851",
+    "method": "descriptive analysis of downloads and citations",
+    "population": "World Bank policy reports",
+    "sample": null,
+    "findings": "More than 31% of policy reports were never downloaded, about 13% were downloaded at least 250 times, and almost 87% were never cited.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Institutional reports, not personal articles; downloads miss email and print use.",
+    "bias": "Institution studying its own output, but the result is unfavorable to it",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-05",
+    "title": "2025 B2B Thought Leadership Impact Report",
+    "author": "Edelman; LinkedIn",
+    "publisher": "Edelman",
+    "published": "2025",
+    "accessed": "2026-12-28",
+    "url": "https://www.edelman.com/expertise/business-marketing/2025-b2b-thought-leadership-report",
+    "method": "online survey, stated behavior",
+    "population": "Business decision makers",
+    "sample": "nearly 2,000 professionals; fieldwork March 17 to April 3, 2025",
+    "findings": "55% of hidden decision makers and 56% of target decision makers say they use thought leadership when vetting vendors.",
+    "limitations": "Only search extracts were seen; site refused direct access. Self-reported influence.",
+    "bias": "Strong commercial interest: both sponsors sell thought leadership services or distribution",
+    "kind": "vendor",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-06",
+    "title": "Corporate Purchasing: A Center on the Legal Profession Study",
+    "author": "Harvard Law School Center on the Legal Profession",
+    "publisher": "Harvard Law School",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://clp.law.harvard.edu/knowledge-hub/magazine/issues/the-global-age-of-more-for-less/corporate-purchasing-a-center-on-the-legal-profession-study",
+    "method": "survey, interviews and focus groups",
+    "population": "Chief legal officers of S&P 500 companies",
+    "sample": "139 companies, surveyed 2003 to 2006",
+    "findings": "97% called personal knowledge the most important source for hiring decisions; 17% consulted public sources such as rankings or court records. More than 60% rated results in similar cases, reputation and prior relationship very important. Service quality was cited by 60% of those ending relationships, cost by 7%. Nearly 70% moved work with a departing star lawyer every time, more so when a team moved.",
+    "limitations": "Read through an automated page extraction, not line by line. Data are about 20 years old. A related journal article (Coates and others, 2011) reports 166 officers and 2006 to 2007 dates.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-07",
+    "title": "The Behavioral Economics of Lawyer Advertising: An Empirical Assessment",
+    "author": "Jim Hawkins; Renee Knake",
+    "publisher": "University of Illinois Law Review",
+    "published": "2019",
+    "accessed": "2026-12-28",
+    "url": "https://illinoislawrev.web.illinois.edu/wp-content/uploads/2019/08/Hawkins-1.pdf",
+    "method": "content analysis of websites and Avvo profiles",
+    "population": "Drunk-driving and car-accident lawyers in Austin, Buffalo and Jacksonville",
+    "sample": "about 900 websites and profiles",
+    "findings": "39.16% highlighted past victories, and only 19.94% of those carried any disclaimer. 66.78% stated years of experience. 18.59% gave price information; 6.39% of websites gave an exact price.",
+    "limitations": "Three cities, two practice areas; describes what lawyers publish, not what wins clients. Relevant sections read, not every page.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-08",
+    "title": "Consumer understanding and use of Digital Comparison Tools",
+    "author": "Solicitors Regulation Authority",
+    "publisher": "Solicitors Regulation Authority (survey hosted by YouGov)",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.sra.org.uk/sra/research-publications/consumer-understanding-dct/",
+    "method": "online panel survey, recall",
+    "population": "Recent users of conveyancing, employment or family solicitors, England and Wales",
+    "sample": "1,000",
+    "findings": "First action: 20% asked friends and family, 17% contacted a firm used before, 17% researched online. Friends and family had the single most influence on choice. A third looked at only one provider. 22% had ever used an online review site for legal services.",
+    "limitations": "Panel over-represents people aged 55 and over by 10%; self-reported recall.",
+    "bias": "Regulator with a policy interest in comparison tools",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-09",
+    "title": "The Luck of the Draw: Using Random Case Assignment to Investigate Attorney Ability",
+    "author": "David S. Abrams; Albert H. Yoon",
+    "publisher": "University of Chicago Law Review",
+    "published": "2007-10-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.2307/20141859",
+    "method": "natural experiment (random case assignment)",
+    "population": "Public defenders, Clark County, Nevada",
+    "sample": null,
+    "findings": "A defender with ten years of experience reduces average incarceration length by 17% relative to a first-year defender. No statistical difference by law school attended.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. One office; criminal defense only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-10",
+    "title": "The Market for Financial Adviser Misconduct",
+    "author": "Mark Egan; Gregor Matvos; Amit Seru",
+    "publisher": "Journal of Political Economy",
+    "published": "2018-09-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/700735",
+    "method": "observational analysis of regulatory records",
+    "population": "US financial advisers, 2005 to 2015",
+    "sample": "near universe of US advisers",
+    "findings": "7% of advisers have misconduct records, above 15% at some large firms. About one third are repeat offenders and about half lose their jobs after misconduct; many are rehired. Consistent with some firms serving less sophisticated customers.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Known misconduct only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-11",
+    "title": "First Impressions Matter: An Experimental Investigation of Online Financial Advice",
+    "author": "Julie Agnew; Hazel Bateman; Christine Eckert; Fedor Iskhakov; Jordan Louviere; Susan Thorp",
+    "publisher": "Management Science",
+    "published": "2016-12-02",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2016.2590",
+    "method": "incentivized discrete choice experiment",
+    "population": "Consumers judging online financial advice",
+    "sample": null,
+    "findings": "People more often follow advisers who give good advice before bad. Opinions of adviser quality can be manipulated by confirming what the client already knows first. Credentials guide choices.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Online experiment, not real client relationships.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "B2-12",
+    "title": "Investment Adviser Marketing, 17 CFR 275.206(4)-1",
+    "author": "US Securities and Exchange Commission",
+    "publisher": "Legal Information Institute, Cornell Law School",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.law.cornell.edu/cfr/text/17/275.206(4)-1",
+    "method": "regulation text",
+    "population": "US registered investment advisers",
+    "sample": null,
+    "findings": "Permits testimonials, endorsements and third-party ratings with disclosure of client status, compensation and conflicts. Material facts need a reasonable basis for substantiation on demand. Gross performance must appear with net performance.",
+    "limitations": "Read through an automated page extraction, not line by line. States a legal duty, not evidence of effect.",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-13",
+    "title": "Consumer Protection in an Online World: An Analysis of Occupational Licensing",
+    "author": "Chiara Farronato; Andrey Fradkin; Bradley Larsen; Erik Brynjolfsson",
+    "publisher": "NBER",
+    "published": "2020-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w26601",
+    "method": "natural experiment in timing of license display, plus survey",
+    "population": "Residential home services platform, US",
+    "sample": null,
+    "findings": "Verified license status was unimportant to consumer choice relative to review ratings and prices. Stricter licensing went with higher prices, not higher satisfaction.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Home services, not high-stakes advice.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-14",
+    "title": "Referral Programs and Customer Value",
+    "author": "Philipp Schmitt; Bernd Skiera; Christophe Van den Bulte",
+    "publisher": "Journal of Marketing",
+    "published": "2010-12-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1509/jm.75.1.46",
+    "method": "observational panel comparison",
+    "population": "Customers of a leading German bank",
+    "sample": "approximately 10,000 customers over almost three years",
+    "findings": "Referred customers were worth at least 16% more than similar non-referred customers and stayed longer. The margin advantage eroded over time.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Paid consumer program, not randomized.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-15",
+    "title": "Can They Take It With Them? The Portability of Star Knowledge Workers' Performance",
+    "author": "Boris Groysberg; Linda-Eling Lee; Ashish Nanda",
+    "publisher": "Management Science",
+    "published": "2008-04-22",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.1070.0809",
+    "method": "observational panel",
+    "population": "Star security analysts who changed employers",
+    "sample": null,
+    "findings": "Stars who switched employers declined at once, for at least five years. No significant decline for those who moved with team members or to stronger firms.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Movers are self-selected.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-16",
+    "title": "Social media promotion improves job market outcomes",
+    "author": "Jingyi Qiu; Yan Chen; Alain Cohn; Alvin E. Roth",
+    "publisher": "Proceedings of the National Academy of Sciences",
+    "published": "2026-05-04",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1073/pnas.2528289123",
+    "method": "randomized field experiment",
+    "population": "Economics PhD job market candidates, 2022 to 2023",
+    "sample": "519 candidates",
+    "findings": "Posts by all candidates went on a dedicated account; half were assigned a quote-tweet from an established economist. Treated posts got 441% more views. Candidates received one additional campus visit against a control mean of 5.4. Women received 0.9 more offers against 3. Effects were stronger for highly cited endorsers and candidates from top institutions.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. A University of Michigan release adds that early-stage interviews were not significantly affected. Volunteers, one field, one season, one platform.",
+    "bias": "Study team ran the promotion account; no commercial interest identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-17",
+    "title": "Controlled experiment finds no detectable citation bump from Twitter promotion",
+    "author": "Trevor A. Branch and others",
+    "publisher": "PLOS ONE",
+    "published": "2024-03-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1371/journal.pone.0292201",
+    "method": "randomized controlled experiment",
+    "population": "Life science articles from 11 journals",
+    "sample": "110 tweeted papers, 440 controls",
+    "findings": "Each tweet averaged 2,973 impressions and 18 link clicks. Downloads were 2.6 to 3.9 times higher right after tweeting. Three-year citations rose 7% (Web of Science) and 12% (Google Scholar), neither significant (p > 0.15).",
+    "limitations": "Underpowered for effects this small: authors say 3 to 7 times more papers would be needed. Relevant sections read in full text.",
+    "bias": "Authors are prominent science communicators, which makes a null result against interest",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-18",
+    "title": "Does Tweeting Improve Citations? One-Year Results From the TSSMN Prospective Randomized Trial",
+    "author": "Jessica G. Y. Luc and others",
+    "publisher": "Annals of Thoracic Surgery",
+    "published": "2020-06-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.athoracsur.2020.04.065",
+    "method": "randomized trial",
+    "population": "Cardiothoracic surgery articles",
+    "sample": "112 articles",
+    "findings": "Reports a one-year citation change of 3.1 for tweeted and 0.7 for untweeted articles (P < .001).",
+    "limitations": "Result disputed by an outside reanalysis. Abstract page read.",
+    "bias": "Run by a network formed to promote these journals on social media",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-19",
+    "title": "Tweeting Study Yields No Benefit",
+    "author": "Phil Davis",
+    "publisher": "The Scholarly Kitchen",
+    "published": "2020-07-13",
+    "accessed": "2026-12-28",
+    "url": "https://scholarlykitchen.sspnet.org/2020/07/13/tweeting-study-yields-no-benefit/",
+    "method": "reanalysis using reconstructed data",
+    "population": "The 112 articles in the trial above",
+    "sample": "112 articles",
+    "findings": "At a median of 861 days, tweeted papers averaged 5.5 citations and controls 4.9 (p = 0.47). Found editorials and reviews in a set described as original research.",
+    "limitations": "Read through an automated page extraction, not line by line. Blog post, not peer reviewed; dataset rebuilt from an earlier appendix. The trial authors defended their work.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "B2-20",
+    "title": "The Role of Conferences on the Pathway to Academic Impact: Evidence from a Natural Experiment",
+    "author": "Fernanda Leite Lopez de Leon; Ben McQuillin",
+    "publisher": "Journal of Human Resources",
+    "published": "2018-09-05",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3368/jhr.55.1.1116-8387r",
+    "method": "natural experiment (hurricane cancellation), difference-in-differences",
+    "population": "Political science conference papers",
+    "sample": "29,142 papers",
+    "findings": "Being presented raises the likelihood of becoming cited by five percentage points within four years. Points to short face-to-face interaction as the mechanism.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. An earlier version reported larger download gains for early-career and lower-tier authors. One discipline.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-21",
+    "title": "Quantifying hierarchy and dynamics in US faculty hiring and retention",
+    "author": "K. Hunter Wapman; Sam Zhang; Aaron Clauset; Daniel B. Larremore",
+    "publisher": "Nature",
+    "published": "2022-09-21",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1038/s41586-022-05222-x",
+    "method": "descriptive census and network analysis",
+    "population": "Tenure-track faculty at US PhD-granting universities, 2011 to 2020",
+    "sample": null,
+    "findings": "A small minority of universities supply a large majority of faculty across fields, with steep prestige hierarchies.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Cannot separate quality, resources and favoritism.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-22",
+    "title": "Matthew: Effect or Fable?",
+    "author": "Pierre Azoulay; Toby Stuart; Yanbo Wang",
+    "publisher": "Management Science",
+    "published": "2013-08-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2013.1755",
+    "method": "matched-sample quasi-experiment",
+    "population": "Scientists appointed Howard Hughes Medical Institute investigators",
+    "sample": null,
+    "findings": "A prestigious appointment raised citations to earlier papers, but the effect was small and short-lived. It was larger when quality was uncertain and when the winner had lower prior status.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-23",
+    "title": "Has Cold Calling Gone Cold?",
+    "author": "Dale Lampertz",
+    "publisher": "Keller Center Research Report, Baylor University",
+    "published": "2012-09",
+    "accessed": "2026-12-28",
+    "url": "https://kellercenter.hankamer.baylor.edu/sites/g/files/ecbvkj1956/files/2023-11/kcrr_2012_-_3._september.pdf",
+    "method": "uncontrolled field study",
+    "population": "Real estate agents calling US consumers",
+    "sample": "50 of 160 recruited agents finished; 6,264 calls",
+    "findings": "28% of calls were answered. The calls gave 19 appointments: one per 330 calls, or one appointment or referral per 209 calls, estimated at 7.5 hours.",
+    "limitations": "No comparison channel, heavy dropout, consumer calls, 2011 data. Not peer reviewed.",
+    "bias": "Conducted with a real estate company; author judged the return favorable",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-24",
+    "title": "The State of Cold Email 2025",
+    "author": "Hunter",
+    "publisher": "Hunter.io",
+    "published": "2025",
+    "accessed": "2026-12-28",
+    "url": "https://hunter.io/the-state-of-cold-email-2025",
+    "method": "vendor telemetry and survey",
+    "population": "Users of a cold-email product",
+    "sample": "11 million emails sent in 2024; 217 decision makers surveyed",
+    "findings": "Average campaign reply rate 4.1%. Campaigns to 50 or fewer recipients 5.8%; to 1,000 or more, 2.1%. 71% of surveyed decision makers cite irrelevance as a reason to ignore cold email.",
+    "limitations": "Read through an automated page extraction, not line by line. Whether replies include refusals was not established; not a measure of sales. Recruitment not described.",
+    "bias": "Sells cold-email software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-25",
+    "title": "Drivers of sales performance: a contemporary meta-analysis",
+    "author": "Willem Verbeke; Bart Dietz; Ernst Verwaal",
+    "publisher": "Journal of the Academy of Marketing Science",
+    "published": "2010-08-12",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1007/s11747-010-0211-8",
+    "method": "meta-analysis with causal modeling of correlational studies",
+    "population": "Salespeople, studies from 1982 to 2008",
+    "sample": null,
+    "findings": "Strongest correlates of sales performance: selling-related knowledge (.28), adaptiveness (.27), role ambiguity (-.25), cognitive aptitude (.23), work engagement (.23).",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Underlying studies are mostly correlational; predates social selling.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-26",
+    "title": "Promotions and the Peter Principle",
+    "author": "Alan Benson; Danielle Li; Kelly Shue",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2019-08-16",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjz022",
+    "method": "observational microdata",
+    "population": "Sales workers at 131 firms",
+    "sample": "131 firms",
+    "findings": "Firms put current sales performance ahead of observable traits that better predict managerial performance, at a high cost.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-27",
+    "title": "The Old Boys' Club: Schmoozing and the Gender Gap",
+    "author": "Zoë Cullen; Ricardo Perez-Truglia",
+    "publisher": "American Economic Review",
+    "published": "2023-06-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20210863",
+    "method": "natural experiment (manager rotation)",
+    "population": "Employees of one large financial institution",
+    "sample": null,
+    "findings": "Employees with more face-to-face interaction with their managers are promoted at a higher rate. The mechanism could explain a third of the gender gap in promotions there.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. One firm.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-28",
+    "title": "The Price of a CEO's Rolodex",
+    "author": "Joseph Engelberg; Pengjie Gao; Christopher Parsons",
+    "publisher": "Review of Financial Studies",
+    "published": "2012-11-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/rfs/hhs114",
+    "method": "observational regression",
+    "population": "US CEOs",
+    "sample": null,
+    "findings": "One more connection to an outside executive or director goes with about $17,000 more pay on average, and more for important contacts.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Association; better executives may also attract more connections.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "B2-29",
+    "title": "Superstar CEOs",
+    "author": "Ulrike Malmendier; Geoffrey Tate",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2009-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1162/qjec.2009.124.4.1593",
+    "method": "matched-sample comparison around awards",
+    "population": "US CEOs who won prestigious business awards",
+    "sample": null,
+    "findings": "Award winners later underperform matched non-winners, earn more, and spend more time on boards and books. Earnings management increases. Effects are strongest where governance is weak.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked. Matching reduces but does not remove mean reversion.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "B2-30",
+    "title": "The Market for CEOs: Evidence from Private Equity",
+    "author": "Paul Gompers; Steven Kaplan; Vladimir Mukharlyamov",
+    "publisher": "NBER",
+    "published": "2023-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w30899",
+    "method": "descriptive hand-collected data",
+    "population": "CEOs of US companies bought in large leveraged buyouts",
+    "sample": null,
+    "findings": "71% of companies hired new CEOs; more than 75% of those were external and 67% complete outsiders. Cites separate work finding 72% of new S&P 500 CEOs are internal promotions.",
+    "limitations": "Read as abstract only; methods, subgroup results and robustness not checked.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  }
+]

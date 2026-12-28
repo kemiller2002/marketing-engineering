@@ -1,0 +1,664 @@
+[
+  {
+    "key": "J-01",
+    "title": "Wage Growth Tracker: Job Switcher and Job Stayer series",
+    "author": "Federal Reserve Bank of Atlanta",
+    "publisher": "FRED, Federal Reserve Bank of St. Louis",
+    "published": "2026-12",
+    "accessed": "2026-12-28",
+    "url": "https://fred.stlouisfed.org/data/FRBATLWGT3MMAUMHWGJMJSW",
+    "method": "official panel statistics from linked survey records",
+    "population": "U.S. wage and salary workers",
+    "sample": null,
+    "findings": "November 2026, 3-month average: switchers 4.6%, stayers 3.4%. July 2022: 8.6% and 6.0%",
+    "limitations": "Switcher includes change of occupation, industry, duties or employer; excludes people who moved address; not causal. Companion series FRBATLWGT3MMAUMHWGJMJST",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-02",
+    "title": "Pushing the Envelope: The Effects of Salary Negotiations",
+    "author": "Cullen; Pakzad-Hurson; Perez-Truglia",
+    "publisher": "NBER Working Paper 33903",
+    "published": "2025-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w33903",
+    "method": "two pre-registered field experiments plus surveys",
+    "population": "U.S. tech job seekers recruited through levels.fyi",
+    "sample": "over 3,100 job seekers in experiments per abstract; text cites 3,858 in Wave 1 and 1,586 in Wave 2",
+    "findings": "Encouragement raised attempts 53.7% to 61.0% (p=0.008) and pay gains 30.3% to 36.8% (p=0.012) in the text, but 30.3% to 36.0% (5.7 pp, p=0.032) in the paper's own Figure 4. Coaching discount: +0.9 pp attempts, not significant. Controls: 47.6% attempted, 48.2% of those improved, mean improvement 13.9% or $34,817; text also cites $7,377 average per attempt. 1.9% of open-question respondents reported backlash",
+    "limitations": "All figures are from the June 2025 version. NBER lists a November 2026 revision whose abstract reports one field experiment with over 2,000 job seekers and does not mention the coaching treatment; its text could not be opened. Self-reported outcomes; high earners; sample counts and average gains differ within the text; main sections read, not appendices",
+    "bias": "Data access from levels.fyi, which sells coaching; authors report no financial support from it",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H08",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-03",
+    "title": "The Role of the Ask Gap in Gender Pay Inequality",
+    "author": "Roussille",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2024-02-14",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjae004",
+    "method": "platform data and unanticipated interface change",
+    "population": "engineering candidates on Hired.com",
+    "sample": null,
+    "findings": "Adjusted ask gap 2.9%, final offer gap 1.4%. Prefilling the ask with the median closed the gaps, with no fewer bids or offers for women",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H05",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-04",
+    "title": "Knowing When to Ask: The Cost of Leaning In",
+    "author": "Exley; Niederle; Vesterlund",
+    "publisher": "Journal of Political Economy",
+    "published": "2019-05-24",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/704616",
+    "method": "laboratory experiment",
+    "population": "lab participants",
+    "sample": null,
+    "findings": "Increased negotiation was not helpful; people entered negotiations that paid and avoided those that did not",
+    "limitations": "Only the abstract was read; laboratory setting",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-05",
+    "title": "Job search and unemployment insurance: New evidence from time use data",
+    "author": "Krueger; Mueller",
+    "publisher": "Journal of Public Economics",
+    "published": "2009-12-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.jpubeco.2009.12.001",
+    "method": "time diaries and survey regressions",
+    "population": "unemployed U.S. workers",
+    "sample": null,
+    "findings": "41 minutes a day of search; 167 minutes among those searching that day. One extra weekly hour: +0.31 pp job finding (OLS), +1.83 pp (instrumented)",
+    "limitations": "Old data; instrument is number of search methods, which may not be valid; key sections read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-06",
+    "title": "A Contribution to the Empirics of Reservation Wages",
+    "author": "Krueger; Mueller",
+    "publisher": "American Economic Journal: Economic Policy",
+    "published": "2016-02-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/pol.20140211",
+    "method": "high-frequency longitudinal survey",
+    "population": "unemployed workers in New Jersey",
+    "sample": null,
+    "findings": "Compared with a calibrated model, reservation wages start too high and decline too slowly on average",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "J-07",
+    "title": "Job Search Behavior Among the Employed and Non-Employed",
+    "author": "Faberman; Mueller; Şahin; Topa",
+    "publisher": "Econometrica",
+    "published": "2022",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3982/ECTA18582",
+    "method": "representative survey and equilibrium model",
+    "population": "U.S. adults",
+    "sample": null,
+    "findings": "Employed are at least three times more effective in search than unemployed and receive better offers",
+    "limitations": "Only the abstract was read; groups differ in unobserved ways",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-08",
+    "title": "How Do People Find Jobs?",
+    "author": "Faberman; Mueller; Şahin; Schuh; Topa",
+    "publisher": "Federal Reserve Bank of New York, Liberty Street Economics",
+    "published": "2017-04-05",
+    "accessed": "2026-12-28",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2017/04/how-do-people-find-jobs/",
+    "method": "survey",
+    "population": "U.S. adults aged 18 to 64",
+    "sample": "about 2,300 employed, 165 unemployed, 430 out of labor force",
+    "findings": "Unemployed search 8.4 hours a week and send 8.1 applications a month; employed 1.2 and 1.2. Unemployed send 40% of applications, get about 16% of offers",
+    "limitations": "Small unemployed sample; descriptive",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-09",
+    "title": "Job search and employment success: A quantitative review and future research agenda",
+    "author": "van Hooft; Kammeyer-Mueller; Wanberg; Kanfer; Basbug",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2021-05-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/apl0000675",
+    "method": "meta-analysis",
+    "population": "job seekers",
+    "sample": "378 samples, N = 165,933",
+    "findings": "Search intensity correlates .23 with interviews, .14 with offers, .19 with employment status; it did not predict employment quality",
+    "limitations": "Only the abstract was read; mostly correlational",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-10",
+    "title": "Effectiveness of job search interventions: A meta-analytic review",
+    "author": "Liu; Huang; Wang",
+    "publisher": "Psychological Bulletin",
+    "published": "2014-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/a0035923",
+    "method": "meta-analysis of experimental and quasi-experimental studies",
+    "population": "job seekers",
+    "sample": "47 interventions",
+    "findings": "Odds of employment 2.67 times higher; effective only when skill development and motivation were both included",
+    "limitations": "Only the abstract was read; odds ratios are not probability ratios",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-11",
+    "title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
+    "author": "Card; Kluve; Weber",
+    "publisher": "NBER Working Paper 21431",
+    "published": "2015-07-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w21431",
+    "method": "meta-analysis",
+    "population": "participants in labor market programs",
+    "sample": "over 200 studies",
+    "findings": "Average impacts close to zero in the short run, more positive two to three years later",
+    "limitations": "Only the abstract was read; public programs, not personal marketing",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-12",
+    "title": "Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment",
+    "author": "Crépon; Duflo; Gurgand; Rathelot; Zamora",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2013-04-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjt001",
+    "method": "clustered randomized experiment",
+    "population": "young, educated job seekers in France",
+    "sample": "235 labor markets",
+    "findings": "Assistance raised stable employment after eight months, but gains were transitory and partly at the expense of untreated workers, especially in weak markets",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-13",
+    "title": "Duration Dependence and Labor Market Conditions: Evidence from a Field Experiment",
+    "author": "Kroft; Lange; Notowidigdo",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2013-06-07",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjt015",
+    "method": "resume audit experiment",
+    "population": "job postings in 100 U.S. cities",
+    "sample": null,
+    "findings": "Callbacks fall with unemployment length, mostly in the first eight months; stronger in tight markets",
+    "limitations": "Only the abstract was read; magnitude not recorded because secondary reports conflicted",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "J-14",
+    "title": "Determinants of Callbacks to Job Applications: An Audit Study",
+    "author": "Farber; Silverman; von Wachter",
+    "publisher": "American Economic Review",
+    "published": "2016-05-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.p20161010",
+    "method": "resume audit experiment",
+    "population": "college-educated women applying to administrative support jobs",
+    "sample": null,
+    "findings": "No relationship between callbacks and unemployment duration; age 50 or older and interim jobs reduced callbacks",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "J-15",
+    "title": "Do Employers Use Unemployment as a Sorting Criterion When Hiring?",
+    "author": "Eriksson; Rooth",
+    "publisher": "American Economic Review",
+    "published": "2014-03-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.104.3.1014",
+    "method": "resume audit experiment",
+    "population": "employers in Sweden",
+    "sample": null,
+    "findings": "Past long spells do not matter; current spells of nine months or more carry a penalty",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "J-16",
+    "title": "Recessions and the Costs of Job Loss",
+    "author": "Davis; von Wachter",
+    "publisher": "Brookings Papers on Economic Activity",
+    "published": "2011-09-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1353/eca.2011.0016",
+    "method": "administrative longitudinal records",
+    "population": "U.S. men displaced in mass layoffs, 1974 to 2008",
+    "sample": null,
+    "findings": "Present-value loss of 1.4 years of earnings when unemployment is below 6%, 2.8 years above 8%",
+    "limitations": "Only the abstract was read; men in mass layoffs only",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "J-17",
+    "title": "Effects of networking on career success: A longitudinal study",
+    "author": "Wolff; Moser",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2009-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/a0013350",
+    "method": "three-year longitudinal survey",
+    "population": "employees",
+    "sample": "N = 257 in a confirmatory analysis noted in the 2017 correction",
+    "findings": "Networking related to concurrent salary and to salary growth; no effect on growth of satisfaction",
+    "limitations": "Only the abstract was read; not randomized; effect size not retrieved",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-18",
+    "title": "The Old Boys' Club: Schmoozing and the Gender Gap",
+    "author": "Cullen; Perez-Truglia",
+    "publisher": "American Economic Review",
+    "published": "2023-06-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20210863",
+    "method": "natural experiment using manager rotation",
+    "population": "employees of a large financial institution",
+    "sample": null,
+    "findings": "More face-to-face interaction with managers raised promotion rates; could explain a third of the gender gap in promotions",
+    "limitations": "Only the abstract was read; one firm",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-19",
+    "title": "Paying More to Get Less: The Effects of External Hiring versus Internal Mobility",
+    "author": "Bidwell",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2011-09-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839211433562",
+    "method": "personnel records",
+    "population": "U.S. investment banking arm of a financial firm, 2003 to 2009",
+    "sample": null,
+    "findings": "External hires paid around 18% more than promoted workers, performed worse for two years and left more often",
+    "limitations": "Only the abstract was read; one firm",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "J-20",
+    "title": "Inefficient Hiring in Entry-Level Labor Markets",
+    "author": "Pallais",
+    "publisher": "American Economic Review",
+    "published": "2014-10-27",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.104.11.3565",
+    "method": "field experiment",
+    "population": "inexperienced workers in an online marketplace",
+    "sample": "952 randomly selected workers hired",
+    "findings": "Being hired and receiving detailed public evaluations both substantially improved later employment",
+    "limitations": "Only the abstract was read; online tasks, not salaried jobs",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-21",
+    "title": "Occupational Outlook Handbook: Software Developers, QA Analysts, and Testers",
+    "author": "U.S. Bureau of Labor Statistics",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "method": "official statistics",
+    "population": "U.S. software developers",
+    "sample": null,
+    "findings": "Median annual wage $135,980 in May 2025; 10th percentile $82,460; 90th $214,670",
+    "limitations": "Read through a page-reading tool; wages exclude most equity",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "J-22",
+    "title": "Table A-37. Unemployed people by occupation, industry, and duration of unemployment",
+    "author": "U.S. Bureau of Labor Statistics",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "published": "2026-12-04",
+    "accessed": "2026-12-28",
+    "url": "https://www.bls.gov/web/empsit/cpseea37.htm",
+    "method": "official statistics",
+    "population": "unemployed U.S. workers",
+    "sample": null,
+    "findings": "November 2026 median duration: 13.1 weeks management and professional, 38.3 weeks information industry",
+    "limitations": "In-progress spells; small industry samples; read through a page-reading tool",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "J-23",
+    "title": "SCE Labor Market Survey, November 2026",
+    "author": "Federal Reserve Bank of New York",
+    "publisher": "Federal Reserve Bank of New York",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.newyorkfed.org/microeconomics/sce/labor",
+    "method": "household survey",
+    "population": "U.S. household heads",
+    "sample": null,
+    "findings": "Average expected chance of at least one offer in four months 18.7%; reservation wage $90,016; 27.1% searched in past four weeks",
+    "limitations": "Expectations, not outcomes; summary page only",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "J-24",
+    "title": "2026 Recruiting Benchmarking Data Brief",
+    "author": "SHRM",
+    "publisher": "SHRM",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www.shrm.org/topics-tools/research/recruiting-benchmarking/full-data-brief",
+    "method": "member survey",
+    "population": "U.S. employers",
+    "sample": null,
+    "findings": "Median cost per hire $1,300 nonexecutive and $15,000 executive in 2026",
+    "limitations": "Member sample; internal time costs may be counted unevenly",
+    "bias": "membership association for HR",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "J-25",
+    "title": "Professional Services Maturity Index 2026 (summary of SPI Research benchmark)",
+    "author": "Rocketlane, summarizing SPI Research",
+    "publisher": "Rocketlane",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://rocketlane.com/blogs/professional-services-maturity-index-2026",
+    "method": "survey of firms, seen through a vendor summary",
+    "population": "professional services organizations worldwide",
+    "sample": "509 organizations (per search summary)",
+    "findings": "Billable utilization 66.4% in 2025; high performers 75.0% vs 64.9%. Bid win rate 56.5% vs 45.1%",
+    "limitations": "Firms, not solo practitioners; original report not read",
+    "bias": "summary by a vendor of utilization software",
+    "kind": "vendor",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "J-26",
+    "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+    "author": "Wiles; Munyikwa; Horton",
+    "publisher": "Management Science",
+    "published": "2025-04-18",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.04528",
+    "method": "field experiment",
+    "population": "new entrants in an online labor market",
+    "sample": "nearly half a million job seekers",
+    "findings": "Treated job seekers hired 8% more often, at 10% higher wages",
+    "limitations": "Only the abstract was read; nongenerative tool, online work",
+    "bias": "two authors funded by the platform studied",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H05",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-27",
+    "title": "Are referred candidates more likely to get hired?",
+    "author": "Ashby",
+    "publisher": "Ashby",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
+    "method": "vendor telemetry",
+    "population": "applications in Ashby customer accounts",
+    "sample": "38 million applications, 93K jobs, January 2021 to December 2024",
+    "findings": "Referred: 40% application to interview, 16% interview to offer. Internal: 42%, 32%. Referrals were 1% of applications. Inbound offer rate fell from 7 to 2 per 1,000",
+    "limitations": "Customer base not random; no controls. Inbound 3% and 6% and sourced 25% and 6% rates come from the alt text of the page's own charts",
+    "bias": "sells recruiting software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-28",
+    "title": "Do Informal Referrals Lead to Better Matches? Evidence from a Firm's Employee Referral System",
+    "author": "Brown; Setren; Topa",
+    "publisher": "Journal of Labor Economics (New York Fed staff report version read)",
+    "published": "2015-10-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/682338",
+    "method": "regression on personnel and applicant records",
+    "population": "applicants and employees of one large U.S. corporation",
+    "sample": "1,811 interviewees, of whom 428 received offers",
+    "findings": "Referred: 6% of applicants, 29% of hires. Versus job board applicants: +7.3 pp interview, +2.4 pp offer, +14.0 pp offer given interview. Initial wage advantage dissipates",
+    "limitations": "One firm; unobserved quality may differ; effects stronger at lower skill levels",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "J-29",
+    "title": "Job Search Trends Q1 2026 (with 2025 annual report)",
+    "author": "Huntr",
+    "publisher": "Huntr",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://huntr.co/research/job-search-trends-q1-2026",
+    "method": "user-logged telemetry and survey",
+    "population": "Huntr job tracker users, tech-heavy",
+    "sample": "39,184 tailored resumes in quarter; 593-respondent survey",
+    "findings": "Tailored 4.23% vs untailored 2.07% interview rate; 2025 annual report gave 1.6x. Interview rate 9.25% at 11 to 20 applications, 2.58% at 100 or more. 62% of 503 interviewees got the interview online",
+    "limitations": "Self-reported outcomes; users choose when to tailor; untailored group includes manual edits; definitions differ between reports",
+    "bias": "sells the resume tailoring tool being evaluated",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  }
+]
