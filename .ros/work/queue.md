@@ -4,24 +4,24 @@
 |---|---|---|---|---|
 | ROS-INSTALL-3-27-1 | ROS-INSTALL-3-27-1 | complete |  |  |
 | WI-0001 | Professional Marketing Engineering deep research campaign (parent) | active | pme,research,parent | high |
-| WI-0002 | PME stream A: Software developer marketing | active | pme,research,stream-a | high |
-| WI-0003 | PME stream B: Cross-profession research | active | pme,research,stream-b | high |
-| WI-0004 | PME stream C: Hiring and buyer psychology | active | pme,research,stream-c | high |
-| WI-0005 | PME stream D: Professional positioning | active | pme,research,stream-d | high |
-| WI-0006 | PME stream E: Evidence-based marketing | active | pme,research,stream-e | high |
-| WI-0007 | PME stream F: Professional websites and portfolios | active | pme,research,stream-f | medium |
-| WI-0008 | PME stream G: Professional relationships | active | pme,research,stream-g | high |
-| WI-0009 | PME stream H: Reputation and authority | active | pme,research,stream-h | medium |
-| WI-0010 | PME stream I: Professional sales pipelines | active | pme,research,stream-i | medium |
-| WI-0011 | PME stream J: Career economics | active | pme,research,stream-j | high |
-| WI-0012 | PME stream K: Competitive landscape | active | pme,research,stream-k | high |
-| WI-0013 | PME stream L: AI and automation | active | pme,research,stream-l | high |
-| WI-0014 | PME stream M: Professional evidence repository | active | pme,research,stream-m | high |
-| WI-0015 | PME stream N: Institutional opportunities | active | pme,research,stream-n | medium |
-| WI-0016 | PME stream O: Accessibility and inclusivity | active | pme,research,stream-o | high |
-| WI-0017 | PME stream P: Experimental validation | active | pme,research,stream-p | high |
-| WI-0018 | PME stream Q: Cross-disciplinary synthesis and final deliverables | active | pme,research,stream-q | high |
-| WI-0019 | PME stream R: Adversarial research and claim verification | active | pme,research,stream-r | high |
+| WI-0002 | PME stream A: Software developer marketing | complete | pme,research,stream-a | high |
+| WI-0003 | PME stream B: Cross-profession research | complete | pme,research,stream-b | high |
+| WI-0004 | PME stream C: Hiring and buyer psychology | complete | pme,research,stream-c | high |
+| WI-0005 | PME stream D: Professional positioning | complete | pme,research,stream-d | high |
+| WI-0006 | PME stream E: Evidence-based marketing | complete | pme,research,stream-e | high |
+| WI-0007 | PME stream F: Professional websites and portfolios | complete | pme,research,stream-f | medium |
+| WI-0008 | PME stream G: Professional relationships | complete | pme,research,stream-g | high |
+| WI-0009 | PME stream H: Reputation and authority | complete | pme,research,stream-h | medium |
+| WI-0010 | PME stream I: Professional sales pipelines | complete | pme,research,stream-i | medium |
+| WI-0011 | PME stream J: Career economics | complete | pme,research,stream-j | high |
+| WI-0012 | PME stream K: Competitive landscape | complete | pme,research,stream-k | high |
+| WI-0013 | PME stream L: AI and automation | complete | pme,research,stream-l | high |
+| WI-0014 | PME stream M: Professional evidence repository | complete | pme,research,stream-m | high |
+| WI-0015 | PME stream N: Institutional opportunities | complete | pme,research,stream-n | medium |
+| WI-0016 | PME stream O: Accessibility and inclusivity | complete | pme,research,stream-o | high |
+| WI-0017 | PME stream P: Experimental validation | complete | pme,research,stream-p | high |
+| WI-0018 | PME stream Q: Cross-disciplinary synthesis and final deliverables | complete | pme,research,stream-q | high |
+| WI-0019 | PME stream R: Adversarial research and claim verification | complete | pme,research,stream-r | high |
 | WI-0020 | Replicate the portfolio-challenge trial with software developers after 2023 | captured | pme,discovered,stream-a | high |
 | WI-0021 | Find or create post-2023 evidence on whether employers still trust GitHub and public code | ready | pme,discovered,stream-a | high |
 | WI-0022 | Obtain current developer channel-of-hire shares by career stage with denominators | ready | pme,discovered,stream-a | high |
@@ -67,13 +67,13 @@
 | WI-0062 | Read the 2026 I4R comment and author response on the years-instead-of-dates resume experiment | ready | pme,discovered,stream-O | medium |
 | WI-0063 | Find or design a test of non-public proof for developers who cannot publish proprietary work | captured | pme,discovered,stream-O | high |
 | WI-0064 | Test when software candidates should disclose a disability or request an accommodation | captured | pme,discovered,stream-O | medium |
-| WI-0065 | Replace the charter pilot success criterion with a feasibility-only gate and staged powered tests | ready | pme,discovered,stream-P | high |
+| WI-0065 | Replace the charter pilot success criterion with a feasibility-only gate and staged powered tests | complete | pme,discovered,stream-P | high |
 | WI-0066 | Obtain measured base rates and variance for developer interviews, offers and qualified conversations over 90 days | ready | pme,discovered,stream-P | high |
 | WI-0067 | Check congestion and displacement risk before any scaled marketing service claims net benefit | captured | pme,discovered,stream-P | medium |
 | WI-0068 | Measure real developer demand by paid take-up, not stated interest | captured | pme,discovered,stream-R | high |
 | WI-0069 | Rebuild the career economics model with discovery time per application | ready | pme,discovered,stream-R | high |
 | WI-0070 | Test whether career marketing advice increases self-blame when results do not improve | captured | pme,discovered,stream-R | medium |
-| WI-0071 | Count independent studies, not citations, in the PME source register | ready | pme,discovered,stream-R | medium |
+| WI-0071 | Count independent studies, not citations, in the PME source register | complete | pme,discovered,stream-R | medium |
 | WI-0072 | Appoint an accountable owner for the PME hypotheses and any future experiment | captured | pme,discovered,stream-Q | high |
 | WI-0073 | Get outside human review from a developer recruiter and a labor economist | captured | pme,discovered,stream-Q | high |
 | WI-0074 | Find or design a test of whether interview practice raises offers for developers | captured | pme,discovered,stream-Q | medium |

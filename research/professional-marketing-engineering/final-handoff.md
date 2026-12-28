@@ -15,7 +15,13 @@ Not done: any experiment, sale, interview or outside contact. None was authorize
 
 See the [index](praxis-index.md) for every item and its next action.
 
-@@STATES@@
+| State | Count | Meaning here |
+|---|---|---|
+| Complete | 21 | Parent, 18 streams, and two items found during the work |
+| Ready | 17 | Desk work anyone may start now |
+| Captured | 35 | Waits for an owner decision: people, outside contact, money or an appointment |
+| Abandoned | 2 | Duplicates |
+| **Total** | **75** | |
 
 | Group | Items |
 |---|---|

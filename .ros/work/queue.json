@@ -34,10 +34,10 @@
         "pme,research,stream-a"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:58:59.625Z",
-      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "updatedAt": "2026-12-28T19:25:31.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -57,10 +57,10 @@
         "pme,research,stream-b"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:58:59.983Z",
-      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "updatedAt": "2026-12-28T19:25:44.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -80,10 +80,10 @@
         "pme,research,stream-c"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:00.323Z",
-      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "updatedAt": "2026-12-28T19:25:47.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -103,10 +103,10 @@
         "pme,research,stream-d"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:00.676Z",
-      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "updatedAt": "2026-12-28T19:25:49.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -126,10 +126,10 @@
         "pme,research,stream-e"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:01.015Z",
-      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "updatedAt": "2026-12-28T19:25:51.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -149,10 +149,10 @@
         "pme,research,stream-f"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:01.337Z",
-      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "updatedAt": "2026-12-28T19:25:53.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -172,10 +172,10 @@
         "pme,research,stream-g"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:01.666Z",
-      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "updatedAt": "2026-12-28T19:25:56.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -195,10 +195,10 @@
         "pme,research,stream-h"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:02.009Z",
-      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "updatedAt": "2026-12-28T19:25:58.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -218,10 +218,10 @@
         "pme,research,stream-i"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:02.344Z",
-      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "updatedAt": "2026-12-28T19:26:00.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -241,10 +241,10 @@
         "pme,research,stream-j"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:02.675Z",
-      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "updatedAt": "2026-12-28T19:26:03.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -264,10 +264,10 @@
         "pme,research,stream-k"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:03.010Z",
-      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "updatedAt": "2026-12-28T19:26:05.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -287,10 +287,10 @@
         "pme,research,stream-l"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:03.340Z",
-      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "updatedAt": "2026-12-28T19:26:07.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -310,10 +310,10 @@
         "pme,research,stream-m"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:03.636Z",
-      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "updatedAt": "2026-12-28T19:26:10.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -333,10 +333,10 @@
         "pme,research,stream-n"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:03.950Z",
-      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "updatedAt": "2026-12-28T19:26:12.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -356,10 +356,10 @@
         "pme,research,stream-o"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:04.275Z",
-      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "updatedAt": "2026-12-28T19:26:14.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -379,10 +379,10 @@
         "pme,research,stream-p"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:04.601Z",
-      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "updatedAt": "2026-12-28T19:26:17.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -402,10 +402,10 @@
         "pme,research,stream-q"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:04.948Z",
-      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "updatedAt": "2026-12-28T19:26:26.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -425,10 +425,10 @@
         "pme,research,stream-r"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T18:59:05.291Z",
-      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "updatedAt": "2026-12-28T19:26:19.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1485,10 +1485,10 @@
         "pme,discovered,stream-P"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:22.636Z",
-      "updatedAt": "2026-12-28T19:23:42.000Z",
+      "updatedAt": "2026-12-28T19:26:21.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1623,10 +1623,10 @@
         "pme,discovered,stream-R"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:17:44.043Z",
-      "updatedAt": "2026-12-28T19:23:42.000Z",
+      "updatedAt": "2026-12-28T19:26:24.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
