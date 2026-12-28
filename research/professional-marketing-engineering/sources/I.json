@@ -1,0 +1,624 @@
+[
+  {
+    "key": "I-01",
+    "title": "Are referred candidates more likely to get hired?",
+    "author": "Ashby",
+    "publisher": "Ashby",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
+    "method": "vendor telemetry",
+    "population": "applications in Ashby customer accounts",
+    "sample": "38 million applications, 93K jobs, January 2021 to December 2024",
+    "findings": "Referred: 40% application to interview, 16% interview to offer. Internal: 42%, 32%. Referrals were 1% of applications. Inbound offer rate fell from 7 to 2 per 1,000",
+    "limitations": "Customer base not random; no controls. Inbound 3% and 6% and sourced 25% and 6% rates seen only in a search summary of the chart",
+    "bias": "sells recruiting software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-02",
+    "title": "Recruiting Operations Benchmarks: 2026 Talent Trends Report",
+    "author": "Ashby",
+    "publisher": "Ashby",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends",
+    "method": "vendor telemetry",
+    "population": "applications in Ashby customer accounts",
+    "sample": "54 million applications, 93K jobs, January 2021 to March 2026",
+    "findings": "52% of referred candidates pass initial screens vs 35% overall; offer stage conversion 81%; same-function referrers do better",
+    "limitations": "No controls; customer base not random",
+    "bias": "sells recruiting software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-03",
+    "title": "Candidate Sourcing Talent Trends",
+    "author": "Ashby",
+    "publisher": "Ashby",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.ashbyhq.com/talent-trends-report/reports/candidate-sourcing",
+    "method": "vendor telemetry",
+    "population": "recruiter email campaigns to candidates",
+    "sample": "500K email sequences, January 2022 to January 2024",
+    "findings": "19.6% average campaign reply rate; plateau near 23% after three emails",
+    "limitations": "Employer-to-candidate outreach, not candidate-to-employer",
+    "bias": "sells sourcing software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-04",
+    "title": "Recruiting Benchmarks 2026",
+    "author": "SmartRecruiters",
+    "publisher": "SmartRecruiters",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://ta.smartrecruiters.com/rs/664-NIC-529/images/Recruiting-Benchmarks%202025-2026.pdf",
+    "method": "vendor telemetry",
+    "population": "applications in 95 countries",
+    "sample": "89 million applications, 1.5 million jobs, September 2023 to August 2024",
+    "findings": "73 applicants, 3 interviewed, 1 offer per role; technology offer rate 0.66%; 7% of hires from referrals",
+    "limitations": "Offers may be made outside the system",
+    "bias": "sells recruiting software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-05",
+    "title": "2026 Recruiting Benchmarks Report (summary page)",
+    "author": "Gem",
+    "publisher": "Gem",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www-static.gem.com/resource/recruiting-benchmarks",
+    "method": "vendor telemetry",
+    "population": "applications in Gem customer accounts",
+    "sample": "165 million applications, 1.2 million hires",
+    "findings": "0.5% of applicants hired; offer acceptance 82%",
+    "limitations": "Summary page only; full report behind a form, not read",
+    "bias": "sells recruiting software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-06",
+    "title": "Job Search Trends Q3 2026",
+    "author": "Huntr",
+    "publisher": "Huntr",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://huntr.co/research/job-search-trends-q3-2026",
+    "method": "user-logged telemetry with some same-person comparisons, and survey",
+    "population": "Huntr job tracker users",
+    "sample": "329 survey respondents; 175,416 LinkedIn applications; 350 job seekers in former-employer comparison",
+    "findings": "Interview rate 2.4% above 100 applications vs 8.0% at 11 to 20; at least one interview 72.0% vs 47.8%. Former employer 17.6% vs 8.6%. LinkedIn 3.6%, Google job search 9.9%. 58% of interviewees got the last interview online",
+    "limitations": "Self-reported outcomes; not a random sample",
+    "bias": "sells job search tools",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-07",
+    "title": "Job Search Trends Q1 2026 (with 2025 annual report)",
+    "author": "Huntr",
+    "publisher": "Huntr",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://huntr.co/research/job-search-trends-q1-2026",
+    "method": "user-logged telemetry and survey",
+    "population": "Huntr job tracker users, tech-heavy",
+    "sample": "39,184 tailored resumes in quarter; 593-respondent survey",
+    "findings": "Tailored 4.23% vs untailored 2.07% interview rate; 2025 annual report gave 1.6x. Interview rate 9.25% at 11 to 20 applications, 2.58% at 100 or more. 62% of 503 interviewees got the interview online",
+    "limitations": "Self-reported outcomes; users choose when to tailor; untailored group includes manual edits; definitions differ between reports",
+    "bias": "sells the resume tailoring tool being evaluated",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-08",
+    "title": "Do Informal Referrals Lead to Better Matches? Evidence from a Firm's Employee Referral System",
+    "author": "Brown; Setren; Topa",
+    "publisher": "Journal of Labor Economics (New York Fed staff report version read)",
+    "published": "2015-10-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/682338",
+    "method": "regression on personnel and applicant records",
+    "population": "applicants and employees of one large U.S. corporation",
+    "sample": "1,811 interviewees, of whom 428 received offers",
+    "findings": "Referred: 6% of applicants, 29% of hires. Versus job board applicants: +7.3 pp interview, +2.4 pp offer, +14.0 pp offer given interview. Initial wage advantage dissipates",
+    "limitations": "One firm; unobserved quality may differ; effects stronger at lower skill levels",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-09",
+    "title": "The Value of Hiring through Employee Referrals",
+    "author": "Burks; Cowgill; Hoffman; Housman",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2015-02-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjv010",
+    "method": "personnel records",
+    "population": "nine large firms in call centers, trucking and high-tech",
+    "sample": "nine firms",
+    "findings": "Referred applicants more likely to be hired and to accept; similar productivity on most measures; less likely to quit; slightly higher wages",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-10",
+    "title": "Why the Referential Treatment? Evidence from Field Experiments on Referrals",
+    "author": "Pallais; Sands",
+    "publisher": "Journal of Political Economy",
+    "published": "2016-10-31",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/688850",
+    "method": "three field experiments",
+    "population": "workers in an online labor market",
+    "sample": null,
+    "findings": "Referrals carry positive information about performance and persistence beyond observable traits",
+    "limitations": "Only the abstract was read; online work",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-11",
+    "title": "Revisiting meta-analytic estimates of validity in personnel selection",
+    "author": "Sackett; Zhang; Berry; Lievens",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2022-11-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/apl0000994",
+    "method": "reanalysis of meta-analyses",
+    "population": "personnel selection studies",
+    "sample": null,
+    "findings": "Structured interviews emerged as the top-ranked procedure; validity estimates fell by .10 to .20",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "I-12",
+    "title": "Interviewee coaching, preparation strategies, and response strategies in relation to performance in situational employment interviews",
+    "author": "Maurer; Solamon; Andrews; Troxtel",
+    "publisher": "Journal of Applied Psychology",
+    "published": "2001-08-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/0021-9010.86.4.709",
+    "method": "observational field study",
+    "population": "police and fire promotion candidates",
+    "sample": "213 candidates",
+    "findings": "Voluntary coaching and preparation related to interview performance, linked to better organized answers",
+    "limitations": "Only the abstract was read; voluntary attendance, so selection is possible",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-13",
+    "title": "Relationship of coaching with performance in situational employment interviews",
+    "author": "Maurer; Solamon; Troxtel",
+    "publisher": "Journal of Applied Psychology",
+    "published": "1998-02-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/0021-9010.83.1.128",
+    "method": "observational field study",
+    "population": "police and fire promotion candidates",
+    "sample": null,
+    "findings": "Coaching attendance related to performance in 3 of 4 jobs, with controls",
+    "limitations": "Only the abstract was read; voluntary attendance",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-15",
+    "title": "The relation between deceptive impression management and employment interview ratings: A meta-analysis",
+    "author": "Ho; Powell; Stanley",
+    "publisher": "Canadian Journal of Behavioural Science",
+    "published": "2021-04-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1037/cbs0000223",
+    "method": "meta-analysis",
+    "population": "interviewees",
+    "sample": null,
+    "findings": "Deceptive impression management was effectively unrelated to interview ratings on average",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-16",
+    "title": "Making Talk Cheap: Generative AI and Labor Market Signaling",
+    "author": "Galdin; Silbert",
+    "publisher": "arXiv 2511.08785",
+    "published": "2025-11-11",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2511.08785",
+    "method": "platform data and structural model",
+    "population": "applications on Freelancer.com",
+    "sample": null,
+    "findings": "Before LLMs employers paid for customized applications, but not after. Top signal applications had nearly four times average hiring rates. In a simulation with no signaling, top-quintile workers are hired 19% less often",
+    "limitations": "Working paper; simulation assumes signals become useless; key sections read",
+    "bias": "data from the platform studied",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-17",
+    "title": "2026 RFP Response Trends and Benchmarks Report",
+    "author": "Loopio",
+    "publisher": "Loopio",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://loopio.com/trends-report/",
+    "method": "vendor survey",
+    "population": "people who respond to requests for proposals",
+    "sample": "1,533 professionals",
+    "findings": "Win rate 39%, down from 45%; advancement 46%, down from 54%",
+    "limitations": "Self-reported; respondent mix changed; firms with response teams",
+    "bias": "sells proposal software",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-18",
+    "title": "Average Sales Win Rates: How Do You Compare?",
+    "author": "RAIN Group",
+    "publisher": "RAIN Group",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.rainsalestraining.com/blog/average-sales-win-rates-how-do-you-compare",
+    "method": "vendor survey",
+    "population": "sellers and executives in firms with 10 or more sellers",
+    "sample": "472 respondents",
+    "findings": "Average win rate 47% of proposed or quoted opportunities",
+    "limitations": "Self-reported; late-stage denominator; date not shown",
+    "bias": "sells sales training",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "I-19",
+    "title": "Professional Services Maturity Index 2026 (summary of SPI Research benchmark)",
+    "author": "Rocketlane, summarizing SPI Research",
+    "publisher": "Rocketlane",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://rocketlane.com/blogs/professional-services-maturity-index-2026",
+    "method": "survey of firms, seen through a vendor summary",
+    "population": "professional services organizations worldwide",
+    "sample": "509 organizations (per search summary)",
+    "findings": "Billable utilization 66.4% in 2025; high performers 75.0% vs 64.9%. Bid win rate 56.5% vs 45.1%",
+    "limitations": "Firms, not solo practitioners; original report not read",
+    "bias": "summary by a vendor of utilization software",
+    "kind": "vendor",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-20",
+    "title": "Pushing the Envelope: The Effects of Salary Negotiations",
+    "author": "Cullen; Pakzad-Hurson; Perez-Truglia",
+    "publisher": "NBER Working Paper 33903",
+    "published": "2025-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.3386/w33903",
+    "method": "two pre-registered field experiments plus surveys",
+    "population": "U.S. tech job seekers recruited through levels.fyi",
+    "sample": "over 3,100 job seekers in experiments per abstract; text cites 3,858 in Wave 1 and 1,586 in Wave 2",
+    "findings": "Encouragement raised attempts 53.7% to 61.0% (p=0.008) and pay gains 30.3% to 36.8% (p=0.012). Coaching discount: +0.9 pp attempts, not significant. Controls: 47.6% attempted, 48.2% of those improved, mean improvement 13.9% or $34,817; text also cites $7,377 average per attempt. 1.9% of open-question respondents reported backlash",
+    "limitations": "Self-reported outcomes; high earners; sample counts and average gains differ within the text; main sections read, not appendices",
+    "bias": "Data access from levels.fyi, which sells coaching; authors report no financial support from it",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H08",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-21",
+    "title": "Bargaining and Inequality in the Labor Market",
+    "author": "Caldwell; Haegele; Heining",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2025-10-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjaf049",
+    "method": "surveys linked to administrative data",
+    "population": "German firms and workers",
+    "sample": "772 firms, nearly 10,000 workers",
+    "findings": "Most firms will bargain individually; most workers state salary expectations before an offer; most outside offers are rejected",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "I-22",
+    "title": "The Old Boys' Club: Schmoozing and the Gender Gap",
+    "author": "Cullen; Perez-Truglia",
+    "publisher": "American Economic Review",
+    "published": "2023-06-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20210863",
+    "method": "natural experiment using manager rotation",
+    "population": "employees of a large financial institution",
+    "sample": null,
+    "findings": "More face-to-face interaction with managers raised promotion rates; could explain a third of the gender gap in promotions",
+    "limitations": "Only the abstract was read; one firm",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-23",
+    "title": "\"Potential\" and the Gender Promotion Gap",
+    "author": "Benson; Li; Shue",
+    "publisher": "American Economic Review",
+    "published": "2026-01-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20220831",
+    "method": "personnel records",
+    "population": "management-track employees at a retail chain",
+    "sample": "29,809 employees",
+    "findings": "Women got lower potential ratings despite higher performance ratings; about half of the promotion gap",
+    "limitations": "Only the abstract was read; one firm",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-24",
+    "title": "How Do Employers Use Compensation History? Evidence from a Field Experiment",
+    "author": "Barach; Horton",
+    "publisher": "Journal of Labor Economics",
+    "published": "2020-04-03",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/709277",
+    "method": "field experiment",
+    "population": "employers in an online labor market",
+    "sample": null,
+    "findings": "When pay history was hidden, employers evaluated more applicants, and hired workers who bargained got better terms",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "I-25",
+    "title": "Providing Advice to Jobseekers at Low Cost: An Experimental Study on Online Advice",
+    "author": "Belot; Kircher; Muller",
+    "publisher": "Review of Economic Studies",
+    "published": "2018-10-05",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/restud/rdy059",
+    "method": "randomized experiment",
+    "population": "job seekers attending weekly sessions",
+    "sample": null,
+    "findings": "Suggesting related occupations broadened search and raised interviews, especially for narrow searchers unemployed a few months",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "contradicts"
+      },
+      {
+        "id": "PME-H07",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "I-26",
+    "title": "Post-interview thank-you poll",
+    "author": "TopResume",
+    "publisher": "TopResume",
+    "published": "2017-11-14",
+    "accessed": "2026-12-28",
+    "url": "https://topresume.com/career-advice/press-2017-11-14",
+    "method": "vendor opinion poll",
+    "population": "recruiters and hiring managers",
+    "sample": "358 respondents",
+    "findings": "68% said a thank-you note affects decisions",
+    "limitations": "Stated opinion, not observed decisions; seen only in a search result",
+    "bias": "sells resume services",
+    "kind": "vendor",
+    "verification": "search-snippet",
+    "confidence": "low",
+    "hypotheses": []
+  },
+  {
+    "key": "I-27",
+    "title": "Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment",
+    "author": "Crépon; Duflo; Gurgand; Rathelot; Zamora",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2013-04-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjt001",
+    "method": "clustered randomized experiment",
+    "population": "young, educated job seekers in France",
+    "sample": "235 labor markets",
+    "findings": "Assistance raised stable employment after eight months, but gains were transitory and partly at the expense of untreated workers, especially in weak markets",
+    "limitations": "Only the abstract was read",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "I-28",
+    "title": "Inefficient Hiring in Entry-Level Labor Markets",
+    "author": "Pallais",
+    "publisher": "American Economic Review",
+    "published": "2014-10-27",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.104.11.3565",
+    "method": "field experiment",
+    "population": "inexperienced workers in an online marketplace",
+    "sample": "952 randomly selected workers hired",
+    "findings": "Being hired and receiving detailed public evaluations both substantially improved later employment",
+    "limitations": "Only the abstract was read; online tasks, not salaried jobs",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  }
+]

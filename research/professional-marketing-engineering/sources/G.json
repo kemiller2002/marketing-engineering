@@ -1,0 +1,926 @@
+[
+  {
+    "key": "G-01",
+    "title": "A causal test of the strength of weak ties",
+    "author": "Karthik Rajkumar; Guillaume Saint-Jacques; Iavor Bojinov; Erik Brynjolfsson; Sinan Aral",
+    "publisher": "Science",
+    "published": "2022-09-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1126/science.abl4476",
+    "method": "randomized platform experiments, analyzed retrospectively",
+    "population": "LinkedIn members worldwide",
+    "sample": "over 20 million members; about 2 billion new ties; 600,000 new jobs",
+    "findings": "Moderately weak ties (by mutual connections) and the weakest ties (by interaction intensity) raised job mobility most. Weak ties helped more in digital industries, strong ties in less digital ones. Observational analysis of the same data had favored strong ties.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Treatment changed connection recommendations, not outreach. Outcomes are transitions seen on LinkedIn. Results generalize to people who act on recommendations.",
+    "bias": "one platform; the experiments were run by LinkedIn on its own product",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-02",
+    "title": "Social Networks and Labor Markets: How Strong Ties Relate to Job Finding on Facebook's Social Network",
+    "author": "Laura Gee; Jason Jones; Moira Burke",
+    "publisher": "Journal of Labor Economics",
+    "published": "2016-02-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/686225",
+    "method": "observational platform data",
+    "population": "Facebook users",
+    "sample": "6 million users",
+    "findings": "Most people are helped through one of their many weak ties, but a single stronger tie is significantly more valuable at the margin.",
+    "limitations": "Only the abstract was read. Job help is a proxy: later working with a pre-existing friend.",
+    "bias": "platform data; not randomized",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-03",
+    "title": "The paradox of weak ties in 55 countries",
+    "author": "Laura Gee; Jason Jones; Christopher Fariss; Moira Burke; James Fowler",
+    "publisher": "Journal of Economic Behavior & Organization",
+    "published": "2016-12-10",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.jebo.2016.12.004",
+    "method": "observational platform data",
+    "population": "Facebook users in 55 countries",
+    "sample": "almost 17 million social ties",
+    "findings": "In every country the chance of joining a friend's workplace rises with tie strength. Weak ties produce more jobs in total because there are more of them.",
+    "limitations": "Only the abstract was read. Same proxy outcome as G-02.",
+    "bias": "platform data; not randomized",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-04",
+    "title": "Bringing Strong Ties Back In: Indirect Ties, Network Bridges, and Job Searches in China",
+    "author": "Yanjie Bian",
+    "publisher": "American Sociological Review",
+    "published": "1997-06-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.2307/2657311",
+    "method": "survey",
+    "population": "workers in Tianjin, 1988",
+    "sample": null,
+    "findings": "Under state job assignment, jobs came through strong ties more often than weak ties, because the contact supplied influence, not information.",
+    "limitations": "Only the abstract was read. Specific to an assigned-job system.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-05",
+    "title": "The Value of Hiring through Employee Referrals",
+    "author": "Stephen Burks; Bo Cowgill; Mitchell Hoffman; Michael Housman",
+    "publisher": "Quarterly Journal of Economics (IZA Discussion Paper 7382 read)",
+    "published": "2015-02-08",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjv010",
+    "method": "observational personnel records",
+    "population": "nine large firms: call centers, trucking and one high-tech firm",
+    "sample": "1,175,016 high-tech applicants in the hiring table",
+    "findings": "High-tech: 0.28 percent of non-referred applicants were hired; referral adds 1.30 to 1.37 percentage points. Referred workers had similar productivity on most measures, about 24 percent more patents in one model, and were 10 to 30 percent less likely to quit.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Hiring gap can reflect who gets referred, not only the referral. Numbers come from the working paper and may differ in the journal.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-06",
+    "title": "Do Informal Referrals Lead to Better Matches? Evidence from a Firm's Employee Referral System",
+    "author": "Meta Brown; Elizabeth Setren; Giorgio Topa",
+    "publisher": "Journal of Labor Economics (IZA Discussion Paper 8175 read)",
+    "published": "2015-10-28",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/682338",
+    "method": "observational personnel records",
+    "population": "one large US corporation",
+    "sample": "62,127 applications",
+    "findings": "Referred people were 6.1 percent of applicants and 29.1 percent of hires. Versus job-board applicants: 7.3 points more likely to be interviewed, 2.4 points more likely to get an offer. Starting pay was 2.1 percent higher; the gap closed after about three years. Referral pay effect was negative for executives (-4.5 percent).",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. One firm; selection into referral; working paper version.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-07",
+    "title": "Why the Referential Treatment? Evidence from Field Experiments on Referrals",
+    "author": "Amanda Pallais; Emily Glassberg Sands",
+    "publisher": "Journal of Political Economy",
+    "published": "2016-10-31",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/688850",
+    "method": "three field experiments",
+    "population": "online freelance workers",
+    "sample": null,
+    "findings": "Referrals carry real information about performance and persistence that a resume lacks. J-PAL's summary: referred workers about 11 points more likely to submit work and do it on time, 20 points more likely to continue. No sign that they work harder to protect the referrer.",
+    "limitations": "Only the abstract was read. Figures come from the J-PAL evaluation summary (povertyactionlab.org/evaluation/effect-referrals-online-labor-market). Routine online tasks.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-08",
+    "title": "What Do Employee Referral Programs Do? Measuring the Direct and Overall Effects of a Management Practice",
+    "author": "Guido Friebel; Matthias Heinz; Mitchell Hoffman; Nick Zubanov",
+    "publisher": "Journal of Political Economy",
+    "published": "2022-07-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/721735",
+    "method": "cluster randomized field experiment",
+    "population": "grocery chain stores in Europe",
+    "sample": null,
+    "findings": "Programs cut attrition by about 15 percent, mostly through non-referred staff staying longer. Without a bonus almost no referrals came; at the largest bonus (up to 40 percent of monthly pay) only 5 percent of hires were referred. Bigger bonuses lowered referral quality.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Low-wage jobs that workers saw as unattractive, so willingness to refer may differ in software.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-09",
+    "title": "Coworkers, Networks, and Job-Search Outcomes among Displaced Workers",
+    "author": "Perihan Saygin; Andrea Weber; Michele Weynandt",
+    "publisher": "ILR Review",
+    "published": "2019-10-10",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0019793919881988",
+    "method": "quasi-experimental, administrative records",
+    "population": "workers displaced by firm closures in Austria",
+    "sample": null,
+    "findings": "A firm is twice as likely to hire a displaced worker linked to a current employee than one from the same closing firm without a link. Contacts in expanding firms help most. Working paper: 21 percent found a job in a connected firm.",
+    "limitations": "Only the abstract was read. The 21 percent figure is from the RePEc abstract of IZA DP 8174. Links are inferred from shared employment.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-10",
+    "title": "Coworker networks and the labor market outcomes of displaced workers: Evidence from Portugal",
+    "author": "Jose Garcia-Louzao; Marta Silva",
+    "publisher": "Industrial Relations",
+    "published": "2023-10-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1111/irel.12348",
+    "method": "observational, administrative records within closing events",
+    "population": "displaced workers in Portugal",
+    "sample": null,
+    "findings": "Workers with a direct former-coworker link were three times more likely to be hired than others displaced from the same event, with higher entry wages.",
+    "limitations": "Only the abstract was read. The authors describe an association.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-11",
+    "title": "Coworker networks in the labour market",
+    "author": "Albrecht Glitz",
+    "publisher": "Labour Economics (IZA Discussion Paper 7392 read)",
+    "published": "2017-01-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.labeco.2016.12.006",
+    "method": "natural experiment using mass layoffs at former coworkers' firms",
+    "population": "men displaced by establishment closures in Germany, 1980 to 2001",
+    "sample": null,
+    "findings": "A 10 point rise in the employment rate of former coworkers raised re-employment one year on by 7.5 points. No significant wage effect.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Men only, older period; working paper version.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-12",
+    "title": "Peers and Careers: Labour Market Effects of Alumni Networks (chapter 1 of PhD dissertation)",
+    "author": "Andrei Gorshkov, with Alexander Fischer, Trondur Sandoy and Jeanette Walldorf",
+    "publisher": "Aarhus University",
+    "published": "2020-12-07",
+    "accessed": "2026-12-28",
+    "url": "https://pure.au.dk/ws/files/428959371/Andrei_Gorshkov_PhD_dissertation.pdf",
+    "method": "natural experiment, random assignment to tutorial groups",
+    "population": "business economics students, Copenhagen Business School, 1986 to 2006",
+    "sample": null,
+    "findings": "Randomly assigned group peers were more than 40 percent more likely than cohort peers to share a workplace in the first ten years. The effect faded over time and was strongest for students from the wealthiest families.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Baseline probability is tiny. Shows shared workplaces, not better jobs for all.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-13",
+    "title": "Dormant Ties: The Value of Reconnecting",
+    "author": "Daniel Levin; Jorge Walter; J. Keith Murnighan",
+    "publisher": "Organization Science",
+    "published": "2010-10-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/orsc.1100.0576",
+    "method": "prompted reconnection with comparison to current ties",
+    "population": "Executive MBA students",
+    "sample": null,
+    "findings": "Advice from reconnected contacts compared favorably with advice from current contacts. Formerly strong ties offered novelty and trust together.",
+    "limitations": "Only the abstract was read. Outcome is self-rated advice on a work project, not jobs. Executives, not randomized to a no-contact control.",
+    "bias": "self-report",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-14",
+    "title": "People are surprisingly hesitant to reach out to old friends",
+    "author": "Lara Aknin; Gillian Sandstrom",
+    "publisher": "Communications Psychology",
+    "published": "2024-04-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1038/s44271-024-00075-8",
+    "method": "surveys and experiments",
+    "population": "adults with a lapsed friendship",
+    "sample": "seven studies, N from 194 to 604",
+    "findings": "Under a third sent a message even with wish, contact details and time. A short warm-up exercise raised the number reaching out by two-thirds.",
+    "limitations": "Only the abstract was read. Friendship, not work contacts.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-15",
+    "title": "Can job seekers achieve more through networking? The role of networking intensity, self-efficacy, and proximal benefits",
+    "author": "Connie Wanberg; Edwin van Hooft; Songqi Liu; Borbala Csillag",
+    "publisher": "Personnel Psychology",
+    "published": "2020-01-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1111/peps.12380",
+    "method": "randomized field experiment",
+    "population": "unemployed job seekers, Minnesota",
+    "sample": "491",
+    "findings": "Raised networking intensity (d = .32), self-efficacy (d = .49) and near-term benefits (d = .40). Did not raise the likelihood of re-employment (odds ratio 1.12, not significant). Better job quality only through an indirect path via self-efficacy. Less extraverted people gained more.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Low local unemployment (3.8 percent). Analysis limited to those who completed the program. The indirect effect is weaker evidence than a direct one.",
+    "bias": "authors evaluate their own program",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-16",
+    "title": "LinkedIn(to) Job Opportunities: Experimental Evidence from Job Readiness Training",
+    "author": "Laurel Wheeler; Robert Garlick; Eric Johnson; Patrick Shaw; Marissa Gargano",
+    "publisher": "American Economic Journal: Applied Economics (author manuscript read)",
+    "published": "2022-03-30",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/app.20200025",
+    "method": "cluster randomized trial",
+    "population": "young disadvantaged job seekers in South Africa",
+    "sample": "1,638 people in 30 cohorts",
+    "findings": "About four contact hours of LinkedIn training raised end-of-program employment by 7 points (10 percent), lasting at least 12 months. Authors credit mainly information about employers and call the evidence on referrals mixed.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Entry-level job seekers, far from experienced developers.",
+    "bias": "LinkedIn staff assisted; funded by RTI and the National Science Foundation",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-17",
+    "title": "Interventions for Improving Professional Networking for Women: Experimental Evidence from the IT Sector",
+    "author": "Sofia Bapna; Russell Funk",
+    "publisher": "MIS Quarterly",
+    "published": "2021-06-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.25300/misq/2021/15620",
+    "method": "randomized field experiment",
+    "population": "attendees at an IT conference",
+    "sample": null,
+    "findings": "Women met 42 percent fewer new contacts than men and added 25 percent fewer LinkedIn connections. Help finding relevant people raised women's new contacts by 57 percent and their odds of changing jobs by a factor of 1.6. Men's outcomes did not improve.",
+    "limitations": "Only the abstract was read. One conference; sample size not seen.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-18",
+    "title": "The Contaminating Effects of Building Instrumental Ties: How Networking Can Make Us Feel Dirty",
+    "author": "Tiziana Casciaro; Francesca Gino; Maryam Kouchaki",
+    "publisher": "Administrative Science Quarterly",
+    "published": "2014-10-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0001839214554990",
+    "method": "lab experiments and a law-firm survey",
+    "population": "several, including lawyers at one firm",
+    "sample": "four studies",
+    "findings": "Instrumental networking made people feel morally unclean. Lawyers who felt this networked less and performed worse; people with more power felt it less.",
+    "limitations": "Only the abstract was read. The performance link is a correlation. See G-19 for the later correction.",
+    "bias": "one author's other work has been retracted after a data investigation",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-19",
+    "title": "Corrigendum to G-18, with the Many Co-Authors project entry",
+    "author": "Administrative Science Quarterly; Many Co-Authors",
+    "publisher": "SAGE; manycoauthors.org",
+    "published": "2024-04-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/00018392241243394",
+    "method": "journal data review",
+    "population": "data behind studies 1 to 4 of G-18",
+    "sample": null,
+    "findings": "Study 1 data were not available to the review. Studies 2 to 4 were reproduced with corrections; after a coding fix the study 4 interaction was marginal (p = .072).",
+    "limitations": "Read through the Many Co-Authors entry (manycoauthors.org/gino/72). The notice itself was blocked; its existence was confirmed in Crossref.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-20",
+    "title": "Does mentoring matter? A multidisciplinary meta-analysis comparing mentored and non-mentored individuals",
+    "author": "Lillian Eby; Tammy Allen; Sarah Evans; Thomas Ng; David DuBois",
+    "publisher": "Journal of Vocational Behavior",
+    "published": "2007-04-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.jvb.2007.04.005",
+    "method": "meta-analysis, mostly correlational studies",
+    "population": "youth, academic and workplace mentoring",
+    "sample": "workplace: 4 to 24 studies per outcome",
+    "findings": "Workplace mentoring correlates .16 with satisfaction and attachment and only .06 with performance.",
+    "limitations": "Tables were read through an automated page extraction. The authors warn that self-selection may explain the links.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-21",
+    "title": "Can Mentoring Help Female Assistant Professors in Economics? An Evaluation by Randomized Trial",
+    "author": "Donna Ginther; Janet Currie; Francine Blau; Rachel Croson",
+    "publisher": "AEA Papers and Proceedings",
+    "published": "2020-05-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/pandp.20201121",
+    "method": "randomized controlled trial",
+    "population": "women assistant professors of economics",
+    "sample": null,
+    "findings": "A mentoring workshop made women more likely to stay in academia and to hold tenure at a top 30 or 50 institution.",
+    "limitations": "Only the abstract was read. Effect sizes were not retrieved.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-22",
+    "title": "Should Human Capital Development Programs be Mandatory or Voluntary? Evidence from a Field Experiment on Mentorship",
+    "author": "Jason Sandvik; Richard Saouma; Nathan Seegert; Christopher Stanton",
+    "publisher": "Management Science",
+    "published": "2025-09-15",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2024.07524",
+    "method": "field experiment",
+    "population": "sales call center staff",
+    "sample": null,
+    "findings": "Mandatory mentoring raised productivity; the voluntary version did not. The least productive staff would have gained most and opted out.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-23",
+    "title": "Effective and Scalable Programs to Facilitate Labor Market Transitions for Women in Technology",
+    "author": "Susan Athey; Emil Palikot",
+    "publisher": "arXiv",
+    "published": "2026-01-19",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2211.09968",
+    "method": "two randomized experiments",
+    "population": "women in Poland seeking technology jobs",
+    "sample": null,
+    "findings": "Among oversubscribed applicants admitted at random, technology employment at twelve months rose 15 points with network-focused mentoring and 11 points with structured work samples.",
+    "limitations": "Only the abstract was read. Same study as A-01, which holds sample sizes. Date is that of the version recorded there. Mentoring was a structured program, not informal advice.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-24",
+    "title": "Does Sponsorship Promote Equity in Career Advancement in Academic Medicine? A Scoping Review",
+    "author": "Rachel Schwartz; Mia Williams; Mitchell Feldman",
+    "publisher": "Journal of General Internal Medicine",
+    "published": "2023-12-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1007/s11606-023-08542-4",
+    "method": "scoping review",
+    "population": "academic medicine",
+    "sample": "16 studies, only four quantitative",
+    "findings": "Broad agreement that sponsorship helps, but designs were too varied to compare and the evidence on how to measure or run it was inconclusive.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-25",
+    "title": "The Old Boys' Club: Schmoozing and the Gender Gap",
+    "author": "Zoe Cullen; Ricardo Perez-Truglia",
+    "publisher": "American Economic Review",
+    "published": "2023-06-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1257/aer.20210863",
+    "method": "quasi-experiment, manager rotation",
+    "population": "one large financial institution",
+    "sample": null,
+    "findings": "More face-to-face time with managers led to faster promotion. The mechanism could explain a third of the gender gap in promotions there.",
+    "limitations": "Only the abstract was read. One firm. Benefits are unequal.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-26",
+    "title": "LinkedOut? A Field Experiment on Discrimination in Job Network Formation",
+    "author": "Yulia Evsyukova; Felix Rusche; Wladislaw Mill",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2024-10-25",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjae035",
+    "method": "two-stage field experiment",
+    "population": "LinkedIn users in the United States",
+    "sample": "400+ fictitious profiles",
+    "findings": "Connection requests from Black profiles were 13 percent less likely to be accepted. With equal networks there was no gap in replies to career questions, but smaller networks meant substantially fewer replies.",
+    "limitations": "Only the abstract was read. ",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-27",
+    "title": "Do Job Networks Disadvantage Women? Evidence from a Recruitment Experiment in Malawi",
+    "author": "Lori Beaman; Niall Keleher; Jeremy Magruder",
+    "publisher": "Journal of Labor Economics",
+    "published": "2017-07-07",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1086/693869",
+    "method": "field experiment",
+    "population": "job applicants in Malawi",
+    "sample": null,
+    "findings": "Men referred few women, although they could name qualified women when asked directly.",
+    "limitations": "Only the abstract was read. Low-income labor market.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-28",
+    "title": "Interfirm Relationships and Business Performance",
+    "author": "Jing Cai; Adam Szeidl",
+    "publisher": "Quarterly Journal of Economics",
+    "published": "2017-12-20",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/qje/qjx049",
+    "method": "randomized experiment",
+    "population": "owner-managers of young Chinese firms",
+    "sample": "2,820 firms",
+    "findings": "Monthly small-group meetings for a year raised revenue by 8.1 percent, with effects still present a year later. Better peers meant more growth. One-time meetings created fewer partnerships than regular ones.",
+    "limitations": "Only the abstract was read. Firms, not individual careers.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-29",
+    "title": "The transparency dilemma: How AI disclosure erodes trust",
+    "author": "Oliver Schilke; Martin Reimann",
+    "publisher": "Organizational Behavior and Human Decision Processes",
+    "published": "2025-04-23",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.obhdp.2025.104405",
+    "method": "thirteen experiments",
+    "population": "various evaluators",
+    "sample": null,
+    "findings": "People who disclose AI use are trusted less than those who do not. Being exposed by a third party costs more trust than disclosing.",
+    "limitations": "Only the abstract was read. Mostly judgments, not long-run behavior.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-30",
+    "title": "Artificial intelligence in communication impacts language and social relationships",
+    "author": "Jess Hohenstein; Rene Kizilcec; Dominic DiFranzo; and others",
+    "publisher": "Scientific Reports",
+    "published": "2023-04-04",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1038/s41598-023-30938-9",
+    "method": "two randomized experiments",
+    "population": "chat partners using suggested replies",
+    "sample": null,
+    "findings": "Suggested replies sped up conversation and made partners feel closer, but people suspected of using them were rated worse.",
+    "limitations": "Only the abstract was read. Older suggested-reply technology.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-31",
+    "title": "Artificial intelligence and perceived effort in relationship maintenance",
+    "author": "Bingjie Liu; Jin Kang; Lewen Wei",
+    "publisher": "Journal of Social and Personal Relationships",
+    "published": "2023-07-18",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/02654075231189899",
+    "method": "online vignette experiment",
+    "population": "adults imagining a close friend",
+    "sample": "208",
+    "findings": "A friend who used AI help was seen as making less effort, which lowered satisfaction and raised uncertainty.",
+    "limitations": "Only the abstract was read. Hypothetical friend, not a work contact.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-32",
+    "title": "Professionalism and Trustworthiness in AI-Assisted Workplace Writing",
+    "author": "Peter Cardon; Anthony Coman",
+    "publisher": "International Journal of Business Communication",
+    "published": "2025-07-16",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/23294884251350599",
+    "method": "survey experiment",
+    "population": "working professionals",
+    "sample": "1,100",
+    "findings": "Medium to high AI help on a manager's congratulation message led readers to doubt the sender's sincerity, caring and ability, though the text still looked professional.",
+    "limitations": "Only the abstract was read. Manager to team only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "G-33",
+    "title": "Playful AI in Professional Email: A Field Experiment on Tone and Recipient Engagement",
+    "author": "Ziv Ben-Zion; Teddy Lazebnik",
+    "publisher": "arXiv",
+    "published": "2026-07-13",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2607.11749",
+    "method": "randomized crossover field experiment",
+    "population": "employees at six companies in four countries",
+    "sample": "121 senders; 16,880 emails",
+    "findings": "AI rewriting changed tone but not reply rates: 22.2 percent unaided, 21.5 percent professional rewrite, 22.2 percent playful rewrite (p = .31).",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Three weeks. Mostly existing contacts, not cold outreach. Preprint.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-34",
+    "title": "Building AI Agents to Improve Job Referral Requests to Strangers",
+    "author": "Ross Chu; Yuting Huang",
+    "publisher": "arXiv",
+    "published": "2025-12-28",
+    "accessed": "2026-12-28",
+    "url": "https://arxiv.org/abs/2601.10726",
+    "method": "text analysis and model simulation",
+    "population": "posts in an online professional community",
+    "sample": "17,542 posts; 27,150 comments",
+    "findings": "54 percent of referral requests received no referral offer. AI edits raised predicted success for weak requests by 14 percent and, without examples to guide them, lowered it for strong requests.",
+    "limitations": "Full text retrieved; relevant sections were located by targeted reading, not read cover to cover. Predicted, not actual, referrals. Offers are not hires.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-35",
+    "title": "Recruiting Outreach Benchmarks 2026",
+    "author": "Pin",
+    "publisher": "Pin",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www.pin.com/blog/recruiting-outreach-benchmark-report/",
+    "method": "vendor telemetry",
+    "population": "candidates contacted by recruiters using Pin",
+    "sample": "4 million+ messages, June 2025 to May 2026",
+    "findings": "Reply rates: automated email 4.96 percent, recruiter-written email 6.31 percent, LinkedIn message 17.08 percent. First three touches produced 93.2 percent of replies.",
+    "limitations": "Recruiter to candidate, the opposite direction from a job seeker. Best candidates get more effort. No audit.",
+    "bias": "vendor sells the outreach tool",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-36",
+    "title": "Prohibited software and extensions",
+    "author": "LinkedIn",
+    "publisher": "LinkedIn Help",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1341387",
+    "method": "platform policy",
+    "population": "LinkedIn members",
+    "sample": null,
+    "findings": "Unauthorized third-party software, including bots and AI agents that copy data or automate activity, is not allowed. Approved tools are. Penalties include account restriction.",
+    "limitations": "Policy text can change.",
+    "bias": "platform's own interest",
+    "kind": "product-page",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "G-37",
+    "title": "What We're Doing to Support Authentic Content and Conversations on LinkedIn",
+    "author": "LinkedIn Corporate Communications",
+    "publisher": "LinkedIn",
+    "published": "2026-03-13",
+    "accessed": "2026-12-28",
+    "url": "https://news.linkedin.com/2026/authentic-content-and-conversations",
+    "method": "platform statement",
+    "population": "LinkedIn members",
+    "sample": null,
+    "findings": "Automated comments and engagement pods are not allowed. Detected comments may be hidden and accounts restricted.",
+    "limitations": "States policy, not how well it is enforced.",
+    "bias": "platform's own interest",
+    "kind": "product-page",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H07",
+        "direction": "qualifies"
+      }
+    ]
+  }
+]

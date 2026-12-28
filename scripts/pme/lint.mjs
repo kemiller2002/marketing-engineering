@@ -10,6 +10,6 @@ const files = ['reports', 'professions', 'deliverables', 'reviews'].filter(dir =
   .flatMap(dir => readdirSync(`${root}/${dir}`).filter(name => name.endsWith('.md')).map(name => ({ dir, path: `${root}/${dir}/${name}` })));
 const found = files.flatMap(({ dir, path }) =>
   reportProblems(keys, dir === 'reports' || dir === 'professions')(readFileSync(path, 'utf8')).map(problem => `${path}: ${problem}`));
-const cited = new Set(files.flatMap(({ path }) => readFileSync(path, 'utf8').match(/\b(?:[A-R]|B[12])-\d{2}\b/g) ?? []));
+const cited = new Set(files.flatMap(({ path }) => readFileSync(path, 'utf8').match(/(?<!Table )\b(?:[A-R]|B[12])-\d{2}\b/g) ?? []));
 console.log([...found, ...keys.filter(key => !cited.has(key)).map(key => `${key}: registered but never cited`)].join('\n') || 'reports clean');
 process.exitCode = found.length > 0 ? 1 : 0;

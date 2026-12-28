@@ -1,0 +1,881 @@
+[
+  {
+    "key": "F-01",
+    "title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
+    "author": "Lindgaard, Fernandes, Dudek, Brown",
+    "publisher": "Behaviour and Information Technology",
+    "published": "2006",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1080/01449290500330448",
+    "method": "laboratory experiments (3), repeated ratings",
+    "population": "web page viewers",
+    "sample": null,
+    "findings": "Visual appeal ratings after 50 ms correlated highly with ratings after 500 ms.",
+    "limitations": "Measures visual appeal only, not hiring, trust in a person, or purchase. Abstract gives no sample size.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-02",
+    "title": "An exploration of relations between visual appeal, trustworthiness and perceived usability of homepages",
+    "author": "Lindgaard and colleagues",
+    "publisher": "ACM",
+    "published": "2011-04-01",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1145/1959022.1959023",
+    "method": "laboratory experiments (3)",
+    "population": "web page viewers",
+    "sample": null,
+    "findings": "Quick judgments of appeal, usability and trustworthiness are largely driven by visual appeal, but the more demanding judgments are processed differently and use somewhat different visual attributes.",
+    "limitations": "Homepages, very short exposure, no downstream decision.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-03",
+    "title": "Aesthetics and credibility in web site design",
+    "author": "Robins, Holmes",
+    "publisher": "Information Processing and Management",
+    "published": "2007-04-13",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.ipm.2007.02.003",
+    "method": "within-subject laboratory experiment, same content with high and low aesthetic treatment",
+    "population": "university students, mostly library and information science",
+    "sample": "20 subjects, 42 stimuli, 840 judgments",
+    "findings": "Higher aesthetic treatment raised credibility ratings for the same content in 19 of 21 cases (90%), p < 0.001. Authors say the raw difference was not large.",
+    "limitations": "Convenience sample; organization sites; first-feeling judgments. Read in an author-hosted or third-party PDF copy.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-04",
+    "title": "How Do People Evaluate a Web Site's Credibility?",
+    "author": "Fogg and colleagues, Stanford Persuasive Technology Lab",
+    "publisher": "Consumer WebWatch / Consumer Reports",
+    "published": "2002-10-29",
+    "accessed": "2026-12-28",
+    "url": "https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility",
+    "method": "online evaluation study with coded comments",
+    "population": "web users",
+    "sample": "2,684 people, each evaluating two live sites",
+    "findings": "Design look was mentioned in 46.1% of comments, more than any other feature. Information structure and information focus came next.",
+    "limitations": "Share of comments about what people noticed, not a causal effect. Consumer sites, 2002. Read as the publisher's summary, not the full report.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-05",
+    "title": "Employers' Perceptions of the Benefits of Employment Electronic Portfolios",
+    "author": "Leahy, Filiatrault",
+    "publisher": "International Journal of ePortfolio",
+    "published": "2017",
+    "accessed": "2026-12-28",
+    "url": "https://files.eric.ed.gov/fulltext/EJ1159830.pdf",
+    "method": "survey of stated intentions",
+    "population": "recruiters, partly approached at university career fairs",
+    "sample": "85",
+    "findings": "72% said they would visit a portfolio link at the top of a resume; 85% would visit a relevant link sent in a follow-up e-mail. Mean importance 6.05 of 10.",
+    "limitations": "Stated intention, not observed behavior. Printed t values in Table 2 (for example t = -0.43 on 83 df) do not match the significance markers, so the subgroup claims are unreliable.",
+    "bias": "venue and authors favor ePortfolios",
+    "kind": "peer-reviewed",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-06",
+    "title": "Perceptions of Preservice Teachers' E-Portfolios for Hiring Decisions",
+    "author": "Zhou, Helms",
+    "publisher": "Georgia Educational Researcher",
+    "published": "2015",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.20429/ger.2015.120106",
+    "method": "mixed-methods survey",
+    "population": "school administrators in north Georgia",
+    "sample": "170 administrators, 84 schools",
+    "findings": "E-portfolios were not strongly favored for use in hiring decisions.",
+    "limitations": "One region, one profession, stated views.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "contradicts"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-07",
+    "title": "Employer Perceptions of an Engineering Student's Electronic Portfolio",
+    "author": "Weber",
+    "publisher": "International Journal of ePortfolio",
+    "published": "2018",
+    "accessed": "2026-12-28",
+    "url": "https://files.eric.ed.gov/fulltext/EJ1177608.pdf",
+    "method": "interviews after viewing one portfolio",
+    "population": "employers of engineers",
+    "sample": "11",
+    "findings": "Employers named differentiation and judging fit among the strengths of an electronic portfolio.",
+    "limitations": "One portfolio, shown on request, so it says nothing about whether employers would open it unprompted. Abstract read through OpenAlex.",
+    "bias": "venue favors ePortfolios",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-08",
+    "title": "This survey among 60+ hiring managers reveals: Don't waste your time on a (React) portfolio website",
+    "author": "Profy.dev author",
+    "publisher": "DEV Community",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://dev.to/profydev/this-survey-among-60-hiring-managers-reveals-don-t-waste-your-time-on-a-react-portfolio-website-17ge",
+    "method": "online survey plus quoted comments",
+    "population": "recruiters and React team leads, scenario of applicants without experience",
+    "sample": "60+ responses from 300+ contacted",
+    "findings": "Most would look at a personal site, but most did not think lacking one lowers the applicant's chances. Several said a poor or outdated site hurts. Projects were valued more.",
+    "limitations": "No percentages or full data in the text; self-selected; quotes chosen by the author.",
+    "bias": "author sells developer courses",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "contradicts"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-09",
+    "title": "What happens to your UX portfolio after you hit send",
+    "author": "Sara K.",
+    "publisher": "UXfolio",
+    "published": "2026-11-27",
+    "accessed": "2026-12-28",
+    "url": "https://blog.uxfol.io/how-hiring-managers-review-ux-portfolios/",
+    "method": "survey plus 8 interviews",
+    "population": "people who hire UX designers",
+    "sample": "100+ survey respondents",
+    "findings": "65% spend under 4 minutes on first open; 72% prefer a website; 71% say three or four case studies; 73% open the case closest to the role; 75% stop at a broken link; 35% stop at heavy animation; 40% consider visual ambition important; 5 of 8 interviewees review on phones.",
+    "limitations": "Self-report; design roles only; sampling not described in the article.",
+    "bias": "publisher sells a portfolio builder",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-10",
+    "title": "UX design portfolios",
+    "author": "Nielsen Norman Group",
+    "publisher": "Nielsen Norman Group",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.nngroup.com/articles/ux-design-portfolios/",
+    "method": "practitioner guidance citing a survey",
+    "population": "professionals who hire for UX",
+    "sample": "204",
+    "findings": "Recommends 3 to 5 detailed case studies covering problem, role, process, solution, challenges, impact and learning, made easy to scan.",
+    "limitations": "Survey method not described in the article; advice, not outcome evidence.",
+    "bias": "sells UX training",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H05",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-11",
+    "title": "Beyond Referrals",
+    "author": "Hinge Research Institute",
+    "publisher": "Hinge",
+    "published": "2014",
+    "accessed": "2026-12-28",
+    "url": "https://kevin.lexblog.com/wp-content/uploads/sites/111/2014/02/HIN-BeyondReferrals-Report-021314-1.pdf",
+    "method": "survey",
+    "population": "buyers of professional services",
+    "sample": "1,028",
+    "findings": "80.8% check a provider's website before hiring; 63.2% search online; 62.4% ask friends or colleagues; 55.5% talk to a reference. Average 3.2 methods.",
+    "limitations": "2014; mostly firms, not individuals; self-report; checking is not the same as finding.",
+    "bias": "publisher sells website and marketing programs",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H03",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-12",
+    "title": "Consultant marketing study",
+    "author": "Consulting Success",
+    "publisher": "Consulting Success",
+    "published": "2024",
+    "accessed": "2026-12-28",
+    "url": "https://www.consultingsuccess.com/consultant-marketing-study",
+    "method": "online survey",
+    "population": "consultants on the publisher's mailing list",
+    "sample": "respondent count not reported (sent to over 50,000)",
+    "findings": "70% get 0 leads or calls a month from their website; 16% get 1 to 3; 9% get 3 to 7; 5% get 8 or more.",
+    "limitations": "Unknown response count; self-selected; does not adjust for site quality, age or traffic.",
+    "bias": "publisher sells coaching to consultants",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "F-13",
+    "title": "Survey shows where SEOs get their clients (SEOFOMO)",
+    "author": "Search Engine Journal, reporting Aleyda Solis",
+    "publisher": "Search Engine Journal",
+    "published": "2024-08-26",
+    "accessed": "2026-12-28",
+    "url": "https://www.searchenginejournal.com/survey-shows-where-seos-get-their-clients/525399",
+    "method": "online survey, self-selected",
+    "population": "SEO specialists",
+    "sample": "337",
+    "findings": "Client sources: referrals 77%, search ranking 39%, social media 26%, events 25%, cold outreach 14%.",
+    "limitations": "Search experts are the group best able to win clients by search, so this is close to an upper bound.",
+    "bias": "self-selected community",
+    "kind": "independent-industry",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-14",
+    "title": "The ABA Reports on Lawyer Websites and Lawyer Marketing",
+    "author": "Slaw, reporting the 2019 ABA Legal Technology Survey",
+    "publisher": "Slaw",
+    "published": "2019-12-03",
+    "accessed": "2026-12-28",
+    "url": "https://www.slaw.ca/2019/12/03/the-aba-reports-on-lawyer-websites-and-lawyer-marketing/",
+    "method": "survey, reported second hand",
+    "population": "US lawyers",
+    "sample": null,
+    "findings": "57% of solo lawyers had a website against over 90% at larger firms. Of those keeping a legal-topic blog, 49% said it had brought clients and 34% did not know.",
+    "limitations": "2019; bloggers who quit are under-represented; no count of clients or hours.",
+    "bias": "authors run a legal technology firm",
+    "kind": "independent-industry",
+    "verification": "secondary",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-15",
+    "title": "2026 State of the Photography Industry",
+    "author": "ShootProof / Zenfolio",
+    "publisher": "ShootProof",
+    "published": "2026-04",
+    "accessed": "2026-12-28",
+    "url": "https://www.shootproof.com/sopi-2026-april",
+    "method": "online survey",
+    "population": "photographers in 90+ countries",
+    "sample": "4,916",
+    "findings": "85% rely on referrals and 95% find them effective. No lead-source figure is given for websites.",
+    "limitations": "The page words the 85% figure in two different ways; sampling not described.",
+    "bias": "publisher sells tools to photographers",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-16",
+    "title": "How do you find clients as a freelancer?",
+    "author": "Paul Waring",
+    "publisher": "phpdeveloper.org.uk",
+    "published": "2025-06-25",
+    "accessed": "2026-12-28",
+    "url": "https://www.phpdeveloper.org.uk/?p=5011",
+    "method": "first-person account",
+    "population": "independent PHP developer, UK",
+    "sample": "1",
+    "findings": "The vast majority of business comes from the website through search. Visitor to paid client conversion is under 0.1%. The site is over 15 years old. No paid work yet from ChatGPT visits.",
+    "limitations": "Self-reported, one person, not audited.",
+    "bias": "survivor; also promotes own services",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-17",
+    "title": "2025 review of the year",
+    "author": "Paul Waring",
+    "publisher": "phpdeveloper.org.uk",
+    "published": "2025-12-24",
+    "accessed": "2026-12-28",
+    "url": "https://www.phpdeveloper.org.uk/?p=5282",
+    "method": "first-person business record",
+    "population": "independent PHP developer, UK",
+    "sample": "1 person, 2 years",
+    "findings": "New clients 3 (2025) and 2 (2024); enquiries that led to no work 22 and 40; incoming referrals 2 and 3. Suspects, without proof, that AI overviews reduced enquiries.",
+    "limitations": "Self-reported. Enquiries are not split by channel, so the ratio is not a website-only conversion rate.",
+    "bias": "survivor",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-18",
+    "title": "My second year of freelancing",
+    "author": "Silvestar Bistrovic",
+    "publisher": "DEV Community",
+    "published": "2019-05-24",
+    "accessed": "2026-12-28",
+    "url": "https://dev.to/starbist/my-second-year-of-freelancing-1o2k",
+    "method": "first-person account",
+    "population": "independent front-end developer",
+    "sample": "1 person, 8 clients",
+    "findings": "Half of eight clients came from the Toptal network and half through his website.",
+    "limitations": "Self-reported, one year, 2019; how visitors reached the site is not stated.",
+    "bias": "survivor",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-19",
+    "title": "Ask HN: Did your personal website help you get hired?",
+    "author": "Hacker News commenters",
+    "publisher": "Hacker News",
+    "published": "2024-09-26",
+    "accessed": "2026-12-28",
+    "url": "https://news.ycombinator.com/item?id=41656015",
+    "method": "open discussion thread",
+    "population": "software professionals who chose to answer",
+    "sample": "105 comments listed",
+    "findings": "Many positive accounts, including one from the csswizardry account crediting the site for most of a consultancy career. Negative accounts too: a maintained site that never brought anything, engineering posts that reached peers rather than clients, and projects rather than the site leading to a hire.",
+    "limitations": "Anecdotes; strong self-selection, which commenters themselves point out. Read in part.",
+    "bias": "self-selection",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-20",
+    "title": "How do your clients find YOU?",
+    "author": "Mark R. LePage",
+    "publisher": "EntreArchitect",
+    "published": "2011-03-31",
+    "accessed": "2026-12-28",
+    "url": "https://entrearchitect.com/2011/03/31/how-do-your-clients-find-you/",
+    "method": "first-person account based on a client intake question",
+    "population": "small residential architecture practice",
+    "sample": "1 firm",
+    "findings": "Majority of prospects found the firm on the internet, though many projects were referred by happy clients.",
+    "limitations": "2011, no counts, one firm.",
+    "bias": "author teaches architects about business",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H09",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-21",
+    "title": "Social media helps Legal Rebel grow her practice",
+    "author": "ABA Journal",
+    "publisher": "ABA Journal",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.abajournal.com/legalrebels/article/social_media_helps_legal_rebel_grow_her_practice",
+    "method": "journalist profile",
+    "population": "solo energy lawyer (Carolyn Elefant)",
+    "sample": "1",
+    "findings": "Clients never come from one place; usually someone saw the website and also talked to people who knew her.",
+    "limitations": "One person, dated, no counts.",
+    "bias": "none identified",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H03",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-22",
+    "title": "Jessica Hische on typography, logos and more",
+    "author": "Creative Bloq",
+    "publisher": "Creative Bloq / net magazine",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.creativebloq.com/netmag/jessica-hische-typography-logos-and-more-8116877",
+    "method": "journalist interview",
+    "population": "lettering artist",
+    "sample": "1",
+    "findings": "Says a daily public lettering project had a huge impact on attracting new clients and became a second portfolio; about 110,000 monthly visitors at peak.",
+    "limitations": "Credits the project, not the portfolio site; one outlier.",
+    "bias": "survivor",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-23",
+    "title": "How I Landed More Than 1 Million Dollars In Revenue For Seattle Data Guy",
+    "author": "Dcubed Consulting (Ben Rogojan)",
+    "publisher": "Substack",
+    "published": "2023-09-23",
+    "accessed": "2026-12-28",
+    "url": "https://dcubed.substack.com/p/how-i-landed-more-than-1-million",
+    "method": "first-person account",
+    "population": "independent data consultant",
+    "sample": "1",
+    "findings": "Credits three named content pieces with nearly half a million dollars in projects. Also describes losing a project of near $200k to a firm whose published case study matched the buyer's problem.",
+    "limitations": "Not audited; content includes video, so not a website-only effect.",
+    "bias": "post advertises the author's paid course",
+    "kind": "practitioner",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H04",
+        "direction": "supports"
+      },
+      {
+        "id": "PME-H02",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-24",
+    "title": "Are Good-Looking People More Employable?",
+    "author": "Ruffle, Shtudiner",
+    "publisher": "Management Science",
+    "published": "2014-05-29",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1287/mnsc.2014.1927",
+    "method": "randomized correspondence experiment",
+    "population": "advertised job openings",
+    "sample": "5,312 CVs to 2,656 openings",
+    "findings": "Attractive men's photos nearly doubled callbacks relative to plain-looking men. Women with no picture had significantly higher callbacks than attractive or plain-looking women.",
+    "limitations": "Photos on CVs, not on personal sites; one labor market.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-25",
+    "title": "In your face: a comparative field experiment on racial discrimination in Europe",
+    "author": "Polavieja, Lancee, Ramos, Veit",
+    "publisher": "Socio-Economic Review",
+    "published": "2023-03-25",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/ser/mwad009",
+    "method": "randomized correspondence experiment",
+    "population": "employers in Germany, the Netherlands and Spain",
+    "sample": "12,783",
+    "findings": "Appearance shown by photograph had a significant independent effect on responses in Germany and the Netherlands; in Spain only for particular combinations.",
+    "limitations": "Entry route is a resume with a photo, not a website; Europe only.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-26",
+    "title": "Multiple Discrimination against Female Immigrants Wearing Headscarves",
+    "author": "Weichselbaumer",
+    "publisher": "ILR Review",
+    "published": "2019-09-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0019793919875707",
+    "method": "correspondence test",
+    "population": "employers in Germany",
+    "sample": null,
+    "findings": "Women with a Turkish migration background were invited less often, and the penalty rose substantially with a headscarf.",
+    "limitations": "One country; resume photos.",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-27",
+    "title": "Prohibited Employment Policies/Practices",
+    "author": "US Equal Employment Opportunity Commission",
+    "publisher": "EEOC",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.eeoc.gov/prohibited-employment-policiespractices",
+    "method": "official guidance (not statistics)",
+    "population": "US employers",
+    "sample": null,
+    "findings": "Employers should not ask applicants for a photograph before an offer is accepted.",
+    "limitations": "Addresses employers asking, not applicants volunteering a photo.",
+    "bias": "none identified",
+    "kind": "official-statistics",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "F-28",
+    "title": "The WebAIM Million, 2026",
+    "author": "WebAIM",
+    "publisher": "WebAIM, Utah State University",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://webaim.org/projects/million/",
+    "method": "automated scan",
+    "population": "top 1,000,000 home pages",
+    "sample": "1,000,000 pages",
+    "findings": "95.9% had detected WCAG failures, 56.1 errors a page on average; low contrast text on 83.9% and missing alternative text on 53.1%.",
+    "limitations": "Automated tools catch only some issues; popular sites, not personal ones.",
+    "bias": "WebAIM sells accessibility services",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "F-29",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "author": "W3C",
+    "publisher": "W3C",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "method": "technical standard",
+    "population": "web content",
+    "sample": null,
+    "findings": "Level AA text contrast of at least 4.5:1, or 3:1 for large text.",
+    "limitations": "A conformance floor, not evidence of business effect.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": []
+  },
+  {
+    "key": "F-30",
+    "title": "Google users are less likely to click on links when an AI summary appears in the results",
+    "author": "Pew Research Center",
+    "publisher": "Pew Research Center",
+    "published": "2025-07-22",
+    "accessed": "2026-12-28",
+    "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+    "method": "observed browsing data",
+    "population": "US adults",
+    "sample": "900",
+    "findings": "People clicked a normal result on 8% of visits with an AI summary against 15% without; 1% clicked a link inside the summary.",
+    "limitations": "Correlational: query types differ. March 2025 only.",
+    "bias": "none identified",
+    "kind": "independent-industry",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      },
+      {
+        "id": "PME-H10",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-31",
+    "title": "AI Citations and Clickthrough Rates",
+    "author": "Orbit Media",
+    "publisher": "Orbit Media",
+    "published": "2026",
+    "accessed": "2026-12-28",
+    "url": "https://www.orbitmedia.com/blog/ai-citation-clickthrough-rates/",
+    "method": "Search Console analysis",
+    "population": "B2B websites",
+    "sample": "101 websites, over 19 million AI citation impressions",
+    "findings": "Average clickthrough on AI citations in Google is about 1%.",
+    "limitations": "Company sites, not personal sites; convenience set of accounts. Publication year inferred from its use of 2026 data.",
+    "bias": "publisher sells web design and SEO",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "F-32",
+    "title": "Top ways to ensure your content performs well in Google's AI experiences on Search",
+    "author": "Google",
+    "publisher": "Google Search Central",
+    "published": "2025-05",
+    "accessed": "2026-12-28",
+    "url": "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search",
+    "method": "platform guidance",
+    "population": "site owners",
+    "sample": null,
+    "findings": "Advises unique, non-commodity content, crawlable pages, and structured data that matches visible content.",
+    "limitations": "Platform statement, not measured effect.",
+    "bias": "the platform describes itself",
+    "kind": "vendor",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H10",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "F-33",
+    "title": "Visual Engineering UI Foundations (GV-VE-2026-28A1), with UI Anti-Patterns and Decision Checklist",
+    "author": "Echelon Visual Engineering",
+    "publisher": "kemiller2002/visual-engineering",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://github.com/kemiller2002/visual-engineering/blob/main/agent-context/UI-FOUNDATIONS.md",
+    "method": "internal synthesis",
+    "population": "interface designers",
+    "sample": null,
+    "findings": "One primary path per view; separate first glance from verification; contrast floors are mandatory; accessibility is not a final audit; novelty must not beat recognition.",
+    "limitations": "Guidance for interfaces; does not address opportunity generation. Read from a local checkout.",
+    "bias": "internal to this program",
+    "kind": "echelon-internal",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "F-34",
+    "title": "Communication Engineering Foundations, with Anti-Patterns",
+    "author": "Echelon Communication Engineering",
+    "publisher": "kemiller2002/communication-engineering",
+    "published": null,
+    "accessed": "2026-12-28",
+    "url": "https://github.com/kemiller2002/communication-engineering/blob/main/agent-context/COMMUNICATION-FOUNDATIONS.md",
+    "method": "internal synthesis",
+    "population": "communicators",
+    "sample": null,
+    "findings": "Define audience, task and proof obligation before style; build warranted trust; engagement is not success; do not launder authority.",
+    "limitations": "States that its strategies are only partly validated. Read from a local checkout.",
+    "bias": "internal to this program",
+    "kind": "echelon-internal",
+    "verification": "full-text",
+    "confidence": "medium",
+    "hypotheses": []
+  },
+  {
+    "key": "F-35",
+    "title": "Review of 13 public professional sites",
+    "author": "pme-websites (this stream)",
+    "publisher": "this report",
+    "published": "2026-12-28",
+    "accessed": "2026-12-28",
+    "url": null,
+    "method": "structured observation: Chromium at 1366 and 390 px, axe-core WCAG A/AA rules, one load each",
+    "population": "public professional sites",
+    "sample": "13",
+    "findings": "Rubric scores ran from 3 to 10 of 10. Five sites had one automated rule type or none failing on few elements. Transfer on desktop ranged from 73 KB to about 72 MB.",
+    "limitations": "One rater, one load, home page plus selected inner pages, purposive sample chosen partly because outcome accounts existed.",
+    "bias": "selection by the researcher",
+    "kind": "echelon-internal",
+    "verification": "full-text",
+    "confidence": "low",
+    "hypotheses": [
+      {
+        "id": "PME-H06",
+        "direction": "qualifies"
+      }
+    ]
+  }
+]

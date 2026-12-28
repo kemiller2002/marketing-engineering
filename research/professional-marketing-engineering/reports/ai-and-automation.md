@@ -20,7 +20,7 @@ We found no trial of an integrated personal marketing system. The full concept r
 | # | Finding | Confidence | Reason |
 |---|---|---|---|
 | F1 | Correcting and clarifying true resume content can raise hires | High for that platform, moderate elsewhere | Very large randomized experiment, but one online labor market and mostly new entrants [L-01] |
-| F2 | Generative resume rewriting adds unsupported claims by default | High for direction, low for the exact rate | Three separate studies agree [L-05] [L-06] [L-07]; two used synthetic resumes and all used different detectors |
+| F2 | Generative resume rewriting adds unsupported claims by default | High for direction, low for the exact rate | Three separate studies agree on direction [L-05] [L-06] [L-07]; two used synthetic resumes and all used different detectors |
 | F3 | Neither a strict prompt nor one human reviewer is enough alone | Moderate | One 180-run experiment with a single reviewer, who was also the author [L-05] |
 | F4 | AI tailoring gives an early individual gain, then weakens the signal for everyone | Moderate | Platform study and structural model agree [L-02] [L-03]; the callback gain itself was not robust |
 | F5 | Fully autonomous multi-step work is not reliable enough for actions that affect reputation | Moderate, and dated | The best agent finished 30% of simulated office tasks [L-17]; an earlier benchmark found consistency under 25% over eight tries [L-18]. Newer models may do better |
@@ -81,7 +81,7 @@ LinkedIn's current help page allows authorized agentic tools and official interf
 
 ### Rough cost model
 
-**Known prices.** On 2026-12-28, one vendor listed Claude Opus 5.6 at $4 per million input tokens and $20 per million output tokens. Claude Sonnet 5.6 was $2 and $10. Web search was $10 per 1,000 searches [L-28]. One vendor is used for illustration. This is not a recommendation.
+**Known prices.** On 2026-12-28, one vendor listed Claude Opus 5.6 at $4 per million input tokens and $20 per million output tokens. Claude Sonnet 5.6 was $2 and $10. Web search was $10 per 1,000 searches [L-28]. One vendor is used for illustration. This is not a recommendation, and this research agent itself runs on a Claude model.
 
 **Assumptions, not measurements.** Every quantity below is ours. Review minutes include reading, correcting and approving. "Manual" means doing the same task without AI.
 

@@ -34,7 +34,7 @@
 | WI-0029 | Check platform terms for each channel an agent would touch, beyond LinkedIn | captured | pme,discovered,stream-L | medium |
 | WI-0030 | Test whether buyers use provenance attached to a career claim | captured | pme,discovered,stream-M | high |
 | WI-0031 | Design record-level disclosure labels for an evidence store | captured | pme,discovered,stream-M | medium |
-| WI-0032 | Find or run an independent evaluation of employer-paid outplacement for participants | captured | pme,discovered,stream-N | high |
+| WI-0032 | Full-text review of outplacement evaluations and any developer-specific outplacement study | captured | pme,discovered,stream-N | high |
 | WI-0033 | Test whether job seekers value verified delivery, review control and clear cancellation over application volume | captured | pme,discovered,stream-K | high |
 | WI-0034 | Collect published institutional contract values for career coaching and career software | captured | pme,discovered,stream-N | medium |
 | WI-0035 | Measure congestion: does professional marketing help add jobs or only reorder the queue | captured | pme,discovered,stream-N | medium |

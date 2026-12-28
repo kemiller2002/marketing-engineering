@@ -1,0 +1,630 @@
+[
+ {
+  "key": "M-01",
+  "title": "Accomplishment Records",
+  "author": "US Office of Personnel Management",
+  "publisher": "US Office of Personnel Management",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/accomplishment-records/",
+  "method": "official guidance",
+  "population": "US federal applicants",
+  "sample": null,
+  "findings": "Describes problem, actions, outcomes and a verifier, scored by trained raters against benchmarks.",
+  "limitations": "Validity stated conditionally; primary studies not retrieved",
+  "bias": "none identified",
+  "kind": "practitioner",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "M-02",
+  "title": "Tell Me Some More: Exploring How Verbal Ability and Item Verifiability Influence Responses to Biodata Questions in a High-Stakes Selection Context",
+  "author": "Julia Levashina; Frederick P. Morgeson; Michael A. Campion",
+  "publisher": "Personnel Psychology",
+  "published": "2012-05-04",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1111/j.1744-6570.2012.01245.x",
+  "method": "large selection study",
+  "population": "job applicants",
+  "sample": "N = 16,304",
+  "findings": "Requiring elaboration lowered biodata scores; verifiability affected how much faking fell; verbal ability had a small effect.",
+  "limitations": "Not software-specific or a portfolio test. Read as abstract only",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "M-03",
+  "title": "Gender Differences in Recognition for Group Work",
+  "author": "Heather Sarsons; Klarita Gerxhani; Ernesto Reuben; Arthur J. H. C. Schram",
+  "publisher": "Journal of Political Economy",
+  "published": "2020-08-28",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1086/711401",
+  "method": "observational data and two experiments",
+  "population": "academic economists and experiment participants",
+  "sample": null,
+  "findings": "Women were less likely to receive tenure the more they coauthored; men were not affected similarly.",
+  "limitations": "Academic setting; does not test explicit contribution statements. Read as abstract only",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-04",
+  "title": "JSON Resume schema",
+  "author": "JSON Resume project",
+  "publisher": "GitHub",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "method": "technical schema",
+  "population": null,
+  "sample": null,
+  "findings": "Defines work, highlights, projects and other resume fields; no fields for confidence, contribution split or disclosure.",
+  "limitations": "Current main branch only",
+  "bias": "none identified",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-05",
+  "title": "Open Badges Specification 3.0",
+  "author": "1EdTech",
+  "publisher": "1EdTech",
+  "published": "2026-06-29",
+  "accessed": "2026-12-28",
+  "url": "https://www.imsglobal.org/spec/ob/v3p0/",
+  "method": "technical standard",
+  "population": null,
+  "sample": null,
+  "findings": "Supports self-assertion, evidence, endorsement and credential status.",
+  "limitations": "Key sections read; adoption not assessed",
+  "bias": "Standards body promotes its standard",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-06",
+  "title": "Comprehensive Learner Record Standard 2.0",
+  "author": "1EdTech",
+  "publisher": "1EdTech",
+  "published": "2025-10-14",
+  "accessed": "2026-12-28",
+  "url": "https://www.imsglobal.org/spec/clr/v2p0/",
+  "method": "technical standard",
+  "population": null,
+  "sample": null,
+  "findings": "Bundles achievements; includes a self-asserted publisher case.",
+  "limitations": "Key sections read; adoption not assessed",
+  "bias": "Standards body promotes its standard",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-07",
+  "title": "Verifiable Credentials Data Model v2.0",
+  "author": "W3C",
+  "publisher": "W3C",
+  "published": "2025-05-15",
+  "accessed": "2026-12-28",
+  "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+  "method": "technical standard",
+  "population": null,
+  "sample": null,
+  "findings": "Defines issuer, evidence, status and terms of use; distinguishes evidence from securing mechanisms.",
+  "limitations": "Key sections read",
+  "bias": "none identified",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-08",
+  "title": "PROV-O: The PROV Ontology",
+  "author": "W3C",
+  "publisher": "W3C",
+  "published": "2013-04-30",
+  "accessed": "2026-12-28",
+  "url": "https://www.w3.org/TR/prov-o/",
+  "method": "technical standard",
+  "population": null,
+  "sample": null,
+  "findings": "Defines entities, activities, agents, derivation and attribution.",
+  "limitations": "Key sections read",
+  "bias": "none identified",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-09",
+  "title": "1EdTech and HR Open Improve Learning to Employment with Updated Standard",
+  "author": "1EdTech",
+  "publisher": "1EdTech",
+  "published": "2024-01-23",
+  "accessed": "2026-12-28",
+  "url": "https://1edtech.org/1edtech-article/1edtech-and-hr-open-improve-learning-to-employment-with-updated-standard/410921",
+  "method": "standards announcement",
+  "population": null,
+  "sample": null,
+  "findings": "LER-RS combines Open Badges 3.0, CLR 2.0 and the HR Open Resume/CV standard.",
+  "limitations": "Schema and adoption not inspected",
+  "bias": "Promotional announcement",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-10",
+  "title": "HR Open Standards",
+  "author": "HR Open Standards Consortium",
+  "publisher": "HR Open Standards Consortium",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.hropenstandards.org/",
+  "method": "organization page",
+  "population": null,
+  "sample": null,
+  "findings": "Describes free consensus standards for HR data exchange.",
+  "limitations": "Home page only; schema not inspected",
+  "bias": "Self-description",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-11",
+  "title": "Create your Europass CV",
+  "author": "European Union",
+  "publisher": "Europass",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://europass.europa.eu/en/create-europass-cv",
+  "method": "product page",
+  "population": null,
+  "sample": null,
+  "findings": "Page navigation shows multilingual CV tools and digital credential links.",
+  "limitations": "Tool not used; only visible page text read",
+  "bias": "none identified",
+  "kind": "product-page",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-12",
+  "title": "Get your work recognized: write a brag document",
+  "author": "Julia Evans",
+  "publisher": "jvns.ca",
+  "published": "2019-06-28",
+  "accessed": "2026-12-28",
+  "url": "https://jvns.ca/blog/brag-documents/",
+  "method": "practitioner essay",
+  "population": "software workers",
+  "sample": null,
+  "findings": "Recommends listing accomplishments for reviews; includes hard-to-measure work.",
+  "limitations": "Personal experience, no comparison group; key sections read",
+  "bias": "Author advocates the practice",
+  "kind": "practitioner",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H05",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "M-13",
+  "title": "Situation, task, action, result",
+  "author": "Wikipedia contributors",
+  "publisher": "Wikipedia",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://en.wikipedia.org/wiki/Situation,_task,_action,_result",
+  "method": "reference summary",
+  "population": null,
+  "sample": null,
+  "findings": "Describes STAR as a structure for behavioral interview answers.",
+  "limitations": "Tertiary source with maintenance notices",
+  "bias": "none identified",
+  "kind": "practitioner",
+  "verification": "secondary",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-14",
+  "title": "Executive report, EKS-RESEARCH-2026-001",
+  "author": "Echelon Knowledge Store project",
+  "publisher": "Echelon Foundry",
+  "published": "2026-11-16",
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/echelon-knowledge-store",
+  "method": "internal experiments",
+  "population": "AI agents using Echelon repositories",
+  "sample": "144 answers in Trial 1; 54 in Trial 2",
+  "findings": "Accuracy 0.98 to 1.00 with metadata and 0.72 to 0.76 without; recommends canonical Markdown plus compilation.",
+  "limitations": "One model family, short tasks; path research/2026-knowledge-representation/strategy/executive-report.md",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-15",
+  "title": "Evidence integrity: experimental results",
+  "author": "Echelon Knowledge Store project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/echelon-knowledge-store",
+  "method": "randomized internal agent trial",
+  "population": "two Claude-family models",
+  "sample": "20 writer runs",
+  "findings": "Two runs recorded a nonexistent report as evidence; a title-only source passes validation; condition difference not significant.",
+  "limitations": "Synthetic and small; path research/2026-compiler-integration/evidence-integrity/experimental-results.md",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-16",
+  "title": "EKS security model and compiler Pipeline.fs",
+  "author": "Echelon Knowledge Store project",
+  "publisher": "Echelon Foundry",
+  "published": "2026-11-16",
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/echelon-knowledge-store",
+  "method": "design document and source-code review",
+  "population": null,
+  "sample": null,
+  "findings": "Compiler blocks a private repository from a public audience; finer rules are a draft design.",
+  "limitations": "Key sections read; code was not executed",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-17",
+  "title": "Praxis artifact provenance schema and agent provenance guide",
+  "author": "Praxis project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/praxis",
+  "method": "schema and documentation review",
+  "population": null,
+  "sample": null,
+  "findings": "Append-only contributor history records created, modified, reviewed and approved operations.",
+  "limitations": "Attribution is self-reported; key sections read",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-18",
+  "title": "EDF OD2 report and claim and confidence policy",
+  "author": "Echelon Diagnostic Framework project",
+  "publisher": "Echelon Foundry",
+  "published": "2026-11-17",
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/echelon-diagnostic-framework",
+  "method": "internal preregistered benchmark and policy review",
+  "population": "Claude models on synthetic cases",
+  "sample": "24 held-out cases",
+  "findings": "EDF practically equivalent to no framework for AI diagnosis; policy defines bounded claim states.",
+  "limitations": "One model family; human value untested",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-19",
+  "title": "Clarity Framework",
+  "author": "Clarity Framework project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": null,
+  "method": "selected document review",
+  "population": null,
+  "sample": null,
+  "findings": "Conceptual framework for beliefs, evidence, confidence, ownership and reassessment.",
+  "limitations": "Private repository; details withheld",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-20",
+  "title": "Professional Profile / Resume Document Family",
+  "author": "Folio project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/folio",
+  "method": "implementation document review",
+  "population": null,
+  "sample": null,
+  "findings": "Implemented print recipes and fixtures for resumes and profiles; content selection stays outside Folio.",
+  "limitations": "Key sections read; not rendered in this review",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-21",
+  "title": "Forma marketing guide, provenance trail pattern and capability status",
+  "author": "Forma project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/forma",
+  "method": "implementation document review",
+  "population": null,
+  "sample": null,
+  "findings": "Marketing patterns exist; status page certifies nothing and lists the provenance trail as experimental.",
+  "limitations": "Key sections read; no browser test here",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H06",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-22",
+  "title": "Visual Engineering standards and contracts",
+  "author": "Visual Engineering project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/visual-engineering",
+  "method": "repository inventory",
+  "population": null,
+  "sample": null,
+  "findings": "Standards, review contracts and an installer are present.",
+  "limitations": "README and file inventory only; the listed standards were not read in full",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H06",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-23",
+  "title": "Communication Engineering purpose matrix and research status",
+  "author": "Communication Engineering project",
+  "publisher": "Echelon Foundry",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://github.com/kemiller2002/communication-engineering",
+  "method": "document review of guidance and internal tests",
+  "population": null,
+  "sample": null,
+  "findings": "Installable guidance; status page says it is not a universally validated method.",
+  "limitations": "Key sections read; internal tests did not measure reader comprehension",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-24",
+  "title": "Application patterns repository (private)",
+  "author": "Echelon Foundry",
+  "publisher": "Echelon Foundry",
+  "published": "2026-12-27",
+  "accessed": "2026-12-28",
+  "url": null,
+  "method": "repository inspection",
+  "population": null,
+  "sample": null,
+  "findings": "One README containing only the repository title.",
+  "limitations": "Snapshot only",
+  "bias": "Internal source with an interest in its own tools",
+  "kind": "echelon-internal",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-25",
+  "title": "Mitigating Fabrication in Multi-Stage LLM Pipelines for Hiring",
+  "author": "Hiroko Takano",
+  "publisher": "arXiv",
+  "published": "2026-09-16",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2608.26171",
+  "method": "controlled benchmark with three conditions",
+  "population": "synthetic resumes and job descriptions",
+  "sample": "180 runs",
+  "findings": "Unsupported claims remained in 50.0% of guardrail outputs and 75.0% of human-reviewed outputs.",
+  "limitations": "Single reviewer; synthetic data; same source as L-05",
+  "bias": "Sole author was also the reviewer",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H07",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "M-26",
+  "title": "Digital Badges: A Pilot Study of Employer Perceptions",
+  "author": "Lisa Kahle-Piasecki; Matthew Bereza; Denise M. Cumberland",
+  "publisher": "Small Business Institute Journal",
+  "published": "2024-12-12",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.53703/001c.125642",
+  "method": "employer survey, conducted 2020",
+  "population": "employers in Northwest Ohio",
+  "sample": null,
+  "findings": "More than half of HR directors felt badges would play an important role in future hiring.",
+  "limitations": "Regional stated opinions. Read as abstract only",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { duplicates, evidenceRecord, problems, recordId, registerPage, reportProblems } from './registry.mjs';
+import { duplicates, evidenceRecord, problems, recordId, registerPage, reportProblems, studies } from './registry.mjs';
 
 const source = { key: 'B1-04', title: 'A "quoted" title', author: 'X', url: 'https://example.org', method: 'survey', findings: 'f', limitations: 'l', kind: 'vendor', verification: 'abstract', confidence: 'low', hypotheses: [{ id: 'PME-H03', direction: 'qualifies' }] };
 
@@ -21,11 +21,19 @@ test('records keep unknowns explicit and link hypotheses by direction', () => {
 });
 test('the register counts sources and links to records', () => {
   const page = registerPage([source], { B1: 'Professions' });
-  assert.match(page, /\*\*1 sources\.\*\*/);
+  assert.match(page, /\*\*1 distinct sources, cited under 1 keys\.\*\*/);
   assert.match(page, /\.\.\/evidence\/EV-PME-B1-2026-0004--a-quoted-title\.md/);
 });
 test('report lint finds missing sections, dashes and unknown sources', () => {
   assert.deepEqual(reportProblems(['A-01'], false)('Fine [A-01].'), []);
   assert.deepEqual(reportProblems(['A-01'], false)('Bad \u2014 [A-02].'), ['contains an em dash or spaced en dash', 'unknown source A-02']);
   assert.equal(reportProblems([], true)('# x').length, 11);
+});
+test('one study found by two streams becomes one record with the best verification', () => {
+  const twin = { ...source, key: 'C-01', verification: 'full-text', hypotheses: [{ id: 'PME-H01', direction: 'supports' }] };
+  const [study, ...rest] = studies([source, twin]);
+  assert.equal(rest.length, 0);
+  assert.equal(study.key, 'C-01');
+  assert.deepEqual(study.aliases, ['B1-04', 'C-01']);
+  assert.equal(study.hypotheses.length, 2);
 });

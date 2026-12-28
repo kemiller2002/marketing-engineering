@@ -19,7 +19,7 @@ Existing standards cover parts of this well. None that we reviewed combines cont
 
 | # | Finding | Confidence | Reason |
 |---|---|---|---|
-| F1 | The core idea is old and proven enough to reuse. The US government describes an "accomplishment record" with problem, action, outcome and a named verifier | High that the practice exists; moderate on value | Official assessment guidance [M-01]. It states a validity rationale, but we did not retrieve validation studies |
+| F1 | The core idea already exists in formal hiring. The US government describes an "accomplishment record" with problem, action, outcome and a named verifier | High that the practice exists; moderate on value | Official assessment guidance [M-01]. It states a validity rationale, but we did not retrieve validation studies |
 | F2 | Asking people to back up answers lowers inflated self-scores, especially for checkable items | Moderate | High-stakes selection study, N = 16,304 [M-02]; not a test of software careers |
 | F3 | Credit for group work needs explicit wording | Moderate | Tenure data and experiments found unequal credit by gender [M-03]; the setting was mainly academic |
 | F4 | Current resume formats store finished statements, not their support | High for JSON Resume | Its published schema has highlights and projects, but no field for confidence, contribution split or disclosure [M-04] |
@@ -121,17 +121,17 @@ Maturity describes only the local snapshots inspected on 2026-12-28.
 
 | Need | Existing component and path | Observed maturity | Gap |
 |---|---|---|---|
-| Canonical storage, links, checks | Echelon Knowledge Store: `src/Echelon.KnowledgeStore.Compiler/Pipeline.fs`; `research/2026-knowledge-representation/strategy/executive-report.md` | Working research compiler and tests. README says there is no stable schema or released package | Career record type; real-user trial |
-| Private-to-public protection | Same `Pipeline.fs`, rule `EKS0020`; `architecture/security-model.md` in the same research folder | Repository-level Public or Private check implemented. Finer label rules are a draft design | Field, claim, audience, consent and expiry rules. A private repository is blocked as a whole, so approved extracts need a release step |
-| History, authorship, work tracking | Praxis: `schemas/artifact-provenance.schema.json`, `docs/agent-provenance.md` | Implemented schemas and command-line tooling | Provenance is self-reported. It has no career contribution split or subject consent |
-| Beliefs and reassessment | Clarity Framework (private repository) | Conceptual material. Details withheld here | Career-specific review prompts; outcome test |
-| Diagnosis of poor results | EDF v0.3: `docs/edf/specification.md`; `research/2026-comparative-program/REPORT.md` | Specified and tested. No measurable AI diagnostic benefit | Test value for people. Do not make it a required step |
-| Claim-state discipline | EDF: `docs/framework-engineering/claim-and-confidence-policy.md` | Current governance document for research claims | Career states above are new and need testing |
-| Print resume or biography | Folio: `docs/recipes/PROFESSIONAL-PROFILE.md`, `tests/fixtures/profiles/` | Implemented recipes with fixtures for resumes and profiles | Selection and approval logic, which Folio leaves to the application |
-| Website and case study display | Forma: `docs/MARKETING-SITES.md`, `patterns/provenance-trail.html`, `docs/CAPABILITY-STATUS.md` | Reusable patterns exist. Status page says nothing is certified, and lists the provenance trail as experimental | Case-study content model; usability tests with buyers |
-| Visual quality | Visual Engineering: `framework/standards/PRODUCT-VISUAL-DECISION.md`, `framework/contracts/visual-review.schema.json` | Written standards, contracts and installer | No portfolio-specific outcome evidence found |
-| Audience-specific wording | Communication Engineering: `agent-context/PURPOSE-OUTCOME-MATRIX.md`, `agent-context/RESEARCH-STATUS.md` | Installable guidance. Its own status page says the method is not universally validated | Tests of resume, proposal and profile wording |
-| Reusable application patterns | `echelon-application-patterns` | One README containing only a title | Nothing reusable yet |
+| Canonical storage, links, checks | Echelon Knowledge Store: `src/Echelon.KnowledgeStore.Compiler/Pipeline.fs`; `research/2026-knowledge-representation/strategy/executive-report.md` [M-14] | Working research compiler and tests. README says there is no stable schema or released package | Career record type; real-user trial |
+| Private-to-public protection | Same `Pipeline.fs`, rule `EKS0020`; `architecture/security-model.md` in the same research folder [M-16] | Repository-level Public or Private check implemented. Finer label rules are a draft design | Field, claim, audience, consent and expiry rules. A private repository is blocked as a whole, so approved extracts need a release step |
+| History, authorship, work tracking | Praxis: `schemas/artifact-provenance.schema.json`, `docs/agent-provenance.md` [M-17] | Implemented schemas and command-line tooling | Provenance is self-reported. It has no career contribution split or subject consent |
+| Beliefs and reassessment | Clarity Framework (private repository) [M-19] | Conceptual material. Details withheld here | Career-specific review prompts; outcome test |
+| Diagnosis of poor results | EDF v0.3: `docs/edf/specification.md`; `research/2026-comparative-program/REPORT.md` [M-18] | Specified and tested. No measurable AI diagnostic benefit | Test value for people. Do not make it a required step |
+| Claim-state discipline | EDF: `docs/framework-engineering/claim-and-confidence-policy.md` [M-18] | Current governance document for research claims | Career states above are new and need testing |
+| Print resume or biography | Folio: `docs/recipes/PROFESSIONAL-PROFILE.md`, `tests/fixtures/profiles/` [M-20] | Implemented recipes with fixtures for resumes and profiles | Selection and approval logic, which Folio leaves to the application |
+| Website and case study display | Forma: `docs/MARKETING-SITES.md`, `patterns/provenance-trail.html`, `docs/CAPABILITY-STATUS.md` [M-21] | Reusable patterns exist. Status page says nothing is certified, and lists the provenance trail as experimental | Case-study content model; usability tests with buyers |
+| Visual quality | Visual Engineering: `framework/standards/PRODUCT-VISUAL-DECISION.md`, `framework/contracts/visual-review.schema.json` [M-22] | Written standards, contracts and installer | No portfolio-specific outcome evidence found |
+| Audience-specific wording | Communication Engineering: `agent-context/PURPOSE-OUTCOME-MATRIX.md`, `agent-context/RESEARCH-STATUS.md` [M-23] | Installable guidance. Its own status page says the method is not universally validated | Tests of resume, proposal and profile wording |
+| Reusable application patterns | Application patterns repository (private) [M-24] | One README containing only a title | Nothing reusable yet |
 
 No repository named "Writing Engineering" was available. **Communication Engineering is the nearest match.** It covers purpose, audience and proof, but it is not a resume-writing system.
 
@@ -319,11 +319,9 @@ The record expires on 2026-12-31. After that date, new uses stop until Sam check
 | M-21 | Forma, [repository](https://github.com/kemiller2002/forma), marketing guide and status page | Implementation documents | Full text, key sections |
 | M-22 | Visual Engineering, [repository](https://github.com/kemiller2002/visual-engineering), standards and contracts | Implementation documents | README and file inventory |
 | M-23 | Communication Engineering, [repository](https://github.com/kemiller2002/communication-engineering), matrix and status | Guidance and internal tests | Full text, key sections |
-| M-24 | `echelon-application-patterns` | Repository snapshot | Full text, one title line |
+| M-24 | Application patterns repository (private) | Repository snapshot | Full text, one title line |
 | M-25 | Takano (2026), [Mitigating fabrication](https://arxiv.org/abs/2608.26171) | Controlled benchmark | Full text |
 | M-26 | Kahle-Piasecki, Bereza, Cumberland (2024), [Digital badges pilot](https://doi.org/10.53703/001c.125642) | Regional employer survey | Abstract |
-
-Repository mapping sources: [M-14] to [M-24].
 
 ## Praxis work items
 

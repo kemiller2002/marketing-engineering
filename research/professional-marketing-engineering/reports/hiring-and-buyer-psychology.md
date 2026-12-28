@@ -22,7 +22,7 @@ Much of the outcome is outside the candidate's control. Audit experiments show p
 
 **3. Stated and actual reasons differ. Confidence: moderate.** Recruiters most often said they rejected a resume for a missing skill. The strongest predictor of rejection was the absence of a well-known employer. Experience at a top firm made a "yes" 35% more likely [C-06]. Interviews at elite professional service firms found that cultural similarity often outweighed concerns about productivity [C-18]. Employers' interest in a candidate also mixes with their belief that the candidate would accept [C-19]. Asking recruiters what they want is a weak research method on its own.
 
-**4. The best predictors of performance are not the most common marketing claims. Confidence: high on rank, moderate on size.** Revised estimates of how well each method predicts rated job performance are below [C-02].
+**4. The best predictors of performance are not the most common marketing claims. Confidence: high on rank, moderate on size.** A 2022 re-analysis cut many earlier estimates by .10 to .20 [C-01]. The table shows how well each method predicts rated job performance [C-02].
 
 | Method | Older estimate | Revised estimate |
 |---|---|---|

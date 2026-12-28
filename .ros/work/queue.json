@@ -718,8 +718,8 @@
     },
     {
       "id": "WI-0032",
-      "title": "Find or run an independent evaluation of employer-paid outplacement for participants",
-      "description": "Why it matters: outplacement is the largest institutional buyer channel but this session found no independent causal estimate for private outplacement; public job-search trials are the only proxy. Next action: search Economics, HR and Belgian/Nordic mandatory-outplacement literature plus DOL CLEAR for controlled designs. Done when: a report lists each controlled study with effect size, or documents a null search with queries.",
+      "title": "Full-text review of outplacement evaluations and any developer-specific outplacement study",
+      "description": "Why it matters: outplacement is a possible channel, but quasi-experimental studies from Sweden and Spain show no faster reemployment and were read mainly as abstracts. Next action: obtain full texts (including the unretrieved Dutch study by van den Berge) and search for software-worker samples. Done when: effect sizes, populations and quality limits are tabulated and the channel ranking is confirmed or changed.",
       "tags": [
         "pme,discovered,stream-N"
       ],
@@ -727,7 +727,7 @@
       "status": "captured",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:18.946Z",
-      "updatedAt": "2026-12-28T19:04:18.946Z",
+      "updatedAt": "2026-12-28T19:09:47.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
