@@ -609,10 +609,10 @@
         "pme,discovered,stream-L"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:03:41.368Z",
-      "updatedAt": "2026-12-28T19:57:47.000Z",
+      "updatedAt": "2026-12-28T20:11:36.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -793,10 +793,10 @@
         "pme,discovered,stream-N"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:20.010Z",
-      "updatedAt": "2026-12-28T19:57:45.000Z",
+      "updatedAt": "2026-12-28T20:11:33.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -954,10 +954,10 @@
         "pme,discovered,stream-D"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:22.714Z",
-      "updatedAt": "2026-12-28T20:11:11.000Z",
+      "updatedAt": "2026-12-28T20:11:39.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1531,10 +1531,10 @@
         "pme,discovered,stream-P"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:23.339Z",
-      "updatedAt": "2026-12-28T19:57:44.000Z",
+      "updatedAt": "2026-12-28T20:11:30.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

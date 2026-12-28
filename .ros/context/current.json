@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-28T20:11:12.000Z",
+  "updatedAt": "2026-12-28T20:11:39.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1500,46 +1500,154 @@
     {
       "id": "WI-0067",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:57:44.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-3/crowding-and-displacement.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:11:30.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T195745434Z-44dfa22b"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "fe709730c8fc3d95995e0c38",
+        "recordedAt": "2026-12-28T20:11:29.000Z",
+        "executionId": "EXE-20261228T195745434Z-44dfa22b",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "summary": "Displacement is well shown in slack European markets. No study of salaried developers was found, so Echelon may claim a private benefit only.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T20:11:30.000Z",
+      "conclusion": "Displacement is well shown in slack European markets. No study of salaried developers was found, so Echelon may claim a private benefit only."
     },
     {
       "id": "WI-0035",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:57:46.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-3/crowding-and-displacement.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:11:33.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T195746734Z-1cfed93d"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "47db454d7547b9246ac47dfe",
+        "recordedAt": "2026-12-28T20:11:32.000Z",
+        "executionId": "EXE-20261228T195746734Z-1cfed93d",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "summary": "Net benefit rule, overlap log and claim limits written. Measuring net effect needs a trial that varies coverage across markets.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T20:11:33.000Z",
+      "conclusion": "Net benefit rule, overlap log and claim limits written. Measuring net effect needs a trial that varies coverage across markets."
     },
     {
       "id": "WI-0027",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T19:57:47.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-3/ai-guardrail-test.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:11:36.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T195747816Z-c32a1ffd"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "fa06ef01dca43be91ca19ff0",
+        "recordedAt": "2026-12-28T20:11:35.000Z",
+        "executionId": "EXE-20261228T195747816Z-c32a1ffd",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "summary": "A strict prompt left no errors in 20 easy texts, against 10 to 13 of 20 with a plain one. The combined control is unproven because nothing was left to catch.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T20:11:36.000Z",
+      "conclusion": "A strict prompt left no errors in 20 easy texts, against 10 to 13 of 20 with a plain one. The combined control is unproven because nothing was left to catch."
     },
     {
       "id": "WI-0042",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-28T20:11:12.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-3/specialists-and-pay.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T20:11:39.000Z",
       "telemetryExecutionIds": [
         "EXE-20261228T201112587Z-752dc400"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "9a7022fd03dc48fac1b4726b",
+        "recordedAt": "2026-12-28T20:11:38.000Z",
+        "executionId": "EXE-20261228T201112587Z-752dc400",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "58e429b19ae6b488dd1168ae7ca909c6eb81cc20",
+        "summary": "Survey data link tool breadth with pay only weakly, and results flip by definition. Displayed breadth needs a randomized headline test.",
+        "nextAction": "None; see the report for follow-up.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T20:11:39.000Z",
+      "conclusion": "Survey data link tool breadth with pay only weakly, and results flip by definition. Displayed breadth needs a randomized headline test."
     }
   ]
 }
