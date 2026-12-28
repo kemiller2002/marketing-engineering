@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193507906Z-3a7c4f28:
+      operations: [modified]
+      at: 2026-12-28T19:53:49.758Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # LinkedOut? A Field Experiment on Discrimination in Job Network Formation
@@ -38,6 +47,8 @@ Report citation keys: G-26, O-22
 ## Evidence summary
 
 Connection requests from Black profiles were 13 percent less likely to be accepted. With equal networks there was no gap in replies to career questions, but smaller networks meant substantially fewer replies.
+
+Added in cycle 2 (key O-22): In the working paper, 23% of requests from Black profiles were accepted against 26% from White profiles, and 21% of 3,319 later messages asking for career advice were answered.
 
 ## Source provenance
 
@@ -53,3 +64,10 @@ Only the abstract was read.
 ## Potential biases
 
 none identified
+
+## Update, cycle 2 (key O-22)
+
+- **Version read:** 2024-10-25, https://doi.org/10.1093/qje/qjae035
+- **Verification:** abstract
+- **Findings:** Connection requests from Black profiles, varied by photo only, were 13% less likely to be accepted. Given equal networks, there was no direct discrimination in advice given. In the working paper, 23% of requests from Black profiles were accepted against 26% from White profiles, and 21% of 3,319 later messages asking for career advice were answered.
+- **Limitations:** Fictitious profiles, AI-generated photos; abstract read

@@ -35,13 +35,13 @@ If you do not have a number, say what changed and how you know. Never fill the g
 |---|---|---|---|---|
 | **Junior, no paid work** | Employer-set work samples with deadlines and feedback; internships; direct contact with teams that hire juniors | Two or three finished tasks you can explain live | Ten tutorial clones; star counts | Moderate for samples [A-01]; low for the rest |
 | **Early career, 1 to 5 years** | Work samples near the target job; first references; accurate applications | One work problem explained well | Long blog projects | Moderate |
-| **Mid-level, 5 to 10** | Former colleagues; complete profile; selective applications | References plus one case | Referrals from strangers | Moderate [G-09] [A-08] |
+| **Mid-level, 5 to 10** | A complete profile recruiters can find; former colleagues; selective applications | References plus one case | Referrals from strangers | Moderate [G-09] [A-08] [A-11] |
 | **Senior and staff** | Warm introductions, former employers, recruiters in your field | Results and trade-offs, confirmed by someone | Side projects built only for hiring | Moderate |
 | **Architect** | Former colleagues and clients | Decision records: options, choice, cost, what you would change | Certificates or diagrams without a result | Low; no direct data |
 | **Engineering manager** | Network and recruiters | Team results, hiring, hard calls | Leading with GitHub | Low; no direct data |
 | **Executive** | Search firms and trusted introductions | Organization results, including a failure | Mass applications [A-12] | Low to moderate |
 | **Career changer** | Start next to your old industry. Under five years of total work: samples. Over five: mentors and introductions | Old domain knowledge applied to software | Bootcamps sold on headline job rates | Moderate, imprecise [A-01] |
-| **Returner or older developer** | Former colleagues; a skills refresh | Recent work, including current tools | Long gap explanations; hiding dates, which did not hold up in a recheck [R-02] | Low; mostly by analogy |
+| **Returner or older developer** | Former colleagues; a skills refresh | Recent work, including current tools | Long gap explanations; hiding dates, which is unresolved after a stricter recheck [R-02] [N-41] | Low; mostly by analogy |
 | **Consultant or freelancer** | Past clients and colleagues | One case per problem you sell; one reference | Commodity platforms once you have proof | Low on channel |
 
 **A plain word to juniors.** In early 2026 about 4.5% of US software postings on one large site were entry-level [A-18]. Better marketing does not add openings. Widen to nearby jobs such as support engineering, testing, data or internal tools, and to sectors outside technology. Set a date to review the plan.
@@ -88,7 +88,7 @@ Read your contract first. This is general information, not legal advice. The [ev
 
 ### GitHub and AI
 
-Public code is supporting evidence, not a scoreboard. One 2016 change that made private work visible did help productive developers move [A-02], but AI coding tools may weaken the signal [A-06]. For one repository you want people to see, add: the problem, the main choices, how it was tested, and what AI did. Be ready to change the code live.
+Public code is supporting evidence, not a scoreboard. One 2016 change that made private work visible did help productive developers move [A-02], but AI coding tools may weaken the signal [A-06]. For one repository you want people to see, add: the problem, the main choices, how it was tested, and what AI did. Be ready to change the code live. In one code review experiment, showing the reasoning and checks raised a contribution's priority even when AI use was disclosed [A-36]. No one has tested this in hiring.
 
 ## Part 5. Content, talks and open source
 
@@ -128,7 +128,7 @@ Former coworkers have the best evidence of any network we studied [G-09] [G-10] 
 ## Part 7. Applications, interviews and offers
 
 - **Applications still work.** In one vendor's data, job boards and company marketing brought about 78% of engineering applications and 53% of hires. Referrals brought about 2% and 19% [A-14].
-- **Tailor the parts that matter:** the first lines and the matching skills. We do not know the best amount of time. Count the time you spend finding the job too, and compare interviews per hour for quick and careful applications.
+- **Tailor the parts that matter:** the first lines and the matching skills. We do not know the best amount of time. Count the time you spend finding the job too, and compare interviews per hour for quick and careful applications. If careful applications double your interview rate, they win once finding the job and filling in the form takes longer than the tailoring.
 - **Apply once or twice per company,** and try former employers: people got interviews on 17.6% of those applications against 8.6% elsewhere, in one small vendor sample [I-06].
 - **Practice for structured interviews.** Have five stories ready: a hard problem, a disagreement, a failure, a trade-off, a result.
 - **If live coding goes badly,** ask whether there is a private or take-home format. Being watched cut performance by more than half in one trial of 48 students [O-17].
@@ -151,7 +151,7 @@ This is a different audience, and public fame seems to count for little inside.
 |---|---|
 | "Recruiters spend seven seconds on a résumé" | An unsupported vendor figure. Another vendor measured a median of 31 seconds [A-09] |
 | "Everyone needs a portfolio" | Samples helped people with under five years and did about nothing for the rest [A-01] |
-| "Your skills expire in 2.5 years" | We could not find the origin of this number |
+| "Your skills expire in 2.5 years" | It traces to unnamed experts with no published method [N-62] |
 | "Networking beats applying" | Referrals convert better per application. Part of that gap reflects who gets referred. Whether *asking* more often helps is untested |
 | "Pick a niche" | Helps in some markets, costs in others. Narrow the headline, not your skills |
 | "Let AI apply for you" | No independent benefit found. It risks false claims and account limits |

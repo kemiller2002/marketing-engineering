@@ -92,7 +92,7 @@ Work down this list and stop when your hours run out.
 6. One small, regular group.
 7. Cold messages, only with a specific reason.
 
-Ask for something easy to refuse. Do not automate messages, connections or applications on sites that forbid it [L-27].
+Ask for something easy to refuse. Do not automate messages, connections or applications on sites that forbid it [L-27] [A-46] [A-56].
 
 ### 7. Manage opportunities
 

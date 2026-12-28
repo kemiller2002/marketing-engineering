@@ -183,6 +183,8 @@ Costs are rough planning assumptions, not quotes: raters at $75 an hour, coach t
 
 **Correction after adversarial review.** Steps 4 and 5 are too small for their own thresholds. If the true gain were exactly the useful amount, each would have only about a 30% chance of passing. Matching size to threshold takes about 1,140 enrolled for step 4 (a rate ratio of 1.25) and about 3,325 for step 5 (5 points). At similar cost per person that is very roughly $300,000 to $570,000 for step 4 and over $1,000,000 for step 5. If that is out of reach, career benefit may never be proven, and nobody should claim it. Results between "go" and "no-go" are inconclusive. Verified interviews should be a co-primary outcome in step 4, because qualified conversations are self-reported and easy to inflate.
 
+**Update from cycle 2.** [Measured developer base rates](../cycle-2/developer-base-rates.md) replace the assumed mean of 2 and k of 1. Step 4 needs about **2,500** enrolled, not 1,140 (range 1,400 to 4,200), or very roughly $660,000 to $1,250,000 at the same cost per person. Step 5 needs about 3,400 at a 29% offer rate, so 3,325 stands. Both should enroll only people who are searching now. The two steps are now close in size, so consider one trial instead of two.
+
 ### Pre-registration, ethics, privacy and stopping
 
 **Pre-register** before the first person enrolls: one primary outcome, the smallest effect that matters, sample size and rule for ending enrollment, exclusions, the analysis model, missing data handling, subgroups (at most two) and the exact text of the null result statement. Publish whatever the result.
@@ -247,7 +249,7 @@ Search effort alone is a weak target: its correlation with interviews is 0.23 an
 
 ## Outstanding questions
 
-- What are the real 90-day rates of interviews, offers and qualified conversations for developers, employed and unemployed?
+- What is the real 90-day rate of qualified conversations for developers? Cycle 2 found sourced rates for [interviews, offers and job finding](../cycle-2/developer-base-rates.md), but no published measure of qualified conversations.
 - What is the smallest gain that justifies the hours? Participants should help set it.
 - How large were displacement effects in [P-03] and [P-15]?
 - The van Hooft and Noordzij (2009) goal orientation experiment was found only through secondary descriptions, so it is not used here.

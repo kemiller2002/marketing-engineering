@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "marketing-engineering",
-  "nextSeq": 76,
+  "nextSeq": 78,
   "items": [
     {
       "id": "WI-0001",
@@ -1719,6 +1719,52 @@
       "attachments": [],
       "createdAt": "2026-12-28T19:22:33.570Z",
       "updatedAt": "2026-12-28T19:22:33.570Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0076",
+      "title": "Test and fix the Knowledge Store private-to-public check",
+      "description": "Why it matters: a career evidence store needs a check that reliably keeps private records out of public output. Next action: the owner decides on the proposed fix, which was handed over privately. Done when: the fix is reviewed and applied, or declined.",
+      "tags": [
+        "pme,discovered,stream-A"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:39:47.916Z",
+      "updatedAt": "2026-12-28T19:55:08.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0077",
+      "title": "Run step 0 and step 1 once the owner approves",
+      "description": "Why it matters: the method has never been tested, and these two cheap tests decide whether to go further. Test kits are ready in research/professional-marketing-engineering/cycle-3/test-kits. Next action: the owner approves or declines step 0, names an accountable person and a budget; nothing runs before that. Done when: step 0 has a recorded go, stop or inconclusive result, and step 1 has either a published result or a recorded decision not to run it.",
+      "tags": [
+        "pme,discovered,stream-P"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:51:35.181Z",
+      "updatedAt": "2026-12-28T19:51:35.181Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

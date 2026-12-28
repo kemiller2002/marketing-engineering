@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193458745Z-ed448804:
+      operations: [modified]
+      at: 2026-12-28T19:53:51.813Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # Early counselling of displaced workers: effects of collectively funded job search assistance
@@ -53,3 +62,10 @@ Imprecise estimates; not developers; abstract and introduction read
 ## Potential biases
 
 Data and financial support from the fund that runs the program
+
+## Update, cycle 2 (key N-13)
+
+- **Version read:** 2018-12-03, https://www.ifau.se/globalassets/pdf/se/2018/wp2018-22-early-counselling-of-displaced-workers.pdf
+- **Verification:** full-text
+- **Findings:** No detected effect on becoming unemployed (+0.072, SE 0.151), unemployment duration (+22 days, SE 37.5) or income. A first job lasting 12 months or more was 35 points more likely (SE 17.4).
+- **Limitations:** Imprecise: large effects either way cannot be ruled out. Mean age about 32. The duration estimate is driven by workers under 25. Typical dose was three meetings. Not developers.

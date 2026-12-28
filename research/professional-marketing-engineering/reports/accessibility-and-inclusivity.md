@@ -125,14 +125,14 @@ These people are invented to show how the evidence applies.
 2. **Publish the hours each step needs** and build a version for two hours a week.
 3. **Give disclosure choices, not instructions.** Show the evidence, the legal route and the unknowns.
 4. **Do not require photos, video, personal stories or public code.**
-5. **Do not recommend the years format as a gap fix.** The replication report removed most of its support [R-02].
+5. **Do not recommend the years format as a gap fix.** Its support is unresolved: the gain fades under a stricter outcome [R-02], and the authors stand by their planned one [N-41].
 6. **Check any AI feature for disability and name effects** before use. Do not let it advise removing a disability reference without showing the tradeoff.
 7. **Report results by group,** with voluntary data only, and say when a group is too small to judge.
 8. **Write a companion guide for employers.** Written formats, private work time and remote roles are under their control.
 
 ## Outstanding questions
 
-- How do the original authors answer the 2026 replication report on the years format [R-02]? We did not find a response.
+- How do the original authors answer the 2026 replication report on the years format [R-02]? They stand by the preregistered outcome and give no new estimate [N-41].
 - Which private proof formats do hiring managers trust for confidential work?
 - When should a software candidate request an accommodation, especially before an automated screen?
 - Do small remote contacts work as well as events for people who cannot travel?

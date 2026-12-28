@@ -1,11 +1,11 @@
 # Institutional opportunities: who pays for career help, and does it work
 
-Status: research report, 2026-12-28. Agent: pme-market.
+Status: research report, 2026-12-28. Agent: pme-market. Outplacement and price figures corrected in cycle 2; see [institutions and claims](../cycle-2/institutions-and-claims.md).
 
 ## Executive summary
 
 - **The best evidence is in the public workforce system.** Large U.S. randomized trials show that brief, staffed help raises earnings by about 2 to 20 percent, depending on the program and data source. It is cheap per person. But most participants were not developers, and part of the effect comes from the requirement to show up.
-- **Employer-paid outplacement has a clear payer and weak proof for the worker.** The controlled studies we found show no faster return to work in Sweden and longer unemployment for men in Spain. Employers mainly buy it to protect reputation and morale.
+- **Employer-paid outplacement has a clear payer and weak proof for the worker.** The controlled studies we found show no clear gain in speed in Sweden or the Netherlands and longer unemployment for men in Spain. Employers mainly buy it to protect reputation and morale.
 - **Universities have budgets, but small ones for outside products.** The median career center spends about $504,000 a year, and most of that is staff. Two public universities pay $9,500 to $10,000 a year for a full career platform.
 - **Coding bootcamps are a shrinking channel.** 2U, BloomTech and Turing School show falling demand, regulatory trouble and closure.
 - **Help for some can cost others.** In France and Denmark, gains for assisted job seekers came partly from others or vanished as more people got the same advice.
@@ -41,13 +41,15 @@ Together these suggest that software alone is the weakest form and staffed help 
 
 | Study | Design | Result |
 |---|---|---|
-| Sweden, 2018 [N-13] | Regression discontinuity: compares workers just above and below an eligibility cutoff | No detected effect on unemployment or income. The next job lasted longer |
-| Spain, 2007 [N-14] | Matching similar workers | Men took two to three months longer to find work. Little change for women |
-| Germany, 2026 [N-15] | Causal estimates with administrative data | Higher employment after five years, no significant earnings gain. Combines job help with pay |
+| Sweden, 2018 [N-13] | Regression discontinuity: compares workers just above and below an eligibility cutoff | No detected effect on unemployment or income, but estimates are very imprecise. The next job lasted longer |
+| Spain, 2007 [N-14] | Matching similar workers | Men took about four months longer with individual help and two with group help, or roughly half that with stricter matching. Little change for women. Weak comparison group |
+| Netherlands, 2016 [N-36] | Duration model, severance plus job help against neither | Job within 24 months: 82.5% against 82.6%. First pay about 8% lower |
+| Netherlands, 2013 [N-37] | Regression comparison of offered and not offered | Little or no average effect. Workers 55 and over moved directly to a new job more often |
+| Germany, 2026 [N-15] [N-38] | Causal estimates with administrative data | Employment 3 to 5 points higher after five years, no significant earnings gain. Combines job help with pay |
 | White-collar layoffs, 1995 [N-16] | Survey, not randomized | More confidence, but no more offers at three months than a free support group |
 | 1,880 managers and executives, 2004 [N-17] | Observational, one firm's clients | More support went with slower reemployment but better odds and higher salaries |
 
-One hopeful reading is that people with support search longer for a better match. The Swedish and executive results fit that. The Spanish author suggests the same mechanism. It is still a hypothesis. None of these studies isolates developers or modern digital programs.
+One hopeful reading is that people with support search longer for a better match. The Swedish and executive results fit that. The Spanish author suggests the same mechanism but did not measure pay. It is still a hypothesis, and the Dutch pay result points the other way. None of these studies isolates developers or modern digital programs.
 
 ### 4. Private providers did not beat public ones (confidence: moderate)
 
@@ -74,8 +76,8 @@ Ranking combines proof of benefit, a payer who can buy, and fit with developers.
 | Rank | Channel | Who benefits | Who pays | Buying process and price signal | Proof it helps individuals | Economics |
 |---|---|---|---|---|---|---|
 | 1 | Workforce agencies (WIOA, RESEA) | Unemployed people; state benefit funds | Federal money through states and local boards | Formal bids, eligibility rules, evidence rules. One board paid $92,000 a year for a youth case management platform [N-24] | High in general, low for developers | Favorable for the state [N-11]. Funding is exposed: a House 2027 bill proposes $3.7 billion in Labor Department cuts [N-35] |
-| 2 | Employers buying outplacement | Employer first, worker second | Employer, at layoff | Human resources or legal picks a vendor. Guide range $1,500 to $4,000 for non-executives [N-31] | Low to moderate, mixed | Demand looks steady: career transition revenue grew 4 percent at LHH in 2025 [N-29]. Tied to layoffs |
-| 3 | Universities | Students, alumni | Institution, sometimes student fees | Committee requests, multi-year or shared contracts. $9,500 and $10,000 a year for a platform [N-22, N-23] | None found for career center services | Low price, long cycle, heavy staff load |
+| 2 | Employers buying outplacement | Employer first, worker second | Employer, at layoff | Human resources or legal picks a vendor. Guide range $1,500 to $4,000 for non-executives [N-31] | Low to moderate, mixed: no average gain in speed | Demand looks steady: career transition revenue grew 4 percent at LHH in 2025 [N-29]. Tied to layoffs |
+| 3 | Universities | Students, alumni | Institution, sometimes student fees | Committee requests, multi-year or shared contracts. About $4,000 to $24,000 a year in four of eight software awards, and $46,000 or more in the rest [N-23, N-42, N-44, N-46, N-48] | None found for career center services | Low price, long cycle, heavy staff load |
 | 4 | Professional associations | Members, mostly early and mid career | Member pays at a discount; association distributes | Partnership or vendor deal. Coaching packages list at $499 to $2,850 [N-33] | None found | Cheap access, low use. Few members used the job board or career center [N-32] |
 | 5 | Consulting companies | Firm sales; consultants | Firm | Training budget. No comparable public price found | None found | Unknown; needs interviews |
 | 6 | Coding bootcamps | Career changers | Student or lender | Fast sale, fragile buyer. Tuition $5,000 to $20,000 [N-26] | Low to moderate, dated | Poor now |
@@ -119,10 +121,10 @@ Confidence in the order: high that workforce agencies have the best proof; moder
 ## Limitations
 
 - Most trials cover unemployed people, often with less education. In the U.S. study, 77 percent had no more than a high school credential [N-09]. Transfer to employed or senior developers is unknown.
-- We read most academic papers as abstracts. The U.S. government reports were read in their summaries and selected sections, not in full.
+- We read most academic papers as abstracts. The Swedish, Spanish and Dutch outplacement studies and the German working paper were read in full in cycle 2. The U.S. government reports were read in their summaries and selected sections, not in full.
 - The two U.S. Department of Labor reports refused a direct download. The fetch tool saved the public files, which we then read.
 - Private outplacement prices come from a seller's guide. Real contracts are negotiated.
-- We found only three public contract or request prices. That is not a budget benchmark.
+- Cycle 1 found three public prices. Cycle 2 tabulated 15 awards. They are a convenience sample, not a budget benchmark, and awards are not renewals.
 - Two searches on consulting firms found self-descriptions and no evaluations. That is weak coverage, not proof of absence.
 - We read no evaluation of university career services. One search in OpenAlex returned nothing relevant.
 
@@ -142,7 +144,7 @@ Confidence in the order: high that workforce agencies have the best proof; moder
 - Is slower reemployment after outplacement a better match or a delay? Salary and job length would need tracking.
 - What do institutions really pay per eligible person?
 - Would advice that spreads candidates across targets avoid crowding?
-- Unretrieved leads: a Dutch study of outplacement by van den Berge (host not reachable from this session); full texts of N-13 to N-17; current enacted RESEA funding.
+- Unretrieved leads: full texts of N-16, N-17 and the published version of N-15; current enacted RESEA funding.
 
 ## Sources
 
@@ -160,9 +162,9 @@ Confidence in the order: high that workforce agencies have the best proof; moder
 | N-10 | Jacob Klerman and colleagues, U.S. Department of Labor, 2019. [Evaluation of Impacts of the Reemployment and Eligibility Assessment (REA) Program: Final Report](https://dol.gov/sites/dolgov/files/OASP/evaluation/pdf/REA%20Impact%20Study%20-%20Final%20Report.pdf) | multi-arm randomized evaluation | full-text |
 | N-11 | Harrison Li and others, University of Maryland School of Public Policy, 2025-10-13. [Rhode Island RESEA Program Evaluation: a large randomized controlled trial](https://spp.umd.edu/sites/default/files/2026-01/RI%20RESEA%20RCT%20Final%20Report-2.pdf) | preregistered randomized controlled trial | full-text |
 | N-12 | Dayanand Manoli and others, NBER, 2018-03. [Long-Term and Heterogeneous Effects of Job-Search Assistance](https://doi.org/10.3386/w24422) | randomized experiment, eight-year follow-up | abstract |
-| N-13 | Josefine Andersson, IFAU, 2018-12-03. [Early counselling of displaced workers: effects of collectively funded job search assistance](https://www.ifau.se/globalassets/pdf/se/2018/wp2018-22-early-counselling-of-displaced-workers.pdf) | regression discontinuity | abstract |
-| N-14 | F. Alfonso Arellano, FEDEA, 2007. [The Effect of Outplacement on Unemployment Duration in Spain](https://documentos.fedea.net/pubs/dt/2007/dt-2007-16.pdf) | matching study | abstract |
-| N-15 | Jens Stegmaier and others, ILR Review, 2026-08-11. [Safety Net or Helping Hand? The Effect of Job Search Assistance and Compensation on Displaced Workers](https://doi.org/10.1177/00197939261469188) | event study, intention-to-treat and instrumental variables | abstract |
+| N-13 | Josefine Andersson, IFAU, 2018-12-03. [Early counselling of displaced workers: effects of collectively funded job search assistance](https://www.ifau.se/globalassets/pdf/se/2018/wp2018-22-early-counselling-of-displaced-workers.pdf) | regression discontinuity | full-text |
+| N-14 | F. Alfonso Arellano, FEDEA, 2007. [The Effect of Outplacement on Unemployment Duration in Spain](https://documentos.fedea.net/pubs/dt/2007/dt-2007-16.pdf) | matching study | full-text |
+| N-15 | Daniel Fackler and others, ILR Review, 2026-08-11. [Safety Net or Helping Hand? The Effect of Job Search Assistance and Compensation on Displaced Workers](https://doi.org/10.1177/00197939261469188) | event study, intention-to-treat and instrumental variables | abstract |
 | N-16 | Jeanette Davy and others, Human Resource Development Quarterly, 1995-09. [Outcome comparisons of formal outplacement services and informal support](https://doi.org/10.1002/hrdq.3920060306) | non-randomized survey comparison | abstract |
 | N-17 | James Westaby, Journal of Employment Counseling, 2004-03. [The impact of outplacement programs on reemployment criteria: a longitudinal study of displaced managers and executives](https://doi.org/10.1002/j.2161-1920.2004.tb00874.x) | longitudinal observational study with controls | abstract |
 | N-18 | Laurel Wheeler and others, American Economic Journal: Applied Economics, 2022-04. [LinkedIn(to) Job Opportunities: Experimental Evidence from Job Readiness Training](https://doi.org/10.1257/app.20200025) | randomized experiment | abstract |
@@ -183,10 +185,15 @@ Confidence in the order: high that workforce agencies have the best proof; moder
 | N-33 | ASAE. [Association CareerHQ coaching packages](https://careerhq.asaecenter.org/jobseekers/resources/coaching/) | vendor page observation | full-text |
 | N-34 | SHRM. [How to Work Effectively with an Executive Search Firm](https://www.shrm.org/mena/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm) | trade article: practitioner interviews | full-text |
 | N-35 | National Skills Coalition, 2026. [Partisan funding bill proposes deep cuts to workforce and education programs in FY27](https://nationalskillscoalition.org/blog/news/partisan-funding-bill-proposes-deep-cuts-to-workforce-and-education-programs-in-fy27/) | advocacy analysis of legislation | full-text |
+| N-36 | Wiljan van den Berge, 2016-08-22. [How do severance pay and job search assistance jointly affect unemployment duration and job quality? (CPB Discussion Paper 334)](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Discussion-Paper-334-severance-pay-and-job-search-assistance.pdf) | multistate duration model on administrative data, comparing workers with a social plan to workers displaced by bankruptcy | full-text |
+| N-37 | Marloes de Graaf-Zijl; Wiljan van den Berge, 2013-11-08. [Massaontslag en de effecten van outplacement](https://esb.nu/massaontslag-en-de-effecten-van-outplacement/) | regression comparison of dismissed workers offered and not offered outplacement, controlling for severance | full-text |
+| N-38 | Daniel Fackler; Jens Stegmaier; Richard Upward, 2023. [Safety net or helping hand? The effect of job search assistance and compensation on displaced workers (IWH Discussion Paper 18/2023)](https://www.econstor.eu/bitstream/10419/276237/1/185891633X.pdf) | event study with intention-to-treat and instrumental variable estimates on administrative data | full-text |
+| N-42 | City Colleges of Chicago, 2023-12. [Board report 34985: Handshake career services platform](https://apps.ccc.edu/brpublic/2023/dec/34985.pdf) | public board approval | full-text |
+| N-48 | Missouri State University IT Council, 2025-03-24. [Information Technology Council funding decision, FY26](https://www.missouristate.edu/ITCouncil/_Files/03242025FundingDecision.pdf) | public funding decision | full-text |
 
 ## Praxis work items
 
 - WI-0015: this stream.
-- WI-0032: independent evaluation of outplacement for participants. This report partly answers it: five studies were found after the item was opened. What remains is full-text review and any study of developers.
-- WI-0034: collect more published institutional contract values.
+- WI-0032: independent evaluation of outplacement for participants. This report partly answers it: five studies were found after the item was opened. Cycle 2 completed the full-text review for the studies we could open and found no study of developers.
+- WI-0034: collect more published institutional contract values. Done in cycle 2 with 15 awards.
 - WI-0035: measure congestion and displacement in the validation plan.

@@ -42,7 +42,7 @@ Full tables with dates are in the [competitive landscape](../reports/competitive
 | Channel | Who pays | Evidence the help works | Sales difficulty | View |
 |---|---|---|---|---|
 | Public workforce agencies | Government | Best: staffed help raised earnings modestly in large trials [N-09] [N-10] [N-11] | Slow bidding, rules | Best place to **learn**, not to earn quickly |
-| Outplacement | Employer in layoffs | Weak or negative for time to a job [N-13] [N-14] | Established sellers | Clear payer; must not promise speed |
+| Outplacement | Employer in layoffs | No average gain in time to a job [N-13] [N-36]; slower for men in Spain [N-14] | Established sellers | Clear payer; must not promise speed |
 | Universities | Career center; median budget about $504,000, mostly staff [N-21] | Mixed | Small outside budgets | Distribution more than revenue |
 | Professional associations | Members, sponsors | Little | Volunteer-run | Distribution |
 | Consulting firms | Employer | None found | Unclear buyer | Explore by interview |
@@ -55,7 +55,7 @@ Full tables with dates are in the [competitive landscape](../reports/competitive
 |---|---|---|
 | One-time diagnosis | Tells people which step is broken before they buy more | People given a diagnosis do no better per hour than people given a résumé rewrite |
 | Evidence interview: a person draws out and checks accomplishments | Hard to copy with free tools; produces checked claims | Blinded raters do not prefer the result to a free AI version |
-| Negotiation help when an offer arrives | High value at one moment | Few buy, as above [R-01], or buyers negotiate no more often than others [J-02] (June 2025 version; a newer revision no longer mentions coaching) |
+| Negotiation help when an offer arrives | High value at one moment | Few buy, as above [R-01], or buyers negotiate no more often than others [J-02] (coaching results are from the June 2025 version; the November 2026 revision moves coaching to a separate paper and reports 3.0% take-up at the discount) |
 | Light yearly check-up for employed people | Better timing than crisis help | Under 10% are active after 90 days |
 | Group program for workforce agencies | Payer and comparison group exist | No gain over the usual service |
 | Software | Low cost per user | Any earlier step fails |

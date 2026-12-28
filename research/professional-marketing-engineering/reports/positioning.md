@@ -26,7 +26,7 @@ PME-H04 ("specialization improves differentiation") should be replaced by a cond
 
 **5. Pace of change matters, in a surprising direction. Confidence: moderate, transfer is low.** When theoretical mathematics changed quickly after the Soviet collapse, specialists gained. Generalists did better where change was slow [D-06]. This challenges the common claim that fast change always favors generalists. It concerns research output, and the specialists stayed close to a moving frontier. A specialist in a technology that is disappearing is a different case.
 
-**6. Technical skills age, and workers know it. Confidence: high.** The earnings premium for technology-intensive majors falls quickly with experience, because the skills required keep changing [D-17]. In online IT work, people avoided projects with declining future value unless they were paid substantially more [D-18]. The often quoted "2.5-year half-life" of technical skills has no traceable method in our search. We recommend not using it (WI-0043).
+**6. Technical skills age, and workers know it. Confidence: high.** The earnings premium for technology-intensive majors falls quickly with experience, because the skills required keep changing [D-17]. In online IT work, people avoided projects with declining future value unless they were paid substantially more [D-18]. The often quoted "2.5-year half-life" of technical skills traces to unnamed experts with no published method [N-62]. Do not use it.
 
 **7. Bigger markets support narrower positions. Confidence: moderate.** Lawyers work in more specialized firms as markets grow [D-13]. Remote work can enlarge a developer's market, which should make narrow positions more viable. It also adds rivals. Remote platform work is concentrated in certain regions and large cities, and people without in-demand skills face intense competition and low pay [D-26].
 
@@ -143,12 +143,11 @@ What would have changed the answer: fewer than 20 reachable employers for (c), n
 4. **Position on problems, prove with technology.** Keep exact tool names in the profile so that searches still match.
 5. **Count buyers before committing** to a niche.
 6. **Pilot the method** with a small group and check whether its disconfirming tests ever reject anything (WI-0044).
-7. **Drop the skill half-life statistic** until its source is found.
+7. **Drop the skill half-life statistic.** Its trail ends at unnamed experts with no published method [N-62].
 
 ## Outstanding questions
 
 - How does displayed breadth affect interviews for salaried developers? (WI-0042)
-- Where does the 2.5-year half-life claim come from? (WI-0043)
 - Does the nine-step method give stable answers across advisers? (WI-0044)
 - Does outcome-based positioning beat technology-based positioning? No direct test was found.
 - How many reachable buyers make a niche viable? The cutoffs here are guesses.

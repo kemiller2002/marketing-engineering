@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193458745Z-ed448804:
+      operations: [modified]
+      at: 2026-12-28T19:53:52.334Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # The Effect of Outplacement on Unemployment Duration in Spain
@@ -53,3 +62,10 @@ Abstract read through OpenAlex; full paper not read; matching cannot rule out un
 ## Potential biases
 
 none identified
+
+## Update, cycle 2 (key N-14)
+
+- **Version read:** 2007, https://documentos.fedea.net/pubs/dt/2007/dt-2007-16.pdf
+- **Verification:** full-text
+- **Findings:** Men took longer to find work: about four months (individual) and two months (group) in the full sample, roughly half that with a stricter matching method. The abstract says three and two. Mostly no significant change for women.
+- **Limitations:** Weak comparison: most treated workers were in Barcelona and almost all controls in Madrid. Matching balance often fails. Pay was not measured, so the author's reading that people held out for better pay is untested.

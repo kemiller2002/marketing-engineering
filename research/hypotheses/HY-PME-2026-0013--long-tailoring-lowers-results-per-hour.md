@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T193500069Z-575aa8eb:
+      operations: [modified]
+      at: 2026-12-28T19:53:53.883Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # HY-PME-2026-0013: Long tailoring lowers results per hour
@@ -90,3 +99,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Rebuild the model with discovery time (WI-0069), then a within-person test (WI-0053).
+
+## Update, cycle 2
+
+- **Statement:** Tailoring lowers interviews per hour when finding the role plus filling in the form takes less time than the tailoring minutes divided by (interview uplift minus 1).
+- **Confidence:** low
+- **Reason:** The model was rebuilt in cycle 2. At base the switch point is 35 minutes of finding and form time, and published time data fall on both sides of it. The uplift is a vendor figure, not a causal effect.
+- **Supporting keys:** J-29, J-30, J-31
+- **Contradicting keys:** I-06
+- **Next step:** A within-person test that logs real times (WI-0053), once authorized.

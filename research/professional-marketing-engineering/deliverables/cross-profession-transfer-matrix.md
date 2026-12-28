@@ -28,7 +28,7 @@ Status: synthesis, 2026-12-28. Verdicts are judgments built from the [profession
 | Presenting at focused events | Academia | Short contact with the right people | Moderate, natural experiment on citations [B2-20] | **Worth testing, changed** | Travel, preparation, access | No job outcomes measured |
 | Regular time with decision makers | Banking (ordinary employer) | They see your work first hand | Moderate, one firm [B2-27] | **Worth testing** | Calendar time | Use scheduled updates; informal access is unequal |
 | Tracking a pipeline | Sales | Shows where things stall | Low: no direct effect found | **Worth testing, changed** | 15 minutes a week | Keep it light |
-| Educational publishing | Consulting, law | Something for a referrer to send | Low, vendor surveys; many reports go unread [B2-04] | **Worth testing, changed** | 4 or more hours per piece | Not a way to be found quickly |
+| Educational publishing | Consulting, law | Something for a referrer to send | Low: observational studies lean positive [I-33] [I-36], but many reports go unread [B2-04] | **Worth testing, changed** | 4 or more hours per piece | Not a way to be found quickly |
 | Personal website | Photography, law | A place to check you | Low to moderate [B2-08] | **Worth testing, changed** | 18 to 24 hours, then upkeep | Optional for salaried developers |
 | Specialty name in one client group | Photography, law | Easy to remember and refer | Low to moderate [B1-24] | **Worth testing, changed** | Lost off-niche work | Risky in small or shrinking markets |
 | Disclosing conflicts with testimonials | Financial advice | Rules require it [B2-12] | Rule, not effect | **Worth testing, changed** | None | Voluntary for developers |
