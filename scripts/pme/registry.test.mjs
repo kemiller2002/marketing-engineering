@@ -1,0 +1,26 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { duplicates, evidenceRecord, problems, recordId, registerPage } from './registry.mjs';
+
+const source = { key: 'B1-04', title: 'A "quoted" title', author: 'X', url: 'https://example.org', method: 'survey', findings: 'f', limitations: 'l', kind: 'vendor', verification: 'abstract', confidence: 'low', hypotheses: [{ id: 'PME-H03', direction: 'qualifies' }] };
+
+test('record IDs satisfy the Praxis artifact pattern', () => {
+  assert.equal(recordId('B1-04'), 'EV-PME-B1-2026-0004');
+  assert.match(recordId('G-12'), /^EV-[A-Z0-9]+(?:-[A-Z0-9]+)*-[0-9]{4}-[0-9]{4}$/);
+});
+test('incomplete or unknown values are reported', () => {
+  assert.deepEqual(problems(source), []);
+  assert.deepEqual(problems({ ...source, url: null, verification: 'read' }), ['B1-04: missing url', 'B1-04: bad verification read']);
+  assert.deepEqual(duplicates(['a', 'b', 'a']), ['a']);
+});
+test('records keep unknowns explicit and link hypotheses by direction', () => {
+  const record = evidenceRecord(() => 'agent')(source);
+  assert.match(record, /qualifies: \[HY-PME-2026-0003\]/);
+  assert.match(record, /supports: \[\]/);
+  assert.match(record, /Sample size:\*\* Not established/);
+});
+test('the register counts sources and links to records', () => {
+  const page = registerPage([source], { B1: 'Professions' });
+  assert.match(page, /\*\*1 sources\.\*\*/);
+  assert.match(page, /\.\.\/evidence\/EV-PME-B1-2026-0004--a-quoted-title\.md/);
+});

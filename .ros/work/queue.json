@@ -1,6 +1,444 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "marketing-engineering",
-  "nextSeq": 1,
-  "items": []
+  "nextSeq": 20,
+  "items": [
+    {
+      "id": "WI-0001",
+      "title": "Professional Marketing Engineering deep research campaign (parent)",
+      "description": "Owner: lead research agent. Parent for streams A to R. Done when the eight final deliverables exist, an independent adversarial review is answered, open questions are captured as work items, and Praxis validation passes on the pushed branch.",
+      "tags": [
+        "pme,research,parent"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.283Z",
+      "updatedAt": "2026-12-28T18:59:14.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0002",
+      "title": "PME stream A: Software developer marketing",
+      "description": "Owner: pme-developer. Scope: How developers at each career stage generate jobs, promotions, consulting, referrals, speaking and inbound opportunities. Output: research/professional-marketing-engineering/reports/software-developers.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-a"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.625Z",
+      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0003",
+      "title": "PME stream B: Cross-profession research",
+      "description": "Owner: pme-professions-1 and pme-professions-2. Scope: Marketing mechanisms, evidence and failures in 13 professions and what transfers to developers. Output: research/professional-marketing-engineering/professions/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-b"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:58:59.983Z",
+      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0004",
+      "title": "PME stream C: Hiring and buyer psychology",
+      "description": "Owner: pme-psychology. Scope: What influences recruiters, hiring managers, executives and clients; stated versus actual behavior. Output: research/professional-marketing-engineering/reports/hiring-and-buyer-psychology.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-c"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:00.323Z",
+      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0005",
+      "title": "PME stream D: Professional positioning",
+      "description": "Owner: pme-psychology. Scope: When specialization helps or limits; a method for finding a defensible position. Output: research/professional-marketing-engineering/reports/positioning.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-d"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:00.676Z",
+      "updatedAt": "2026-12-28T18:59:15.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0006",
+      "title": "PME stream E: Evidence-based marketing",
+      "description": "Owner: pme-evidence. Scope: Which demonstrations of capability work, confidential-work alternatives, and AI effects on signals. Output: research/professional-marketing-engineering/reports/evidence-based-marketing.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-e"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.015Z",
+      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0007",
+      "title": "PME stream F: Professional websites and portfolios",
+      "description": "Owner: pme-websites. Scope: What makes websites generate opportunities, using existing Visual Engineering research. Output: research/professional-marketing-engineering/reports/websites-and-portfolios.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-f"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.337Z",
+      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0008",
+      "title": "PME stream G: Professional relationships",
+      "description": "Owner: pme-relationships. Scope: Referrals, ties, communities, reciprocity, maintenance and ethical AI assistance. Output: research/professional-marketing-engineering/reports/relationships.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-g"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:01.666Z",
+      "updatedAt": "2026-12-28T18:59:16.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0009",
+      "title": "PME stream H: Reputation and authority",
+      "description": "Owner: pme-relationships. Scope: Which authority-building activities return value for time, including without social media. Output: research/professional-marketing-engineering/reports/reputation-and-authority.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-h"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.009Z",
+      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0010",
+      "title": "PME stream I: Professional sales pipelines",
+      "description": "Owner: pme-economics. Scope: Pipelines for employment, advancement, consulting and freelance work. Output: research/professional-marketing-engineering/reports/sales-pipelines.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-i"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.344Z",
+      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0011",
+      "title": "PME stream J: Career economics",
+      "description": "Owner: pme-economics. Scope: Return on time and money spent on professional marketing; where to invest first. Output: research/professional-marketing-engineering/reports/career-economics.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-j"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:02.675Z",
+      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0012",
+      "title": "PME stream K: Competitive landscape",
+      "description": "Owner: pme-market. Scope: Products, prices, complaints, independent evidence of outcomes and unmet needs. Output: research/professional-marketing-engineering/reports/competitive-landscape.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-k"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.010Z",
+      "updatedAt": "2026-12-28T18:59:17.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0013",
+      "title": "PME stream L: AI and automation",
+      "description": "Owner: pme-ai. Scope: Feasibility, risk and approval boundaries for agent roles against human baselines. Output: research/professional-marketing-engineering/reports/ai-and-automation.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-l"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.340Z",
+      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0014",
+      "title": "PME stream M: Professional evidence repository",
+      "description": "Owner: pme-ai. Scope: Conceptual record structure and integration with Echelon Knowledge Store and other components. Output: research/professional-marketing-engineering/reports/evidence-repository-design.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-m"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.636Z",
+      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0015",
+      "title": "PME stream N: Institutional opportunities",
+      "description": "Owner: pme-market. Scope: Universities, bootcamps, associations, employers, outplacement, workforce bodies: who benefits, who pays. Output: research/professional-marketing-engineering/reports/institutional-opportunities.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-n"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:03.950Z",
+      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0016",
+      "title": "PME stream O: Accessibility and inclusivity",
+      "description": "Owner: pme-inclusion. Scope: Alternatives for people with disabilities, limited time, gaps, few connections or no public work. Output: research/professional-marketing-engineering/reports/accessibility-and-inclusivity.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-o"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.275Z",
+      "updatedAt": "2026-12-28T18:59:18.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0017",
+      "title": "PME stream P: Experimental validation",
+      "description": "Owner: pme-inclusion. Scope: Baselines, comparison groups, outcomes, power, confounders, stopping rules and a 90-day pilot design. Output: research/professional-marketing-engineering/reports/experimental-validation.md. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-p"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.601Z",
+      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0018",
+      "title": "PME stream Q: Cross-disciplinary synthesis and final deliverables",
+      "description": "Owner: lead research agent. Scope: Unified methodology, handbook, transfer matrix, diagnostic, action plans, AI concept, commercial assessment. Output: research/professional-marketing-engineering/deliverables/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-q"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:04.948Z",
+      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0019",
+      "title": "PME stream R: Adversarial research and claim verification",
+      "description": "Owner: pme-adversary and pme-verifier. Scope: Independent challenge of methods, causality, bias and demand, plus source verification. Output: research/professional-marketing-engineering/reviews/. Done when: the report has all 11 required sections, every cited source is in the stream source register with an honest verification level, contradictory evidence is recorded, and discovered questions are captured as work items.",
+      "tags": [
+        "pme,research,stream-r"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T18:59:05.291Z",
+      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-28T18:58:08.567Z",
+  "updatedAt": "2026-12-28T19:01:09.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -20,6 +20,193 @@
       ],
       "updatedAt": "2026-12-28T18:58:08.567Z",
       "completedAt": "2026-12-28T18:58:08.567Z"
+    },
+    {
+      "id": "WI-0001",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T18:59:19.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T185920076Z-03a2643e"
+      ]
+    },
+    {
+      "id": "WI-0007",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:01.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190101392Z-6390c208"
+      ]
+    },
+    {
+      "id": "WI-0008",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:01.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190102251Z-da887654"
+      ]
+    },
+    {
+      "id": "WI-0009",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:02.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190102745Z-f22f8820"
+      ]
+    },
+    {
+      "id": "WI-0006",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:02.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190103218Z-caa8f532"
+      ]
+    },
+    {
+      "id": "WI-0002",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:03.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190103644Z-dfb8d09e"
+      ]
+    },
+    {
+      "id": "WI-0004",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:03.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190104145Z-f254ac07"
+      ]
+    },
+    {
+      "id": "WI-0003",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:04.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190104657Z-4b6e716a"
+      ]
+    },
+    {
+      "id": "WI-0005",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:04.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190105129Z-e83bab4a"
+      ]
+    },
+    {
+      "id": "WI-0010",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:05.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190105645Z-b2fcee6c"
+      ]
+    },
+    {
+      "id": "WI-0011",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:05.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190106142Z-b87170a3"
+      ]
+    },
+    {
+      "id": "WI-0013",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:06.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190106657Z-150ccac8"
+      ]
+    },
+    {
+      "id": "WI-0016",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:06.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190107128Z-6a836dda"
+      ]
+    },
+    {
+      "id": "WI-0014",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:07.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190107680Z-98fe8d41"
+      ]
+    },
+    {
+      "id": "WI-0017",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:07.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190108218Z-8b92bc98"
+      ]
+    },
+    {
+      "id": "WI-0012",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:09.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190109752Z-f6c5cad1"
+      ]
+    },
+    {
+      "id": "WI-0015",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-28T19:01:09.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T190110296Z-d835d055"
+      ]
     }
   ]
 }
