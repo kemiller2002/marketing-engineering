@@ -1,1 +1,688 @@
-[]
+[
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H01",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-K-2026-0033",
+      "EV-PME-P-2026-0006",
+      "EV-PME-P-2026-0010",
+      "EV-PME-P-2026-0013",
+      "EV-PME-I-2026-0027"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0001",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0001--evidence-based-professional-marketing-can-benefit-developers.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:12.903Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-A-2026-0001",
+      "EV-PME-P-2026-0004",
+      "EV-PME-G-2026-0016",
+      "EV-PME-C-2026-0020"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Evidence-based professional marketing can benefit developers"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H02",
+    "confidence": "medium",
+    "contradicting_evidence": [
+      "EV-PME-O-2026-0004",
+      "EV-PME-O-2026-0008",
+      "EV-PME-B1-2026-0019"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0002",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0002--credible-evidence-of-contribution-enhances-trust.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:13.252Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-E-2026-0001",
+      "EV-PME-E-2026-0002",
+      "EV-PME-C-2026-0028",
+      "EV-PME-E-2026-0005",
+      "EV-PME-B1-2026-0001"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Credible evidence of contribution enhances trust"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H03",
+    "confidence": "high",
+    "contradicting_evidence": [
+      "EV-PME-G-2026-0026",
+      "EV-PME-B1-2026-0010"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0003",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0003--relevant-relationships-help-generate-employment-opportunities.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:13.663Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-G-2026-0001",
+      "EV-PME-G-2026-0005",
+      "EV-PME-G-2026-0009",
+      "EV-PME-G-2026-0010",
+      "EV-PME-G-2026-0011",
+      "EV-PME-G-2026-0006"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Relevant relationships help generate employment opportunities"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H04",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-D-2026-0004",
+      "EV-PME-D-2026-0005",
+      "EV-PME-D-2026-0007",
+      "EV-PME-D-2026-0010"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0004",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0004--specialization-improves-differentiation.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:14.073Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-D-2026-0011",
+      "EV-PME-D-2026-0006"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Specialization improves differentiation"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H05",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0005",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0005--many-developers-undercommunicate-economic-value.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:14.457Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-A-2026-0008"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Many developers undercommunicate economic value"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H06",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-F-2026-0008",
+      "EV-PME-F-2026-0012",
+      "EV-PME-F-2026-0030"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0006",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0006--personal-websites-improve-qualified-hiring-outcomes.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:14.837Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-F-2026-0011",
+      "EV-PME-F-2026-0016"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Personal websites improve qualified hiring outcomes"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H07",
+    "confidence": "medium",
+    "contradicting_evidence": [
+      "EV-PME-C-2026-0021",
+      "EV-PME-L-2026-0005",
+      "EV-PME-L-2026-0015"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0007",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0007--ai-can-automate-meaningful-marketing-work.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:15.217Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-C-2026-0020"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "AI can automate meaningful marketing work"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H08",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-I-2026-0020"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0008",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0008--developers-will-pay-for-continuing-marketing-assistance.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:15.610Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "tags": [
+      "pme"
+    ],
+    "title": "Developers will pay for continuing marketing assistance"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H09",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-B1-2026-0001",
+      "EV-PME-B2-2026-0017",
+      "EV-PME-B1-2026-0029"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0009",
+    "next_review": "2027-09-30",
+    "path": "research/hypotheses/HY-PME-2026-0009--the-methodology-transfers-to-other-professions.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:16.014Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-B1-2026-0014",
+      "EV-PME-B1-2026-0021",
+      "EV-PME-B2-2026-0002",
+      "EV-PME-B2-2026-0006"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "The methodology transfers to other professions"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "PME-H10",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-C-2026-0023",
+      "EV-PME-B1-2026-0019"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0010",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0010--authentic-evidence-gains-value-as-ai-generated.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:16.392Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "active",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-C-2026-0021",
+      "EV-PME-E-2026-0019"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Authentic evidence gains value as AI-generated content spreads"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "medium",
+    "contradicting_evidence": [
+      "EV-PME-B2-2026-0016"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0011",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0011--career-stage-decides-which-help-works.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:16.775Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-A-2026-0001",
+      "EV-PME-E-2026-0006"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Career stage decides which help works"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-B2-2026-0022"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0012",
+    "next_review": "2027-09-30",
+    "path": "research/hypotheses/HY-PME-2026-0012--third-party-sharing-beats-self-promotion.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:17.163Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-B2-2026-0016"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Third-party sharing beats self-promotion"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-I-2026-0006"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0013",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0013--long-tailoring-lowers-results-per-hour.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:17.578Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-I-2026-0007"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Long tailoring lowers results per hour"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0014",
+    "next_review": "2027-09-30",
+    "path": "research/hypotheses/HY-PME-2026-0014--identical-advice-loses-value-as-more-people.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:17.958Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-L-2026-0011",
+      "EV-PME-I-2026-0027"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Identical advice loses value as more people get it"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-P-2026-0013"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0015",
+    "next_review": "2027-03-31",
+    "path": "research/hypotheses/HY-PME-2026-0015--method-built-materials-beat-a-free-ai.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:18.382Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "tags": [
+      "pme"
+    ],
+    "title": "Method-built materials beat a free AI version"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "low",
+    "contradicting_evidence": [
+      "EV-PME-G-2026-0015",
+      "EV-PME-G-2026-0020"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0016",
+    "next_review": "2027-06-30",
+    "path": "research/hypotheses/HY-PME-2026-0016--working-at-relationships-creates-extra-opportunities.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:18.783Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-G-2026-0016"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Working at relationships creates extra opportunities"
+  }
+]

@@ -106,7 +106,7 @@ We found no trial of promotion packets, brag documents or sponsorship among engi
 | Engineering manager | Network and recruiter contact; evidence of team results | Low, inferred: no manager data found | Leading with GitHub activity |
 | Executive | Search firms, sourcing and trusted introductions | Low to moderate: about 35% of executive hires were inbound, below other roles [A-12] | Relying on applications |
 | Career changer | Start from the old industry or employer. Under five years of total experience: work samples. Over five years: mentors and introductions | Moderate, from subgroups [A-01] | Paying for a bootcamp on headline placement claims |
-| Returner or older developer | Former colleagues; resume listing years per job; current skills, including AI | Moderate for the resume format [A-25]; moderate for AI skills [A-21]; low for returnships [A-34] | Long gap explanations; assuming age bias is imaginary |
+| Returner or older developer | Former colleagues; current skills, including AI | Low for any resume date format: an early gain did not hold in a stricter recheck [A-25] [R-02]; moderate for AI skills [A-21]; low for returnships [A-34] | Long gap explanations; assuming age bias is imaginary |
 | Freelancer or consultant | Past clients and colleagues, with a specialty | Low on channel; moderate on specialty [A-28] [A-29] | Commodity platform work and competing on price |
 | Seeking promotion | Agreed criteria, visible outcomes, a sponsor in the rating room | Low for tactics; moderate for the role of ratings [A-23] [A-24] | Expecting a public following to count inside |
 
@@ -120,7 +120,7 @@ We found no trial of promotion packets, brag documents or sponsorship among engi
 
 ## Supporting evidence
 
-- **Randomized:** the Polish trials [A-01]; the UK resume-format field experiment, where listing years worked in place of dates raised callbacks by about 8% [A-25]; the recruiter choice experiment [A-21].
+- **Randomized:** the Polish trials [A-01]; the UK resume-format field experiment, where listing years worked in place of dates raised positive feedback by about 8% [A-25], a gain that is no longer significant when only interviews and offers count [R-02]; the recruiter choice experiment [A-21].
 - **Natural experiment or comparable design:** GitHub visibility [A-02]; job-search signaling [A-03]; Copilot launch [A-06]; proximity [A-22]; freelance demand [A-28] [A-29].
 - **Large descriptive data:** payroll [A-16]; postings [A-18] [A-19] [A-33]; hiring systems [A-12] [A-13] [A-14].
 - **Qualitative:** seven employers and six job seekers explained how they read GitHub. They trusted contributions accepted by high-status projects, though these were hard to check. They did not trust watcher or fork counts [A-05].

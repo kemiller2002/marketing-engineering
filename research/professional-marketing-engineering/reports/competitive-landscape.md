@@ -60,7 +60,7 @@ Refund terms help explain this. LoopCV refunds only within 7 days and only if 10
 
 ### 4. Automated applying shifts risk onto the user (confidence: high for the rule, low for enforcement rate)
 
-LinkedIn's agreement bars bots and other unauthorized automated access [K-15]. Its help page names browser extensions and AI agents too, and says accounts can be restricted [K-16]. LinkedIn also limits the number and speed of Easy Apply submissions [K-17]. Yet LazyApply's page says profiles "will never get blocked by platforms" [K-04]. LinkedIn's policy contradicts that promise.
+LinkedIn's agreement bars bots and other unauthorized automated access [K-15]. Its help page names unauthorized browser extensions and AI agents too, and says accounts can be restricted [K-16]. LinkedIn also limits the number and speed of Easy Apply submissions [K-17]. Yet LazyApply's page says profiles "will never get blocked by platforms" [K-04]. LinkedIn's policy contradicts that promise.
 
 Reporting shows one known restriction: LinkedIn limited the account of a bot author for sharing automation tools [K-25]. We found no public count of ordinary users restricted.
 

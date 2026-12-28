@@ -26,7 +26,7 @@ We found no trial of an integrated personal marketing system. The full concept r
 | F5 | Fully autonomous multi-step work is not reliable enough for actions that affect reputation | Moderate, and dated | The best agent finished 30% of simulated office tasks [L-17]; an earlier benchmark found consistency under 25% over eight tries [L-18]. Newer models may do better |
 | F6 | AI advice does not help everyone, and can hurt weaker performers | Moderate | Randomized trial of 640 Kenyan entrepreneurs: no average effect, about 10% worse for low performers [L-13] |
 | F7 | Agreeable AI is a real hazard for positioning advice | Moderate | Eleven models affirmed users 49% more often than people did, and users preferred this [L-19]; the setting was personal conflict, not careers |
-| F8 | Using the EDF method as an AI reasoning procedure adds no measurable diagnostic benefit | High within its scope | Internal preregistered tests on 24 synthetic cases found practical equivalence [L-29] |
+| F8 | Using the EDF method as an AI reasoning procedure adds no measurable diagnostic benefit | High within its scope | Internal preregistered tests on 24 synthetic cases found practical equivalence in the sensitivity analysis; the primary analysis was less precise [L-29] |
 
 ### What this means for the thirteen proposed roles
 
@@ -81,11 +81,11 @@ LinkedIn's current help page allows authorized agentic tools and official interf
 
 ### Rough cost model
 
-**Known prices.** On 2026-12-28, one vendor listed Claude Opus 5.6 at $4 per million input tokens and $20 per million output tokens. Claude Sonnet 5.6 was $2 and $10. Web search was $10 per 1,000 searches [L-28]. One vendor is used for illustration. This is not a recommendation, and this research agent itself runs on a Claude model.
+**Known prices.** On 2026-12-28, one vendor listed its large model at $4 per million input tokens and $20 per million output tokens. Its mid-size model was $2 and $10. Web search was $10 per 1,000 searches [L-28]. One vendor is used for illustration. This is not a recommendation, and this research agent runs on a model from the same vendor.
 
 **Assumptions, not measurements.** Every quantity below is ours. Review minutes include reading, correcting and approving. "Manual" means doing the same task without AI.
 
-| Monthly task | Units | Input / output tokens per unit | Searches per unit | Review min. per unit | Manual min. per unit | Model cost (Opus 5.6) |
+| Monthly task | Units | Input / output tokens per unit | Searches per unit | Review min. per unit | Manual min. per unit | Model cost (large model) |
 |---|---|---|---|---|---|---|
 | Evidence intake | 2 | 150k / 15k | 0 | 30 | 75 | $1.80 |
 | Market and competitor scan | 4 | 300k / 10k | 40 | 15 | 60 | $7.20 |
@@ -97,7 +97,7 @@ LinkedIn's current help page allows authorized agentic tools and official interf
 | Reassessment | 1 | 100k / 8k | 0 | 30 | 60 | $0.56 |
 | **Total** | | 3.64M / 0.272M | 210 | **578 (9.6 h)** | **1,776 (29.6 h)** | **$22.10** |
 
-The same volume on Sonnet 5.6 costs $12.10. If a person values time at $60 an hour (assumed), review costs $578, or about 26 times the Opus bill. Five times the usage would cost $110.50, still below review cost. The assumed time saving disappears if hands-on time triples to about 30 hours. Setup, software, retries and maintenance are excluded.
+The same volume on the mid-size model costs $12.10. If a person values time at $60 an hour (assumed), review costs $578, or about 26 times the large-model bill. Five times the usage would cost $110.50, still below review cost. The assumed time saving disappears if hands-on time triples to about 30 hours. Setup, software, retries and maintenance are excluded.
 
 Treat the savings with suspicion. In one randomized trial, experienced developers expected AI to cut their time by 24%. It increased it by 19%, and they still believed it had helped [L-15].
 

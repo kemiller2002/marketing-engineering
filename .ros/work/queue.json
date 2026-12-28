@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "marketing-engineering",
-  "nextSeq": 68,
+  "nextSeq": 76,
   "items": [
     {
       "id": "WI-0001",
@@ -471,10 +471,10 @@
         "pme,discovered,stream-a"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:02:56.700Z",
-      "updatedAt": "2026-12-28T19:02:56.700Z",
+      "updatedAt": "2026-12-28T19:22:44.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -494,10 +494,10 @@
         "pme,discovered,stream-a"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:02:57.050Z",
-      "updatedAt": "2026-12-28T19:02:57.050Z",
+      "updatedAt": "2026-12-28T19:22:35.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -655,10 +655,10 @@
         "pme,discovered,stream-L"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:03:42.056Z",
-      "updatedAt": "2026-12-28T19:03:42.056Z",
+      "updatedAt": "2026-12-28T19:22:35.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -701,10 +701,10 @@
         "pme,discovered,stream-M"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:03:42.761Z",
-      "updatedAt": "2026-12-28T19:03:42.761Z",
+      "updatedAt": "2026-12-28T19:23:41.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -724,10 +724,10 @@
         "pme,discovered,stream-N"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:18.946Z",
-      "updatedAt": "2026-12-28T19:09:47.000Z",
+      "updatedAt": "2026-12-28T19:22:36.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -770,10 +770,10 @@
         "pme,discovered,stream-N"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:19.641Z",
-      "updatedAt": "2026-12-28T19:04:19.641Z",
+      "updatedAt": "2026-12-28T19:22:37.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -908,10 +908,10 @@
         "pme,discovered,stream-C"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:22.019Z",
-      "updatedAt": "2026-12-28T19:04:22.019Z",
+      "updatedAt": "2026-12-28T19:22:37.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -977,10 +977,10 @@
         "pme,discovered,stream-D"
       ],
       "priority": "low",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:23.056Z",
-      "updatedAt": "2026-12-28T19:04:23.056Z",
+      "updatedAt": "2026-12-28T19:22:38.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1046,10 +1046,10 @@
         "pme,discovered,stream-B"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:29.065Z",
-      "updatedAt": "2026-12-28T19:04:29.065Z",
+      "updatedAt": "2026-12-28T19:22:39.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1069,10 +1069,10 @@
         "pme,discovered,stream-B"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:29.477Z",
-      "updatedAt": "2026-12-28T19:04:29.477Z",
+      "updatedAt": "2026-12-28T19:22:39.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1138,10 +1138,10 @@
         "pme,discovered,stream-E"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "abandoned",
       "attachments": [],
       "createdAt": "2026-12-28T19:04:46.390Z",
-      "updatedAt": "2026-12-28T19:04:46.390Z",
+      "updatedAt": "2026-12-28T19:22:34.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1151,7 +1151,8 @@
         "runtime": "claude-code"
       },
       "source": "manual",
-      "sourceReference": null
+      "sourceReference": null,
+      "abandonedReason": "Duplicate of WI-0021 (same question about public code after AI). Continue there."
     },
     {
       "id": "WI-0051",
@@ -1161,10 +1162,10 @@
         "pme,discovered,stream-J"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:00.954Z",
-      "updatedAt": "2026-12-28T19:06:00.954Z",
+      "updatedAt": "2026-12-28T19:22:40.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1179,15 +1180,15 @@
     {
       "id": "WI-0052",
       "title": "Resolve inconsistency in average negotiation gain in NBER WP 33903",
-      "description": "Why it matters: the paper reports 48.2% of negotiators gain an average 34,817 USD (implies about 16,800 per attempt) but also an average 7,377 USD per attempt, a factor of 2.3 that drives the negotiation line of the model. Next action: read the appendix and any later version for how 7,377 is computed (median, missing values, trimming). Done when: the discrepancy is explained and the model base value is updated.",
+      "description": "The June 2025 version gives two different gains (36.8% in the text, 36.0% in Figure 4). NBER lists a November 2026 revision that could not be opened; its abstract has one experiment and does not mention coaching. Next action: obtain the revision and update J-02, I-20 and R-01. Done when: one set of figures is confirmed.",
       "tags": [
         "pme,discovered,stream-J"
       ],
-      "priority": "medium",
-      "status": "captured",
+      "priority": "high",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:01.322Z",
-      "updatedAt": "2026-12-28T19:06:01.322Z",
+      "updatedAt": "2026-12-28T19:23:05.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1230,10 +1231,10 @@
         "pme,discovered,stream-I"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:02.090Z",
-      "updatedAt": "2026-12-28T19:06:02.090Z",
+      "updatedAt": "2026-12-28T19:22:41.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1299,10 +1300,10 @@
         "pme,discovered,stream-G"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:16.418Z",
-      "updatedAt": "2026-12-28T19:06:16.418Z",
+      "updatedAt": "2026-12-28T19:22:42.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1368,10 +1369,10 @@
         "pme,discovered,stream-H"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "abandoned",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:17.527Z",
-      "updatedAt": "2026-12-28T19:06:17.527Z",
+      "updatedAt": "2026-12-28T19:22:34.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1381,7 +1382,8 @@
         "runtime": "claude-code"
       },
       "source": "manual",
-      "sourceReference": null
+      "sourceReference": null,
+      "abandonedReason": "Duplicate of WI-0045 (same endorsement test). Continue there."
     },
     {
       "id": "WI-0061",
@@ -1409,15 +1411,15 @@
     {
       "id": "WI-0062",
       "title": "Read the 2026 I4R comment and author response on the years-instead-of-dates resume experiment",
-      "description": "Why it matters: listing years of experience instead of dates is the cheapest tested fix for career gaps, and a 2026 replication report (doi 10.5281/zenodo.24894409) with an author response exists but its text could not be retrieved in this session. Next action: obtain both PDFs by a permitted route and record whether the main contrast and the marginal no-gap contrast survive. Done when: the source register entry O-02 is updated and the recommendation is kept, weakened or withdrawn.",
+      "description": "The 2026 replication report was read in stream R (EV record for R-02 and O-03): counting only interviews and offers, no comparison is significant, and the advice was withdrawn. Remaining: find the original authors' response. Next action: search the journal page and the authors' sites. Done when: the response is read, or a dated search shows none exists.",
       "tags": [
         "pme,discovered,stream-O"
       ],
-      "priority": "high",
-      "status": "captured",
+      "priority": "medium",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:21.543Z",
-      "updatedAt": "2026-12-28T19:06:21.543Z",
+      "updatedAt": "2026-12-28T19:23:04.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1483,10 +1485,10 @@
         "pme,discovered,stream-P"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:22.636Z",
-      "updatedAt": "2026-12-28T19:06:22.636Z",
+      "updatedAt": "2026-12-28T19:23:42.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1506,10 +1508,10 @@
         "pme,discovered,stream-P"
       ],
       "priority": "high",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-12-28T19:06:22.996Z",
-      "updatedAt": "2026-12-28T19:06:22.996Z",
+      "updatedAt": "2026-12-28T19:22:43.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1533,6 +1535,190 @@
       "attachments": [],
       "createdAt": "2026-12-28T19:06:23.339Z",
       "updatedAt": "2026-12-28T19:06:23.339Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0068",
+      "title": "Measure real developer demand by paid take-up, not stated interest",
+      "description": "Why it matters: in the closest tech-worker experiment, only 1.1% bought full-price coaching and 2.9% bought at 80% or more off, and stated willingness to pay overpredicted purchases. No PME report has demand data. Next action: design (not run) an authorized price test with a free checklist as the alternative. Done when: a design with a pre-set stop threshold is reviewed, or existing paid conversion and renewal data are found.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:42.969Z",
+      "updatedAt": "2026-12-28T19:17:42.969Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0069",
+      "title": "Rebuild the career economics model with discovery time per application",
+      "description": "Why it matters: the finding that quick applications beat tailored ones reverses once finding and screening a role takes about 26 minutes. Next action: add a discovery-time input to every channel, publish the break-even, and seek measured hours by step. Done when: channel rankings are reported with the range of discovery times over which they hold.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:43.315Z",
+      "updatedAt": "2026-12-28T19:22:44.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0070",
+      "title": "Test whether career marketing advice increases self-blame when results do not improve",
+      "description": "Why it matters: interview research links U.S. job search practices to self-blame, and the program diagnoses the individual. No report measures this harm. Next action: choose a short validated measure and add it to the harm outcomes in the pilot design. Done when: the measure, timing and stop rule are written into the validation plan.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:43.680Z",
+      "updatedAt": "2026-12-28T19:17:43.680Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0071",
+      "title": "Count independent studies, not citations, in the PME source register",
+      "description": "Why it matters: 527 source records cover about 447 titles; one freelance resume experiment appears under seven keys, so reports look like they corroborate each other when they share a study. Next action: add a shared study identifier across sources/*.json. Done when: synthesis tables report distinct studies and distinct datasets per hypothesis.",
+      "tags": [
+        "pme,discovered,stream-R"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:17:44.043Z",
+      "updatedAt": "2026-12-28T19:23:42.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0072",
+      "title": "Appoint an accountable owner for the PME hypotheses and any future experiment",
+      "description": "Why it matters: the charter requires a named owner for every hypothesis before experiments. None is named. Next action: the repository owner names a person and confirms the review dates in hypotheses.md. Done when: each HY-PME record names an accountable owner.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:20:52.071Z",
+      "updatedAt": "2026-12-28T19:20:52.071Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0073",
+      "title": "Get outside human review from a developer recruiter and a labor economist",
+      "description": "Why it matters: every review so far was done by AI agents that may share blind spots. Next action: the owner names two people outside Echelon and approves contact; send them executive-overview.md, hypotheses.md and reviews/. Done when: both have answered in writing and each objection is accepted or answered.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:32.198Z",
+      "updatedAt": "2026-12-28T19:22:32.198Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0074",
+      "title": "Find or design a test of whether interview practice raises offers for developers",
+      "description": "Why it matters: practice is widely sold, and the economics model assumes a 10 percent lift with no causal source. Next action: search for randomized or matched studies of mock interviews. Done when: a causal estimate is found and added to the model, or a test design is written.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:32.871Z",
+      "updatedAt": "2026-12-28T19:22:32.871Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0075",
+      "title": "Time real people preparing evidence, resumes and applications",
+      "description": "Why it matters: reports disagree on preparation time (4 hours against 11 to 17) and all hours in the plans are estimates. Next action: design a small timed exercise for owner approval. Done when: measured minutes per task replace the estimates in the action plans.",
+      "tags": [
+        "pme,discovered,stream-Q"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-28T19:22:33.570Z",
+      "updatedAt": "2026-12-28T19:22:33.570Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

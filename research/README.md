@@ -11,7 +11,7 @@ Status: proposed research, not implementation authorization.
 
 ## Research initiatives
 
-- [Professional Marketing Engineering](professional-marketing-engineering/README.md): developer-first research into evidence-based professional positioning, reputation, relationships, cross-career marketing, AI-assisted workflows, commercial validation and Clarity reassessment.
+- [Professional Marketing Engineering](professional-marketing-engineering/README.md): developer-first research into evidence-based professional positioning, reputation, relationships, cross-career marketing, AI-assisted workflows, commercial validation and Clarity reassessment. Cycle 1 complete, 2026-12-28.
 
 ## Evidence record
 

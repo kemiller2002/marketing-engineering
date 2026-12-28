@@ -315,7 +315,7 @@
   "method": "platform policy text",
   "population": null,
   "sample": null,
-  "findings": "Names bots, browser extensions and AI agents that copy data or automate activity as not permitted. Consequence can include account restriction, and tools may stop working without notice.",
+  "findings": "Names unauthorized bots, browser extensions and AI agents that copy data or automate activity as not permitted. Official APIs and authorized agentic tools are allowed. Consequence can include account restriction, and tools may stop working without notice.",
   "limitations": "No enforcement counts",
   "bias": "Platform has a commercial interest in limiting third-party tools",
   "kind": "product-page",

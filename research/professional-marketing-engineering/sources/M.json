@@ -418,7 +418,7 @@
   "method": "internal preregistered benchmark and policy review",
   "population": "Claude models on synthetic cases",
   "sample": "24 held-out cases",
-  "findings": "EDF practically equivalent to no framework for AI diagnosis; policy defines bounded claim states.",
+  "findings": "EDF practically equivalent to no framework for AI diagnosis in the preregistered sensitivity analysis; policy defines bounded claim states.",
   "limitations": "One model family; human value untested",
   "bias": "Internal source with an interest in its own tools",
   "kind": "echelon-internal",

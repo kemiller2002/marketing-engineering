@@ -1,0 +1,146 @@
+[
+  {
+    "key": "R-01",
+    "title": "Pushing the Envelope: The Effects of Salary Negotiations (working paper copy; same study as I-20 and J-02)",
+    "author": "Zoe B. Cullen; Bobak Pakzad-Hurson; Ricardo Perez-Truglia",
+    "publisher": "Wharton-hosted working paper; also NBER Working Paper 33903",
+    "published": "2025",
+    "accessed": "2026-12-28",
+    "url": "https://marketing.wharton.upenn.edu/wp-content/uploads/2025/10/Negotiations_WP.pdf",
+    "method": "two field experiments with incentive-linked willingness-to-pay measure",
+    "population": "U.S. tech job seekers recruited through levels.fyi",
+    "sample": "Wave 2: 1,586",
+    "findings": "Coaching take-up in Wave 1 was 1.1% at full price ($1,250 to $2,450) and 2.9% with a discount of 80% or more. Median stated willingness to pay was $150 to $200. Among those stating over $300, 4.5% took it up at the discount. In Wave 2, recruited beside a booking button, 12.2% of controls took it up; the discount added 24 points; negotiation attempts did not change significantly (1.4 points, p = 0.648).",
+    "limitations": "One coaching product; high earners; relevant sections read, not the appendices. Suggestive evidence of larger effects for women, imprecise.",
+    "bias": "recruited through the platform that sells the coaching",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H08",
+        "direction": "contradicts"
+      }
+    ]
+  },
+  {
+    "key": "R-02",
+    "title": "A comment on \"Reducing discrimination against job seekers with and without employment gaps | Nature Human Behaviour\" (same record family as O-03)",
+    "author": "Rickard Carlsson; Natalie Hyltse; Ilze Lace",
+    "publisher": "Institute for Replication, Zenodo",
+    "published": "2026-06-17",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.5281/zenodo.24894410",
+    "method": "computational reproduction and robustness reanalysis of a field experiment",
+    "population": "UK employers in the original field experiment",
+    "sample": "9,022 applications",
+    "findings": "Reproduced the published estimates. With only interviews and offers counted, no comparison was significant (years against unexplained gap: 1.8 points, p = 0.114; against no gap: 0.1 points, p = 0.906). No significant penalty for an unexplained gap against no gap on the original outcome (2.0 points, p = 0.147).",
+    "limitations": "The original outcome was preregistered; the stricter outcome has less power and may exclude real progress. The original authors' response was not found.",
+    "bias": "none identified",
+    "kind": "working-paper",
+    "verification": "full-text",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "R-03",
+    "title": "Why Do Unemployed Americans Blame Themselves While Israelis Blame the System?",
+    "author": "Ofer Sharone",
+    "publisher": "Social Forces",
+    "published": "2013-05-02",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1093/sf/sot050",
+    "method": "in-depth interviews and participant observation",
+    "population": "unemployed white-collar workers in the U.S. and Israel",
+    "sample": null,
+    "findings": "U.S. job seekers tended to read difficulties as personal flaws, Israelis as flaws in the hiring system. The author attributes this to different job search institutions.",
+    "limitations": "Abstract only; qualitative; does not test marketing advice",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "R-04",
+    "title": "Unemployed: White-Collar Job Searching After the Great Recession",
+    "author": "Steven Henry Lopez; Lora A. Phillips",
+    "publisher": "Work and Occupations",
+    "published": "2019-06-07",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1177/0730888419852379",
+    "method": "interviews",
+    "population": "U.S. white-collar job seekers interviewed in 2012 and 2013",
+    "sample": "43",
+    "findings": "Job seekers largely blamed structural factors, in contrast to earlier work on self-blame.",
+    "limitations": "Abstract only; small and qualitative",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  },
+  {
+    "key": "R-05",
+    "title": "The Effects of Employment Counseling on Labor Market Outcomes for Adults and Dislocated Workers: Evidence from a Nationally Representative Experiment (same trial as N-09)",
+    "author": "Sheena McConnell; Peter Z. Schochet; Dana Rotz; Ken Fortson; Paul Burkander; Annalisa Mastri",
+    "publisher": "Journal of Policy Analysis and Management",
+    "published": "2021-04-12",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1002/pam.22305",
+    "method": "randomized controlled trial",
+    "population": "customers of U.S. Adult and Dislocated Worker programs",
+    "sample": "28 randomly selected sites",
+    "findings": "Access to one-on-one staff services raised earnings by 7 to 20 percent over three years. Impacts were larger for more educated job seekers and where unemployment was higher.",
+    "limitations": "Abstract only; not developers; public staffed services, not marketing software",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "abstract",
+    "confidence": "high",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "supports"
+      }
+    ]
+  },
+  {
+    "key": "R-06",
+    "title": "Learning about job search: A field experiment with job seekers in Germany",
+    "author": "Steffen Altmann; Armin Falk; Simon Jaeger; Florian Zimmermann",
+    "publisher": "Journal of Public Economics",
+    "published": "2018-06-06",
+    "accessed": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.jpubeco.2018.05.003",
+    "method": "randomized field experiment",
+    "population": "job seekers in Germany",
+    "sample": "roughly 54,000 (working paper version)",
+    "findings": "Overall effects of an information brochure were moderately positive but mostly insignificant. For people at higher risk of long-term unemployment, employment and earnings rose by roughly 4 percent in the following year.",
+    "limitations": "Seen through search results only; subgroup definitions not checked",
+    "bias": "none identified",
+    "kind": "peer-reviewed",
+    "verification": "search-snippet",
+    "confidence": "medium",
+    "hypotheses": [
+      {
+        "id": "PME-H01",
+        "direction": "qualifies"
+      }
+    ]
+  }
+]

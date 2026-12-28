@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "author_agent": "pme-synthesis",
+    "created": "2026-12-28",
+    "id": "EX-PME-2026-0001",
+    "informs_hypotheses": [
+      "HY-PME-2026-0001",
+      "HY-PME-2026-0007",
+      "HY-PME-2026-0015"
+    ],
+    "inputs": [
+      "research/professional-marketing-engineering/reports/experimental-validation.md"
+    ],
+    "outputs": [],
+    "path": "research/experiments/EX-PME-2026-0001--ninety-day-feasibility-pilot.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T191427608Z-c98c4de4": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T19:25:19.757Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "tests_hypotheses": [],
+    "title": "Ninety-day feasibility pilot of the marketing method with 24 to 30 developers"
+  }
+]

@@ -181,7 +181,7 @@ Costs are rough planning assumptions, not quotes: raters at $75 an hour, coach t
 | 5. Randomized trial on interviews or offers, 865 or more enrolled | $300,000 or more | 18 to 24 months | Do careers improve? | Gain of at least 5 points on offers with interval above 0 | Interval excludes 5 points |
 | 6. Two-stage trial across markets | highest | 2 years or more | Is the gain net or displaced? | Gain survives as more people are treated | Gain vanishes |
 
-Step 4 is powered for a rate ratio of about 1.5, not 1.25, under our assumptions. Results between "go" and "no-go" are inconclusive. Step 5 at 865 detects 10 points, not 5.
+**Correction after adversarial review.** Steps 4 and 5 are too small for their own thresholds. If the true gain were exactly the useful amount, each would have only about a 30% chance of passing. Matching size to threshold takes about 1,140 enrolled for step 4 (a rate ratio of 1.25) and about 3,325 for step 5 (5 points). At similar cost per person that is very roughly $300,000 to $570,000 for step 4 and over $1,000,000 for step 5. If that is out of reach, career benefit may never be proven, and nobody should claim it. Results between "go" and "no-go" are inconclusive. Verified interviews should be a co-primary outcome in step 4, because qualified conversations are self-reported and easy to inflate.
 
 ### Pre-registration, ethics, privacy and stopping
 
@@ -202,7 +202,7 @@ Step 4 is powered for a rate ratio of about 1.5, not 1.25, under our assumptions
 
 The most relevant positive interventions are short and concrete. A written search plan [P-04] and four hours of platform training [P-05] both helped. Automated advice helped long-term unemployed people [P-02], and algorithmic writing help raised hires by 8% [P-26]. The older JOBS trials combined skills practice with preparation for setbacks and reported better jobs and mental health [P-07, P-09]. A meta-analysis likewise found that programs worked only when they joined skill and motivation support [P-11].
 
-The authors of the Edinburgh trial, with about 300 people, stated that they lacked power for job finding and would need 1,045 people per group [P-01].
+The authors of the Edinburgh trial, with about 300 people, stated that they lacked power for job finding and would need 1,045 people per group, even with a lenient one-sided 10% test [P-01].
 
 Search effort alone is a weak target: its correlation with interviews is 0.23 and with offers 0.14, and it did not predict job quality [P-12].
 

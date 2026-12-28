@@ -6,7 +6,7 @@ Status: research report, 2026-12-28. Agent: pme-professions-1.
 
 A home seller, a patient and a homeowner share one problem. They must hire someone whose work they cannot easily judge. Developers' clients and employers face the same problem, so these fields are useful comparisons. They also have better data than most.
 
-- **Personal referral leads in all three.** It accounts for 38% of home sellers' choice of agent, with another 28% reusing an agent [B1-14]. It is how 53% of surveyed homeowners found a provider [B1-01].
+- **Personal referral leads in all three.** It accounts for 38% of home sellers' choice of agent, with another 28% reusing an agent [B1-14]. It is how 53% of surveyed home service customers found a provider [B1-01].
 - **Buyers barely shop around.** 81% of sellers contacted only one agent [B1-14]. Being the first trusted name matters more than winning a comparison.
 - **Reviews move demand but do not prove skill.** About half a star more made patients willing to travel 33.5% farther to a hospital for orthopedic surgery [B1-13]. Yet surgeons' ratings showed no correlation with mortality [B1-19].
 - **A verified license did not change who got hired** on a large home services platform. A first review did, by about 10 percentage points [B1-01].
@@ -87,7 +87,7 @@ The surveys agree with one another on the importance of referral across three fi
 
 - **The ratings and quality debate is open.** A published reply argues that the 78-physician study used measures patients cannot observe, so its null result does not show that ratings are useless [B1-17]. Ratings may capture service well and technical skill poorly.
 - **Reviews are gaining on referral.** Online information was used by 3 to 11% of people choosing care in 2007 [B1-07]. By 2012 to 2017, reviews were shifting hospital choice [B1-13]. Referral shares from old surveys should not be assumed to hold.
-- **The first-review effect may be overstated.** The authors note that hiring rose slightly before the review appeared [B1-01]. They think it is a timing issue. The estimate comes from a 2019 draft.
+- **The first-review effect may be overstated.** The authors note that hiring rose slightly before the review appeared [B1-01]. They think it is a timing issue, and a re-timed check on a smaller sample found a similar jump. The estimate comes from a 2019 draft.
 - **Licensing may still protect people.** The study measured satisfaction and repeat use, not rare safety failures [B1-01]. It shows that a badge did not win customers. It does not show that licensing is worthless.
 - **Ads can work.** The Yelp experiment found gains of 7 to 19% in signs of purchase interest [B1-05]. The ads were given free, so the study does not show that they pay for themselves.
 - **Reviews can be faked.** About 16% of Yelp restaurant reviews were filtered as suspicious, with cheating more likely when reputation was weak [B1-02]. That undermines the signal, yet buyers still respond to ratings.

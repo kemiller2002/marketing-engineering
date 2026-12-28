@@ -105,7 +105,7 @@ Removing the name may not be enough. A rare combination of industry, size, date,
 ## Contradictory evidence
 
 - **Certification can do nothing.** In Colombia, certifying existing skills helped local workers, but there was no evidence that it helped migrants, although those estimates are imprecise [E-08].
-- **Advantage disappears with adoption.** The lone-certificate gain of 11 percent in interview chances vanished as more applicants had certificates [E-02]. Advice that works for early adopters can fail once everyone follows it.
+- **Advantage disappears with adoption.** The lone-certificate gain of 11 percent in interview chances (significant only at the 10 percent level) vanished as more applicants had certificates [E-02]. Advice that works for early adopters can fail once everyone follows it.
 - **A major platform gave up on quiz badges.** LinkedIn retired Skill Assessments, saying hirers increasingly value examples of applied skill [E-21]. It published no data. I found no randomized study of those badges.
 - **AI does not always damage signals.** It improved screening accuracy for writers from non-English-speaking countries [E-18]. Total hiring on the freelance platform did not measurably change [E-17].
 - **A shift to work history favors incumbents.** If employers lean on reputation, newcomers may lose out [E-17]. "Harder to fake" is not the same as "fairer".

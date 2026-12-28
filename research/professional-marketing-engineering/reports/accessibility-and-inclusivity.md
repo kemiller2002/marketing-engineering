@@ -8,7 +8,7 @@ Professional marketing does not work equally well for everyone. In randomized te
 
 Better presentation helps many people. It usually does not close these gaps. A strong video resume raised callbacks for applicants with and without a disability by the same amount [O-04]. Good performance information removed the penalty for being laid off but not the penalty for caregiving [O-08].
 
-Four low-cost options have experimental support: listing years worked instead of dates [O-02], asking a former employer for a reference letter [O-21], making credentials easy to see [O-20], and fixing the writing in a resume [O-35]. None was tested on experienced developers. The first has a 2026 replication report that we could not read [O-03].
+Three low-cost options have experimental support: asking a former employer for a reference letter [O-21], making credentials easy to see [O-20], and fixing the writing in a resume [O-35]. None was tested on experienced developers. A fourth, listing years worked instead of dates [O-02], did not hold up. A 2026 replication report found no significant gain when only interviews and offers count [R-02].
 
 The program should never tell people that a poor result means they marketed themselves badly. It should offer routes that need no public posting, events, photos or unpaid code. It should state plainly which barriers belong to employers, platforms and lawmakers.
 
@@ -20,7 +20,7 @@ The program should never tell people that a poor result means they marketed them
 | 2 | Better signals raise results for all groups more reliably than they close gaps. | Moderate | The video resume [O-04] and caregiving [O-08] results agree. Credentials are an exception: they helped weak profiles most [O-20]. |
 | 3 | Caregiving gaps are punished more than layoffs, and explaining them does not help. | Moderate to high | Callbacks of 4.9% against 9.7% for mothers and 5.4% against 8.8% for fathers [O-07]. A UK test found no gain from explaining [O-02]. |
 | 4 | An illness gap may be different: explaining it beat silence. | Moderate | One audit, with the illness described as past [O-06]. |
-| 5 | Listing years worked instead of dates may reduce the gap penalty. | Moderate, under review | One preregistered field test of 9,022 employers that included software jobs [O-02]. The effect is about 5 points against a gap resume. The gain over a no-gap resume is marginal (p = 0.038). |
+| 5 | Listing years worked instead of dates is not a reliable fix for a gap. | Low that it helps | One preregistered field test of 9,022 employers that included software jobs [O-02]. The effect is about 5 points against a gap resume. The gain over a no-gap resume is marginal (p = 0.038). Rechecked with interviews and offers only, the gain against a gap fell to 1.8 points (p = 0.114) [R-02]. The broad outcome was preregistered and the stricter test has less power, so this is unresolved, not disproved. |
 | 6 | Interviews reward social style, which can hide the ability of autistic candidates. | Moderate | Three rating studies point the same way on video [O-14, O-15, O-16]. All used mock interviews. |
 | 7 | Being watched while coding can itself lower performance. | Moderate | One randomized trial of 48 students: performance fell by more than half [O-17]. |
 | 8 | Networking returns are unequal at the first step. | High for the tested setting | Black profiles, varied by photo only, had connection requests accepted 13% less often [O-22]. |
@@ -42,7 +42,7 @@ Hypothesis PME-H03 (relationships create opportunities) holds only on average. R
 | Neurodivergence | Lower ratings on video [O-14, O-15] | Written or transcript formats improved relative ratings [O-14] | Ask for questions in advance, a private coding task or a written follow-up | Coaching people to mask as the main answer |
 | No events | No direct test of remote networking against events was found | LinkedIn training of about four hours raised employment by 7 points in a job-readiness program [O-37] | One-to-one messages to former colleagues; small online groups | Making event attendance a required step |
 | Little time (caregivers) | Caregiving penalty [O-07]; developers with young children reported less open source work [O-36] | Resume writing help [O-35]; one reference letter [O-21]; credential visibility [O-20] | A cap on weekly hours; reuse one evidence record | Expecting side projects, daily posts or a content calendar |
-| Career gap | Callbacks fall in the first eight months [O-09] | Years instead of dates [O-02]; brief true explanation of a resolved illness [O-06] | Lead with recent, dated evidence of skill | Long caregiving explanations [O-02]; hiding dates when an employer asks |
+| Career gap | Callbacks fall in the first eight months [O-09] | Brief true explanation of a resolved illness [O-06] | Lead with recent, dated evidence of skill | Long caregiving explanations [O-02]; hiding dates when an employer asks |
 | Proprietary work | No study of developers was found | Reference letters from former employers, tested in South Africa [O-21] | Sanitized case studies cleared by the employer; a new small sample; live walkthrough of reasoning | Publishing or describing confidential details; claiming that private work counts for nothing |
 | Few connections | Referral advantage goes to the connected [O-23]; unequal acceptance [O-22] | LinkedIn training [O-37] | Contact with former coworkers, teachers, clients and alumni before strangers | Mass connection requests; blaming a low acceptance rate on wording alone |
 | No formal credential | Degree rules change more on paper than in hiring [O-19] | Visible certificates; employment gains of 12% in the weakest third, near zero in the strongest [O-20] | Target firms that show non-degree hires; ask an insider to confirm | Buying more certificates after a profile is already strong |
@@ -78,7 +78,7 @@ This is general information, not legal advice. Rules differ by place.
 - **United States.** Federal guidance says employers are responsible for tools bought from vendors and must offer reasonable accommodation in hiring [O-28]. Applicants can ask to be assessed another way and need no special wording [O-29]. Both documents date from 2022. A news report says related federal guidance was removed from the agency site [O-39], so check the current status. The statute itself is unchanged as far as we know.
 - **New York City.** Residents must get 10 business days of notice of covered tools [O-31]. Enforcement is weak: state auditors found at least 17 potential problems where the city found one [O-30].
 - **Colorado.** From 2027-01-01, a law firm summary lists notice, explanation, data correction and limited human review, enforced only by the attorney general [O-32].
-- **Courts.** In Mobley v. Workday, claims were allowed to proceed in June 2026, including the claim that employment gaps can act as a proxy for disability. No court has found that the tools discriminate [O-33].
+- **Courts.** In Mobley v. Workday, most claims were allowed to proceed in June 2026, including a disability claim that treats employment gaps as a proxy. The court ruled on whether that theory could be added, not on whether it is right. No court has found that the tools discriminate [O-33].
 
 ## Supporting evidence
 
@@ -104,7 +104,7 @@ This is general information, not legal advice. Rules differ by place.
 
 These people are invented to show how the evidence applies.
 
-**A parent returning after three years.** She lists "Backend engineer, 6 years" rather than dates, gives dates truthfully when asked, and does not write a long caregiving explanation. She adds one former manager's letter. She has three hours a week, so she skips posting. She is told that the caregiving penalty is an employer behavior and that this format is still being checked [O-02, O-03, O-07].
+**A parent returning after three years.** She leads with recent, dated evidence of skill, gives her dates plainly, and does not write a long caregiving explanation. She adds one former manager's letter. She has three hours a week, so she skips posting. She is told that the caregiving penalty is an employer behavior [O-07].
 
 **A developer on defense contracts.** He cannot show code or name systems. He asks what his employer will clear. He writes a generic account of one tradeoff, offers a live reasoning session and gives two referees. Only the reference part has experimental support, and it comes from another labor market [O-21].
 
@@ -125,14 +125,14 @@ These people are invented to show how the evidence applies.
 2. **Publish the hours each step needs** and build a version for two hours a week.
 3. **Give disclosure choices, not instructions.** Show the evidence, the legal route and the unknowns.
 4. **Do not require photos, video, personal stories or public code.**
-5. **Offer the years format as optional** until the replication report is read [O-03].
+5. **Do not recommend the years format as a gap fix.** The replication report removed most of its support [R-02].
 6. **Check any AI feature for disability and name effects** before use. Do not let it advise removing a disability reference without showing the tradeoff.
 7. **Report results by group,** with voluntary data only, and say when a group is too small to judge.
 8. **Write a companion guide for employers.** Written formats, private work time and remote roles are under their control.
 
 ## Outstanding questions
 
-- What did the 2026 replication report and the author response conclude about the years format [O-03]?
+- How do the original authors answer the 2026 replication report on the years format [R-02]? We did not find a response.
 - Which private proof formats do hiring managers trust for confidential work?
 - When should a software candidate request an accommodation, especially before an automated screen?
 - Do small remote contacts work as well as events for people who cannot travel?

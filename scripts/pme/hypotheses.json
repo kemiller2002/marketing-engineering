@@ -1,0 +1,479 @@
+[
+ {
+  "n": 1,
+  "charter": "PME-H01",
+  "title": "Evidence-based professional marketing can benefit developers",
+  "statement": "Structured, evidence-based marketing help gives software developers more qualified opportunities than free alternatives, by a small amount that varies by career stage.",
+  "mechanism": "Clearer and better supported information lowers a buyer's doubt, and warm contact raises the chance of being considered.",
+  "supports": [
+   "A-01",
+   "P-04",
+   "P-05",
+   "L-01"
+  ],
+  "contradicts": [
+   "K-33",
+   "P-06",
+   "P-10",
+   "P-13",
+   "P-15"
+  ],
+  "assumptions": [
+   "Results from job seekers new to technology, young people and freelancers carry over at least partly to experienced developers.",
+   "There are enough suitable openings.",
+   "The gain is not fully cancelled when many people get the same help."
+  ],
+  "before": "High for plausible benefit; magnitude unknown",
+  "after": "low",
+  "justification": "Related help worked in some randomized trials (gains of about 1 to 15 points) and did nothing or harm in others. None covered experienced developers or this method as a whole, so both the size and the direction of the net effect are uncertain.",
+  "applies": "Developers with real work to show and real openings to pursue. Weakest for people blocked by lack of openings, bias or work authorization.",
+  "unknowns": [
+   "Size of the effect for experienced developers",
+   "Net effect after displacement"
+  ],
+  "reconsider": "A randomized trial's 95% interval rules out the smallest useful gain, or blinded raters see no improvement over a free AI version.",
+  "review": "2027-03-31",
+  "changed": "Lowered from high to low after the adversarial review (R-O02, R-O08). Some benefit is plausible. The old test, 'matched trials show no practical improvement', was replaced because a small trial with no significant result is not proof of no effect.",
+  "next": "Step 1 of the validation plan: blinded rating of materials (EX-PME-2026-0001 describes the later pilot)."
+ },
+ {
+  "n": 2,
+  "charter": "PME-H02",
+  "title": "Credible evidence of contribution enhances trust",
+  "statement": "Evidence that a third party confirms, or that a buyer can check, raises the chance of being considered, mostly for people with thin records.",
+  "mechanism": "Checkable proof is costly to fake, so it separates real from claimed ability.",
+  "supports": [
+   "E-01",
+   "E-02",
+   "E-03",
+   "E-05",
+   "B1-01"
+  ],
+  "contradicts": [
+   "O-04",
+   "O-08",
+   "B1-19"
+  ],
+  "assumptions": [
+   "People who hire notice the evidence at the stage where it is shown.",
+   "The confirming person is reachable and trusted."
+  ],
+  "before": "High for specific contexts",
+  "after": "moderate",
+  "justification": "Several field experiments in different countries agree for people with thin records. For senior developers it is untested. Trust can also rise without quality: ratings did not track surgical outcomes, and some penalties do not respond to good evidence.",
+  "applies": "Early career, career changers, freelancers starting out. Low confidence for senior salaried developers.",
+  "unknowns": [
+   "Effect for developers with more than five years of experience",
+   "Which format hirers prefer"
+  ],
+  "reconsider": "Recruiters ignore or distrust checkable evidence in a realistic, consented rating study.",
+  "review": "2027-03-31",
+  "changed": "Lowered from high to moderate and limited to third-party or checkable proof and thin records. Trust is now kept separate from accuracy.",
+  "next": "Step 2 of the validation plan: rating study of evidence formats (WI-0036)."
+ },
+ {
+  "n": 3,
+  "charter": "PME-H03",
+  "title": "Relevant relationships help generate employment opportunities",
+  "statement": "Already having former coworkers in firms that are hiring, and being referred by them, raises a person's chance of interviews and jobs.",
+  "mechanism": "Former colleagues carry first-hand information and lower the employer's risk.",
+  "supports": [
+   "G-01",
+   "G-05",
+   "G-09",
+   "G-10",
+   "G-11",
+   "I-08"
+  ],
+  "contradicts": [
+   "G-26",
+   "B1-10"
+  ],
+  "assumptions": [
+   "Findings on workers in general hold for developers.",
+   "Referral gaps are not only the result of who gets referred."
+  ],
+  "before": "High within studied network settings",
+  "after": "high",
+  "justification": "Studies of plant closures and referral data agree on existing coworker ties. This says nothing about effort: whether asking or networking more causes more offers is a separate belief (HY-PME-2026-0016).",
+  "applies": "People with work history. Unequal for people whose networks are small or whose requests are accepted less often.",
+  "unknowns": [
+   "Size of the effect for developers",
+   "Cost to the referrer"
+  ],
+  "reconsider": "With good controls, developers with former coworkers in hiring firms do no better than similar developers without them.",
+  "review": "2027-03-31",
+  "changed": "Split after the adversarial review (R-O12). High confidence now covers existing ties only.",
+  "next": "Measure existing ties at baseline in any pilot, so that later effort can be separated from them."
+ },
+ {
+  "n": 4,
+  "charter": "PME-H04",
+  "title": "Specialization improves differentiation",
+  "statement": "For high-skill work, one clearly classified offer backed by linked skills brings more qualified opportunities than a broad skills list, unless the specialty is crowded or shrinking or the person has just been laid off.",
+  "mechanism": "Buyers sort people into categories. A clear category is easier to match, but it also limits which jobs consider you.",
+  "supports": [
+   "D-11",
+   "D-06"
+  ],
+  "contradicts": [
+   "D-04",
+   "D-05",
+   "D-07",
+   "D-10"
+  ],
+  "assumptions": [
+   "Freelance platform results carry over to salaried developers.",
+   "A person can show a narrow offer while keeping wider skills."
+  ],
+  "before": "Moderate",
+  "after": "low",
+  "justification": "Studies point both ways depending on career stage, crowding, market size, speed of change and whether the move is by choice. None covers salaried developers.",
+  "applies": "Consultants, freelancers and voluntary movers in a large enough market.",
+  "unknowns": [
+   "Effect among salaried developers (WI-0042)"
+  ],
+  "reconsider": "Narrow positioning brings fewer qualified conversations per approach in a within-person test.",
+  "review": "2027-06-30",
+  "changed": "Now conditional, and lowered from moderate because no evidence covers the target group.",
+  "next": "Within-person headline test inside any pilot (WI-0044)."
+ },
+ {
+  "n": 5,
+  "charter": "PME-H05",
+  "title": "Many developers undercommunicate economic value",
+  "statement": "Many developers leave out real skills, their own part or the business result when they describe their work.",
+  "mechanism": "People list what is easy to name, and nobody asks them for the rest.",
+  "supports": [
+   "A-08"
+  ],
+  "contradicts": [],
+  "assumptions": [
+   "Leaving out skills is a sign of leaving out economic value too.",
+   "Employers would act on the missing facts."
+  ],
+  "before": "Moderate",
+  "after": "low",
+  "justification": "One study found that skills are under-listed. No representative audit shows how developers describe economic value, and a missing skill is not the same as missing value.",
+  "applies": "Developers with online profiles.",
+  "unknowns": [
+   "How common it is",
+   "Whether fixing it changes results"
+  ],
+  "reconsider": "An audit of a representative sample finds that most already state the problem, their part and the result.",
+  "review": "2027-06-30",
+  "changed": "Lowered from moderate to low (adversarial review).",
+  "next": "Audit a consented sample during step 1 of the validation plan."
+ },
+ {
+  "n": 6,
+  "charter": "PME-H06",
+  "title": "Personal websites improve qualified hiring outcomes",
+  "statement": "A personal website improves outcomes for the person who builds it, enough to repay the hours.",
+  "mechanism": "People who already have the name use the site to check, and decide to go further.",
+  "supports": [
+   "F-11",
+   "F-16"
+  ],
+  "contradicts": [
+   "F-08",
+   "F-12",
+   "F-30"
+  ],
+  "assumptions": [
+   "Someone is sent to the site.",
+   "The site is kept current."
+  ],
+  "before": "Moderate to low",
+  "after": "low",
+  "justification": "We found no experiment or usage data for developers. Surveys show intentions only. Accounts of success come from people whose sites survived.",
+  "applies": "Low for salaried developers. Moderate that it helps independents convert people who already have their name. Low that it helps strangers find anyone.",
+  "unknowns": [
+   "How often reviewers open a link (WI-0024)",
+   "Effect on callbacks (WI-0025)",
+   "Return per hour for independents (WI-0026)"
+  ],
+  "reconsider": "Raise if a link is opened often and lifts callbacks in a consented test. Lower further if independents earn less per hour of site work than from contacting past clients.",
+  "review": "2027-06-30",
+  "changed": "Split by audience. Lowered to low for salaried developers.",
+  "next": "Portfolio open-rate study (WI-0024)."
+ },
+ {
+  "n": 7,
+  "charter": "PME-H07",
+  "title": "AI can automate meaningful marketing work",
+  "statement": "With human approval, AI can cut the time needed to gather evidence, draft, edit and prepare for interviews without adding false claims.",
+  "mechanism": "The slow parts are recall, organizing and wording, which software handles well when limited to approved facts.",
+  "supports": [
+   "L-01"
+  ],
+  "contradicts": [
+   "L-02",
+   "L-05",
+   "L-15"
+  ],
+  "assumptions": [
+   "Review takes about 20 minutes per document.",
+   "A strict prompt and a side-by-side check together stop invented claims."
+  ],
+  "before": "Moderate",
+  "after": "moderate",
+  "justification": "Editing help raised hires in a very large trial, but that tool did not generate text. Unchecked generation often adds false claims. Time savings are assumed.",
+  "applies": "Drafting, editing, research and practice with approval. Low confidence for sending, posting, connecting or applying without a person.",
+  "unknowns": [
+   "Real review time (WI-0028)",
+   "Error rate with both controls (WI-0027)"
+  ],
+  "reconsider": "Quality, privacy, review effort or cost is worse than doing it by hand or with a plain chatbot.",
+  "review": "2027-03-31",
+  "changed": "Split. Moderate for supervised preparation, low for unsupervised action.",
+  "next": "Measure errors and minutes with both controls (WI-0027, WI-0028)."
+ },
+ {
+  "n": 8,
+  "charter": "PME-H08",
+  "title": "Developers will pay for continuing marketing assistance",
+  "statement": "Enough developers will pay a sustainable price for continuing marketing help, and keep paying.",
+  "mechanism": "Employed developers value steady preparation over crisis help.",
+  "supports": [],
+  "contradicts": [
+   "R-01"
+  ],
+  "assumptions": [
+   "One-time coaching says something about continuing help.",
+   "People act before they need a job."
+  ],
+  "before": "Unvalidated",
+  "after": "low",
+  "justification": "In the closest test, 1.1% of US technology job seekers bought negotiation coaching at full price and 2.9% at 80% or more off. Among people recruited beside a booking button, 12.2% bought at full price. No sales or renewal data exist for continuing help.",
+  "applies": "Unknown. Independent consultants are the most plausible continuing buyers.",
+  "unknowns": [
+   "Any purchase or renewal of continuing help by strangers (WI-0068)"
+  ],
+  "reconsider": "Raise if strangers pay a real price and renew. Reject if there is no paid conversion or renewal at a price that covers delivery.",
+  "review": "2027-06-30",
+  "changed": "From unvalidated to low: contradicted for one-time coaching in one sample, untested for continuing help.",
+  "next": "Design a paid take-up test with a free option beside it (WI-0068), once the owner authorizes contact."
+ },
+ {
+  "n": 9,
+  "charter": "PME-H09",
+  "title": "The methodology transfers to other professions",
+  "statement": "The reasons marketing works carry over between professions, but the formats mostly do not.",
+  "mechanism": "Buyers everywhere lack information about quality, but fields differ in licenses, number of clients and shared scoring systems.",
+  "supports": [
+   "B1-14",
+   "B1-21",
+   "B2-02",
+   "B2-06"
+  ],
+  "contradicts": [
+   "B1-01",
+   "B2-17",
+   "B1-29"
+  ],
+  "assumptions": [
+   "Surveys of buyers reflect what they do."
+  ],
+  "before": "Unvalidated",
+  "after": "low",
+  "justification": "The same patterns recur across 13 professions: people who know the work bring opportunities, and public material helps checking. But no study has moved a practice from one field to another, so this is analogy.",
+  "applies": "Mechanisms such as borrowed trust and matching past work. Not licenses, star ratings, citations or galleries.",
+  "unknowns": [
+   "Any test that moves a practice between professions"
+  ],
+  "reconsider": "Profession rules, norms or channels outweigh the shared reasons when the method is tried in a second field.",
+  "review": "2027-09-30",
+  "changed": "From unvalidated to low. The patterns are real, the transfer is untested.",
+  "next": "Try the method on paper with one non-developer profession after step 0."
+ },
+ {
+  "n": 10,
+  "charter": "PME-H10",
+  "title": "Authentic evidence gains value as AI-generated content spreads",
+  "statement": "As AI makes polished text cheap, buyers rely more on evidence that is hard to fake.",
+  "mechanism": "A signal that anyone can produce stops separating people, so attention moves to other signals.",
+  "supports": [
+   "L-02",
+   "E-19"
+  ],
+  "contradicts": [
+   "L-08",
+   "B1-19"
+  ],
+  "assumptions": [
+   "Buyers can tell checkable evidence from generic text.",
+   "Screening software does not favor AI-written text."
+  ],
+  "before": "Plausible, unvalidated",
+  "after": "low",
+  "justification": "Generated text lost value on one freelance platform, and employers there leaned on reputation. That buyers *reward* authentic evidence is not shown. In simulations AI screeners preferred their own style, and buyers often follow signals that do not track skill.",
+  "applies": "Settings where a person reads and reputation is visible.",
+  "unknowns": [
+   "Whether employers reward source-linked claims (WI-0030)"
+  ],
+  "reconsider": "Buyers cannot tell evidence from generic content, or do not reward it.",
+  "review": "2027-03-31",
+  "changed": "From unvalidated to low. Moderate only for the narrower claim that generated text loses value on platforms.",
+  "next": "Include AI-polished tone as a factor in the rating study (WI-0030)."
+ },
+ {
+  "n": 11,
+  "title": "Career stage decides which help works",
+  "statement": "Work samples help people with under five years of total experience more, and introductions or mentoring help people with more than five years more.",
+  "mechanism": "New workers lack proof. Experienced workers have proof but lack access in a new field.",
+  "supports": [
+   "A-01",
+   "E-06"
+  ],
+  "contradicts": [
+   "B2-16"
+  ],
+  "assumptions": [
+   "The subgroup pattern in two small trials is real."
+  ],
+  "before": "New",
+  "after": "moderate",
+  "justification": "One pair of randomized trials shows it, but the subgroup estimates are imprecise and the participants were women entering technology in Poland.",
+  "applies": "People entering technology. Unknown for established developers.",
+  "unknowns": [
+   "Whether it repeats elsewhere (WI-0020)"
+  ],
+  "reconsider": "A larger trial finds no difference by experience.",
+  "review": "2027-06-30",
+  "changed": "New in this cycle.",
+  "next": "Replication with both kinds of help (WI-0020)."
+ },
+ {
+  "n": 12,
+  "title": "Third-party sharing beats self-promotion",
+  "statement": "A respected expert sharing a developer's specific work brings more qualified opportunities than the developer posting it.",
+  "mechanism": "The expert stakes a reputation and reaches people who trust them.",
+  "supports": [
+   "B2-16"
+  ],
+  "contradicts": [
+   "B2-22"
+  ],
+  "assumptions": [
+   "Developer hiring has experts whose sharing reaches people who hire."
+  ],
+  "before": "New",
+  "after": "low",
+  "justification": "Strong evidence in one academic market. Nothing for developers, and studies disagree on who gains most.",
+  "applies": "Untested for developers.",
+  "unknowns": [
+   "Effect in software (WI-0045)"
+  ],
+  "reconsider": "A trial with developers finds no difference in qualified conversations.",
+  "review": "2027-09-30",
+  "changed": "New in this cycle.",
+  "next": "Endorsement test design (WI-0045)."
+ },
+ {
+  "n": 13,
+  "title": "Long tailoring lowers results per hour",
+  "statement": "Tailoring that more than doubles the time per application yields fewer interviews per hour than short, accurate applications.",
+  "mechanism": "The lift in interview rate is smaller than the lift in time.",
+  "supports": [
+   "J-29"
+  ],
+  "contradicts": [
+   "I-06"
+  ],
+  "assumptions": [
+   "Vendor interview rates reflect the effect of tailoring, not of who tailors.",
+   "Good openings do not run out."
+  ],
+  "before": "New",
+  "after": "low",
+  "justification": "It rests on vendor rates and guessed times. The adversarial review showed that the ranking reverses once finding a job takes about 26 minutes per application (R-O04).",
+  "applies": "Online applications.",
+  "unknowns": [
+   "Real times and rates within one person (WI-0053)"
+  ],
+  "reconsider": "A within-person randomized test shows equal or more interviews per hour for long tailoring.",
+  "review": "2027-06-30",
+  "changed": "New in this cycle, and weakened by the adversarial review.",
+  "next": "Rebuild the model with discovery time (WI-0069), then a within-person test (WI-0053)."
+ },
+ {
+  "n": 14,
+  "title": "Identical advice loses value as more people get it",
+  "statement": "The private gain from job search help shrinks as a larger share of competing job seekers receives it.",
+  "mechanism": "When openings are fixed, one person's gain is partly another's loss.",
+  "supports": [
+   "L-11",
+   "N-07",
+   "P-15"
+  ],
+  "contradicts": [],
+  "assumptions": [
+   "Developer openings do not expand when search improves."
+  ],
+  "before": "New",
+  "after": "moderate",
+  "justification": "Large trials in Denmark and France varied the share of people helped and found it. None covers developers.",
+  "applies": "Local markets where many competitors get the same help.",
+  "unknowns": [
+   "Size of the effect in software (WI-0067)"
+  ],
+  "reconsider": "A trial that varies coverage finds the gain unchanged.",
+  "review": "2027-09-30",
+  "changed": "New in this cycle.",
+  "next": "Track competing participants in any trial (WI-0067)."
+ },
+ {
+  "n": 15,
+  "title": "Method-built materials beat a free AI version",
+  "statement": "Blinded people who hire rate materials built with this method at least 0.25 standard deviations above a free AI version made from the same facts.",
+  "mechanism": "Better facts, scope and proof matter more than wording.",
+  "supports": [],
+  "contradicts": [
+   "P-13"
+  ],
+  "assumptions": [
+   "Raters' scores say something about real decisions."
+  ],
+  "before": "New",
+  "after": "low",
+  "justification": "No test exists. It is the cheapest way for the method to fail early.",
+  "applies": "Résumés and case studies for developers.",
+  "unknowns": [
+   "Everything about the size"
+  ],
+  "reconsider": "The 95% interval's upper limit is below 0.25.",
+  "review": "2027-03-31",
+  "changed": "New in this cycle.",
+  "next": "Step 1 of the validation plan, once authorized."
+ },
+ {
+  "n": 16,
+  "title": "Working at relationships creates extra opportunities",
+  "statement": "Developers prompted to contact five former coworkers get more referrals within 60 days than developers given the same time for extra applications.",
+  "mechanism": "Many contacts would help but do not know the person is open to change.",
+  "supports": [
+   "G-16"
+  ],
+  "contradicts": [
+   "G-15",
+   "G-20"
+  ],
+  "assumptions": [
+   "Contacts are willing and hiring.",
+   "Prompted requests are as welcome as natural ones."
+  ],
+  "before": "Part of PME-H03",
+  "after": "low",
+  "justification": "One networking course raised activity but not job finding. Training on a networking site helped young job seekers, but it taught more than networking. No trial tests asking former coworkers.",
+  "applies": "Untested for developers.",
+  "unknowns": [
+   "Effect of asking (WI-0056)",
+   "Fatigue among contacts"
+  ],
+  "reconsider": "The difference in referrals is zero or negative.",
+  "review": "2027-06-30",
+  "changed": "Split from PME-H03 in this cycle.",
+  "next": "Prompted contact trial (WI-0056), once authorized."
+ }
+]

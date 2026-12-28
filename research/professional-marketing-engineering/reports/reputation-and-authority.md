@@ -37,7 +37,7 @@ Popularity counts can also be manipulated. A single fake up-vote raised final ra
 
 ### 3. Conferences help through people in the room (confidence: high for papers, moderate for careers)
 
-Losing the 2012 meeting cut the chance of a paper being cited at all by about 3 points after two years, from a base near 7 percent. Lesser-known authors gained mainly because discussion improved the work. Better-known authors gained citations from others in the same session [H-05].
+Losing the 2012 meeting cut the chance of a paper being cited at all by about 3 points after two years, from a base near 7 percent. The authors conclude that less-established authors gained mainly because discussion improved the work. For better-known authors they found indications of extra citations from others in the same session [H-05].
 
 At an IT conference, a tool that helped women find relevant people raised their odds of changing jobs by a factor of 1.6. Men saw no gain [H-25]. The value seems to come from specific meetings, not from having a talk on a resume.
 
@@ -164,7 +164,7 @@ Time cost and verdicts below are our judgments, not measured values. "None found
 | H-02 | Branch et al. (2024), [Controlled experiment finds no detectable citation bump from Twitter promotion](https://doi.org/10.1371/journal.pone.0292201) | randomized experiment | full-text |
 | H-03 | Fox et al. (2014), [A Randomized Trial of Social Media From Circulation](https://doi.org/10.1161/circulationaha.114.013509) | randomized trial | abstract |
 | H-04 | McKenzie and Ozler (2011), [The Impact of Economics Blogs](https://doi.org/10.1596/1813-9450-5783) | event study, surveys and an experiment | abstract |
-| H-05 | Lopez de Leon and McQuillin (2014), [The role of conferences on the pathway to academic impact: Evidence from a natural experiment](https://ueaeprints.uea.ac.uk/id/eprint/67085/) | natural experiment, conference canceled by a hurricane | full-text |
+| H-05 | Lopez de Leon and McQuillin (2018 manuscript, published 2020), [The role of conferences on the pathway to academic impact: Evidence from a natural experiment](https://ueaeprints.uea.ac.uk/id/eprint/67085/) | natural experiment, conference canceled by a hurricane | full-text |
 | H-06 | Sugimoto et al. (2013), [Scientists Popularizing Science: Characteristics and Impact of TED Talk Presenters](https://doi.org/10.1371/journal.pone.0062403) | observational bibliometrics | abstract |
 | H-07 | Salganik et al. (2006), [Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://doi.org/10.1126/science.1121066) | randomized online experiment | abstract |
 | H-08 | van de Rijt et al. (2014), [Field experiments of success-breeds-success dynamics](https://doi.org/10.1073/pnas.1316836111) | randomized field experiments | abstract |

@@ -59,7 +59,7 @@ At an IT conference, women met 42 percent fewer new contacts than men. A tool th
 
 ### 6. Training changes behavior more reliably than outcomes (confidence: moderate)
 
-- **Online networking course, 491 job seekers.** More activity (d = .32) and confidence (d = .49). No effect on finding work (odds ratio 1.12). Any gain in job quality was indirect. Introverts gained more [G-15].
+- **Online networking course, 491 job seekers.** More activity (d = .32) and confidence (d = .49). No effect on finding work (odds ratio 1.12). Any gain in job quality was indirect. Introverts gained more. The course group counted only people who finished it, so the positive results are less secure than a full trial [G-15].
 - **LinkedIn training, 1,638 young South Africans.** About four contact hours raised employment by 7 points for at least a year. The authors credit better information about employers and call the referral evidence mixed [G-16].
 - **Mentoring for women moving into technology, Poland.** Technology employment rose 15 points at twelve months in a program built to expand networks [G-23].
 
@@ -190,7 +190,7 @@ These are illustrations, not case studies of real people.
 | G-12 | Gorshkov et al. (2020), [Peers and Careers: Labour Market Effects of Alumni Networks (chapter 1 of PhD dissertation)](https://pure.au.dk/ws/files/428959371/Andrei_Gorshkov_PhD_dissertation.pdf) | natural experiment, random assignment to tutorial groups | full-text |
 | G-13 | Levin et al. (2010), [Dormant Ties: The Value of Reconnecting](https://doi.org/10.1287/orsc.1100.0576) | prompted reconnection with comparison to current ties | abstract |
 | G-14 | Aknin and Sandstrom (2024), [People are surprisingly hesitant to reach out to old friends](https://doi.org/10.1038/s44271-024-00075-8) | surveys and experiments | abstract |
-| G-15 | Wanberg et al. (2020), [Can job seekers achieve more through networking? The role of networking intensity, self-efficacy, and proximal benefits](https://doi.org/10.1111/peps.12380) | randomized field experiment | full-text |
+| G-15 | Wanberg et al. (2020), [Can job seekers achieve more through networking? The role of networking intensity, self-efficacy, and proximal benefits](https://doi.org/10.1111/peps.12380) | field experiment, assignment by alternating weeks | full-text |
 | G-16 | Wheeler et al. (2022), [LinkedIn(to) Job Opportunities: Experimental Evidence from Job Readiness Training](https://doi.org/10.1257/app.20200025) | cluster randomized trial | full-text |
 | G-17 | Bapna and Funk (2021), [Interventions for Improving Professional Networking for Women: Experimental Evidence from the IT Sector](https://doi.org/10.25300/misq/2021/15620) | randomized field experiment | abstract |
 | G-18 | Casciaro et al. (2014), [The Contaminating Effects of Building Instrumental Ties: How Networking Can Make Us Feel Dirty](https://doi.org/10.1177/0001839214554990) | lab experiments and a law-firm survey | abstract |

@@ -11,7 +11,7 @@
     "population": "US consumers hiring home service professionals",
     "sample": "over 1 million platform requests; 2,603,635 bids in choice regressions; 5,219 validated survey respondents",
     "findings": "No statistically significant change in hiring when a license is shown as verified. About a 10 percentage point jump in hiring around the first review. Survey: 53% found the provider by word of mouth from a friend, 25% used Google or Yelp, 16% a platform; fewer than 1% listed licensing in top 3 reasons. Stricter licensing associated with less competition and higher prices, not higher satisfaction.",
-    "limitations": "Numbers come from the 2019 draft (https://conference.nber.org/conf_papers/f125378/f125378.pdf); published version seen as abstract only. Draft read in its main sections, not cover to cover. First-review estimate shows a pre-trend. Rare safety harms are not measured. Consumers may assume everyone is licensed.",
+    "limitations": "Numbers come from the 2019 draft (https://conference.nber.org/conf_papers/f125378/f125378.pdf); published version seen as abstract only. Draft read in its main sections, not cover to cover. First-review estimate shows a pre-trend. Rare safety harms are not measured. Consumers may assume everyone is licensed. A re-timed check with much less pre-trend found a jump of similar size, on a smaller sample.",
     "bias": "platform supplied the data",
     "kind": "peer-reviewed",
     "verification": "full-text",

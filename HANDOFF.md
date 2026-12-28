@@ -2,40 +2,31 @@
 
 ## Objective
 
-Bootstrap Marketing Engineering as a greenfield Praxis pilot.
+Build an evidence-based marketing capability, with Praxis as the only work tracker.
 
-## Current state
+## Current state (2026-12-28)
 
-- Praxis 3.27.1 greenfield profile installed on 2026-12-28.
-- Project charter is a draft.
-- No first vertical slice, evidence record, hypothesis, or experiment has been
-  accepted.
-- The operating system is under evaluation.
+- Praxis 3.27.1 is installed and valid.
+- Professional Marketing Engineering research cycle 1 is complete. Read the [final handoff](research/professional-marketing-engineering/final-handoff.md).
+- No experiment, sale, participant contact or software is authorized.
+- The project charter is still a draft: the repository owner has not named an accountable person (WI-0072).
 
 ## Validation
 
-Run:
-
 ```bash
+node --test 'scripts/pme/*.test.mjs'
+node scripts/pme/lint.mjs
+node scripts/pme/build.mjs --check
 ./praxis registry check
 ./praxis validate
 ```
 
-## Continuity
+## Working on the research
 
-An executor session is disposable. Before handing off, commit and push the
-work, record `./praxis work checkpoint --id ID --occurred-at NOW --summary ...
---next-action ...`, and push the `.ros/` state. A successor reads
-`./praxis work context ID --text` and takes over with `./praxis work continue`.
-
-## Unresolved questions
-
-1. What concrete communication problem and user should the first slice serve?
-2. What baseline workflow will be used for comparison?
-3. What data, privacy, safety, and accessibility constraints apply?
-4. Which outcome would distinguish useful engineering from additional process?
+- Add a source to `research/professional-marketing-engineering/sources/<stream>.json`, then run `node scripts/pme/build.mjs`. It writes missing records and refreshes the readable views. It never rewrites an existing canonical record: edit those directly.
+- Record provenance for each new record, as its error message explains.
+- Run `node scripts/pme/work-index.mjs` after changing Praxis items.
 
 ## Next action
 
-Complete `PROJECT-CHARTER.md`, choose the first bounded outcome, and record its
-baseline and acceptance criteria in `context/CURRENT-STATE.md`.
+The owner decides on the two cheapest tests (steps 0 and 1 of the [validation plan](research/professional-marketing-engineering/deliverables/validation-plan.md)). Without a decision, take a `ready` item from the [Praxis index](research/professional-marketing-engineering/praxis-index.md), starting with WI-0069 or WI-0066.

@@ -10,7 +10,7 @@
     "method": "randomized trial, 12 weekly lab sessions",
     "population": "Edinburgh job seekers",
     "sample": "about 300",
-    "findings": "Tailored occupation advice raised interviews by 30% (working paper), more for narrow searchers. No detectable effect on job finding. Authors estimated 1,045 per arm would be needed. About 50% attended to the end; 45% of sign-ups showed up.",
+    "findings": "Tailored occupation advice raised interviews by 30% (working paper), more for narrow searchers. No detectable effect on job finding. Authors estimated 1,045 per arm would be needed, using a lenient one-sided 10% test. About 50% attended to the end; 45% of sign-ups showed up.",
     "limitations": "Numbers are from the 2015 working paper; short horizon",
     "bias": "none identified",
     "kind": "peer-reviewed",
@@ -552,7 +552,7 @@
   {
     "key": "P-25",
     "title": "iJobs: An online implementation of the JOBS II program for fostering reemployment: A feasibility and acceptability study",
-    "author": "Bodnaru, Rusu, Blonk, Virga, Iliescu",
+    "author": "Bodnaru, Rusu, Blonk, Virga, Iliescu, Van den Broeck",
     "publisher": "Internet Interventions",
     "published": "2023-09-21",
     "accessed": "2026-12-28",

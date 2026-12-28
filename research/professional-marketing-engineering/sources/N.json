@@ -191,7 +191,7 @@
   "method": "national randomized evaluation",
   "population": "U.S. public workforce customers; 77 percent had no more than a high school credential",
   "sample": "35,665 randomized in 28 areas",
-  "findings": "Staff-assisted intensive services raised earnings by $7,100 (20 percent) over 30 months in survey data and about $3,300 (7 percent) over 36 months in administrative data. Net benefit to society about $8,500 per person offered. Training showed no gain, but the test was inconclusive.",
+  "findings": "Staff-assisted intensive services raised earnings by $7,100 (20 percent) over 30 months in survey data and about $3,300 (7 percent) over 36 months in administrative data. Net benefit to society about $8,500 per person offered using survey earnings, or about $3,000 using administrative earnings. Training showed no gain, but the test was inconclusive.",
   "limitations": "Read the executive summary and benefit-cost section, not every chapter. 2011 to 2013 intake; mostly lower-education customers, not developers",
   "bias": "none identified",
   "kind": "official-statistics",
@@ -206,7 +206,7 @@
  },
  {
   "key": "N-10",
-  "title": "Evaluation of the REA Program: Impact Study Final Report",
+  "title": "Evaluation of Impacts of the Reemployment and Eligibility Assessment (REA) Program: Final Report",
   "author": "Jacob Klerman and colleagues, Abt Associates",
   "publisher": "U.S. Department of Labor",
   "published": "2019",

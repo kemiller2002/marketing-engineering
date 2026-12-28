@@ -232,8 +232,8 @@
   "sample": "76 recruiters, nearly 2,200 evaluations, over 1,000 resumes",
   "findings": "Recruiters were right 55% of the time and two recruiters agreed 64% of the time. Median review 31 seconds. Top-company experience made selection 35% more likely. Recruiters said they rejected for a missing skill; the strongest actual predictor was no top firm.",
   "limitations": "Truth measure is one mock interview; users of an interview-practice site; not peer reviewed.",
-  "bias": "publisher sells an alternative to resume screening",
-  "kind": "independent-industry",
+  "bias": "publisher sells interview practice and an alternative to resume screening; analysis co-written with Learning Collider researchers",
+  "kind": "vendor",
   "verification": "full-text",
   "confidence": "medium",
   "hypotheses": [

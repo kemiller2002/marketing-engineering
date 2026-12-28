@@ -8,11 +8,13 @@ This report asks what an hour of professional marketing is worth, and where a pe
 
 Five points matter most.
 
-1. **Negotiating an offer has the best supported return.** In an experiment with U.S. tech job seekers, one short message encouraging negotiation raised the share who got better pay from 30.3% to 36.8% [J-02]. Discounted coaching did not raise negotiation attempts. The value exists only once there is an offer.
+1. **Negotiating an offer has the best supported return.** In an experiment with U.S. tech job seekers, one short message encouraging negotiation raised the share who got better pay from 30.3% to 36.8% [J-02]. (The paper's own chart shows a slightly smaller rise, to 36.0%.) Discounted coaching did not raise negotiation attempts in the June 2025 version; the November 2026 abstract no longer mentions coaching. The value exists only once there is an offer.
 2. **More search raises the number of offers, not their quality.** Across 378 samples, search intensity predicted interviews and offers but not employment quality [J-09].
 3. **Changing jobs pays less extra than folklore says, for now.** Median wage growth was 4.6% for switchers and 3.4% for stayers in November 2026: a 1.2 point gap [J-01]. It was 2.6 points in July 2022.
 4. **Slowly tailored cold applications may not repay an employed person's time.** In our base case an hour returns about $36, against about $46 of after-tax pay for an hour of work. This is a model result, not an observed one.
 5. **"Fewer, tailored applications" is not proven better per hour.** Vendor data show a doubled interview rate for tailored resumes [J-29]. In our base case that pays only if tailoring takes a total of 18 minutes or less per application.
+
+> **Correction after adversarial review, 2026-12-28.** The model charges nothing for *finding* a suitable opening. Adding about 26 minutes of search per application makes 45-minute tailoring beat quick applications, and referral-led search leads from about 15 minutes up. So points 4 and 5 are unresolved, and no ranking of cold application styles should be used (WI-0069). The $3,000 per hour for negotiation compares trying with never trying. About half of people already try. Advice to try is worth roughly $660 per person holding an offer in our rough estimate. See objections R-O04 and R-O05 in the [review](../reviews/adversarial-review.md).
 
 The model cannot separate referrals from quick applications with confidence. It can say that negotiation comes first when an offer is near, that slow tailoring is weak, and that networking, websites and content have no sourced dollar return.
 
@@ -20,8 +22,8 @@ The model cannot separate referrals from quick applications with confidence. It 
 
 | # | Finding | Confidence | Why |
 |---|---|---|---|
-| 1 | Encouragement to negotiate causes more pay gains: +7.3 points in attempts, +6.5 points in gains [J-02] | High for this tech group, moderate elsewhere | Randomized and pre-registered, but a working paper with self-reported outcomes |
-| 2 | Paid negotiation coaching did not raise attempts, even with take-up up 24 points in a high-demand group [J-02] | Moderate to high | Randomized. Tests access to coaching, not every possible pay effect |
+| 1 | Encouragement to negotiate causes more pay gains: +7.3 points in attempts, +6.5 points in gains (5.7 in the paper's figure) [J-02] | Moderate to high for this tech group, moderate elsewhere | Randomized and pre-registered, but a working paper with self-reported outcomes, inconsistent figures and a newer revision we could not open |
+| 2 | Paid negotiation coaching did not raise attempts, even with take-up up 24 points in a high-demand group [J-02] | Moderate | Randomized. Tests access to coaching, not every possible pay effect. From the June 2025 version only |
 | 3 | Search intensity predicts interviews (.23), offers (.14) and employment status (.19), not job quality [J-09] | Moderate | Large meta-analysis, mostly correlational |
 | 4 | Employed searchers are at least three times as effective as unemployed ones, and get better offers [J-07] | Moderate to high | Representative survey, but the groups differ |
 | 5 | Search programs help when they combine skills with motivation. Odds of a job were 2.67 times higher [J-10] | Moderate | 47 experiments and quasi-experiments. Odds are not probabilities |
@@ -107,13 +109,13 @@ Hiring new online workers and giving them detailed public reviews improved their
 
 `H = (hours to apply + interview rate x interview hours) / (interview rate x offer rate)`
 
-For referrals, add `hours per ask / chance the ask yields a referral`.
+For referrals, the hours to apply are those of a tailored application. Add `hours per ask / chance the ask yields a referral`.
 
 **Value of negotiating one offer**
 
 `N = W x average gain per attempt x (1 - tax) x A - backlash rate x V`
 
-**Return per hour** is `V / H` for channels and `N / negotiation hours` for negotiation.
+**Return per hour** is `V / H` for channels and `N / negotiation hours` for negotiation. For interview practice it is `rounds x referred offer rate x lift x V / preparation hours`. With the 6% cold offer rate instead, practice returns about $31 per hour, not $82.
 
 A is 2.859: three years, discounted at 5%, following the horizon and rate used in the tech study [J-02]. Tax is 30%, as in that study.
 
@@ -124,9 +126,9 @@ A is 2.859: three years, discounted at 5%, following the horizon and rate used i
 | W, annual pay | $82,460 | $135,980 | $214,670 | Sourced: 10th percentile, median, 90th [J-21] |
 | g, raise from a move | 1.2% | 5% | 13.9% | Low: switcher gap [J-01]. Base: assumption. High: borrowed from negotiated gains [J-02] |
 | Weeks of unemployment saved | 5 | 13.1 | 26 | Base: ongoing median [J-22], generous. Others: assumption |
-| Interview rate, quick application | 1.0% | 2.07% | 2.6% | Base and high: vendor [J-29]. Low: assumption |
+| Interview rate, quick application | 1.035% | 2.07% | 2.6% | Base and high: vendor [J-29]. Low: half of base, an assumption |
 | Interview rate, tailored | 2.07% | 4.23% | 8% | Base: vendor [J-29]. High: assumption within the vendor's range |
-| Interview to offer, cold | 3% | 6% | 16% | Base: secondary report of vendor data [J-27]. Others: assumption |
+| Interview to offer, cold | 3% | 6% | 16% | Base: vendor chart [J-27]. Others: assumption |
 | Interview rate, referred | 5.5% | 10.3% | 40% | Base: 3% plus 7.3 points [J-28]. High: raw vendor rate [J-27]. Low: assumption |
 | Interview to offer, referred | 10% | 16% | 20% | Base: [J-27]. High: 6% plus 14 points [J-28]. Low: assumption |
 | Hours per quick application | 0.25 | 0.15 | 0.10 | Assumption |
@@ -146,7 +148,7 @@ A is 2.859: three years, discounted at 5%, following the horizon and rate used i
 |---|---|---|---|
 | Quick cold application | 1,072, 204, 43 | $67 | $118 |
 | Tailored cold application (45 minutes) | 2,280, 379, 58 | $36 | $63 |
-| Referral-led application | 1,671, 229, 30 | $60 | $105 |
+| Referral-led application | 1,671, 228, 30 | $60 | $105 |
 | Interview practice | not applicable | $82 | $144 |
 | Negotiation, **only with an offer in hand** | not applicable | $2,998 | $2,933 |
 
@@ -197,7 +199,7 @@ Fifty hours costs an employed person about $2,288 of after-tax time. Expected of
 
 ## Limitations
 
-- The channel rates come from vendor systems, one with a tech-heavy user base [J-29]. The 3% and 6% cold rates were seen only in a search summary. The vendor's own text supports their product: about 2 offers per 1,000 inbound applications [J-27]. Candidate time costs are assumptions.
+- The channel rates come from vendor systems, one with a tech-heavy user base [J-29]. The 3% and 6% cold rates come from the text labels of the vendor's charts. The vendor's main text supports their product: about 2 offers per 1,000 inbound applications [J-27]. Candidate time costs are assumptions.
 - One survey implies roughly 4.5 search hours per application for unemployed people, including looking for openings [J-08]. Our time inputs are therefore probably too kind.
 - The model values pay only. It omits flexibility, stress, equity risk, benefits, relocation and the chance the new job is worse.
 - The unemployed value is an upper-side figure. It ignores benefits and jobs that would have come anyway. It also leaves out long-run scarring.
@@ -207,7 +209,7 @@ Fifty hours costs an employed person about $2,288 of after-tax time. Expected of
 ## Recommendations
 
 1. **Make "attempt a reasoned, market-anchored ask" the default** once a written offer exists. Do not sell coaching as proven to raise attempts.
-2. **Cap tailoring at about 20 minutes** until a person's own data shows more is worth it.
+2. **Measure your own time before choosing between quick and tailored applications.** An earlier version of this report advised a 20-minute cap on tailoring. That advice is withdrawn (see the correction above).
 3. **Use break-even tests for unproven work.** Forty hours on a website costs $1,830 at base pay. It must add about 0.13 of an accepted better offer, or 0.7% higher pay for three years. One hour a month of relationship upkeep needs only a 0.2% gain. These are thresholds, not forecasts.
 4. **For internal advancement, 10 hours of visible work with one's manager** needs to raise the chance of a 10% raise by only about 1.7 points to pay back.
 5. **Record hours in any pilot.** Report offers per hour, not conversion rates alone.
@@ -251,7 +253,7 @@ Fifty hours costs an employed person about $2,288 of after-tax time. Expected of
 | J-24 | SHRM (2026), [Recruiting benchmarking](https://www.shrm.org/topics-tools/research/recruiting-benchmarking/full-data-brief) | Member survey | full-text |
 | J-25 | Rocketlane on [SPI Research 2026 benchmark](https://rocketlane.com/blogs/professional-services-maturity-index-2026) | Firm survey, seen through a vendor | secondary |
 | J-26 | Wiles, Munyikwa, Horton (2025), [Algorithmic Writing Assistance](https://doi.org/10.1287/mnsc.2024.04528) | Field experiment | abstract |
-| J-27 | Ashby, [Are referred candidates more likely to get hired?](https://www.ashbyhq.com/talent-trends-report/reports/referrals) | Vendor telemetry | full-text; cold rates search-snippet |
+| J-27 | Ashby, [Are referred candidates more likely to get hired?](https://www.ashbyhq.com/talent-trends-report/reports/referrals) | Vendor telemetry | full-text; cold rates from chart labels |
 | J-28 | Brown, Setren, Topa (2016), [Informal Referrals](https://doi.org/10.1086/682338) | One firm's records | full-text (working paper, key sections) |
 | J-29 | Huntr, [Q1 2026 job search trends](https://huntr.co/research/job-search-trends-q1-2026) | Vendor telemetry and survey | full-text |
 

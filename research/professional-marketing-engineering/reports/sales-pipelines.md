@@ -48,11 +48,11 @@ Sales teams track opportunities through stages, measure conversion and stop work
 
 | Stage | Channel | Rate | Denominator and source type |
 |---|---|---|---|
-| Application to interview | Inbound | 3% | Applications. Vendor, 38 million applications, 2021 to 2024 [I-01] (search summary) |
-| | Recruiter-sourced | 25% | Same [I-01] (search summary) |
+| Application to interview | Inbound | 3% | Applications. Vendor, 38 million applications, 2021 to 2024 [I-01] (chart label) |
+| | Recruiter-sourced | 25% | Same [I-01] (chart label) |
 | | Referred | 40% | Same [I-01] |
 | | Internal | 42% | Same [I-01] |
-| Interview to offer | Inbound | 6% | Interviewed candidates [I-01] (search summary) |
+| Interview to offer | Inbound | 6% | Interviewed candidates [I-01] (chart label) |
 | | Referred | 16% | Same [I-01] |
 | | Internal | 32% | Same [I-01] |
 | First screen passed | All, referred | 35%, 52% | Screened candidates. Vendor [I-02] |
@@ -126,7 +126,7 @@ All thresholds below are **proposed starting points**, not proven standards. Cha
 **Stopping rules**
 
 - Drop an opportunity after one follow-up and 15 working days of silence.
-- After 40 qualified applications with no interview, stop and diagnose. At a true 4% interview rate, that would happen about 20% of the time by chance. It is a signal to check, not proof of failure.
+- After 40 qualified applications with no interview, stop and diagnose. By chance alone that would happen about 20% of the time at a true 4% interview rate, and 43% of the time at 2.07%, the rate used in the economics report. It is a signal to check, not proof of failure.
 - After 5 first interviews with no advance, shift hours to interview practice.
 - Stop the whole search when an acceptable offer beats the expected value of more waiting.
 
@@ -209,7 +209,7 @@ Use it for every loss after a real conversation, and for each batch of 20 silent
 - Few rates are specific to software developers, and none are specific to career stage by channel.
 - Referral, interview coaching and tailoring data mostly show association.
 - The workflows and thresholds are our design. They have not been tested.
-- The [I-01] inbound and sourced rates were seen in a search summary of the report's chart, not in the page text.
+- The [I-01] inbound and sourced rates come from the text labels of the report's charts, not its main text.
 
 ## Recommendations
 
@@ -233,7 +233,7 @@ Use it for every loss after a real conversation, and for each batch of 20 silent
 
 | Key | Source | Design | Verification |
 |---|---|---|---|
-| I-01 | Ashby, [Are referred candidates more likely to get hired?](https://www.ashbyhq.com/talent-trends-report/reports/referrals) | Vendor telemetry | full-text; inbound and sourced rates search-snippet |
+| I-01 | Ashby, [Are referred candidates more likely to get hired?](https://www.ashbyhq.com/talent-trends-report/reports/referrals) | Vendor telemetry | full-text; inbound and sourced rates from chart labels |
 | I-02 | Ashby (2026), [Recruiting Operations Benchmarks](https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends) | Vendor telemetry | full-text |
 | I-03 | Ashby, [Candidate Sourcing](https://www.ashbyhq.com/talent-trends-report/reports/candidate-sourcing) | Vendor telemetry | full-text |
 | I-04 | SmartRecruiters (2026), [Recruiting Benchmarks](https://ta.smartrecruiters.com/rs/664-NIC-529/images/Recruiting-Benchmarks%202025-2026.pdf) | Vendor telemetry | full-text |
