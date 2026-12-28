@@ -1,6 +1,6 @@
 # Executive overview
 
-Status: end of research cycle 2, 2026-12-28. Read time: about five minutes.
+Status: end of research cycle 3, 2026-12-28. Read time: about five minutes.
 
 ## The question
 
@@ -13,9 +13,9 @@ What actually helps a professional, first a software developer, show their value
 1. **What helps depends on experience.** In two trials with women entering technology, work samples helped people with under five years of total experience and did about nothing for the rest. Mentoring did the reverse [A-01]. One plan for everyone is probably wrong.
 2. **People who have seen your work are the best-supported channel.** Former coworkers and referrals are linked to more interviews and jobs in many studies [G-05] [G-09] [G-10]. Whether *asking* them more often helps has not been tested.
 3. **Proof someone else can confirm beats self-description,** at least for people with thin records [E-01] [E-02] [B1-01]. Senior developers have not been studied.
-4. **AI is a good editor and a risky author.** Help with clear writing raised freelance hires 8% [L-01]. Unchecked AI rewriting added unsupported claims in 97% of outputs in one benchmark [L-05].
+4. **AI is a good editor and a risky author. Give it strict rules.** Help with clear writing raised freelance hires 8% [L-01]. Unchecked AI rewriting added unsupported claims in 97% of outputs in one benchmark [L-05]. In our own [small test](cycle-3/ai-guardrail-test.md), a strict "only what the evidence supports" prompt left no errors in 20 easy texts. A person should still check every claim.
 5. **Popular advice is mostly untested.** We found no outcome evidence for developer blogs, talks or personal brands. A website is optional for a salaried developer.
-6. **Real effects are small, and partly taken from others.** Good programs add about 1 to 8 points to employment. Some do nothing or harm. Gains shrink when many people get the same help [L-11] [P-15].
+6. **Real effects are small, and partly taken from others, mostly in weak job markets.** Good programs add about 1 to 8 points to employment. Some do nothing or harm. Gains shrink when many people get the same help [L-11] [P-15].
 7. **How to spend search time is partly open.** Careful applications beat quick ones only when finding a job and filling in the form takes longer than about 35 minutes, and that time has not been measured. Recruiter and company contact grows with experience, so mid-level developers should be easy for recruiters to find [A-11].
 
 ## What we now believe
@@ -33,7 +33,7 @@ What actually helps a professional, first a software developer, show their value
 | The method transfers to other fields (H09) | Unvalidated | **Low;** patterns recur, transfer untested |
 | Real evidence gains value as AI text spreads (H10) | Unvalidated | **Low** |
 
-Most ratings went **down**. That is the main result of this cycle. Seven new beliefs were added. See [all seventeen](hypotheses.md).
+Most ratings went **down**. That is the main result of this cycle. Eight new beliefs were added. See [all eighteen](hypotheses.md).
 
 ## What to do with this
 
@@ -47,11 +47,11 @@ Most ratings went **down**. That is the main result of this cycle. Seven new bel
 
 ## Recommendation
 
-**Do not build software or sell a promise yet.** Spend a little on the two cheapest tests: can two people apply the method and reach the same answer, and do blinded reviewers prefer its materials to a free AI version? If either fails, shrink the method to a free guide. Both need the owner's approval.
+**Do not build software or sell a promise yet.** Run the two cheapest tests in order: can two people apply the method and reach the same answer, and do blinded reviewers prefer its materials to a free AI version? [Both kits are ready](cycle-3/test-kits/README.md). They cost about $900 and about $20,000, plus legal and ethics review. If either fails, shrink the method to a free guide. Both need the owner's approval.
 
 ## How much to trust this
 
-- 548 distinct sources. 288 were opened directly, though often only key sections were read; 228 as abstracts; 32 only through others' descriptions or search results.
-- Separate agents checked 133 records in cycle 1 and corrected 20, then checked 40 claims in cycle 2 and corrected 10. No invented source was found.
+- 570 distinct sources. 300 were opened directly, though often only key sections were read; 237 as abstracts; 33 only through others' descriptions or search results.
+- Separate agents checked 133 records in cycle 1 and corrected 20, checked 40 claims in cycle 2 and corrected 10, and checked 36 in cycle 3 and corrected 9. No invented source was found.
 - Every researcher and reviewer was an AI agent. No outside person has reviewed the work.
 - Echelon Foundry may one day sell something here. Read the hopeful parts with that in mind.

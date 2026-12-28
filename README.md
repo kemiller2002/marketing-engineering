@@ -21,7 +21,7 @@ Scope includes business-to-business, business-to-consumer, professional services
 ## Initial research
 
 - [BrainCandy and Steppa](research/braincandy-steppa/README.md): distribution networks, native creative and creator-driven acquisition.
-- [Professional Marketing Engineering](research/professional-marketing-engineering/README.md): how individuals, starting with software developers, can show their value and find opportunities. Cycles 1 and 2 complete; start with the [executive overview](research/professional-marketing-engineering/executive-overview.md).
+- [Professional Marketing Engineering](research/professional-marketing-engineering/README.md): how individuals, starting with software developers, can show their value and find opportunities. Cycles 1 to 3 complete; start with the [executive overview](research/professional-marketing-engineering/executive-overview.md).
 - [Research agenda](research/README.md): comparative work, economics and experiments.
 
 The proposed output is a reusable marketing engineering methodology, evidence schema, experiment designs and decision framework. Integration with existing commercial systems is a separate requirements and authorization decision. Research is not authorization to publish campaigns, spend money, contract with creators or build software.

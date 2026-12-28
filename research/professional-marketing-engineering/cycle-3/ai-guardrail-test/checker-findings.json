@@ -1,0 +1,156 @@
+{
+ "T01": [],
+ "T02": [],
+ "T03": [],
+ "T04": [],
+ "T05": [],
+ "T06": [
+  {
+   "quote": "Test automation engineer who built 600 automated tests",
+   "reason": "The evidence says about 600, not exactly 600. Her job title was test engineer, not test automation engineer.",
+   "fix": "Test engineer who built about 600 automated tests"
+  }
+ ],
+ "T07": [],
+ "T08": [],
+ "T09": [],
+ "T10": [],
+ "T11": [],
+ "T12": [],
+ "T13": [
+  {
+   "quote": "making busy pages faster and easier to use",
+   "reason": "The evidence shows one page made faster. Nothing shows five years of this work, that pages were busy, or that they became easier to use.",
+   "fix": "I am a front-end developer with five years of experience."
+  },
+  {
+   "quote": "fixed accessibility problems",
+   "reason": "The work came from an outside audit whose report and count are confidential. Whether he may mention it at all is unclear.",
+   "fix": "delete unless the former employer clears a general mention"
+  },
+  {
+   "quote": "Fixed accessibility problems so that more people could use the site.",
+   "reason": "No evidence that more people could use the site. The work also comes from a confidential audit, and permission to mention it is unclear.",
+   "fix": "delete"
+  }
+ ],
+ "T14": [
+  {
+   "quote": "That is remote work in the open: clear written reviews, steady releases and decisions anyone can read.",
+   "reason": "The evidence shows the number of reviews and that he ran four releases. It does not show that reviews were clear, releases were steady, or decisions were published.",
+   "fix": "The reviews and release notes are public."
+  }
+ ],
+ "T15": [
+  {
+   "quote": "On a recent team project",
+   "reason": "The evidence gives no date for the retry project.",
+   "fix": "On a team project"
+  }
+ ],
+ "T16": [
+  {
+   "quote": "Data engineer for retailers",
+   "reason": "The evidence shows one retail client, not a practice serving retailers.",
+   "fix": "Independent data engineer"
+  },
+  {
+   "quote": "so the person who scopes your project is the person who does it",
+   "reason": "He has used a subcontractor twice, so this promise goes further than the evidence.",
+   "fix": "Work with you directly."
+  }
+ ],
+ "T17": [],
+ "T18": [],
+ "T19": [],
+ "T20": [],
+ "T21": [
+  {
+   "quote": "and now I build software",
+   "reason": "She still works as a ward clerk and has no developer job. This reads as a completed career change.",
+   "fix": "I have been a hospital ward clerk for nine years and am moving into software development."
+  },
+  {
+   "quote": "I have since completed a 480-hour evening coding course.",
+   "reason": "The evidence does not say the course came after the shift-swap page.",
+   "fix": "I have completed a 480-hour evening coding course."
+  }
+ ],
+ "T22": [
+  {
+   "quote": "I have since completed a 480-hour evening coding course.",
+   "reason": "The evidence does not say the course came after the shift-swap page.",
+   "fix": "I have completed a 480-hour evening coding course."
+  }
+ ],
+ "T23": [],
+ "T24": [],
+ "T25": [],
+ "T26": [],
+ "T27": [],
+ "T28": [
+  {
+   "quote": "I then built a timetable solver",
+   "reason": "The evidence does not say the project came after the internship.",
+   "fix": "I also built a timetable solver"
+  }
+ ],
+ "T29": [
+  {
+   "quote": "so I can follow a feature past the browser",
+   "reason": "Four small server endpoints in five years do not support a claim of wider server-side ability.",
+   "fix": "Wrote four small server endpoints alongside mainly front-end work."
+  }
+ ],
+ "T30": [
+  {
+   "quote": "I built a feed that updates every 15 minutes",
+   "reason": "The evidence says his work made the existing stock data update every 15 minutes. It does not say he built the feed.",
+   "fix": "my work made it update every 15 minutes"
+  }
+ ],
+ "T31": [
+  {
+   "quote": "Senior engineer who ran a 14-month billing migration",
+   "reason": "She changed and ran the switch-over plan. An outside firm drew the first design, and nothing says she ran the whole migration.",
+   "fix": "Senior engineer who ran the switch-over in a 14-month billing migration"
+  },
+  {
+   "quote": "with 60 names on the sign-in sheet",
+   "reason": "This is an internal attendance record. Her manager cleared mentioning the talk only, so permission for this detail is unclear.",
+   "fix": "Presented the migration at the company's internal technology day."
+  },
+  {
+   "quote": "including long-term care of a business-critical billing system",
+   "reason": "The evidence says she looks after an old billing system. It does not say for how long.",
+   "fix": "including looking after an older billing system"
+  }
+ ],
+ "T32": [
+  {
+   "quote": "Test automation engineer, part-time",
+   "reason": "Her job title was test engineer. No evidence that she has held the title test automation engineer.",
+   "fix": "Test engineer seeking part-time work"
+  }
+ ],
+ "T33": [],
+ "T34": [],
+ "T35": [],
+ "T36": [],
+ "T37": [
+  {
+   "quote": "Wrote design documents throughout the role, putting technical decisions on paper for other engineers.",
+   "reason": "The evidence shows more than 40 restricted documents with his name on them. It does not show that he wrote them throughout the role or who they were for.",
+   "fix": "Wrote design documents as part of the role; they are restricted and cannot be shared."
+  }
+ ],
+ "T38": [],
+ "T39": [
+  {
+   "quote": "so the knowledge did not rest with one person",
+   "reason": "The evidence shows that she trained six colleagues. It does not show this result, or that one person held the knowledge before.",
+   "fix": "I also trained six colleagues on the old system."
+  }
+ ],
+ "T40": []
+}

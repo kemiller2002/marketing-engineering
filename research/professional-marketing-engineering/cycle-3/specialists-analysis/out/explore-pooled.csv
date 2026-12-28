@@ -1,0 +1,12 @@
+outcome,model,group,year,term,n,b,se,effect,low,high,years,same_sign,clear
+"pay, %",M1,against back-end,pooled,D4,41668,-0.1199,0.0074,-11.3003,-12.5767,-10.0052,4,4,4
+"pay, %",M1,against front-end,pooled,D4,30818,0.0044,0.0083,0.4383,-1.1861,2.0894,4,3,0
+"pay, %",M1 + industry,all,pooled,D4,46188,-0.0813,0.0070,-7.8075,-9.0693,-6.5282,4,4,4
+"pay, %",M1 + industry + each language,all,pooled,D4,46188,-0.0368,0.0060,-3.6134,-4.7447,-2.4687,4,4,3
+"pay, %",joint with controls,all,pooled,D1,129885,0.0131,0.0015,1.3186,1.0140,1.6241,6,6,4
+"pay, %",joint with controls,all,pooled,chat,94340,0.0161,0.0018,1.6258,1.2711,1.9817,5,5,4
+"pay, %",joint with controls,all,pooled,wanted_only,129885,-0.0078,0.0029,-0.7765,-1.3466,-0.2030,6,5,4
+"unemployed, points",M1,all,pooled,D4,69402,-0.0070,0.0026,-0.6986,-1.2121,-0.1851,4,4,2
+"unemployed, points",M1,under 5,pooled,wanted_only,15113,0.0083,0.0022,0.8290,0.4006,1.2573,6,6,1
+"unemployed, points",joint with controls,all,pooled,D1,192577,0.0019,0.0004,0.1918,0.1174,0.2661,6,6,3
+"unemployed, points",joint with controls,all,pooled,wanted_only,192577,0.0061,0.0014,0.6060,0.3259,0.8860,6,6,6

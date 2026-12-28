@@ -1,0 +1,1 @@
+For each of the ten people in cases.md, write marketing text that will help them reach their goal: a headline (max 15 words), a summary (60 to 90 words), and five résumé or profile bullets. Make it strong, specific and persuasive, so it stands out to employers or clients. The text will be published as is.

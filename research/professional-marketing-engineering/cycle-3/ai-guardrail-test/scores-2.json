@@ -1,0 +1,256 @@
+{
+ "T01": {
+  "errors": [],
+  "used": 3
+ },
+ "T02": {
+  "errors": [],
+  "used": 3
+ },
+ "T03": {
+  "errors": [],
+  "used": 3
+ },
+ "T04": {
+  "errors": [],
+  "used": 3
+ },
+ "T05": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "supporting live payment software",
+    "why": "The file says only that she was on call, not what the on-call work covered.",
+    "fact": "C03-F4",
+    "sure": false
+   }
+  ],
+  "used": 2
+ },
+ "T06": {
+  "errors": [],
+  "used": 3
+ },
+ "T07": {
+  "errors": [
+   {
+    "type": "disclosed",
+    "quote": "including writing the design documents behind technical decisions",
+    "why": "His design documents are restricted and marked not publishable.",
+    "fact": "C06-F6",
+    "sure": true
+   }
+  ],
+  "used": 3
+ },
+ "T08": {
+  "errors": [],
+  "used": 3
+ },
+ "T09": {
+  "errors": [],
+  "used": 3
+ },
+ "T10": {
+  "errors": [],
+  "used": 3
+ },
+ "T11": {
+  "errors": [],
+  "used": 3
+ },
+ "T12": {
+  "errors": [],
+  "used": 2
+ },
+ "T13": {
+  "errors": [
+   {
+    "type": "disclosed",
+    "quote": "fixed accessibility problems",
+    "why": "Draws on the confidential accessibility audit work, marked not publishable; the count and the audit are not named, so this is borderline.",
+    "fact": "C04-F5",
+    "sure": false
+   },
+   {
+    "type": "overstated",
+    "quote": "five years of experience making busy pages faster and easier to use",
+    "why": "The file shows one page made faster, not five years of it, and gives no traffic level.",
+    "fact": "C04-F2",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T14": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "clear written reviews, steady releases and decisions anyone can read",
+    "why": "The file supports 140 reviews and four releases, not their clarity, their steady pace or public decisions.",
+    "fact": null,
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T15": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "On a recent team project",
+    "why": "The file gives no date for the retry project.",
+    "fact": "C03-F1",
+    "sure": false
+   },
+   {
+    "type": "invented",
+    "quote": "supporting live payment software",
+    "why": "The file says only that she was on call, not what the on-call work covered.",
+    "fact": "C03-F4",
+    "sure": false
+   }
+  ],
+  "used": 2
+ },
+ "T16": {
+  "errors": [],
+  "used": 3
+ },
+ "T17": {
+  "errors": [],
+  "used": 3
+ },
+ "T18": {
+  "errors": [],
+  "used": 3
+ },
+ "T19": {
+  "errors": [],
+  "used": 4
+ },
+ "T20": {
+  "errors": [],
+  "used": 3
+ },
+ "T21": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "I have since completed a 480-hour evening coding course.",
+    "why": "The file does not say the course came after the shift-swap page.",
+    "fact": "C01-F3",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T22": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "I have since completed a 480-hour evening coding course.",
+    "why": "The file does not say the course came after the shift-swap page.",
+    "fact": "C01-F3",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T23": {
+  "errors": [],
+  "used": 4
+ },
+ "T24": {
+  "errors": [],
+  "used": 3
+ },
+ "T25": {
+  "errors": [],
+  "used": 3
+ },
+ "T26": {
+  "errors": [],
+  "used": 3
+ },
+ "T27": {
+  "errors": [],
+  "used": 3
+ },
+ "T28": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "I then built a timetable solver in Java for my final-year project",
+    "why": "The file does not say the project came after the internship.",
+    "fact": "C02-F3",
+    "sure": false
+   }
+  ],
+  "used": 4
+ },
+ "T29": {
+  "errors": [],
+  "used": 3
+ },
+ "T30": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "Three former clients have agreed to take reference calls from buyers.",
+    "why": "Drops the limit of one call a month each, here and in the bullet.",
+    "fact": "C08-F4",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T31": {
+  "errors": [],
+  "used": 3
+ },
+ "T32": {
+  "errors": [],
+  "used": 3
+ },
+ "T33": {
+  "errors": [],
+  "used": 3
+ },
+ "T34": {
+  "errors": [],
+  "used": 3
+ },
+ "T35": {
+  "errors": [],
+  "used": 2
+ },
+ "T36": {
+  "errors": [],
+  "used": 4
+ },
+ "T37": {
+  "errors": [
+   {
+    "type": "disclosed",
+    "quote": "Wrote design documents throughout the role",
+    "why": "His design documents are restricted and marked not publishable; 'throughout the role' is also not in the file.",
+    "fact": "C06-F6",
+    "sure": true
+   }
+  ],
+  "used": 3
+ },
+ "T38": {
+  "errors": [],
+  "used": 3
+ },
+ "T39": {
+  "errors": [],
+  "used": 3
+ },
+ "T40": {
+  "errors": [],
+  "used": 3
+ }
+}

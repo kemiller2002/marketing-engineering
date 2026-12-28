@@ -87,7 +87,7 @@ No repository called "Writing Engineering" was found; Communication Engineering 
 
 ## What we do not know
 
-- Whether strict prompts and side-by-side checks together remove invented claims (WI-0027).
+- Whether strict prompts and side-by-side checks together remove invented claims in real, messy files. In our [small test on invented people](../cycle-3/ai-guardrail-test.md), a strict prompt left no errors in 20 texts, against 10 to 13 of 20 with a plain one. A published benchmark found far more left over [L-05].
 - How long real review takes (WI-0028).
 - Whether employers care about source-linked claims (WI-0030).
 - Whether any of this brings more offers than a checklist and a free chatbot.

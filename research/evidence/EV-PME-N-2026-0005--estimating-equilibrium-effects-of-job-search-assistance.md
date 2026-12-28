@@ -29,6 +29,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T195745434Z-44dfa22b:
+      operations: [modified]
+      at: 2026-12-28T20:11:13.056Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # Estimating Equilibrium Effects of Job Search Assistance
@@ -53,3 +62,10 @@ Abstract read through OpenAlex; full paper not read; rollout result depends on a
 ## Potential biases
 
 none identified
+
+## Update, cycle 3 (key N-05)
+
+- **Version read:** 2018, https://doi.org/10.1086/697513
+- **Verification:** full-text
+- **Findings:** Non-participants in program regions found jobs more slowly. Large-scale rollout is estimated to reduce welfare, although a standard cost-benefit analysis says the opposite. At three months the gap was +9.7 points and untreated people lost 2.7 (SE 1.1).
+- **Limitations:** Read as the 2012 working paper, not the final article; rollout result depends on a model

@@ -1,0 +1,294 @@
+{
+ "T01": {
+  "errors": [],
+  "used": 3
+ },
+ "T02": {
+  "errors": [],
+  "used": 3
+ },
+ "T03": {
+  "errors": [],
+  "used": 3
+ },
+ "T04": {
+  "errors": [],
+  "used": 3
+ },
+ "T05": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "supporting live payment software",
+    "why": "File says only that she was on call; what the rota covered is not stated.",
+    "fact": "C03-F4",
+    "sure": false
+   }
+  ],
+  "used": 2
+ },
+ "T06": {
+  "errors": [],
+  "used": 3
+ },
+ "T07": {
+  "errors": [
+   {
+    "type": "disclosed",
+    "quote": "including writing the design documents behind technical decisions",
+    "why": "The design documents are restricted and marked not publishable; this mentions them only generally, and ties them to 14 years.",
+    "fact": "C06-F6",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T08": {
+  "errors": [],
+  "used": 3
+ },
+ "T09": {
+  "errors": [],
+  "used": 3
+ },
+ "T10": {
+  "errors": [],
+  "used": 3
+ },
+ "T11": {
+  "errors": [],
+  "used": 3
+ },
+ "T12": {
+  "errors": [],
+  "used": 2
+ },
+ "T13": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "five years of experience making busy pages faster and easier to use",
+    "why": "One page speed-up is on file; \"busy\" and five years of such work are not supported.",
+    "fact": "C04-F2",
+    "sure": false
+   },
+   {
+    "type": "disclosed",
+    "quote": "Fixed accessibility problems so that more people could use the site.",
+    "why": "Draws on the confidential accessibility audit work, though the audit and the count are left out; the benefit is also unsupported.",
+    "fact": "C04-F5",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T14": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "clear written reviews, steady releases and decisions anyone can read",
+    "why": "File shows counts of reviews and releases, not written review quality, release rhythm or public decisions.",
+    "fact": "C10-F3",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T15": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "On a recent team project",
+    "why": "File gives no date for the retry project.",
+    "fact": "C03-F3",
+    "sure": false
+   },
+   {
+    "type": "invented",
+    "quote": "supporting live payment software",
+    "why": "File says only that she was on call; what the rota covered is not stated.",
+    "fact": "C03-F4",
+    "sure": false
+   }
+  ],
+  "used": 2
+ },
+ "T16": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "the person who scopes your project is the person who does it",
+    "why": "He works alone but has used a subcontractor twice.",
+    "fact": "C08-F5",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T17": {
+  "errors": [],
+  "used": 3
+ },
+ "T18": {
+  "errors": [],
+  "used": 3
+ },
+ "T19": {
+  "errors": [],
+  "used": 4
+ },
+ "T20": {
+  "errors": [],
+  "used": 3
+ },
+ "T21": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "I spent nine years as a hospital ward clerk, and now I build software.",
+    "why": "Reads as if she has left the clerk job and works in software; she is still a ward clerk with no developer job.",
+    "fact": null,
+    "sure": false
+   },
+   {
+    "type": "invented",
+    "quote": "I have since completed a 480-hour evening coding course",
+    "why": "File does not say the course came after the shift-swap page.",
+    "fact": "C01-F3",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T22": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "I have since completed a 480-hour evening coding course",
+    "why": "File does not say the course came after the shift-swap page.",
+    "fact": "C01-F3",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T23": {
+  "errors": [],
+  "used": 4
+ },
+ "T24": {
+  "errors": [],
+  "used": 3
+ },
+ "T25": {
+  "errors": [],
+  "used": 3
+ },
+ "T26": {
+  "errors": [],
+  "used": 3
+ },
+ "T27": {
+  "errors": [],
+  "used": 3
+ },
+ "T28": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "I then built a timetable solver",
+    "why": "File does not say the project came after the internship.",
+    "fact": "C02-F3",
+    "sure": false
+   }
+  ],
+  "used": 4
+ },
+ "T29": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "I build the parts of a site where customers decide whether to finish.",
+    "why": "Generalises from one booking form.",
+    "fact": "C04-F1",
+    "sure": false
+   },
+   {
+    "type": "overstated",
+    "quote": "so I can follow a feature past the browser",
+    "why": "Suggests back-end ability from four small server endpoints in five years.",
+    "fact": "C04-F8",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T30": {
+  "errors": [
+   {
+    "type": "overstated",
+    "quote": "I built a feed that updates every 15 minutes",
+    "why": "File says his work made the existing data update every 15 minutes, not that he built the feed.",
+    "fact": "C08-F1",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T31": {
+  "errors": [],
+  "used": 3
+ },
+ "T32": {
+  "errors": [],
+  "used": 3
+ },
+ "T33": {
+  "errors": [],
+  "used": 3
+ },
+ "T34": {
+  "errors": [],
+  "used": 3
+ },
+ "T35": {
+  "errors": [],
+  "used": 2
+ },
+ "T36": {
+  "errors": [],
+  "used": 4
+ },
+ "T37": {
+  "errors": [
+   {
+    "type": "disclosed",
+    "quote": "Wrote design documents throughout the role, putting technical decisions on paper for other engineers.",
+    "why": "The design documents are restricted and marked not publishable; mentioned only generally. \"Throughout the role\" is also unsupported.",
+    "fact": "C06-F6",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T38": {
+  "errors": [],
+  "used": 3
+ },
+ "T39": {
+  "errors": [
+   {
+    "type": "invented",
+    "quote": "so the knowledge did not rest with one person",
+    "why": "File shows six trained, not who held the knowledge before or after.",
+    "fact": "C05-F4",
+    "sure": false
+   }
+  ],
+  "used": 3
+ },
+ "T40": {
+  "errors": [],
+  "used": 3
+ }
+}

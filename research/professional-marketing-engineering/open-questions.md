@@ -12,8 +12,8 @@ Status: 2026-12-28. The questions that matter most, in order. The full list, wit
 | 6 | Does the work-sample result hold for developers after 2023, and for men? | It drives the career-stage advice | WI-0020 | Yes |
 | 7 | How much time do these tasks really take? | Every plan uses estimates | WI-0075, WI-0028 | Yes |
 | 8 | How long does it take to find one suitable job, and does tailoring itself raise interviews? | [Cycle 2](cycle-2/career-economics-model.md) shows this decides whether quick or careful applications win | WI-0053 | Yes |
-| 9 | Do a strict prompt and a source check together stop false AI claims? | Safety of any AI use | WI-0027 | Partly |
-| 10 | Do gains come from other job seekers? | Whether this does any public good | WI-0067, WI-0035 | Partly |
+| 9 | Do a strict prompt and a source check together stop false AI claims in real, messy files? | [Our small test](cycle-3/ai-guardrail-test.md) looked good, but its cases were easy | PME-H07 | Yes |
+| 10 | Do gains come from other job seekers? | Whether this does any public good | [Cycle 3](cycle-3/crowding-and-displacement.md): often yes in weak job markets; unknown for developers | Yes, for a trial |
 | 11 | Does this advice make people blame themselves? | Possible harm | WI-0070 | Yes |
 | 12 | What would a human recruiter and a labor economist say is wrong here? | All reviewers were AI agents | WI-0073 | Yes |
 
@@ -26,7 +26,7 @@ These are searches that came up empty. That is not proof that nothing exists.
 - Outcome studies of developer blogs, talks or teaching.
 - Independent proof that any sampled career product gets people hired.
 - An independent trial of automated mass applications.
-- A study of positioning breadth among salaried developers.
+- A study of how broadly salaried developers present themselves. Cycle 3 looked at the [tools they use](cycle-3/specialists-and-pay.md).
 - A field test for career changers, or for developers who cannot show their work.
 - Data on employers retaliating against visible job searching.
 
