@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T201112587Z-752dc400:
+      operations: [modified]
+      at: 2026-12-28T20:11:13.849Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # PME-H04: Specialization improves differentiation
@@ -94,3 +103,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Within-person headline test inside any pilot (WI-0044).
+
+## Update, cycle 3
+
+- **Statement:** For high-skill work, one clearly classified offer backed by linked skills brings more qualified opportunities than a broad skills list, unless the specialty is crowded or shrinking or the person has just been laid off.
+- **Confidence:** low
+- **Reason:** Studies point both ways depending on career stage, crowding, market size, speed of change and whether the move is by choice. Among salaried developers, tool breadth has only a small link with pay; displayed breadth is untested.
+- **Supporting keys:** D-11, D-06
+- **Contradicting keys:** D-04, D-05, D-07, D-10
+- **Next step:** Within-person headline test inside any pilot (WI-0044).

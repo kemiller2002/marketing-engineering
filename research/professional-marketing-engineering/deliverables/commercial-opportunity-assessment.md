@@ -65,7 +65,7 @@ Full tables with dates are in the [competitive landscape](../reports/competitive
 - **People are the cost.** At 8 staff hours per client and $50 an hour, delivery alone is $400, before finding the customer. These are assumptions.
 - **Good clients leave.** Success ends the need, so renewal is likely to be low except for consultants and yearly check-ups. This is our inference.
 - **Trust is expensive.** Honest claims ("we cannot yet show this raises offers") will sell worse than bold rivals until there is proof. Whether audited modest results win buyers is untested (K-H6).
-- **Private gain is not social gain.** When help spreads, some of the benefit comes from other job seekers [N-07] [P-15].
+- **Private gain is not social gain.** Some of the benefit can come from other job seekers, mostly in weak markets [N-06] [J-34]. Claim only a benefit to users until a trial varies coverage across markets [J-35].
 
 ## Conflict of interest
 

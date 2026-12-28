@@ -169,6 +169,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:13.849Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -295,6 +308,19 @@
           "at": "2026-12-28T19:25:15.217Z",
           "operations": [
             "created"
+          ]
+        },
+        "EXE-20261228T195747816Z-c32a1ffd": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:14.277Z",
+          "operations": [
+            "modified"
           ]
         }
       }
@@ -600,6 +626,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:14.716Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -751,5 +790,47 @@
       "pme"
     ],
     "title": "Explaining public code raises interview ratings"
+  },
+  {
+    "author_agent": "pme-synthesis",
+    "charter_id": "none",
+    "confidence": "medium",
+    "contradicting_evidence": [
+      "EV-PME-J-2026-0040"
+    ],
+    "created": "2026-12-28",
+    "id": "HY-PME-2026-0018",
+    "next_review": "2027-09-30",
+    "path": "research/hypotheses/HY-PME-2026-0018--displacement-is-larger-in-slack-markets.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:24.521Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-PME-N-2026-0006",
+      "EV-PME-J-2026-0034"
+    ],
+    "tags": [
+      "pme"
+    ],
+    "title": "Displacement is larger in slack markets"
   }
 ]

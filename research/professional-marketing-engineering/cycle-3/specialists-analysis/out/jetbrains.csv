@@ -1,0 +1,13 @@
+outcome,model,group,year,term,n,b,se,effect,low,high
+"top-paid, points",without position level,all,2023,D1,9131,0.0235,0.0047,2.3520,1.4395,3.2646
+"top-paid, points",without position level,all,2023,D2,9083,0.0175,0.0046,1.7487,0.8515,2.6459
+"top-paid, points",without position level,all,2023,D3,9131,0.0023,0.0049,0.2344,-0.7205,1.1893
+"top-paid, points",with position level,all,2023,D1,9131,0.0238,0.0046,2.3776,1.4814,3.2738
+"top-paid, points",with position level,all,2023,D2,9083,0.0170,0.0045,1.7003,0.8171,2.5834
+"top-paid, points",with position level,all,2023,D3,9131,-0.0002,0.0049,-0.0249,-0.9821,0.9324
+"lost job when employer cut, points",M1,all,2024,D1,1634,-0.0035,0.0090,-0.3523,-2.1118,1.4071
+"lost job when employer cut, points",M1,all,2024,D2,1627,-0.0079,0.0088,-0.7929,-2.5143,0.9284
+"unemployed, points",M1,all,2024,D1,16178,0.0033,0.0017,0.3251,-0.0139,0.6641
+"unemployed, points",M1,all,2024,D2,16047,0.0009,0.0016,0.0877,-0.2334,0.4089
+"unemployed, points",M1,all,2025,D1,16374,0.0035,0.0015,0.3501,0.0563,0.6439
+"unemployed, points",M1,all,2025,D2,16287,0.0025,0.0015,0.2514,-0.0411,0.5440

@@ -174,7 +174,7 @@ Costs are rough planning assumptions, not quotes: raters at $75 an hour, coach t
 | Step | Cost | Duration | Decision it informs | Go | No-go |
 |---|---|---|---|---|---|
 | 0. Paper audit of claims and time | under $1,000 | 2 weeks | Is the method specific enough to test? | Two people apply it and agree on the main positioning in 8 of 10 cases | Under 6 of 10 |
-| 1. Blinded rating, 40 people | $5,000 to $15,000 | 4 to 6 weeks | Better than a free AI version? | At least +0.25 SD against the free version, interval above 0, no invented claims | Upper limit of the interval under 0.25 SD |
+| 1. Blinded rating, 40 people | About $20,000 with 16 raters (cycle 3 estimate) | 4 to 6 weeks | Better than a free AI version? | At least +0.25 SD against the free version, interval above 0, no invented claims | Upper limit of the interval under 0.25 SD |
 | 2. Rating study, 100 to 200 raters | $15,000 to $40,000 | 6 to 10 weeks | Which evidence formats matter to hirers? | Best format adds 10 points or more, interval above 0 | Interval excludes 10 points |
 | 3. Feasibility pilot, 24 to 30 people | $10,000 to $25,000 | 90 days plus 6-month survey | Can it be delivered safely? | All "continue" thresholds met | Any "stop" threshold |
 | 4. Randomized trial on conversations, about 300 enrolled | $80,000 to $150,000 | 9 to 12 months | More qualified conversations? | Rate ratio interval above 1.0 and point estimate at least 1.25, hours acceptable | Interval excludes 1.25, or harm |

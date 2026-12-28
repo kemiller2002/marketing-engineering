@@ -128,7 +128,7 @@
   ],
   "before": "Moderate",
   "after": "low",
-  "justification": "Studies point both ways depending on career stage, crowding, market size, speed of change and whether the move is by choice. None covers salaried developers.",
+  "justification": "Studies point both ways depending on career stage, crowding, market size, speed of change and whether the move is by choice. Among salaried developers, tool breadth has only a small link with pay; displayed breadth is untested.",
   "applies": "Consultants, freelancers and voluntary movers in a large enough market.",
   "unknowns": [
    "Effect among salaried developers (WI-0042)"
@@ -218,7 +218,7 @@
   ],
   "before": "Moderate",
   "after": "moderate",
-  "justification": "Editing help raised hires in a very large trial, but that tool did not generate text. Unchecked generation often adds false claims. Time savings are assumed.",
+  "justification": "Editing help raised hires in a very large trial, but that tool did not generate text. Unchecked generation often adds false claims. Time savings are assumed. In our own small test on invented people, a strict prompt left no errors in 20 texts, against 10 to 13 of 20 with a plain prompt; the cases were easy.",
   "applies": "Drafting, editing, research and practice with approval. Low confidence for sending, posting, connecting or applying without a person.",
   "unknowns": [
    "Real review time (WI-0028)",
@@ -402,28 +402,31 @@
  {
   "n": 14,
   "title": "Identical advice loses value as more people get it",
-  "statement": "The private gain from job search help shrinks as a larger share of competing job seekers receives it.",
+  "statement": "The private gain from help that points many people at the same targets shrinks as more competing job seekers receive it.",
   "mechanism": "When openings are fixed, one person's gain is partly another's loss.",
   "supports": [
-   "L-11",
    "N-07",
-   "P-15"
+   "J-35",
+   "J-36"
   ],
-  "contradicts": [],
+  "contradicts": [
+   "J-40",
+   "J-42"
+  ],
   "assumptions": [
    "Developer openings do not expand when search improves."
   ],
   "before": "New",
   "after": "moderate",
-  "justification": "Large trials in Denmark and France varied the share of people helped and found it. None covers developers.",
+  "justification": "One Danish trial varied coverage and found the gain fading as more rivals got the same occupation advice. A French trial of recommended firms points the same way at a weaker level. Two studies found no clear crowding out. None covers developers.",
   "applies": "Local markets where many competitors get the same help.",
   "unknowns": [
-   "Size of the effect in software (WI-0067)"
+   "Size of the effect in software"
   ],
   "reconsider": "A trial that varies coverage finds the gain unchanged.",
   "review": "2027-09-30",
-  "changed": "New in this cycle.",
-  "next": "Track competing participants in any trial (WI-0067)."
+  "changed": "Narrowed in cycle 3. The French displacement trial shows losses to others, which is a different claim (hypothesis 18).",
+  "next": "Log overlap between users in any pilot; vary coverage across markets in any large trial."
  },
  {
   "n": 15,
@@ -506,5 +509,32 @@
   "review": "2027-06-30",
   "changed": "New in cycle 2.",
   "next": "Blinded rating protocol in cycle-2/public-code-and-platform-rules.md, once authorized."
+ },
+ {
+  "n": 18,
+  "title": "Displacement is larger in slack markets",
+  "statement": "Job search help costs untreated rivals more in slack markets than in tight ones.",
+  "mechanism": "Where few jobs are open, a helped person takes a job someone else would have had. Where employers cannot fill jobs, the vacancy closes sooner instead.",
+  "supports": [
+   "N-06",
+   "J-34"
+  ],
+  "contradicts": [
+   "J-40"
+  ],
+  "assumptions": [
+   "Findings on unemployed Europeans carry over to software workers."
+  ],
+  "before": "New",
+  "after": "moderate",
+  "justification": "Large trials in Sweden and France both found bigger losses to untreated people in more competitive markets. A US study found no crowding out even with high unemployment.",
+  "applies": "Local markets where helped and unhelped people compete for the same jobs.",
+  "unknowns": [
+   "Any displacement among developers"
+  ],
+  "reconsider": "A trial that varies coverage across markets finds equal losses in tight and slack ones.",
+  "review": "2027-09-30",
+  "changed": "New in cycle 3.",
+  "next": "Record openings per job seeker in any pilot."
  }
 ]

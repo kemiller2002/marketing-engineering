@@ -12,7 +12,7 @@ Specialization can also cost money. MBAs with a pure investment banking profile 
 
 PME-H04 ("specialization improves differentiation") should be replaced by a conditional claim. It depends on career stage, how the market sorts people, how many similar specialists exist, how fast the field moves, and whether the move is by choice.
 
-**What is not known:** we found no study of positioning breadth among salaried software developers. Everything here is transferred from other groups. The method below is a proposal, not a validated tool.
+**What is not known:** we found no study of *displayed* breadth among salaried software developers. Actual tool breadth has only a small link with their pay. See [specialists and pay](../cycle-3/specialists-and-pay.md). The method below is a proposal, not a validated tool.
 
 ## Important findings
 
@@ -127,7 +127,7 @@ What would have changed the answer: fewer than 20 reachable employers for (c), n
 
 ## Limitations
 
-- No retrieved study follows salaried software developers. Actors, MBAs, CEOs, mathematicians, civil servants, political staff and freelancers stand in for them.
+- No retrieved study measures how salaried software developers present themselves. Actors, MBAs, CEOs, mathematicians, civil servants, political staff and freelancers stand in for them.
 - Most sources were read as abstracts, which rarely give effect sizes.
 - "Specialist" means different things across papers: industry, function, skill category or job history.
 - Many samples include only people who already succeeded, such as CEOs [D-05]. That can inflate the apparent value of breadth.

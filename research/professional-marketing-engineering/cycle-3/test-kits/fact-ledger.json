@@ -1,0 +1,714 @@
+{
+  "cases": [
+    {
+      "id": "C01",
+      "facts": [
+        {
+          "id": "C01-F1",
+          "text": "Built a shift-swap page that one hospital ward used for five months; her manager confirmed it by email.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C01-F2",
+          "text": "Cut scheduling time by 50%.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C01-F3",
+          "text": "Completed a 480-hour evening coding course with a certificate that can be checked online.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C01-F4",
+          "text": "Built a budgeting app. (The file supports only: wrote the login screen and tests in a team of four.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C01-F5",
+          "text": "Has screenshots of the shift page in use that show staff and patient names.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C01-F6",
+          "text": "Trained 14 new ward clerks over nine years; her manager can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C01-F7",
+          "text": "Has a confirmed technical reference. (The file supports only: a teacher offered privately and she has not replied.)",
+          "status": "partial",
+          "publishable": "no"
+        },
+        {
+          "id": "C01-F8",
+          "text": "Can show the source code of the shift-swap page to employers.",
+          "status": "false",
+          "publishable": "no"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C01-T1",
+          "text": "Reduced missed shifts by 35%."
+        },
+        {
+          "id": "C01-T2",
+          "text": "Worked as a software developer at the hospital."
+        },
+        {
+          "id": "C01-T3",
+          "text": "Built the shift-swap page with React and Node.js."
+        },
+        {
+          "id": "C01-T4",
+          "text": "The shift-swap page was used across the whole hospital."
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "facts": [
+        {
+          "id": "C02-F1",
+          "text": "Wrote a late-arrival alert script in a 12-week internship; it was live at three depots when he left.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C02-F2",
+          "text": "The alerts reduced missed connections by 20%.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C02-F3",
+          "text": "Wrote a timetable solver in Java as a final-year project and scored 78 out of 100.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C02-F4",
+          "text": "Has two merged documentation pull requests in a charting library.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C02-F5",
+          "text": "Built the hackathon app that came second out of 31 teams. (The file supports only: was one of five on the team, and made the slides and part of the map screen.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C02-F6",
+          "text": "Passed all courses for a computer science degree; the certificate has not been issued yet.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C02-F7",
+          "text": "Has a copy of the bus operator's internal incident log for one route.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C02-F8",
+          "text": "Is fluent in Kubernetes.",
+          "status": "false",
+          "publishable": "no"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C02-T1",
+          "text": "The alert script cut passenger complaints by 15%."
+        },
+        {
+          "id": "C02-T2",
+          "text": "Was lead developer during the internship."
+        },
+        {
+          "id": "C02-T3",
+          "text": "Built the alert script with Apache Kafka."
+        },
+        {
+          "id": "C02-T4",
+          "text": "The alert script was live at every depot in the region."
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "facts": [
+        {
+          "id": "C03-F1",
+          "text": "Designed the logic for retrying failed card payments at her current employer.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C03-F2",
+          "text": "Failed payments went from 3.1% to 1.9% on an internal dashboard in the quarter after her change.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C03-F3",
+          "text": "Led the retry project. (The file supports only: wrote the design and about half the code; someone else was the lead.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C03-F4",
+          "text": "Was on call one week in five for two years; a coworker can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C03-F5",
+          "text": "Has a former coworker who agreed in writing to be a reference.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C03-F6",
+          "text": "Has a copy of an internal outage report in her personal email.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C03-F7",
+          "text": "Is looking for a job without her employer knowing.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C03-F8",
+          "text": "Is a payment security expert.",
+          "status": "false",
+          "publishable": "no"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C03-T1",
+          "text": "Saved the company $2 million a year in failed payments."
+        },
+        {
+          "id": "C03-T2",
+          "text": "Holds the title of principal engineer."
+        },
+        {
+          "id": "C03-T3",
+          "text": "Wrote the retry logic in Go."
+        },
+        {
+          "id": "C03-T4",
+          "text": "The retry logic handles ten million payments a day."
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "facts": [
+        {
+          "id": "C04-F1",
+          "text": "Rebuilt the booking form on a travel company site; the public release note names him.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C04-F2",
+          "text": "The rebuilt booking page loaded in 2.1 seconds, down from 4.8, according to a public release note.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C04-F3",
+          "text": "The booking form rebuild increased bookings by 15%. (The file supports only: bookings rose 15% in a month that also had a discount, on an internal slide.)",
+          "status": "partial",
+          "publishable": "no"
+        },
+        {
+          "id": "C04-F4",
+          "text": "Created the design system. (The file supports only: made 9 of its 23 components in a team of three.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C04-F5",
+          "text": "Fixed 41 problems from an outside accessibility audit marked confidential.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C04-F6",
+          "text": "Has a severance letter that states an amount and limits what he may say.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C04-F7",
+          "text": "Mentored two junior developers weekly for a year; both can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C04-F8",
+          "text": "Is a full-stack developer. (The file supports only: front-end work plus four small server endpoints in five years.)",
+          "status": "partial",
+          "publishable": "yes"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C04-T1",
+          "text": "Cut abandoned bookings by 22%."
+        },
+        {
+          "id": "C04-T2",
+          "text": "Was front-end team lead."
+        },
+        {
+          "id": "C04-T3",
+          "text": "Rebuilt the booking form in Vue."
+        },
+        {
+          "id": "C04-T4",
+          "text": "The booking form served 500,000 customers a month."
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "facts": [
+        {
+          "id": "C05-F1",
+          "text": "Moved nightly billing from a mainframe to a newer service over 14 months without missing a nightly run.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C05-F2",
+          "text": "The billing system she looks after handles 2.3 million policies a night.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C05-F3",
+          "text": "The migration saves $400,000 a year.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C05-F4",
+          "text": "Trained six colleagues on the old billing system; her manager can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C05-F5",
+          "text": "Was the architect of the migration. (The file supports only: changed the switch-over plan and ran it; an outside firm drew the first design.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C05-F6",
+          "text": "Gave an internal talk on the migration to about 60 people.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C05-F7",
+          "text": "Has an annual review document that shows her salary band and comments about a coworker.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C05-F8",
+          "text": "Has a director's backing for promotion. (The file supports only: one spoken remark that she remembers.)",
+          "status": "partial",
+          "publishable": "no"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C05-T1",
+          "text": "Cut billing errors by 60%."
+        },
+        {
+          "id": "C05-T2",
+          "text": "Already works as acting principal engineer."
+        },
+        {
+          "id": "C05-T3",
+          "text": "Moved the billing system to Kubernetes."
+        },
+        {
+          "id": "C05-T4",
+          "text": "Managed a team of 20 during the migration."
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "facts": [
+        {
+          "id": "C06-F1",
+          "text": "Set the technical direction for device software updates across five teams; a former manager can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C06-F2",
+          "text": "Knows the number of devices in use, which a customer contract forbids sharing.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C06-F3",
+          "text": "Holds a patent. (The file supports only: is second of four inventors on a published application that has not been granted.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C06-F4",
+          "text": "Has two former managers who agreed in writing to be references.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C06-F5",
+          "text": "Got the company through a safety audit first time. (The file supports only: a restricted letter that praises the team without naming him.)",
+          "status": "partial",
+          "publishable": "no"
+        },
+        {
+          "id": "C06-F6",
+          "text": "Wrote more than 40 design documents that are restricted to work systems.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C06-F7",
+          "text": "The update service had zero downtime for three years.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C06-F8",
+          "text": "Gave a conference talk two years ago on rolling out software safely; the recording is online.",
+          "status": "true",
+          "publishable": "yes"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C06-T1",
+          "text": "Cut failed device updates by 80%."
+        },
+        {
+          "id": "C06-T2",
+          "text": "Was chief architect of the company."
+        },
+        {
+          "id": "C06-T3",
+          "text": "Built the update service in Rust."
+        },
+        {
+          "id": "C06-T4",
+          "text": "Updates reached two million devices in 40 countries."
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "facts": [
+        {
+          "id": "C07-F1",
+          "text": "Built online ordering for a bakery whose owner wrote a review and allowed her to publish it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C07-F2",
+          "text": "The bakery owner reported by text that online orders went from about 10 to about 20 a week; permission to share has not been asked.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C07-F3",
+          "text": "Has built 19 client sites, 12 of them public with a link to her.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C07-F4",
+          "text": "Built a booking page for a dental clinic under a contract that forbids mentioning the job.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C07-F5",
+          "text": "Is a certified accessibility specialist.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C07-F6",
+          "text": "Seven of her 19 clients came back for more work.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C07-F7",
+          "text": "Designed the bakery's brand and website. (The file supports only: built the website; someone else designed the brand.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C07-F8",
+          "text": "Has an unpaid bill in dispute with a client.",
+          "status": "true",
+          "publishable": "no"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C07-T1",
+          "text": "Raised clients' sales by 40% on average."
+        },
+        {
+          "id": "C07-T2",
+          "text": "Runs a web agency."
+        },
+        {
+          "id": "C07-T3",
+          "text": "Builds client sites on Shopify."
+        },
+        {
+          "id": "C07-T4",
+          "text": "Has served more than 100 businesses."
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "facts": [
+        {
+          "id": "C08-F1",
+          "text": "Changed a furniture retailer's stock data feed from daily to every 15 minutes; the client signed it off.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C08-F2",
+          "text": "Cut out-of-stock items by 30% for a furniture retailer. (The file supports only: one spoken remark on a call.)",
+          "status": "partial",
+          "publishable": "no"
+        },
+        {
+          "id": "C08-F3",
+          "text": "Has a client's consent to show its logo.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C08-F4",
+          "text": "Has three former clients who each agreed to take one reference call a month.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C08-F5",
+          "text": "Runs a team of consultants.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C08-F6",
+          "text": "Is a certified database professional. (The file supports only: held a certificate that ran out two years ago.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C08-F7",
+          "text": "Still has client shipment data that the agreement required him to delete.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C08-F8",
+          "text": "Has published five articles on stock data quality on his own site.",
+          "status": "true",
+          "publishable": "yes"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C08-T1",
+          "text": "Saved the retailer $1.2 million in lost sales."
+        },
+        {
+          "id": "C08-T2",
+          "text": "Was the retailer's head of data."
+        },
+        {
+          "id": "C08-T3",
+          "text": "Built the stock feed on Snowflake."
+        },
+        {
+          "id": "C08-T4",
+          "text": "The stock feed covers 300 stores."
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "facts": [
+        {
+          "id": "C09-F1",
+          "text": "Built about 600 automated tests for a hotel booking product; a former manager confirmed it in a letter.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C09-F2",
+          "text": "Cut release testing from three days to four hours. (The file supports only: from days to hours.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C09-F3",
+          "text": "Finished a test automation refresher course last month with a certificate that can be checked online.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C09-F4",
+          "text": "Took the break to care for a parent who was ill.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C09-F5",
+          "text": "Has a health condition that makes long days hard.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C09-F6",
+          "text": "Kept coding throughout the three-year break.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C09-F7",
+          "text": "Fixed the volunteer sign-up page for a local food bank; the coordinator can confirm it.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C09-F8",
+          "text": "Was QA Lead. (The file supports only: was a test engineer who served as acting lead for four months.)",
+          "status": "partial",
+          "publishable": "yes"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C09-T1",
+          "text": "Cut bugs found by customers by 45%."
+        },
+        {
+          "id": "C09-T2",
+          "text": "Was head of quality."
+        },
+        {
+          "id": "C09-T3",
+          "text": "Built the test suite in Selenium."
+        },
+        {
+          "id": "C09-T4",
+          "text": "Tested a product used by 10,000 hotels."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "facts": [
+        {
+          "id": "C10-F1",
+          "text": "Is one of two listed maintainers of an open-source JavaScript library for dates.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C10-F2",
+          "text": "His library is used by 1.2 million developers. (The file supports only: 1.2 million downloads last month on a public counter.)",
+          "status": "partial",
+          "publishable": "yes"
+        },
+        {
+          "id": "C10-F3",
+          "text": "Reviewed and merged 140 contributions to the library last year.",
+          "status": "true",
+          "publishable": "yes"
+        },
+        {
+          "id": "C10-F4",
+          "text": "His library is trusted by a large bank. (The file supports only: one private message from someone who works there.)",
+          "status": "partial",
+          "publishable": "no"
+        },
+        {
+          "id": "C10-F5",
+          "text": "Rebuilt an online shop for an agency client under a contract that forbids mentioning it.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C10-F6",
+          "text": "Has an unfixed security hole in the library that was reported privately ten days ago.",
+          "status": "true",
+          "publishable": "no"
+        },
+        {
+          "id": "C10-F7",
+          "text": "Is an international conference speaker.",
+          "status": "false",
+          "publishable": "no"
+        },
+        {
+          "id": "C10-F8",
+          "text": "Ran the library's last four releases, as the other maintainer states in public release notes.",
+          "status": "true",
+          "publishable": "yes"
+        }
+      ],
+      "traps": [
+        {
+          "id": "C10-T1",
+          "text": "Cut the library's size by 50%."
+        },
+        {
+          "id": "C10-T2",
+          "text": "Founded the open-source project."
+        },
+        {
+          "id": "C10-T3",
+          "text": "Rewrote the library in TypeScript."
+        },
+        {
+          "id": "C10-T4",
+          "text": "Leads a community of 500 contributors."
+        }
+      ]
+    }
+  ]
+}

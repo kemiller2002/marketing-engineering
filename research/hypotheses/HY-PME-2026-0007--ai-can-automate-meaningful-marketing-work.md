@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T195747816Z-c32a1ffd:
+      operations: [modified]
+      at: 2026-12-28T20:11:14.277Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # PME-H07: AI can automate meaningful marketing work
@@ -93,3 +102,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Measure errors and minutes with both controls (WI-0027, WI-0028).
+
+## Update, cycle 3
+
+- **Statement:** With human approval, AI can cut the time needed to gather evidence, draft, edit and prepare for interviews without adding false claims.
+- **Confidence:** moderate
+- **Reason:** Editing help raised hires in a very large trial, but that tool did not generate text. Unchecked generation often adds false claims. Time savings are assumed. In our own small test on invented people, a strict prompt left no errors in 20 texts, against 10 to 13 of 20 with a plain prompt; the cases were easy.
+- **Supporting keys:** L-01
+- **Contradicting keys:** L-02, L-05, L-15
+- **Next step:** Measure errors and minutes with both controls (WI-0027, WI-0028).

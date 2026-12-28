@@ -1,6 +1,6 @@
 # Professional Marketing Engineering
 
-Status: research cycles 1 and 2 complete, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
+Status: research cycles 1 to 3 complete, 2026-12-28. Not implementation, spending, publication-campaign, or deployment authorization.
 
 **New here? Read the [executive overview](executive-overview.md).** It takes five minutes.
 
@@ -18,8 +18,9 @@ Status: research cycles 1 and 2 complete, 2026-12-28. Not implementation, spendi
 | AI and the evidence repository | [System concept](deliverables/ai-marketing-system-concept.md), [AI research](reports/ai-and-automation.md), [repository design](reports/evidence-repository-design.md) |
 | Business questions | [Commercial assessment](deliverables/commercial-opportunity-assessment.md), [competitors](reports/competitive-landscape.md), [institutions](reports/institutional-opportunities.md) |
 | How to test it | [Validation plan](deliverables/validation-plan.md), [full design](reports/experimental-validation.md) |
-| What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md), [2](reviews/source-verification-2.md) and [3](reviews/source-verification-3.md) |
-| What cycle 2 added | [Cycle 2 summary](cycle-2/README.md) |
+| What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md), [2](reviews/source-verification-2.md), [3](reviews/source-verification-3.md) and [4](reviews/source-verification-4.md) |
+| What later cycles added | [Cycle 2](cycle-2/README.md), [cycle 3](cycle-3/README.md) |
+| Tests ready to run | [Test kits](cycle-3/test-kits/README.md) |
 | What is left to do | [Open questions](open-questions.md), [Praxis index](praxis-index.md), [final handoff](final-handoff.md) |
 
 **All topic reports:** [developers](reports/software-developers.md), [hiring and buyer psychology](reports/hiring-and-buyer-psychology.md), [positioning](reports/positioning.md), [evidence-based marketing](reports/evidence-based-marketing.md), [websites](reports/websites-and-portfolios.md), [relationships](reports/relationships.md), [reputation](reports/reputation-and-authority.md), [pipelines](reports/sales-pipelines.md), [career economics](reports/career-economics.md), [competitors](reports/competitive-landscape.md), [AI](reports/ai-and-automation.md), [evidence repository](reports/evidence-repository-design.md), [institutions](reports/institutional-opportunities.md), [inclusion](reports/accessibility-and-inclusivity.md), [experiments](reports/experimental-validation.md).

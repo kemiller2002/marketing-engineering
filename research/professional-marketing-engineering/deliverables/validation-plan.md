@@ -13,13 +13,13 @@ So we ask cheaper questions first, and only pay for the expensive one if the che
 | Step | Question | People | Rough cost | Go if | Stop if |
 |---|---|---|---|---|---|
 | 0 | Is the method clear enough to repeat? | 2 users, 10 sample cases | Under $1,000 | They choose the same main position in 8 of 10 | Fewer than 6 of 10 |
-| 1 | Are the materials better than a free AI version of the same facts? | 40 developers, 6 blinded raters per version | $5,000 to $15,000 | At least 0.25 standard deviations better, range above zero, no invented claims | The best plausible gain is under 0.25 |
+| 1 | Are the materials better than a free AI version of the same facts? | 40 developers, 8 blinded raters per version (16 raters in all) | About $20,000, plus legal and ethics review | At least 0.25 standard deviations better, range above zero, no invented claims | The best plausible gain is under 0.25 |
 | 2 | Which kinds of proof do people who hire respond to? | 100 to 200 recruiters and managers, all consenting | $15,000 to $40,000 | Best format adds 10 points or more | 10 points is ruled out |
 | 3 | Can it be delivered safely, and at what cost? | 24 to 30 developers, 90 days | $10,000 to $25,000 | All feasibility limits met | Any stop limit hit |
 | 4 | Does it bring more qualified conversations and verified interviews? | About 2,500 active job seekers, randomized | Very roughly $660,000 to $1,250,000 | Rate at least 1.25 times higher, range above 1 | 1.25 times is ruled out, or harm |
 | 5 | Does it bring more interviews and offers? | About 3,325, randomized | Over $1,000,000 | At least 5 points more offers | 5 points is ruled out |
 
-Costs are planning guesses. Results between "go" and "stop" are inconclusive, and we would say so. Steps 4 and 5 were enlarged after the adversarial review: at their first sizes (300 and 865), a program that works would have passed only about 30% of the time. Step 4 grew again in cycle 2, from 1,140, once we had [measured rates](../cycle-2/developer-base-rates.md): a few people get most of the interviews, which makes gains harder to see. Its plausible range is 1,400 to 4,200, and it rises to about 3,000 if two extreme answers are counted in full. Steps 4 and 5 are now close in size, so one trial could answer both. Enroll only people who are searching now.
+Costs are planning guesses. Steps 0 and 1 have [ready test kits](../cycle-3/test-kits/README.md), not run. Results between "go" and "stop" are inconclusive, and we would say so. Steps 4 and 5 were enlarged after the adversarial review: at their first sizes (300 and 865), a program that works would have passed only about 30% of the time. Step 4 grew again in cycle 2, from 1,140, once we had [measured rates](../cycle-2/developer-base-rates.md): a few people get most of the interviews, which makes gains harder to see. Its plausible range is 1,400 to 4,200, and it rises to about 3,000 if two extreme answers are counted in full. Steps 4 and 5 are now close in size, so one trial could answer both. Enroll only people who are searching now.
 
 **If steps 4 and 5 are unaffordable, career benefit may never be proven.** Then the honest claim stays at "better materials" or "people finish it", and nothing more.
 
@@ -54,6 +54,7 @@ Costs are planning guesses. Results between "go" and "stop" are inconclusive, an
 - **Also measure self-blame and distress.**
 - **Also record:** referrals, interviews per application, offers, consulting opportunities, pay, advancement, job quality at six months, hours, dollars and harm.
 - **Diagnostic only:** followers, views, visits, clicks.
+- **Crowding log:** users per opening, shared targets, text similarity, local openings per job seeker. Any gain is a private benefit to users. Net benefit needs a trial that varies coverage across markets. See [crowding and displacement](../cycle-3/crowding-and-displacement.md).
 - Count everyone who was assigned, finished or not.
 
 ## Protection for participants

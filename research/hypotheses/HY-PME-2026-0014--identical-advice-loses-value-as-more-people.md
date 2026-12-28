@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T195745434Z-44dfa22b:
+      operations: [modified]
+      at: 2026-12-28T20:11:14.716Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # HY-PME-2026-0014: Identical advice loses value as more people get it
@@ -91,3 +100,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Track competing participants in any trial (WI-0067).
+
+## Update, cycle 3
+
+- **Statement:** The private gain from help that points many people at the same targets shrinks as more competing job seekers receive it.
+- **Confidence:** moderate
+- **Reason:** One Danish trial varied coverage and found the gain fading as more rivals got the same occupation advice. A French trial of recommended firms points the same way at a weaker level. Two studies found no clear crowding out. None covers developers.
+- **Supporting keys:** N-07, J-35, J-36
+- **Contradicting keys:** J-40, J-42
+- **Next step:** Log overlap between users in any pilot; vary coverage across markets in any large trial.

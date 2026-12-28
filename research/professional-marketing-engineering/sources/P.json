@@ -1,848 +1,1011 @@
 [
-  {
-    "key": "P-01",
-    "title": "Providing Advice to Job Seekers at Low Cost: An Experimental Study on Online Advice",
-    "author": "Belot, Kircher, Muller",
-    "publisher": "CESifo Working Paper 5641; published in Review of Economic Studies",
-    "published": "2018-10-05",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1093/restud/rdy059",
-    "method": "randomized trial, 12 weekly lab sessions",
-    "population": "Edinburgh job seekers",
-    "sample": "about 300",
-    "findings": "Tailored occupation advice raised interviews by 30% (working paper), more for narrow searchers. No detectable effect on job finding. Authors estimated 1,045 per arm would be needed, using a lenient one-sided 10% test. About 50% attended to the end; 45% of sign-ups showed up.",
-    "limitations": "Numbers are from the 2015 working paper; short horizon",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      },
-      {
-        "id": "PME-H04",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-02",
-    "title": "Do the Long-term Unemployed Benefit from Automated Occupational Advice during Online Job Search?",
-    "author": "Belot, Kircher, Muller",
-    "publisher": "The Economic Journal",
-    "published": "2025-05-30",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1093/ej/ueaf041",
-    "method": "randomized field experiment",
-    "population": "long-term unemployed job seekers",
-    "sample": null,
-    "findings": "Automated advice had positive, large effects on reaching an earnings threshold and finding a stable job, more so for longer unemployment.",
-    "limitations": "Abstract gives no magnitudes; not developers",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H07",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-03",
-    "title": "The Direct and Indirect Effects of Online Job Search Advice",
-    "author": "Altmann, Glenny, Mahlstedt, Sebald",
-    "publisher": "Review of Economic Studies",
-    "published": "2026-10-12",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1093/restud/rdag112",
-    "method": "two-stage randomized trial with varying saturation",
-    "population": "unemployed people in Denmark",
-    "sample": null,
-    "findings": "Advice raised employment and earnings when few were treated. The effect diminished and disappeared as more were treated, because treated people crowded the same occupations.",
-    "limitations": "Abstract read; public employment service setting",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-04",
-    "title": "Bridging the Intention-Behavior Gap? The Effect of Plan-Making Prompts on Job Search and Employment",
-    "author": "Abel, Burger, Carranza, Piraino",
-    "publisher": "American Economic Journal: Applied Economics; World Bank WPS 8181",
-    "published": "2019-03-26",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1257/app.20170566",
-    "method": "individually randomized trial, three arms",
-    "population": "unemployed South African youth",
-    "sample": "about 1,100",
-    "findings": "A written plan raised applications 15% and employment by 4.9 points (SE 2.1) from 11.5%. A workshop alone gave 1.9 points (SE 2.5). Attrition 5% at 5 weeks and 15% at 12 weeks. The plan versus workshop difference in employment was not significant (p 0.249).",
-    "limitations": "Low-wage youth market; self-reported outcomes; working paper numbers",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-05",
-    "title": "LinkedIn(to) Job Opportunities: Experimental Evidence from Job Readiness Training",
-    "author": "Wheeler, Garlick, Johnson, Shaw, Gargano",
-    "publisher": "American Economic Journal: Applied Economics",
-    "published": "2022-03-30",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1257/app.20200025",
-    "method": "cluster randomized trial",
-    "population": "disadvantaged young South African job seekers",
-    "sample": "1,638 people in 30 cohorts",
-    "findings": "Employment up 7 points (SE 2.1) from 70%; 8.1 and 6.9 points at 6 and 12 months. Non-response under 1%, then 32% and 40%. Cost USD 685 per extra person employed.",
-    "limitations": "Add-on to a placement program with employer partners",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-06",
-    "title": "How do Online Job Portals affect Employment and Job Search? Evidence from India",
-    "author": "Kelley, Ksoll, Magruder",
-    "publisher": "J-PAL working paper",
-    "published": "2022-06-24",
-    "accessed": "2026-12-28",
-    "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/WP_3740_Online-Job-Portals_India_Magruder_June2022.pdf",
-    "method": "randomized controlled trial",
-    "population": "vocational training graduates in India",
-    "sample": null,
-    "findings": "Being told of enrollment on a job portal cut employment by 9.2 points (about 30%). With many job messages the drop was 4.8 points (16%). Authors attribute it to raised expectations.",
-    "limitations": "Low-wage market; not developers",
-    "bias": "none identified",
-    "kind": "working-paper",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "contradicts"
-      }
-    ]
-  },
-  {
-    "key": "P-07",
-    "title": "Job seeking, reemployment, and mental health: A randomized field experiment in coping with job loss",
-    "author": "Caplan, Vinokur, Price, van Ryn",
-    "publisher": "Journal of Applied Psychology",
-    "published": "1989-10-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1037/0021-9010.74.5.759",
-    "method": "randomized field experiment",
-    "population": "recently unemployed adults in southeastern Michigan",
-    "sample": "928",
-    "findings": "Job-search training with inoculation against setbacks gave better quality reemployment and higher motivation among those still unemployed.",
-    "limitations": "Decades old; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-08",
-    "title": "Impact of the JOBS intervention on unemployed workers varying in risk for depression (JOBS II)",
-    "author": "Vinokur, Price, Schul",
-    "publisher": "American Journal of Community Psychology",
-    "published": "1995-02-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1007/bf02506922",
-    "method": "randomized field experiment",
-    "population": "recent job losers in the US",
-    "sample": "1,801, of whom 671 took part in the program",
-    "findings": "Benefits for reemployment and mental health were mainly among high-risk participants.",
-    "limitations": "Low participation relative to sample; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-09",
-    "title": "Two years after a job loss: Long-term impact of the JOBS program on reemployment and mental health",
-    "author": "Vinokur, Schul, Vuori, Price",
-    "publisher": "Journal of Occupational Health Psychology",
-    "published": "2000-01-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1037/1076-8998.5.1.32",
-    "method": "randomized field experiment, two-year follow-up",
-    "population": "recent job losers in the US",
-    "sample": "1,801",
-    "findings": "Higher reemployment and monthly income and lower depressive symptoms at two years; larger gains for people who began with low motivation.",
-    "limitations": "Abstract gives no magnitudes",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-10",
-    "title": "Self-Efficacy as a Moderator of the Effects of Job-Search Workshops on Re-Employment: A Field Experiment",
-    "author": "Shirom, Vinokur, Price",
-    "publisher": "Journal of Applied Social Psychology",
-    "published": "2008-06-28",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1111/j.1559-1816.2008.00369.x",
-    "method": "randomized field experiment",
-    "population": "recently unemployed people",
-    "sample": "659 (442 invited, 217 control)",
-    "findings": "No direct effect of the job-search workshop on reemployment.",
-    "limitations": "Abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "contradicts"
-      }
-    ]
-  },
-  {
-    "key": "P-11",
-    "title": "Effectiveness of job search interventions: A meta-analytic review",
-    "author": "Liu, Huang, Wang",
-    "publisher": "Psychological Bulletin",
-    "published": "2014-07-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1037/a0035923",
-    "method": "meta-analysis of experiments and quasi-experiments",
-    "population": "job seekers",
-    "sample": "47 interventions",
-    "findings": "Odds of employment 2.67 times higher with an intervention. Effective only when skill development and motivation support were combined.",
-    "limitations": "Mixes randomized and quasi-experimental studies; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-12",
-    "title": "Job search and employment success: A quantitative review and future research agenda",
-    "author": "van Hooft, Kammeyer-Mueller, Wanberg, Kanfer, Basbug",
-    "publisher": "Journal of Applied Psychology",
-    "published": "2021-05-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1037/apl0000675",
-    "method": "meta-analysis of correlations",
-    "population": "job seekers",
-    "sample": "378 samples, 165,933 people",
-    "findings": "Search intensity correlates with interviews (0.23), offers (0.14) and employment (0.19), but not with employment quality.",
-    "limitations": "Correlational; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-13",
-    "title": "Self-regulation Training and Job Search Behavior: A Natural Field Experiment Within an Active Labor Market Program",
-    "author": "Berger, Hermes, Koenig, Schmidt, Schunk",
-    "publisher": "NHH working paper; later Journal of Behavioral and Experimental Economics",
-    "published": "2019",
-    "accessed": "2026-12-28",
-    "url": "https://swopec.hhs.se/nhheco/abs/nhheco2019_013.htm",
-    "method": "randomized field experiment",
-    "population": "long-term unemployed people in Germany",
-    "sample": null,
-    "findings": "Training improved the quality and timeliness of application documents but had no measurable effect on return to work.",
-    "limitations": "Short horizon; working paper abstract",
-    "bias": "none identified",
-    "kind": "working-paper",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-14",
-    "title": "The Effects of a Learning-Goal Orientation Training on Self-Regulation: A Field Experiment Among Unemployed Job Seekers",
-    "author": "Noordzij, van Hooft, van Mierlo, van Dam, Born",
-    "publisher": "Personnel Psychology",
-    "published": "2012-11-07",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1111/peps.12011",
-    "method": "two-group quasi-experiment",
-    "population": "unemployed job seekers",
-    "sample": "223",
-    "findings": "Training was linked to better self-regulation, stronger intentions and more reemployment.",
-    "limitations": "Not randomized; abstract read",
-    "bias": "authors developed the training",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "low",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-15",
-    "title": "Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment",
-    "author": "Crepon, Duflo, Gurgand, Rathelot, Zamora",
-    "publisher": "Quarterly Journal of Economics",
-    "published": "2013-04-08",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1093/qje/qjt001",
-    "method": "two-stage randomized trial with varying saturation",
-    "population": "young educated job seekers in France",
-    "sample": "235 labor markets",
-    "findings": "Placement help raised stable employment at eight months, but gains were transitory and partly at the expense of untreated workers. Very little net benefit.",
-    "limitations": "Abstract read; magnitudes not verified",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-16",
-    "title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
-    "author": "Card, Kluve, Weber",
-    "publisher": "NBER",
-    "published": "2015-07-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.3386/w21431",
-    "method": "meta-analysis",
-    "population": "active labor market programs",
-    "sample": "over 200 studies",
-    "findings": "Average effects close to zero in the short run, more positive after two to three years.",
-    "limitations": "Government programs; abstract read. The averages of 1.2 and 2.0 points for job search help come from the later published version as quoted in P-05",
-    "bias": "none identified",
-    "kind": "working-paper",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-17",
-    "title": "The Value of Non-Traditional Credentials in the Labor Market",
-    "author": "Athey, Palikot",
-    "publisher": "arXiv 2405.00247",
-    "published": "2024-04-30",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.48550/arxiv.2405.00247",
-    "method": "randomized encouragement experiment",
-    "population": "online certificate earners, mostly developing countries",
-    "sample": "employment tracked for 40,000",
-    "findings": "New employment up 1.0 point from 17.3% within a year. Largest for people with weak resumes.",
-    "limitations": "LinkedIn-reported outcomes",
-    "bias": "run with Coursera data and platform",
-    "kind": "working-paper",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H02",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-18",
-    "title": "Incentivized Resume Rating: Eliciting Employer Preferences without Deception",
-    "author": "Kessler, Low, Sullivan",
-    "publisher": "American Economic Review",
-    "published": "2019-10-29",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1257/aer.20181714",
-    "method": "experimental method paper",
-    "population": "employers recruiting college seniors at one university",
-    "sample": null,
-    "findings": "Employers rate resumes they know are hypothetical and are then matched to real candidates. This keeps incentives without deception.",
-    "limitations": "One elite campus; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-19",
-    "title": "Validating vignette and conjoint survey experiments against real-world behavior",
-    "author": "Hainmueller, Hangartner, Yamamoto",
-    "publisher": "PNAS",
-    "published": "2015-02-02",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1073/pnas.1416587112",
-    "method": "comparison of survey experiments with a natural experiment",
-    "population": "Swiss voters",
-    "sample": null,
-    "findings": "A paired conjoint design came closest to real decisions, on average within 2 percentage points.",
-    "limitations": "Voting on citizenship, not hiring; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": []
-  },
-  {
-    "key": "P-20",
-    "title": "Are recruiters better than a coin flip at judging resumes? Here's the data",
-    "author": "Lerner, Bergman, Kundu, Noray",
-    "publisher": "interviewing.io and Learning Collider",
-    "published": null,
-    "accessed": "2026-12-28",
-    "url": "https://interviewing.io/blog/are-recruiters-better-than-a-coin-flip-at-judging-resumes",
-    "method": "rating study compared with mock interview results",
-    "population": "US technical recruiters rating engineers",
-    "sample": "76 recruiters, nearly 2,200 evaluations, over 1,000 resumes",
-    "findings": "Recruiters matched mock interview outcomes 55% of the time. Two recruiters agreed on interview or not 64% of the time. 62% of resumes were recommended.",
-    "limitations": "Platform users; mock interviews as truth; not peer reviewed",
-    "bias": "vendor sells interview practice",
-    "kind": "vendor",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H02",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-21",
-    "title": "The role and interpretation of pilot studies in clinical research",
-    "author": "Leon, Davis, Kraemer",
-    "publisher": "Journal of Psychiatric Research",
-    "published": "2010-10-29",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1016/j.jpsychires.2010.10.008",
-    "method": "methods paper",
-    "population": null,
-    "sample": null,
-    "findings": "A pilot tests feasibility, not effectiveness. It gives no useful effect size and should not set the size of a later trial.",
-    "limitations": "Clinical research setting",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-22",
-    "title": "Caution Regarding the Use of Pilot Studies to Guide Power Calculations for Study Proposals",
-    "author": "Kraemer, Mintz, Noda, Tinklenberg, Yesavage",
-    "publisher": "Archives of General Psychiatry",
-    "published": "2006-05-01",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1001/archpsyc.63.5.484",
-    "method": "methods paper",
-    "population": null,
-    "sample": null,
-    "findings": "Using pilot effects to plan trials tends to abort worthwhile studies and leave the rest underpowered.",
-    "limitations": "Clinical research setting; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-23",
-    "title": "Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors",
-    "author": "Gelman, Carlin",
-    "publisher": "Perspectives on Psychological Science",
-    "published": "2014-11-17",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1177/1745691614551642",
-    "method": "methods paper",
-    "population": null,
-    "sample": null,
-    "findings": "In small noisy studies, significant results can have the wrong sign or greatly overstate the effect.",
-    "limitations": "Abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-24",
-    "title": "The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting",
-    "author": "Hemming, Haines, Chilton, Girling, Lilford",
-    "publisher": "BMJ",
-    "published": "2015-02-06",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1136/bmj.h391",
-    "method": "methods paper",
-    "population": null,
-    "sample": null,
-    "findings": "All clusters cross to treatment in random order. Effects are confounded with time trends unless modeled.",
-    "limitations": "Health services setting; abstract read",
-    "bias": "none identified",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-25",
-    "title": "iJobs: An online implementation of the JOBS II program for fostering reemployment: A feasibility and acceptability study",
-    "author": "Bodnaru, Rusu, Blonk, Virga, Iliescu, Van den Broeck",
-    "publisher": "Internet Interventions",
-    "published": "2023-09-21",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1016/j.invent.2023.100674",
-    "method": "uncontrolled pre-post study",
-    "population": "young unemployed adults",
-    "sample": "56 allocated, 36 completed post-test",
-    "findings": "36% dropout over a two-week online program. Self-efficacy rose (d 0.50); job-search behavior did not change.",
-    "limitations": "No control group; abstract read",
-    "bias": "authors developed the program",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "medium",
-    "hypotheses": []
-  },
-  {
-    "key": "P-26",
-    "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
-    "author": "Wiles, Munyikwa, Horton",
-    "publisher": "Management Science",
-    "published": "2025-04-18",
-    "accessed": "2026-12-28",
-    "url": "https://doi.org/10.1287/mnsc.2024.04528",
-    "method": "randomized field experiment",
-    "population": "new job seekers on an online freelance market",
-    "sample": "nearly half a million",
-    "findings": "Writing help raised hires by 8% and wages by 10%.",
-    "limitations": "Online freelance market; abstract read",
-    "bias": "two authors funded by the platform",
-    "kind": "peer-reviewed",
-    "verification": "abstract",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H07",
-        "direction": "supports"
-      },
-      {
-        "id": "PME-H01",
-        "direction": "supports"
-      }
-    ]
-  },
-  {
-    "key": "P-27",
-    "title": "Developer Ecosystem Survey 2022 raw data",
-    "author": "JetBrains",
-    "publisher": "JetBrains",
-    "published": "2023-02-28",
-    "accessed": "2026-12-28",
-    "url": "https://blog.jetbrains.com/blog/2023/02/28/developer-ecosystem-survey-2022-discover-raw-data/",
-    "method": "self-selected online survey, multiple choice, vendor weights; our reanalysis of raw file",
-    "population": "developers worldwide",
-    "sample": "29,269 rows; 8,056 answered the channel item; 6,404 employees and working students analyzed",
-    "findings": "Friend referral or any recruiter led to the current job for 48% of juniors, 59% of middle and 65% of seniors. US and Canada: any recruiter 13% of juniors (n 74), 35% of seniors (n 527)",
-    "limitations": "Current job may have begun years earlier; several answers allowed; small US junior cell",
-    "bias": "Vendor of developer tools; no direct stake in hiring channels",
-    "kind": "independent-industry",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-28",
-    "title": "Developer Ecosystem Survey 2023 raw data",
-    "author": "JetBrains",
-    "publisher": "JetBrains",
-    "published": "2023",
-    "accessed": "2026-12-28",
-    "url": "https://www.jetbrains.com/lp/devecosystem-2023/",
-    "method": "self-selected online survey, multiple choice, vendor weights; our reanalysis of raw file",
-    "population": "developers worldwide",
-    "sample": "26,348 rows; 8,197 answered the channel item; 6,193 employees and working students analyzed",
-    "findings": "Junior, middle, senior: friend referral 28%, 29%, 33%; any recruiter 27%, 29%, 34%; sought out directly 33%, 25%, 18%; career fair 10%, 7%, 3%",
-    "limitations": "Current job may have begun years earlier; several answers allowed",
-    "bias": "Vendor of developer tools; no direct stake in hiring channels",
-    "kind": "independent-industry",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-29",
-    "title": "SCE Job Search Survey microdata, 2013 to 2024",
-    "author": "Federal Reserve Bank of New York",
-    "publisher": "Federal Reserve Bank of New York",
-    "published": null,
-    "accessed": "2026-12-28",
-    "url": "https://www.newyorkfed.org/microeconomics/databank.html",
-    "method": "nationally representative household survey, yearly cross-sections; our reanalysis of microdata",
-    "population": "US household heads; our subset has a computer occupation (SOC 151) as current, last or sought job",
-    "sample": "13,439 people; 170 computer workers searching; 391 computer workers with a channel answer",
-    "findings": "Computer workers searching, last four weeks: 23% had an interview (35 of 152), 15% an offer (18 of 135), 38% an offer in six months. Interview mean 0.38, dispersion k 0.41 (0.22 to 0.95). 41% of computer workers ticked a referral channel for their current job",
-    "limitations": "Small occupation cells pooled over 12 years; computer occupations are wider than developers; recall",
-    "bias": "none identified",
-    "kind": "official-statistics",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-30",
-    "title": "SCE Labor Market Survey microdata, March 2014 to March 2025",
-    "author": "Federal Reserve Bank of New York",
-    "publisher": "Federal Reserve Bank of New York",
-    "published": null,
-    "accessed": "2026-12-28",
-    "url": "https://www.newyorkfed.org/microeconomics/sce/labor",
-    "method": "rotating household panel every four months; our reanalysis of microdata",
-    "population": "US household heads, all occupations",
-    "sample": "6,062 reports from people searching; 3,365 linked pairs",
-    "findings": "34% of searchers had an offer in four months. Offer dispersion k 0.51 over four months and 0.64 over eight; correlation between consecutive reports 0.37",
-    "limitations": "No occupation in the public file",
-    "bias": "none identified",
-    "kind": "official-statistics",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-31",
-    "title": "Current Population Survey basic monthly public use files, January 2024 to November 2026",
-    "author": "US Census Bureau and US Bureau of Labor Statistics",
-    "publisher": "US Census Bureau",
-    "published": null,
-    "accessed": "2026-12-28",
-    "url": "https://www2.census.gov/programs-surveys/cps/datasets/",
-    "method": "official rotating household panel; our three-month person match",
-    "population": "US computer occupations, unemployed or employed at first or fifth interview",
-    "sample": "324 unemployed (269 matched) and 10,403 employed (8,960 matched) computer workers; 28 starting months",
-    "findings": "35% (29 to 41) of unemployed computer workers were employed three months later; core developers 32% (24 to 41). 3.7% of employed changed employer. Three-month loss 17% unemployed, 14% employed",
-    "limitations": "No October 2025 file; movers not followed; new job may be outside computing; no interview or offer counts",
-    "bias": "none identified",
-    "kind": "official-statistics",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-32",
-    "title": "Current Population Survey Unemployment Insurance Nonfilers Supplement, May and September 2018 and February and May 2022",
-    "author": "US Census Bureau and US Bureau of Labor Statistics",
-    "publisher": "US Census Bureau",
-    "published": null,
-    "accessed": "2026-12-28",
-    "url": "https://www2.census.gov/programs-surveys/cps/techdocs/cpsfebmay22.pdf",
-    "method": "official household survey supplement; our reanalysis of microdata",
-    "population": "US job seekers whose occupation is in computing",
-    "sample": "106 computer job seekers over two rounds",
-    "findings": "64% (53 to 73) had at least one interview in two months; 23% had three or more; 24% had any offer since last working",
-    "limitations": "Banded answers; tiny occupation cells; 2022 market was strong",
-    "bias": "none identified",
-    "kind": "official-statistics",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-33",
-    "title": "Stack Overflow Developer Survey 2016 raw file",
-    "author": "Stack Overflow",
-    "publisher": "Stack Overflow",
-    "published": "2016",
-    "accessed": "2026-12-28",
-    "url": "https://survey.stackoverflow.co/2016",
-    "method": "self-selected online survey; our reanalysis of raw file",
-    "population": "developers worldwide, excluding the self-employed and jobless",
-    "sample": "56,030 rows; 36,458 employees with channel and experience",
-    "findings": "Under one year against 11 or more years: friend referral 27% and 32%, external recruiter 8% and 17%, career fair 11% and 2%",
-    "limitations": "Experience at survey, not at hire; unweighted",
-    "bias": "Publisher sold a jobs product at the time",
-    "kind": "independent-industry",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-34",
-    "title": "Stack Overflow Developer Survey question lists, 2018 to 2026",
-    "author": "Stack Overflow",
-    "publisher": "Stack Overflow",
-    "published": "2026",
-    "accessed": "2026-12-28",
-    "url": "https://github.com/StackExchange/Survey",
-    "method": "review of public question lists and column names",
-    "population": "survey questionnaires",
-    "sample": "nine yearly surveys",
-    "findings": "No item asks how the current job was found after 2017",
-    "limitations": "2018 checked through raw file column names only; pulse surveys not covered",
-    "bias": "none identified",
-    "kind": "independent-industry",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-35",
-    "title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
-    "author": "Russo, Hanel, van Berkel",
-    "publisher": "arXiv",
-    "published": "2021",
-    "accessed": "2026-12-28",
-    "url": "https://arxiv.org/abs/2111.10349",
-    "method": "six-wave paid online panel",
-    "population": "software engineers recruited on Prolific",
-    "sample": "192 at first wave",
-    "findings": "Remaining: 184 at two weeks, 144 at about ten months, 125, 117, and 101 at two years; 72 completed every wave",
-    "limitations": "Not a job-search study; paid, pre-screened panel",
-    "bias": "none identified",
-    "kind": "working-paper",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": [
-      {
-        "id": "PME-H01",
-        "direction": "qualifies"
-      }
-    ]
-  },
-  {
-    "key": "P-36",
-    "title": "JetBrains Developer Ecosystem question lists, 2021, 2024 and 2025",
-    "author": "JetBrains",
-    "publisher": "JetBrains",
-    "published": "2025",
-    "accessed": "2026-12-28",
-    "url": "https://www.jetbrains.com/lp/devecosystem-2025/",
-    "method": "review of public question lists",
-    "population": "survey questionnaires",
-    "sample": "three yearly surveys",
-    "findings": "No item asks how the current job was found",
-    "limitations": "Keyword review",
-    "bias": "none identified",
-    "kind": "independent-industry",
-    "verification": "full-text",
-    "confidence": "high",
-    "hypotheses": []
-  },
-  {
-    "key": "P-37",
-    "title": "PIAAC Background Questionnaire, Ireland, Cycle 2 (2023), parts 1 and 2",
-    "author": "Central Statistics Office Ireland",
-    "publisher": "Central Statistics Office Ireland",
-    "published": "2023",
-    "accessed": "2026-12-28",
-    "url": "https://www.cso.ie/en/media/csoie/methods/programmefortheinternationalassessmentofadultcompetencies/piaac2023cycle2/PIAAC_Background_Questionnaire_Part1.pdf",
-    "method": "questionnaire review by keyword",
-    "population": "adults in Ireland",
-    "sample": "two questionnaire parts",
-    "findings": "No item asks how the current job was found",
-    "limitations": "One national version; keyword review only",
-    "bias": "none identified",
-    "kind": "official-statistics",
-    "verification": "full-text",
-    "confidence": "medium",
-    "hypotheses": []
-  }
+ {
+  "key": "P-01",
+  "title": "Providing Advice to Job Seekers at Low Cost: An Experimental Study on Online Advice",
+  "author": "Belot, Kircher, Muller",
+  "publisher": "CESifo Working Paper 5641; published in Review of Economic Studies",
+  "published": "2018-10-05",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/restud/rdy059",
+  "method": "randomized trial, 12 weekly lab sessions",
+  "population": "Edinburgh job seekers",
+  "sample": "about 300",
+  "findings": "Tailored occupation advice raised interviews by 30% (working paper), more for narrow searchers. No detectable effect on job finding. Authors estimated 1,045 per arm would be needed, using a lenient one-sided 10% test. About 50% attended to the end; 45% of sign-ups showed up.",
+  "limitations": "Numbers are from the 2015 working paper; short horizon",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   },
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-02",
+  "title": "Do the Long-term Unemployed Benefit from Automated Occupational Advice during Online Job Search?",
+  "author": "Belot, Kircher, Muller",
+  "publisher": "The Economic Journal",
+  "published": "2025-05-30",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/ej/ueaf041",
+  "method": "randomized field experiment",
+  "population": "long-term unemployed job seekers",
+  "sample": null,
+  "findings": "Automated advice had positive, large effects on reaching an earnings threshold and finding a stable job, more so for longer unemployment.",
+  "limitations": "Abstract gives no magnitudes; not developers",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-03",
+  "title": "The Direct and Indirect Effects of Online Job Search Advice",
+  "author": "Altmann, Glenny, Mahlstedt, Sebald",
+  "publisher": "Review of Economic Studies",
+  "published": "2026-10-12",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/restud/rdag112",
+  "method": "two-stage randomized trial with varying saturation",
+  "population": "unemployed people in Denmark",
+  "sample": null,
+  "findings": "Advice raised employment and earnings when few were treated. The effect diminished and disappeared as more were treated, because treated people crowded the same occupations.",
+  "limitations": "Abstract read; public employment service setting",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-04",
+  "title": "Bridging the Intention-Behavior Gap? The Effect of Plan-Making Prompts on Job Search and Employment",
+  "author": "Abel, Burger, Carranza, Piraino",
+  "publisher": "American Economic Journal: Applied Economics; World Bank WPS 8181",
+  "published": "2019-03-26",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/app.20170566",
+  "method": "individually randomized trial, three arms",
+  "population": "unemployed South African youth",
+  "sample": "about 1,100",
+  "findings": "A written plan raised applications 15% and employment by 4.9 points (SE 2.1) from 11.5%. A workshop alone gave 1.9 points (SE 2.5). Attrition 5% at 5 weeks and 15% at 12 weeks. The plan versus workshop difference in employment was not significant (p 0.249).",
+  "limitations": "Low-wage youth market; self-reported outcomes; working paper numbers",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-05",
+  "title": "LinkedIn(to) Job Opportunities: Experimental Evidence from Job Readiness Training",
+  "author": "Wheeler, Garlick, Johnson, Shaw, Gargano",
+  "publisher": "American Economic Journal: Applied Economics",
+  "published": "2022-03-30",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/app.20200025",
+  "method": "cluster randomized trial",
+  "population": "disadvantaged young South African job seekers",
+  "sample": "1,638 people in 30 cohorts",
+  "findings": "Employment up 7 points (SE 2.1) from 70%; 8.1 and 6.9 points at 6 and 12 months. Non-response under 1%, then 32% and 40%. Cost USD 685 per extra person employed.",
+  "limitations": "Add-on to a placement program with employer partners",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-06",
+  "title": "How do Online Job Portals affect Employment and Job Search? Evidence from India",
+  "author": "Kelley, Ksoll, Magruder",
+  "publisher": "J-PAL working paper",
+  "published": "2022-06-24",
+  "accessed": "2026-12-28",
+  "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/WP_3740_Online-Job-Portals_India_Magruder_June2022.pdf",
+  "method": "randomized controlled trial",
+  "population": "vocational training graduates in India",
+  "sample": null,
+  "findings": "Being told of enrollment on a job portal cut employment by 9.2 points (about 30%). With many job messages the drop was 4.8 points (16%). Authors attribute it to raised expectations.",
+  "limitations": "Low-wage market; not developers",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "contradicts"
+   }
+  ]
+ },
+ {
+  "key": "P-07",
+  "title": "Job seeking, reemployment, and mental health: A randomized field experiment in coping with job loss",
+  "author": "Caplan, Vinokur, Price, van Ryn",
+  "publisher": "Journal of Applied Psychology",
+  "published": "1989-10-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1037/0021-9010.74.5.759",
+  "method": "randomized field experiment",
+  "population": "recently unemployed adults in southeastern Michigan",
+  "sample": "928",
+  "findings": "Job-search training with inoculation against setbacks gave better quality reemployment and higher motivation among those still unemployed.",
+  "limitations": "Decades old; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-08",
+  "title": "Impact of the JOBS intervention on unemployed workers varying in risk for depression (JOBS II)",
+  "author": "Vinokur, Price, Schul",
+  "publisher": "American Journal of Community Psychology",
+  "published": "1995-02-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1007/bf02506922",
+  "method": "randomized field experiment",
+  "population": "recent job losers in the US",
+  "sample": "1,801, of whom 671 took part in the program",
+  "findings": "Benefits for reemployment and mental health were mainly among high-risk participants.",
+  "limitations": "Low participation relative to sample; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-09",
+  "title": "Two years after a job loss: Long-term impact of the JOBS program on reemployment and mental health",
+  "author": "Vinokur, Schul, Vuori, Price",
+  "publisher": "Journal of Occupational Health Psychology",
+  "published": "2000-01-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1037/1076-8998.5.1.32",
+  "method": "randomized field experiment, two-year follow-up",
+  "population": "recent job losers in the US",
+  "sample": "1,801",
+  "findings": "Higher reemployment and monthly income and lower depressive symptoms at two years; larger gains for people who began with low motivation.",
+  "limitations": "Abstract gives no magnitudes",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-10",
+  "title": "Self-Efficacy as a Moderator of the Effects of Job-Search Workshops on Re-Employment: A Field Experiment",
+  "author": "Shirom, Vinokur, Price",
+  "publisher": "Journal of Applied Social Psychology",
+  "published": "2008-06-28",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1111/j.1559-1816.2008.00369.x",
+  "method": "randomized field experiment",
+  "population": "recently unemployed people",
+  "sample": "659 (442 invited, 217 control)",
+  "findings": "No direct effect of the job-search workshop on reemployment.",
+  "limitations": "Abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "contradicts"
+   }
+  ]
+ },
+ {
+  "key": "P-11",
+  "title": "Effectiveness of job search interventions: A meta-analytic review",
+  "author": "Liu, Huang, Wang",
+  "publisher": "Psychological Bulletin",
+  "published": "2014-07-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1037/a0035923",
+  "method": "meta-analysis of experiments and quasi-experiments",
+  "population": "job seekers",
+  "sample": "47 interventions",
+  "findings": "Odds of employment 2.67 times higher with an intervention. Effective only when skill development and motivation support were combined.",
+  "limitations": "Mixes randomized and quasi-experimental studies; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-12",
+  "title": "Job search and employment success: A quantitative review and future research agenda",
+  "author": "van Hooft, Kammeyer-Mueller, Wanberg, Kanfer, Basbug",
+  "publisher": "Journal of Applied Psychology",
+  "published": "2021-05-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1037/apl0000675",
+  "method": "meta-analysis of correlations",
+  "population": "job seekers",
+  "sample": "378 samples, 165,933 people",
+  "findings": "Search intensity correlates with interviews (0.23), offers (0.14) and employment (0.19), but not with employment quality.",
+  "limitations": "Correlational; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-13",
+  "title": "Self-regulation Training and Job Search Behavior: A Natural Field Experiment Within an Active Labor Market Program",
+  "author": "Berger, Hermes, Koenig, Schmidt, Schunk",
+  "publisher": "NHH working paper; later Journal of Behavioral and Experimental Economics",
+  "published": "2019",
+  "accessed": "2026-12-28",
+  "url": "https://swopec.hhs.se/nhheco/abs/nhheco2019_013.htm",
+  "method": "randomized field experiment",
+  "population": "long-term unemployed people in Germany",
+  "sample": null,
+  "findings": "Training improved the quality and timeliness of application documents but had no measurable effect on return to work.",
+  "limitations": "Short horizon; working paper abstract",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-14",
+  "title": "The Effects of a Learning-Goal Orientation Training on Self-Regulation: A Field Experiment Among Unemployed Job Seekers",
+  "author": "Noordzij, van Hooft, van Mierlo, van Dam, Born",
+  "publisher": "Personnel Psychology",
+  "published": "2012-11-07",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1111/peps.12011",
+  "method": "two-group quasi-experiment",
+  "population": "unemployed job seekers",
+  "sample": "223",
+  "findings": "Training was linked to better self-regulation, stronger intentions and more reemployment.",
+  "limitations": "Not randomized; abstract read",
+  "bias": "authors developed the training",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-15",
+  "title": "Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment",
+  "author": "Crepon, Duflo, Gurgand, Rathelot, Zamora",
+  "publisher": "Quarterly Journal of Economics",
+  "published": "2013-04-08",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1093/qje/qjt001",
+  "method": "two-stage randomized trial with varying saturation",
+  "population": "young educated job seekers in France",
+  "sample": "235 labor markets",
+  "findings": "Placement help raised stable employment at eight months, but gains were transitory and partly at the expense of untreated workers. Very little net benefit.",
+  "limitations": "Abstract read; magnitudes not verified",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-16",
+  "title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
+  "author": "Card, Kluve, Weber",
+  "publisher": "NBER",
+  "published": "2015-07-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.3386/w21431",
+  "method": "meta-analysis",
+  "population": "active labor market programs",
+  "sample": "over 200 studies",
+  "findings": "Average effects close to zero in the short run, more positive after two to three years.",
+  "limitations": "Government programs; abstract read. The averages of 1.2 and 2.0 points for job search help come from the later published version as quoted in P-05",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-17",
+  "title": "The Value of Non-Traditional Credentials in the Labor Market",
+  "author": "Athey, Palikot",
+  "publisher": "arXiv 2405.00247",
+  "published": "2024-04-30",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.48550/arxiv.2405.00247",
+  "method": "randomized encouragement experiment",
+  "population": "online certificate earners, mostly developing countries",
+  "sample": "employment tracked for 40,000",
+  "findings": "New employment up 1.0 point from 17.3% within a year. Largest for people with weak resumes.",
+  "limitations": "LinkedIn-reported outcomes",
+  "bias": "run with Coursera data and platform",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-18",
+  "title": "Incentivized Resume Rating: Eliciting Employer Preferences without Deception",
+  "author": "Kessler, Low, Sullivan",
+  "publisher": "American Economic Review",
+  "published": "2019-10-29",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1257/aer.20181714",
+  "method": "experimental method paper",
+  "population": "employers recruiting college seniors at one university",
+  "sample": null,
+  "findings": "Employers rate resumes they know are hypothetical and are then matched to real candidates. This keeps incentives without deception.",
+  "limitations": "One elite campus; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-19",
+  "title": "Validating vignette and conjoint survey experiments against real-world behavior",
+  "author": "Hainmueller, Hangartner, Yamamoto",
+  "publisher": "PNAS",
+  "published": "2015-02-02",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1073/pnas.1416587112",
+  "method": "comparison of survey experiments with a natural experiment",
+  "population": "Swiss voters",
+  "sample": null,
+  "findings": "A paired conjoint design came closest to real decisions, on average within 2 percentage points.",
+  "limitations": "Voting on citizenship, not hiring; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": []
+ },
+ {
+  "key": "P-20",
+  "title": "Are recruiters better than a coin flip at judging resumes? Here's the data",
+  "author": "Lerner, Bergman, Kundu, Noray",
+  "publisher": "interviewing.io and Learning Collider",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://interviewing.io/blog/are-recruiters-better-than-a-coin-flip-at-judging-resumes",
+  "method": "rating study compared with mock interview results",
+  "population": "US technical recruiters rating engineers",
+  "sample": "76 recruiters, nearly 2,200 evaluations, over 1,000 resumes",
+  "findings": "Recruiters matched mock interview outcomes 55% of the time. Two recruiters agreed on interview or not 64% of the time. 62% of resumes were recommended.",
+  "limitations": "Platform users; mock interviews as truth; not peer reviewed",
+  "bias": "vendor sells interview practice",
+  "kind": "vendor",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H02",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-21",
+  "title": "The role and interpretation of pilot studies in clinical research",
+  "author": "Leon, Davis, Kraemer",
+  "publisher": "Journal of Psychiatric Research",
+  "published": "2010-10-29",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.jpsychires.2010.10.008",
+  "method": "methods paper",
+  "population": null,
+  "sample": null,
+  "findings": "A pilot tests feasibility, not effectiveness. It gives no useful effect size and should not set the size of a later trial.",
+  "limitations": "Clinical research setting",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-22",
+  "title": "Caution Regarding the Use of Pilot Studies to Guide Power Calculations for Study Proposals",
+  "author": "Kraemer, Mintz, Noda, Tinklenberg, Yesavage",
+  "publisher": "Archives of General Psychiatry",
+  "published": "2006-05-01",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1001/archpsyc.63.5.484",
+  "method": "methods paper",
+  "population": null,
+  "sample": null,
+  "findings": "Using pilot effects to plan trials tends to abort worthwhile studies and leave the rest underpowered.",
+  "limitations": "Clinical research setting; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-23",
+  "title": "Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors",
+  "author": "Gelman, Carlin",
+  "publisher": "Perspectives on Psychological Science",
+  "published": "2014-11-17",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1177/1745691614551642",
+  "method": "methods paper",
+  "population": null,
+  "sample": null,
+  "findings": "In small noisy studies, significant results can have the wrong sign or greatly overstate the effect.",
+  "limitations": "Abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-24",
+  "title": "The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting",
+  "author": "Hemming, Haines, Chilton, Girling, Lilford",
+  "publisher": "BMJ",
+  "published": "2015-02-06",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1136/bmj.h391",
+  "method": "methods paper",
+  "population": null,
+  "sample": null,
+  "findings": "All clusters cross to treatment in random order. Effects are confounded with time trends unless modeled.",
+  "limitations": "Health services setting; abstract read",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-25",
+  "title": "iJobs: An online implementation of the JOBS II program for fostering reemployment: A feasibility and acceptability study",
+  "author": "Bodnaru, Rusu, Blonk, Virga, Iliescu, Van den Broeck",
+  "publisher": "Internet Interventions",
+  "published": "2023-09-21",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.invent.2023.100674",
+  "method": "uncontrolled pre-post study",
+  "population": "young unemployed adults",
+  "sample": "56 allocated, 36 completed post-test",
+  "findings": "36% dropout over a two-week online program. Self-efficacy rose (d 0.50); job-search behavior did not change.",
+  "limitations": "No control group; abstract read",
+  "bias": "authors developed the program",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": []
+ },
+ {
+  "key": "P-26",
+  "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+  "author": "Wiles, Munyikwa, Horton",
+  "publisher": "Management Science",
+  "published": "2025-04-18",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/mnsc.2024.04528",
+  "method": "randomized field experiment",
+  "population": "new job seekers on an online freelance market",
+  "sample": "nearly half a million",
+  "findings": "Writing help raised hires by 8% and wages by 10%.",
+  "limitations": "Online freelance market; abstract read",
+  "bias": "two authors funded by the platform",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H07",
+    "direction": "supports"
+   },
+   {
+    "id": "PME-H01",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-27",
+  "title": "Developer Ecosystem Survey 2022 raw data",
+  "author": "JetBrains",
+  "publisher": "JetBrains",
+  "published": "2023-02-28",
+  "accessed": "2026-12-28",
+  "url": "https://blog.jetbrains.com/blog/2023/02/28/developer-ecosystem-survey-2022-discover-raw-data/",
+  "method": "self-selected online survey, multiple choice, vendor weights; our reanalysis of raw file",
+  "population": "developers worldwide",
+  "sample": "29,269 rows; 8,056 answered the channel item; 6,404 employees and working students analyzed",
+  "findings": "Friend referral or any recruiter led to the current job for 48% of juniors, 59% of middle and 65% of seniors. US and Canada: any recruiter 13% of juniors (n 74), 35% of seniors (n 527)",
+  "limitations": "Current job may have begun years earlier; several answers allowed; small US junior cell",
+  "bias": "Vendor of developer tools; no direct stake in hiring channels",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-28",
+  "title": "Developer Ecosystem Survey 2023 raw data",
+  "author": "JetBrains",
+  "publisher": "JetBrains",
+  "published": "2023",
+  "accessed": "2026-12-28",
+  "url": "https://www.jetbrains.com/lp/devecosystem-2023/",
+  "method": "self-selected online survey, multiple choice, vendor weights; our reanalysis of raw file",
+  "population": "developers worldwide",
+  "sample": "26,348 rows; 8,197 answered the channel item; 6,193 employees and working students analyzed",
+  "findings": "Junior, middle, senior: friend referral 28%, 29%, 33%; any recruiter 27%, 29%, 34%; sought out directly 33%, 25%, 18%; career fair 10%, 7%, 3%",
+  "limitations": "Current job may have begun years earlier; several answers allowed",
+  "bias": "Vendor of developer tools; no direct stake in hiring channels",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-29",
+  "title": "SCE Job Search Survey microdata, 2013 to 2024",
+  "author": "Federal Reserve Bank of New York",
+  "publisher": "Federal Reserve Bank of New York",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.newyorkfed.org/microeconomics/databank.html",
+  "method": "nationally representative household survey, yearly cross-sections; our reanalysis of microdata",
+  "population": "US household heads; our subset has a computer occupation (SOC 151) as current, last or sought job",
+  "sample": "13,439 people; 170 computer workers searching; 391 computer workers with a channel answer",
+  "findings": "Computer workers searching, last four weeks: 23% had an interview (35 of 152), 15% an offer (18 of 135), 38% an offer in six months. Interview mean 0.38, dispersion k 0.41 (0.22 to 0.95). 41% of computer workers ticked a referral channel for their current job",
+  "limitations": "Small occupation cells pooled over 12 years; computer occupations are wider than developers; recall",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-30",
+  "title": "SCE Labor Market Survey microdata, March 2014 to March 2025",
+  "author": "Federal Reserve Bank of New York",
+  "publisher": "Federal Reserve Bank of New York",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www.newyorkfed.org/microeconomics/sce/labor",
+  "method": "rotating household panel every four months; our reanalysis of microdata",
+  "population": "US household heads, all occupations",
+  "sample": "6,062 reports from people searching; 3,365 linked pairs",
+  "findings": "34% of searchers had an offer in four months. Offer dispersion k 0.51 over four months and 0.64 over eight; correlation between consecutive reports 0.37",
+  "limitations": "No occupation in the public file",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-31",
+  "title": "Current Population Survey basic monthly public use files, January 2024 to November 2026",
+  "author": "US Census Bureau and US Bureau of Labor Statistics",
+  "publisher": "US Census Bureau",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www2.census.gov/programs-surveys/cps/datasets/",
+  "method": "official rotating household panel; our three-month person match",
+  "population": "US computer occupations, unemployed or employed at first or fifth interview",
+  "sample": "324 unemployed (269 matched) and 10,403 employed (8,960 matched) computer workers; 28 starting months",
+  "findings": "35% (29 to 41) of unemployed computer workers were employed three months later; core developers 32% (24 to 41). 3.7% of employed changed employer. Three-month loss 17% unemployed, 14% employed",
+  "limitations": "No October 2025 file; movers not followed; new job may be outside computing; no interview or offer counts",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-32",
+  "title": "Current Population Survey Unemployment Insurance Nonfilers Supplement, May and September 2018 and February and May 2022",
+  "author": "US Census Bureau and US Bureau of Labor Statistics",
+  "publisher": "US Census Bureau",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://www2.census.gov/programs-surveys/cps/techdocs/cpsfebmay22.pdf",
+  "method": "official household survey supplement; our reanalysis of microdata",
+  "population": "US job seekers whose occupation is in computing",
+  "sample": "106 computer job seekers over two rounds",
+  "findings": "64% (53 to 73) had at least one interview in two months; 23% had three or more; 24% had any offer since last working",
+  "limitations": "Banded answers; tiny occupation cells; 2022 market was strong",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-33",
+  "title": "Stack Overflow Developer Survey 2016 raw file",
+  "author": "Stack Overflow",
+  "publisher": "Stack Overflow",
+  "published": "2016",
+  "accessed": "2026-12-28",
+  "url": "https://survey.stackoverflow.co/2016",
+  "method": "self-selected online survey; our reanalysis of raw file",
+  "population": "developers worldwide, excluding the self-employed and jobless",
+  "sample": "56,030 rows; 36,458 employees with channel and experience",
+  "findings": "Under one year against 11 or more years: friend referral 27% and 32%, external recruiter 8% and 17%, career fair 11% and 2%",
+  "limitations": "Experience at survey, not at hire; unweighted",
+  "bias": "Publisher sold a jobs product at the time",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-34",
+  "title": "Stack Overflow Developer Survey question lists, 2018 to 2026",
+  "author": "Stack Overflow",
+  "publisher": "Stack Overflow",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://github.com/StackExchange/Survey",
+  "method": "review of public question lists and column names",
+  "population": "survey questionnaires",
+  "sample": "nine yearly surveys",
+  "findings": "No item asks how the current job was found after 2017",
+  "limitations": "2018 checked through raw file column names only; pulse surveys not covered",
+  "bias": "none identified",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-35",
+  "title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+  "author": "Russo, Hanel, van Berkel",
+  "publisher": "arXiv",
+  "published": "2021",
+  "accessed": "2026-12-28",
+  "url": "https://arxiv.org/abs/2111.10349",
+  "method": "six-wave paid online panel",
+  "population": "software engineers recruited on Prolific",
+  "sample": "192 at first wave",
+  "findings": "Remaining: 184 at two weeks, 144 at about ten months, 125, 117, and 101 at two years; 72 completed every wave",
+  "limitations": "Not a job-search study; paid, pre-screened panel",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H01",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-36",
+  "title": "JetBrains Developer Ecosystem question lists, 2021, 2024 and 2025",
+  "author": "JetBrains",
+  "publisher": "JetBrains",
+  "published": "2025",
+  "accessed": "2026-12-28",
+  "url": "https://www.jetbrains.com/lp/devecosystem-2025/",
+  "method": "review of public question lists",
+  "population": "survey questionnaires",
+  "sample": "three yearly surveys",
+  "findings": "No item asks how the current job was found",
+  "limitations": "Keyword review",
+  "bias": "none identified",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-37",
+  "title": "PIAAC Background Questionnaire, Ireland, Cycle 2 (2023), parts 1 and 2",
+  "author": "Central Statistics Office Ireland",
+  "publisher": "Central Statistics Office Ireland",
+  "published": "2023",
+  "accessed": "2026-12-28",
+  "url": "https://www.cso.ie/en/media/csoie/methods/programmefortheinternationalassessmentofadultcompetencies/piaac2023cycle2/PIAAC_Background_Questionnaire_Part1.pdf",
+  "method": "questionnaire review by keyword",
+  "population": "adults in Ireland",
+  "sample": "two questionnaire parts",
+  "findings": "No item asks how the current job was found",
+  "limitations": "One national version; keyword review only",
+  "bias": "none identified",
+  "kind": "official-statistics",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": []
+ },
+ {
+  "key": "P-38",
+  "title": "Stack Overflow Developer Survey raw files, 2021 to 2026",
+  "author": "Stack Overflow",
+  "publisher": "Stack Overflow",
+  "published": "2026",
+  "accessed": "2026-12-28",
+  "url": "https://github.com/StackExchange/Survey",
+  "method": "self-selected online survey, six cross-sections; our regression analysis of raw files",
+  "population": "professional developers worldwide who are employees or not employed",
+  "sample": "134,488 employees with pay and 192,577 people in the unemployment models, six years pooled",
+  "findings": "Per SD of breadth, pay +1.7% (1.4 to 2.0) for language count and +0.5% (0.1 to 1.0) for technology families; a chat-tool count used as a negative control gives +1.8% (1.5 to 2.2). Full-stack against back-end or front-end: -8.8% (-10.2 to -7.3)",
+  "limitations": "No person link across years; self-reported pay and tools; heavy item skipping in 2025 and 2026; does not measure presentation",
+  "bias": "Self-selected audience of the publisher; no direct stake in this question identified",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-39",
+  "title": "Omnificence or Differentiation? An Empirical Study of Knowledge Structure and Career Development of IT Workers",
+  "author": "Zhang, Zheng, Gu",
+  "publisher": "Information Systems Research",
+  "published": "2024-09-10",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1287/isre.2022.0634",
+  "method": "observational career data",
+  "population": "IT workers, career data 2000 to 2016",
+  "sample": null,
+  "findings": "Pay is best at moderate levels of knowledge breadth and of difference from peers. Breadth goes with higher salary and mobility; difference from peers goes with job security.",
+  "limitations": "Abstract only; design and controls not checked. A search summary, not opened by us, describes the sample as over 800,000 Chinese IT workers.",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-40",
+  "title": "JetBrains Developer Ecosystem Survey raw data, 2024 and 2025",
+  "author": "JetBrains",
+  "publisher": "JetBrains",
+  "published": "2025",
+  "accessed": "2026-12-28",
+  "url": "https://www.jetbrains.com/lp/devecosystem-2025/",
+  "method": "self-selected online survey; our regression analysis of raw files, unweighted",
+  "population": "developers worldwide",
+  "sample": "16,178 (2024) and 16,374 (2025) in the unemployment models; 1,634 asked about personal layoff in 2024",
+  "findings": "Per SD of language count: out of work +0.3 points in 2024 (0.0 to 0.7) and +0.4 in 2025 (0.1 to 0.6). Job lost when employer cut staff: -0.3 points (-2.1 to 1.4)",
+  "limitations": "2025 out-of-work group mixes unemployed, retired and on leave; only 233 personal layoffs in the 2024 item",
+  "bias": "Vendor of developer tools; no direct stake identified",
+  "kind": "independent-industry",
+  "verification": "full-text",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ },
+ {
+  "key": "P-41",
+  "title": "IT Skills, Occupation Specificity and Job Separations",
+  "author": "Eggenberger, Backes-Gellner",
+  "publisher": "IZA Discussion Paper 15694",
+  "published": "2022-11",
+  "accessed": "2026-12-28",
+  "url": "https://docs.iza.org/dp15694.pdf",
+  "method": "observational panel",
+  "population": "workers in Switzerland with vocational training",
+  "sample": "39,517 individuals; 88,136 observations",
+  "findings": "After involuntary job loss, workers in specific occupations did better with more generic IT skills and worse with more expert IT skills. No such pattern in general occupations.",
+  "limitations": "Abstract and data section read. Breadth is of the training occupation, not the person.",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "contradicts"
+   }
+  ]
+ },
+ {
+  "key": "P-42",
+  "title": "The role of occupational skill sets in the digital transformation: how IT progress shapes returns to specialization and social skills",
+  "author": "Kiener, Eggenberger, Backes-Gellner",
+  "publisher": "Journal of Business Economics",
+  "published": "2023-05-09",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.1007/s11573-023-01153-9",
+  "method": "individual fixed effects on administrative wage data",
+  "population": "workers in Switzerland with vocational training",
+  "sample": null,
+  "findings": "When IT use rose in an industry, wages rose more for workers in highly specialized occupations, but not for those in general occupations.",
+  "limitations": "Occupation-level specialization; not developers specifically",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "medium",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "supports"
+   }
+  ]
+ },
+ {
+  "key": "P-43",
+  "title": "JobHop v2: A Large-Scale Career Trajectory Dataset from Unstructured Resumes",
+  "author": "Johary, Bied, Mara, De Bie",
+  "publisher": "arXiv",
+  "published": "2026-07-13",
+  "accessed": "2026-12-28",
+  "url": "https://doi.org/10.48550/arxiv.2607.11715",
+  "method": "dataset description",
+  "population": "job seekers registered with the Flemish public employment service",
+  "sample": "355,315 career trajectories",
+  "findings": "Skills, titles and free text were extracted but are not in the public release, which holds occupation codes, quarter-level dates and education level only.",
+  "limitations": "Job seekers only; no pay",
+  "bias": "none identified",
+  "kind": "working-paper",
+  "verification": "full-text",
+  "confidence": "high",
+  "hypotheses": []
+ },
+ {
+  "key": "P-44",
+  "title": "The Work Ecosystem: Software Technology Diversity and the Value of Occupations",
+  "author": "Zhang, Yan, Herve, Nickerson",
+  "publisher": "NSF Public Access Repository",
+  "published": null,
+  "accessed": "2026-12-28",
+  "url": "https://par.nsf.gov/servlets/purl/10463590",
+  "method": "occupation-level regression on O*NET and BLS data",
+  "population": "U.S. occupations",
+  "sample": null,
+  "findings": "Occupations whose technologies are functionally far apart pay less; occupations with uneven use across technology categories pay more.",
+  "limitations": "Occupations, not people; correlational",
+  "bias": "none identified",
+  "kind": "peer-reviewed",
+  "verification": "abstract",
+  "confidence": "low",
+  "hypotheses": [
+   {
+    "id": "PME-H04",
+    "direction": "qualifies"
+   }
+  ]
+ }
 ]

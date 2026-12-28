@@ -15199,6 +15199,691 @@
   },
   {
     "confidence": "medium",
+    "contradicts": [
+      "HY-PME-2026-0001"
+    ],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0034",
+    "path": "research/evidence/EV-PME-J-2026-0034--job-placement-and-displacement-j-pal-policy-briefcase.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:15.140Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Caitlin Tulloch (brief author)",
+    "source_date": "2013-04",
+    "source_kind": "independent-industry",
+    "source_publisher": "Abdul Latif Jameel Poverty Action Lab",
+    "source_title": "Job Placement and Displacement (J-PAL Policy Briefcase on Crepon et al. 2013)",
+    "source_uri": "https://www.povertyactionlab.org/sites/default/files/publication/briefcase_job-placement-and-displacement.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Job Placement and Displacement (J-PAL Policy Briefcase on Crepon et al. 2013)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0035",
+    "path": "research/evidence/EV-PME-J-2026-0035--replication-package-for-the-direct-and-indirect-effects.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:15.544Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Steffen Altmann; Anita Glenny; Robert Mahlstedt; Alexander Sebald",
+    "source_date": "2026-09-09",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Zenodo",
+    "source_title": "Replication package for: The direct and indirect effects of online job search advice (README and Online Appendix)",
+    "source_uri": "https://doi.org/10.5281/zenodo.22044169",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Replication package for: The direct and indirect effects of online job search advice (README and Online Appendix)",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0036",
+    "path": "research/evidence/EV-PME-J-2026-0036--the-potential-of-recommender-systems-for-directing-job.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:15.949Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Luc Behaghel; Sofia Dromundo; Marc Gurgand; Yagan Hazard; Thomas Zuber",
+    "source_date": "2024-02-02",
+    "source_kind": "working-paper",
+    "source_publisher": "Paris School of Economics (author copy)",
+    "source_title": "The Potential of Recommender Systems for Directing Job Search: A Large-Scale Experiment",
+    "source_uri": "https://extranet.parisschoolofeconomics.eu/docs/gurgand-marc/lbb_2fev2024(1).pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "The Potential of Recommender Systems for Directing Job Search: A Large-Scale Experiment",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "secondary",
+    "id": "EV-PME-J-2026-0037",
+    "path": "research/evidence/EV-PME-J-2026-0037--how-can-ai-improve-search-and-matching-evidence.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:16.366Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Thomas Le Barbanchon; Lena Hensvik; Roland Rathelot",
+    "source_date": "2026",
+    "source_kind": "working-paper",
+    "source_publisher": "SSRN, described by the Cornell Job Search Studies database",
+    "source_title": "How can AI improve search and matching? Evidence from 59 million personalized job recommendations",
+    "source_uri": "https://jobsearchstudies.ilr.cornell.edu/papers/4dec4257-dd5d-4585-9bde-dbf989dd3955",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "How can AI improve search and matching? Evidence from 59 million personalized job recommendations",
+    "verification": "secondary"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [
+      "HY-PME-2026-0001",
+      "HY-PME-2026-0007"
+    ],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0038",
+    "path": "research/evidence/EV-PME-J-2026-0038--can-a-website-bring-unemployment-down-experimental-evidence.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:16.783Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0001"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Aicha Ben Dhia; Bruno Crepon; Esther Mbih; Louise Paul-Delvaux; Bertille Picard; Vincent Pons",
+    "source_date": "2022-04-01",
+    "source_kind": "working-paper",
+    "source_publisher": "NBER",
+    "source_title": "Can a Website Bring Unemployment Down? Experimental Evidence from France",
+    "source_uri": "https://doi.org/10.3386/w29914",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Can a Website Bring Unemployment Down? Experimental Evidence from France",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0039",
+    "path": "research/evidence/EV-PME-J-2026-0039--market-externalities-of-large-unemployment-insurance-extension-programs.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:17.196Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Rafael Lalive; Camille Landais; Josef Zweimuller",
+    "source_date": "2015-12-01",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "American Economic Review (accepted copy, LSE)",
+    "source_title": "Market Externalities of Large Unemployment Insurance Extension Programs",
+    "source_uri": "https://doi.org/10.1257/aer.20131273",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Market Externalities of Large Unemployment Insurance Extension Programs",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0040",
+    "path": "research/evidence/EV-PME-J-2026-0040--potential-unemployment-insurance-duration-and-labor-supply-the.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:17.588Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Andrew Johnston; Alexandre Mas",
+    "source_date": "2018-08-02",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Journal of Political Economy",
+    "source_title": "Potential Unemployment Insurance Duration and Labor Supply: The Individual and Market-Level Response to a Benefit Cut",
+    "source_uri": "https://doi.org/10.1086/699973",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Potential Unemployment Insurance Duration and Labor Supply: The Individual and Market-Level Response to a Benefit Cut",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0041",
+    "path": "research/evidence/EV-PME-J-2026-0041--the-general-equilibrium-impacts-of-unemployment-insurance-evidence.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:18.001Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Ioana Marinescu",
+    "source_date": "2016-07-01",
+    "source_kind": "working-paper",
+    "source_publisher": "NBER",
+    "source_title": "The General Equilibrium Impacts of Unemployment Insurance: Evidence from a Large Online Job Board",
+    "source_uri": "https://doi.org/10.3386/w22447",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "The General Equilibrium Impacts of Unemployment Insurance: Evidence from a Large Online Job Board",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0042",
+    "path": "research/evidence/EV-PME-J-2026-0042--evaluating-the-employment-impact-of-a-mandatory-job.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:18.403Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Richard Blundell; Monica Costa Dias; Costas Meghir; John Van Reenen",
+    "source_date": "2002-12",
+    "source_kind": "working-paper",
+    "source_publisher": "Institute for Fiscal Studies (published in JEEA 2004)",
+    "source_title": "Evaluating the Employment Impact of a Mandatory Job Search Assistance Program",
+    "source_uri": "https://doi.org/10.1920/wp.ifs.2001.0120",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Evaluating the Employment Impact of a Mandatory Job Search Assistance Program",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0043",
+    "path": "research/evidence/EV-PME-J-2026-0043--anonymity-or-distance-job-search-and-labour-market.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:18.809Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Girum Abebe; A. Stefano Caria; Marcel Fafchamps; Paolo Falco; Simon Franklin; Simon Quinn",
+    "source_date": "2020-12-28",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Review of Economic Studies (author copy, Oxford)",
+    "source_title": "Anonymity or Distance? Job Search and Labour Market Exclusion in a Growing African City",
+    "source_uri": "https://doi.org/10.1093/restud/rdaa057",
+    "supports": [
+      "HY-PME-2026-0001"
+    ],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Anonymity or Distance? Job Search and Labour Market Exclusion in a Growing African City",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0044",
+    "path": "research/evidence/EV-PME-J-2026-0044--the-effects-of-algorithmic-labor-market-recommendations-evidence.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:19.234Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "John J. Horton",
+    "source_date": "2016-09-09",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Journal of Labor Economics",
+    "source_title": "The Effects of Algorithmic Labor Market Recommendations: Evidence from a Field Experiment",
+    "source_uri": "https://doi.org/10.1086/689213",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "The Effects of Algorithmic Labor Market Recommendations: Evidence from a Field Experiment",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0045",
+    "path": "research/evidence/EV-PME-J-2026-0045--jobs-and-matches-quits-replacement-hiring-and-vacancy.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:19.669Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Yusuf Mercan; Benjamin Schoefer",
+    "source_date": "2020-02-27",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "American Economic Review: Insights",
+    "source_title": "Jobs and Matches: Quits, Replacement Hiring, and Vacancy Chains",
+    "source_uri": "https://doi.org/10.1257/aeri.20190023",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Jobs and Matches: Quits, Replacement Hiring, and Vacancy Chains",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0047",
+    "path": "research/evidence/EV-PME-J-2026-0047--the-effects-of-letters-of-recommendation-in-the.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:20.108Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Sara B. Heller; Judd B. Kessler",
+    "source_date": "2021-12-09",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Author copy (published in AEJ: Economic Policy 2024)",
+    "source_title": "The Effects of Letters of Recommendation in the Youth Labor Market",
+    "source_uri": "https://doi.org/10.1257/pol.20220544",
+    "supports": [
+      "HY-PME-2026-0002"
+    ],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "The Effects of Letters of Recommendation in the Youth Labor Market",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0048",
+    "path": "research/evidence/EV-PME-J-2026-0048--seeing-through-color-blindness-social-networks-as-a.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:20.512Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0003"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Chika O. Okafor",
+    "source_date": "2025-08-01",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Journal of Law and Economics",
+    "source_title": "Seeing Through Color Blindness: Social Networks as a Mechanism for Discrimination",
+    "source_uri": "https://doi.org/10.1086/735081",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Seeing Through Color Blindness: Social Networks as a Mechanism for Discrimination",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0049",
+    "path": "research/evidence/EV-PME-J-2026-0049--sorting-through-cheap-talk-theory-and-evidence-from.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:20.928Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "John J. Horton; Ramesh Johari; Philipp Kircher",
+    "source_date": "2021-11-01",
+    "source_kind": "working-paper",
+    "source_publisher": "NBER",
+    "source_title": "Sorting through Cheap Talk: Theory and Evidence from a Labor Market",
+    "source_uri": "https://doi.org/10.3386/w29445",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Sorting through Cheap Talk: Theory and Evidence from a Labor Market",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-economics",
+    "evidence_type": "primary",
+    "id": "EV-PME-J-2026-0050",
+    "path": "research/evidence/EV-PME-J-2026-0050--evidence-of-treatment-spillovers-within-markets.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:21.328Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Marc Ferracci; Gregory Jolivet; Gerard J. van den Berg",
+    "source_date": "2013-11-12",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Review of Economics and Statistics",
+    "source_title": "Evidence of Treatment Spillovers Within Markets",
+    "source_uri": "https://doi.org/10.1162/rest_a_00428",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-j"
+    ],
+    "title": "Evidence of Treatment Spillovers Within Markets",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
     "contradicts": [],
     "created_by_agent": "pme-market",
     "evidence_type": "primary",
@@ -18743,6 +19428,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:13.056Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },
@@ -18784,6 +19482,19 @@
           "at": "2026-12-28T19:24:44.024Z",
           "operations": [
             "created"
+          ]
+        },
+        "EXE-20261228T195745434Z-44dfa22b": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:13.442Z",
+          "operations": [
+            "modified"
           ]
         }
       }
@@ -23763,6 +24474,312 @@
     ],
     "title": "PIAAC Background Questionnaire, Ireland, Cycle 2 (2023), parts 1 and 2",
     "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0038",
+    "path": "research/evidence/EV-PME-P-2026-0038--stack-overflow-developer-survey-raw-files-2021-to.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:21.721Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0004"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Stack Overflow",
+    "source_date": "2026",
+    "source_kind": "independent-industry",
+    "source_publisher": "Stack Overflow",
+    "source_title": "Stack Overflow Developer Survey raw files, 2021 to 2026",
+    "source_uri": "https://github.com/StackExchange/Survey",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Stack Overflow Developer Survey raw files, 2021 to 2026",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0039",
+    "path": "research/evidence/EV-PME-P-2026-0039--omnificence-or-differentiation-an-empirical-study-of-knowledge.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:22.149Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0004"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Zhang, Zheng, Gu",
+    "source_date": "2024-09-10",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Information Systems Research",
+    "source_title": "Omnificence or Differentiation? An Empirical Study of Knowledge Structure and Career Development of IT Workers",
+    "source_uri": "https://doi.org/10.1287/isre.2022.0634",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "Omnificence or Differentiation? An Empirical Study of Knowledge Structure and Career Development of IT Workers",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0040",
+    "path": "research/evidence/EV-PME-P-2026-0040--jetbrains-developer-ecosystem-survey-raw-data-2024-and.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:22.543Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0004"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "JetBrains",
+    "source_date": "2025",
+    "source_kind": "independent-industry",
+    "source_publisher": "JetBrains",
+    "source_title": "JetBrains Developer Ecosystem Survey raw data, 2024 and 2025",
+    "source_uri": "https://www.jetbrains.com/lp/devecosystem-2025/",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "JetBrains Developer Ecosystem Survey raw data, 2024 and 2025",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [
+      "HY-PME-2026-0004"
+    ],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0041",
+    "path": "research/evidence/EV-PME-P-2026-0041--it-skills-occupation-specificity-and-job-separations.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:22.909Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Eggenberger, Backes-Gellner",
+    "source_date": "2022-11",
+    "source_kind": "working-paper",
+    "source_publisher": "IZA Discussion Paper 15694",
+    "source_title": "IT Skills, Occupation Specificity and Job Separations",
+    "source_uri": "https://docs.iza.org/dp15694.pdf",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "IT Skills, Occupation Specificity and Job Separations",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0042",
+    "path": "research/evidence/EV-PME-P-2026-0042--the-role-of-occupational-skill-sets-in-the.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:23.293Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Kiener, Eggenberger, Backes-Gellner",
+    "source_date": "2023-05-09",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "Journal of Business Economics",
+    "source_title": "The role of occupational skill sets in the digital transformation: how IT progress shapes returns to specialization and social skills",
+    "source_uri": "https://doi.org/10.1007/s11573-023-01153-9",
+    "supports": [
+      "HY-PME-2026-0004"
+    ],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "The role of occupational skill sets in the digital transformation: how IT progress shapes returns to specialization and social skills",
+    "verification": "abstract"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0043",
+    "path": "research/evidence/EV-PME-P-2026-0043--jobhop-v2-a-large-scale-career-trajectory-dataset.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:23.700Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Johary, Bied, Mara, De Bie",
+    "source_date": "2026-07-13",
+    "source_kind": "working-paper",
+    "source_publisher": "arXiv",
+    "source_title": "JobHop v2: A Large-Scale Career Trajectory Dataset from Unstructured Resumes",
+    "source_uri": "https://doi.org/10.48550/arxiv.2607.11715",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "JobHop v2: A Large-Scale Career Trajectory Dataset from Unstructured Resumes",
+    "verification": "full-text"
+  },
+  {
+    "confidence": "low",
+    "contradicts": [],
+    "created_by_agent": "pme-inclusion",
+    "evidence_type": "primary",
+    "id": "EV-PME-P-2026-0044",
+    "path": "research/evidence/EV-PME-P-2026-0044--the-work-ecosystem-software-technology-diversity-and-the.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261228T201112587Z-752dc400": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T20:11:24.125Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "qualifies": [
+      "HY-PME-2026-0004"
+    ],
+    "related_theories": [],
+    "research_area": "professional-marketing-engineering",
+    "retrieved": "2026-12-28",
+    "source_author": "Zhang, Yan, Herve, Nickerson",
+    "source_date": "",
+    "source_kind": "peer-reviewed",
+    "source_publisher": "NSF Public Access Repository",
+    "source_title": "The Work Ecosystem: Software Technology Diversity and the Value of Occupations",
+    "source_uri": "https://par.nsf.gov/servlets/purl/10463590",
+    "supports": [],
+    "tags": [
+      "pme",
+      "stream-p"
+    ],
+    "title": "The Work Ecosystem: Software Technology Diversity and the Value of Occupations",
+    "verification": "abstract"
   },
   {
     "confidence": "high",
