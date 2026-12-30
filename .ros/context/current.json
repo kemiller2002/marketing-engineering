@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-30T15:36:58.000Z",
+  "updatedAt": "2026-12-30T15:58:38.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1728,13 +1728,40 @@
     {
       "id": "WI-0081",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-30T15:36:58.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-6/deciding-report.md"
+        }
+      ],
+      "updatedAt": "2026-12-30T15:58:38.000Z",
       "telemetryExecutionIds": [
         "EXE-20261230T153659262Z-4c527d16"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "e2bc1be8d8fe10d33b51d87b",
+        "recordedAt": "2026-12-30T15:58:37.000Z",
+        "executionId": "EXE-20261230T153659262Z-4c527d16",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "6d1395c036ec36ca4cd3c3e567207642290e90cb",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "6d1395c036ec36ca4cd3c3e567207642290e90cb",
+        "summary": "With AI raters and invented developers, the repaired method tied with two free versions (0.02 and -0.09). Serious false claims were 0, against 5 and 1. By the preset rule, give the method away.",
+        "nextAction": "Owner decides whether to publish the method as a free guide.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-30T15:58:38.000Z",
+      "conclusion": "With AI raters and invented developers, the repaired method tied with two free versions (0.02 and -0.09). Serious false claims were 0, against 5 and 1. By the preset rule, give the method away."
     }
   ]
 }
