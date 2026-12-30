@@ -442,7 +442,7 @@
   ],
   "before": "New",
   "after": "low",
-  "justification": "No test with people exists. In a simulation with AI raters and invented developers, the gain was 0.09 with a range of -0.03 to 0.21, below the 0.25 line. In a second simulation, starting from messy résumés, a free AI that asked ten questions first beat our evidence step by 0.36. AI raters are not people, so the rating stays low rather than closed.",
+  "justification": "No test with people exists. In a simulation with AI raters and invented developers, the gain was 0.09 with a range of -0.03 to 0.21, below the 0.25 line. In a second simulation, starting from messy résumés, a free AI that asked ten questions first beat our evidence step by 0.36. In a third, a repaired method tied with two free versions (0.02 and -0.09). AI raters are not people, so the rating stays low rather than closed.",
   "applies": "Résumés and case studies for developers.",
   "unknowns": [
    "Everything about the size"

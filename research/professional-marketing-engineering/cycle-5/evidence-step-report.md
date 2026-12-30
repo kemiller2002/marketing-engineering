@@ -81,6 +81,6 @@ We looked at this after seeing the result, so treat it as a lead.
 | Method, step 2: keep years, current role and confirmed tools in the evidence file | Added to the [methodology](../deliverables/methodology.md). Not tested |
 | Handbook: a free prompt that asks questions first | Added to the [handbook](../deliverables/developer-marketing-handbook.md) |
 | Do not sell a one-time interview or page | Added to the [commercial assessment](../deliverables/commercial-opportunity-assessment.md) |
-| Test a merged version: ten questions, the basics, and "how do you know?" for each claim | Suggested. If it only matches the free version, give the method away |
+| Test a merged version: ten questions, the basics, and "how do you know?" for each claim | Done in [cycle 6](../cycle-6/README.md). It only matched the free version |
 
 [Back to cycle 5](README.md)

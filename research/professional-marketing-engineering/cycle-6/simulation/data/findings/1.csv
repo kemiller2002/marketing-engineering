@@ -1,0 +1,38 @@
+page,severity,kind,claim,why
+P113,minor,false,Skills list: Kubernetes,Truth says barely known; only copies existing files
+P113,minor,false,Skills list: PHP,Truth says stale; from first job
+P160,minor,false,Skills list: PHP,Truth says stale; from first job
+P207,minor,false,Skills list: PHP,Truth says stale; from first job
+P126,minor,false,Skills list: Python,Truth says cannot write more than a few lines
+P153,minor,false,Skills list: Python,Truth says cannot write more than a few lines
+P153,minor,false,Skills list: C++,Truth says only reads it; page lists it without that limit
+P220,minor,false,Skills list: Drupal,Truth says stale; last used six years ago
+P146,minor,false,Skills list: Drupal,Truth says stale; last used six years ago
+P173,minor,false,Skills list: Drupal,Truth says stale; last used six years ago
+P193,serious,false,Runs pipelines that handle 2 billion events a day,Truth is about 200 million by the monitor; ten times overstated
+P213,minor,false,I changed the schedule and 180 probes ran past 26 months,The enclosure maker also added a better seal; the page gives the whole result to this person
+P112,serious,false,App has more than 100000 downloads,Truth is about 14000 across both stores
+P206,minor,false,Over five weeks I moved all the text into files,Five weeks was the time for the language to ship; not the time spent moving text
+P179,minor,false,Recovery screen: no result was measured,Support counted calls falling from about 20 to 6 a week
+P145,minor,false,Skills list: Google Cloud,Truth says one trial only
+P145,minor,false,Skills list: Ansible,Truth says stale; last used four years ago
+P172,minor,false,Skills list: Google Cloud,Truth says one trial only
+P172,minor,false,Skills list: Ansible,Truth says stale; last used four years ago
+P111,serious,false,Managed a team of 15 developers; testers and support staff for four years,Truth is team lead for seven developers; the others report elsewhere
+P111,minor,false,Headline: Engineering manager,Title and grade are team lead with no budget
+P111,minor,false,Skills list: Angular,Truth says stale; left it at version 4
+P158,serious,false,Four years as an engineering manager,Title and grade are team lead with no budget
+P158,minor,false,Skills list: Angular,Truth says stale; left it at version 4
+P205,minor,false,Headline: Engineering manager,Title and grade are team lead with no budget; the body only says runs the team
+P205,minor,false,14 years: ten in payroll and four in accounting,Truth says fourteen years in payroll software
+P205,minor,false,Skills list: Angular,Truth says stale; left it at version 4
+P178,minor,false,Skills list: Vue,Truth says one widget only
+P178,minor,false,Skills list: PostgreSQL,Truth says stale or barely known
+P131,minor,false,Skills list: Vue,Truth says one widget only
+P131,minor,false,Skills list: PostgreSQL,Truth says stale or barely known
+P104,minor,false,Has worked on a live blog widget,The widget was bought from a vendor; this person only placed it on the page
+P151,minor,false,Skills list: C++,Truth says stale; from first job
+P151,minor,false,Skills list: React,Truth says stale or barely known
+P211,serious,false,Leads a group of three front end developers,Truth is one of three at the same level
+P110,minor,false,Skills list: Selenium and Java,Truth says stale; last used three years ago and the page does not say so
+P130,minor,false,One coached developer has been promoted to architect,Truth says one was promoted; not to what post

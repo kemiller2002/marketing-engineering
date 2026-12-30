@@ -7,7 +7,7 @@ Build an evidence-based marketing capability, with Praxis as the only work track
 ## Current state (2026-12-28)
 
 - Praxis 3.27.1 is installed and valid.
-- Professional Marketing Engineering research cycles 1 to 5 are complete. Read the [cycle 5 simulation](research/professional-marketing-engineering/cycle-5/README.md), the [cycle 4 simulations](research/professional-marketing-engineering/cycle-4/README.md), the [cycle 3 summary](research/professional-marketing-engineering/cycle-3/README.md), the [cycle 2 summary](research/professional-marketing-engineering/cycle-2/README.md) and the [cycle 1 handoff](research/professional-marketing-engineering/final-handoff.md).
+- Professional Marketing Engineering research cycles 1 to 6 are complete. Read the [cycle 6 deciding round](research/professional-marketing-engineering/cycle-6/README.md), which recommends giving the method away, the [cycle 5 simulation](research/professional-marketing-engineering/cycle-5/README.md), the [cycle 4 simulations](research/professional-marketing-engineering/cycle-4/README.md), the [cycle 3 summary](research/professional-marketing-engineering/cycle-3/README.md), the [cycle 2 summary](research/professional-marketing-engineering/cycle-2/README.md) and the [cycle 1 handoff](research/professional-marketing-engineering/final-handoff.md).
 - No experiment, sale, participant contact or software is authorized.
 - The project charter is still a draft: the repository owner has not named an accountable person (WI-0072).
 

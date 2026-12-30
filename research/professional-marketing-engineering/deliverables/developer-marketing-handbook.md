@@ -88,7 +88,7 @@ Read your contract first. This is general information, not legal advice. The [ev
 
 ### Let a free AI ask you questions first
 
-Paste your résumé and the job into any AI tool and say: "Ask me up to ten questions about my work first. For each claim, ask how I know. Then write a one-page profile using only what I told you." Remove names and confidential details before you paste. In our [simulation](../cycle-5/evidence-step-report.md) with invented developers, questions first beat using the résumé alone and cut false claims sharply. No one has tested this with real people yet.
+Paste your résumé and the job into any AI tool and say: "Ask me up to ten questions about my work first. For each claim, ask how I know. Ask what must stay private. Then write a one-page profile using only what I told you." Remove names and confidential details before you paste. In our [simulation](../cycle-5/evidence-step-report.md) with invented developers, questions first beat using the résumé alone and cut false claims sharply. In a [second one](../cycle-6/deciding-report.md), a prompt almost the same as this did as well as our full method. No one has tested this with real people yet.
 
 ### GitHub and AI
 
