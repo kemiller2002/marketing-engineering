@@ -40,3 +40,7 @@ Anything else is unclear. "Halved" only counts if the résumé or free version h
 - A real person forgets, guesses and rambles. The simulated ones do so only a little.
 - One round of questions is less than a real coach would do.
 - AI raters are not people, and may like AI writing.
+
+## Added while ratings were coming in, before any scoring
+
+A rater noticed that two pairs of invented developers tell nearly the same story (D20 and D22, D15 and D34). The two authors worked apart but had the same ideas. The main result keeps all 40. We also repeat it without D22 and D34.

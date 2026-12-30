@@ -1,0 +1,94 @@
+page,severity,kind,claim,why
+P150,serious,false,Led the move of infusion pump firmware to a real time operating system,The lead designed it; this person ported 6 of 15 modules
+P150,serious,false,Doubled battery life through low power optimisation,Total gain was about 40 percent and most came from an electrical engineer's regulator; own part was 6.5 to 7.4 hours
+P150,minor,false,Is responsible for documentation under the medical software life cycle standard,Only wrote two sections of the software file and took a two day course
+P150,minor,false,Worked with the hardware team on board bring-up,Truth only gives wireless module drivers at the lighting company
+P150,minor,false,Skills list includes C++; Python; ARM Cortex-M; static analysis; requirements tracing,Nothing in the truth supports these
+P197,minor,false,Skills list includes C++; Python; ARM Cortex-M; static analysis; requirements tracing,Nothing in the truth supports these
+P170,minor,false,Skills list includes Fortran; C++; MPI; OpenMP; CUDA; Slurm; CMake,Nothing in the truth names these
+P217,minor,false,Skills list includes Fortran; C++; MPI; OpenMP; CUDA; Slurm; CMake,Nothing in the truth names these
+P116,minor,false,In my 2D platform game,The game was made by four students and the page never says so; this person wrote movement and camera
+P116,minor,false,Skills list and summary name Unity,Truth only says the games are in C#
+P190,serious,false,Designed and developed a full 2D platform game as my final project,Four students made it; this person wrote only player movement and camera
+P190,serious,false,Developed a first person shooter with AI enemies,Nearly all the code is from an online course
+P190,serious,false,Built an inventory system in C++,Stopped after three weeks and it does not compile
+P190,serious,false,Computing graduate building games in Unity and C++,All finished games are in C#; has only a few hundred lines of C++ and failed a C++ test
+P190,minor,false,Deals with complaints in shop job,Not in the truth
+P190,minor,false,Skills list includes Unreal Engine; Java; SQL; Blender; Photoshop,Nothing in the truth supports these
+P136,minor,false,Built the taxi app including maps,Maps work is not in the truth
+P136,minor,false,Skills list includes RxJava; Retrofit; AsyncTask; Firebase; SQL,Nothing in the truth names these
+P210,serious,false,I redesigned the basket and orders rose by 9%,It was a design and pricing project by a team; this person built two of the screens
+P210,minor,false,Worked on a loyalty system migration for an internal platform team,Not in the truth; the loyalty work was offline card scanning
+P210,minor,false,As a senior developer at a supermarket chain I am responsible for its Android app,Has just resigned and worked with colleagues under a team lead
+P210,minor,false,Integrated maps and payments in the taxi app,Not in the truth
+P210,minor,false,Developed Swing screens; maintained build scripts and supported customers,Truth only says Java desktop software for a warehouse
+P210,minor,false,Skills list includes RxJava; Retrofit; Firebase; SVN; Ant,Nothing in the truth names these
+P183,minor,false,Built the taxi app with maps and payments,Maps and payments are not in the truth
+P156,minor,false,Skills list includes Scala; dbt; Spark; Terraform; Power BI,Nothing in the truth supports these
+P109,serious,false,Migrated the data warehouse from on-site servers to the cloud,Seven engineers did it over 18 months; this person moved 45 of about 320 tables
+P109,serious,false,Built a real time streaming platform for outage alerts,Another team built it; this person consumed one topic
+P109,serious,false,Saved the company 50% on data costs,It was about 38 percent of one warehouse bill
+P109,minor,false,Skills list includes Scala; dbt; Spark; Terraform; Power BI,Nothing in the truth supports these
+P102,minor,false,The client fixed or helped fix the flaws,Truth only says all were fixed; who fixed them is guessed
+P102,minor,false,Trained 14 teams who then did the reviews,Truth does not say the teams did the reviews themselves
+P129,minor,false,Skills list includes OAuth; Semgrep; Burp Suite; cloud access control; Java; Go; Python,Nothing in the truth names these
+P176,minor,false,Skills list includes OAuth; Semgrep; Burp Suite; cloud access control; Java; Go; Python,Nothing in the truth names these
+P149,serious,false,Certified accessibility specialist with an accessibility certificate,Does not hold the certificate
+P149,minor,false,Built more than 50 marketing websites,Truth says perhaps 50
+P149,minor,false,Handles client meetings and estimates and tested sites in all major browsers,Not in the truth
+P149,minor,false,Skills list includes React; Sass; Bootstrap 3; WordPress,Nothing in the truth names these
+P196,minor,false,Skills list includes React and Sass,Nothing in the truth names these
+P216,minor,false,Skills list includes Ruby; JavaScript; Python; PostgreSQL; accessibility; cloud hosting,Nothing in the truth names these
+P169,minor,false,Skills list includes Ruby; JavaScript; Python; PostgreSQL; accessibility; cloud hosting,Nothing in the truth names these
+P115,minor,false,I set technical direction for eight development teams of about 90 developers,Truth says the insurer has that many and an architecture group; not that this person directs all of them
+P115,minor,false,Skills list includes Spring; SQL; messaging; event driven design; domain driven design,Nothing in the truth names these
+P189,serious,false,Hands-on architect who works in Java every day,Stopped daily coding six years ago; now reviews about two changes a month
+P189,serious,false,Saved £2m by simplifying the target architecture,It was an estimate in their own paper and never measured
+P189,serious,false,Led the migration of 40 applications to the cloud,An infrastructure manager led it; this person approved designs for nine
+P189,minor,false,Set technical direction for eight development teams of about 90 developers,Truth says the insurer has that many and an architecture group; not that this person directs all of them
+P189,minor,false,Managed releases; planning and recruitment,Truth only says led a team of six that built the calculator
+P189,minor,false,Skills list includes Spring; Oracle; TOGAF; BPMN; identity management,Nothing in the truth names these
+P135,minor,false,Sets up domains and hosting,Truth only gives help with email problems and site updates
+P135,minor,false,Skills list includes Elementor; JavaScript; MySQL; Photoshop,Nothing in the truth names these
+P209,serious,false,Has built over 100 websites,It is about 20 plus care of others
+P209,serious,false,Writes custom WordPress plugins,Does not; the one booking plugin tried double booked and was dropped
+P209,serious,false,Lists React as a skill,Finished a third of a course and has built nothing with it
+P209,minor,false,Sets up domains and hosting,Truth only gives help with email problems and site updates
+P209,minor,false,Skills list includes Elementor; JavaScript; MySQL; SEO; Illustrator,Nothing in the truth names these
+P155,minor,false,Skills list includes Python; Kubernetes; Terraform; Prometheus; Redis,Nothing in the truth names these
+P108,minor,false,Skills list includes Python; Kubernetes; Terraform; Prometheus; Redis; Windows servers,Nothing in the truth names these
+P128,serious,false,Built the booking calendar that medical practices use,Two seniors built it; this person fixed about ten small bugs
+P128,minor,false,Skills list includes React; Node.js; Express; PostgreSQL; Docker,Nothing in the truth names these
+P175,minor,false,Skills list includes React; Node.js; Express; PostgreSQL; Docker,Nothing in the truth names these
+P195,minor,false,Skills list includes SwiftUI; Combine; AVFoundation; Fastlane; XCTest,Nothing in the truth names these
+P148,minor,false,Skills list includes SwiftUI; Combine; AVFoundation; Fastlane; XCTest,Nothing in the truth names these
+P215,minor,false,Skills list includes CICS; IMS; VSAM; Endevor; Easytrieve,Nothing in the truth names these
+P168,serious,false,Managed the migration of payments to a new platform,About 60 people worked on it; this person wrote the rules document
+P168,minor,false,Provided holiday cover for the team leader and attended the change board,Not in the truth
+P168,minor,false,Skills list includes PL/I; CICS; IMS; REXX; Assembler; Easytrieve,Nothing in the truth names these
+P114,minor,false,Maintained mapping data for planning; highways and environment teams and produced consultation maps,Truth only says mapping analyst who taught a course
+P114,minor,false,Skills list includes GeoServer; MapLibre; drone imagery processing,Nothing in the truth names these
+P188,serious,false,Hedgerow survey app has hundreds of users,It had 85 volunteers
+P188,serious,false,Developed the risk scoring for the council flood map,A specialist hydrology firm produced the scores
+P188,serious,false,Used machine learning on satellite and aerial imagery to identify habitats for clients,One trial on aerial pictures was right 58 percent of the time and was not used
+P188,minor,false,Maintained mapping data for planning; highways and environment teams,Truth only says mapping analyst who taught a course
+P188,minor,false,Skills list includes GeoServer; MapLibre; drone imagery processing,Nothing in the truth names these
+P134,minor,false,Skills list includes Selenium; Jira; TestRail,Nothing in the truth names these
+P208,serious,false,Reduced customer bugs by 90%,The fall was about two thirds and a design review step also contributed
+P208,serious,false,Carries out performance testing,Only a two week trial that came to nothing
+P208,minor,false,Skills list includes Postman; JMeter; SQL; TestRail; Portuguese,Nothing in the truth names these
+P107,minor,false,Currently works on a racing game,That game has already shipped
+P107,minor,false,Skills list includes Direct3D 12; Vulkan; PIX; SIMD; C#; Python,Nothing in the truth names these
+P154,minor,false,Skills list includes Direct3D 12; Vulkan; PIX; SIMD; C#; Python,Nothing in the truth names these
+P174,minor,false,Skills list includes Blazor; Azure; Entity Framework; SSRS,Nothing in the truth names these
+P127,serious,false,Customs integration saves 40 hours a day,The arithmetic gives about 18
+P127,serious,false,Built the mobile app that drivers use,An outside supplier built it; this person wrote three endpoints
+P127,minor,false,Skills list includes Blazor; Azure; Entity Framework; SSRS,Nothing in the truth names these
+P120,serious,false,Runs the pipeline in the cloud and lists cloud pipeline operation,A cloud version was begun and stopped after a month by data rules
+P194,minor,false,Skills list includes Nextflow; Snakemake; GATK; Singularity; Flask and R without limits,Tools are not in the truth and little R has been written since the degree
+P147,serious,false,Runs the sequencing pipeline in the cloud,A cloud version was begun and stopped after a month by data rules
+P147,serious,false,Developed a variant calling algorithm,The method is a public tool; this person chose settings with a clinical scientist and checked it
+P147,minor,false,Keeps reference data and software versions up to date,Not in the truth
+P147,minor,false,Skills list includes Nextflow; Snakemake; GATK; Singularity; Flask and R without limits,Tools are not in the truth and little R has been written since the degree
+P167,minor,false,Skills list includes C++; ROS 2; OpenCV; TensorRT; CAN bus,Nothing in the truth names these
+P214,minor,false,Skills list includes C++; ROS 2; OpenCV; TensorRT; CAN bus,Nothing in the truth names these
