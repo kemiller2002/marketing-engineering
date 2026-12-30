@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-30T15:34:11.000Z",
+  "updatedAt": "2026-12-30T15:36:58.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1724,6 +1724,17 @@
       },
       "completedAt": "2026-12-30T15:34:11.000Z",
       "conclusion": "With AI raters and invented developers, the evidence step beat a messy resume (0.68) but lost to a free AI that asks ten questions first (-0.36). It had fewer serious false claims, 3 against 9, too few to settle."
+    },
+    {
+      "id": "WI-0081",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-30T15:36:58.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261230T153659262Z-4c527d16"
+      ]
     }
   ]
 }
