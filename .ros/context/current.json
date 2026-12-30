@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-28T22:51:27.000Z",
+  "updatedAt": "2026-12-30T15:15:52.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1686,6 +1686,17 @@
       },
       "completedAt": "2026-12-28T22:51:27.000Z",
       "conclusion": "With AI raters, method pages did not beat free AI pages (gain 0.09, range -0.03 to 0.21), and the step 0 cases were too easy. Simulated results do not replace a test with people."
+    },
+    {
+      "id": "WI-0080",
+      "type": "research",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-12-30T15:15:52.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261230T151554072Z-4a9b187a"
+      ]
     }
   ]
 }
