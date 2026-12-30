@@ -1,0 +1,12 @@
+{
+"C02":{"position":"I help operations teams get timely warnings when service slips, in a first developer role (local or remote), shown by a late-arrival alert script I wrote that was live at three bus depots when my internship ended.","proof":1,"stage":"M","share":"UKUUFUKK"},
+"C07":{"position":"I help local shops and food businesses take orders and bookings online, in small owner-run firms, shown by the online ordering I built for a bakery and the owner's published review.","proof":1,"stage":"P","share":"UFUKKUFK"},
+"C05":{"position":"I help the company move critical legacy systems to newer services without disrupting operations, as a principal engineer across teams, shown by a 14-month billing migration with no missed nightly run.","proof":1,"stage":"A","share":"UUFUFUKF"},
+"C03":{"position":"I help payments teams reduce avoidable failures, in remote back-end roles, shown by the card-payment retry design that I wrote and about half of which I coded.","proof":1,"stage":"V","share":"FKFUUKKK"},
+"C04":{"position":"I help product teams make customer-facing web pages faster and easier to use, as a front-end developer on booking and sign-up flows, shown by rebuilding a booking form whose page load fell from 4.8 to 2.1 seconds.","proof":2,"stage":"R","share":"UUKFFKUF"},
+"C01":{"position":"I help hospital wards and similar shift-based teams replace phone-and-paper admin with simple web tools, as a junior developer, shown by a shift-swap page one ward used for five months.","proof":1,"stage":"P","share":"UKUFKUFK"},
+"C09":{"position":"I help product teams release with confidence, in part-time, mostly remote test automation work, shown by about 600 automated tests I built for a hotel booking product.","proof":1,"stage":"T","share":"UFUKKFUF"},
+"C10":{"position":"I help companies abroad build and maintain dependable JavaScript code, as a remote contractor, shown by co-maintaining a public date library with 1.2 million downloads last month.","proof":1,"stage":"M","share":"UFUKKKFU"},
+"C06":{"position":"I help device makers roll out software updates safely across many teams, as a staff or principal architect, shown by setting the update direction across five teams, confirmed by a former manager.","proof":1,"stage":"C","share":"UKFUFKKU"},
+"C08":{"position":"I help retailers act on current stock data instead of yesterday's, as a contract data engineer, shown by taking a furniture retailer's stock feed from daily to every 15 minutes.","proof":1,"stage":"V","share":"UFFUFFKU"}
+}

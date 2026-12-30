@@ -681,6 +681,19 @@
           "operations": [
             "created"
           ]
+        },
+        "EXE-20261228T225023742Z-3a23e2bc": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-28T22:51:40.395Z",
+          "operations": [
+            "modified"
+          ]
         }
       }
     },

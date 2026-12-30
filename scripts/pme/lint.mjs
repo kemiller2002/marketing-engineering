@@ -6,7 +6,7 @@ import { reportProblems } from './registry.mjs';
 const root = 'research/professional-marketing-engineering';
 const keys = readdirSync(`${root}/sources`).filter(name => name.endsWith('.json'))
   .flatMap(name => JSON.parse(readFileSync(`${root}/sources/${name}`, 'utf8')).map(source => source.key));
-const files = ['.', 'reports', 'professions', 'deliverables', 'reviews', 'cycle-2', 'cycle-3'].filter(dir => existsSync(`${root}/${dir}`))
+const files = ['.', 'reports', 'professions', 'deliverables', 'reviews', 'cycle-2', 'cycle-3', 'cycle-4'].filter(dir => existsSync(`${root}/${dir}`))
   .flatMap(dir => readdirSync(`${root}/${dir}`).filter(name => name.endsWith('.md')).map(name => ({ dir, path: `${root}/${dir}/${name}` })));
 const found = files.flatMap(({ dir, path }) =>
   reportProblems(keys, dir === 'reports' || dir === 'professions')(readFileSync(path, 'utf8')).map(problem => `${path}: ${problem}`));

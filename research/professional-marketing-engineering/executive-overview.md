@@ -47,7 +47,7 @@ Most ratings went **down**. That is the main result of this cycle. Eight new bel
 
 ## Recommendation
 
-**Do not build software or sell a promise yet.** Run the two cheapest tests in order: can two people apply the method and reach the same answer, and do blinded reviewers prefer its materials to a free AI version? [Both kits are ready](cycle-3/test-kits/README.md). They cost about $900 and about $20,000, plus legal and ethics review. If either fails, shrink the method to a free guide. Both need the owner's approval.
+**Do not build software or sell a promise yet.** Run the two cheapest tests in order: can two people apply the method and reach the same answer, and do blinded reviewers prefer its materials to a free AI version? [Both kits are ready](cycle-3/test-kits/README.md). They cost about $900 and about $20,000, plus legal and ethics review. If either fails, shrink the method to a free guide. Both need the owner's approval. **AI agents have since [simulated both](cycle-4/README.md).** Method pages did not beat free AI pages, and the first test's cases were too easy. We now advise against paying for the $20,000 test until the offer changes.
 
 ## How much to trust this
 

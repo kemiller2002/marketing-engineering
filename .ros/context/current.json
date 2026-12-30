@@ -4,7 +4,7 @@
   "repository": "marketing-engineering",
   "actor": "ros-bootstrap",
   "startedAt": "2026-12-28T18:58:08.567Z",
-  "updatedAt": "2026-12-28T20:11:39.000Z",
+  "updatedAt": "2026-12-28T22:51:27.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1648,6 +1648,44 @@
       },
       "completedAt": "2026-12-28T20:11:39.000Z",
       "conclusion": "Survey data link tool breadth with pay only weakly, and results flip by definition. Displayed breadth needs a randomized headline test."
+    },
+    {
+      "id": "WI-0079",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/professional-marketing-engineering/cycle-4/simulation-report.md"
+        }
+      ],
+      "updatedAt": "2026-12-28T22:51:27.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261228T225023742Z-3a23e2bc"
+      ],
+      "latestCheckpoint": {
+        "id": "c6b0078e3ba26b032919d26d",
+        "recordedAt": "2026-12-28T22:51:26.000Z",
+        "executionId": "EXE-20261228T225023742Z-3a23e2bc",
+        "repository": "marketing-engineering",
+        "branch": "claude/optimistic-keller-aq5pmo",
+        "commit": "12e3abb0e722dffa3415d60085b9cd859c77b8c3",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/marketing-engineering"
+        },
+        "remoteBranch": "claude/optimistic-keller-aq5pmo",
+        "remoteCommit": "12e3abb0e722dffa3415d60085b9cd859c77b8c3",
+        "summary": "With AI raters, method pages did not beat free AI pages (gain 0.09, range -0.03 to 0.21), and the step 0 cases were too easy. Simulated results do not replace a test with people.",
+        "nextAction": "None; see the report.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-28T22:51:27.000Z",
+      "conclusion": "With AI raters, method pages did not beat free AI pages (gain 0.09, range -0.03 to 0.21), and the step 0 cases were too easy. Simulated results do not replace a test with people."
     }
   ]
 }

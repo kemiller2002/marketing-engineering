@@ -1,0 +1,12 @@
+{
+"C01":{"position":"I help teams of busy frontline staff with clumsy manual admin, in hospital-style shift work, shown by a shift-swap page I built that one ward used for five months.","proof":1,"stage":"P","share":"UKUFKUFK"},
+"C07":{"position":"I help local food and retail businesses with taking orders online, in small shops without their own tech staff, shown by the ordering system I built for a bakery and the owner's review.","proof":1,"stage":"P","share":"UFUKKUFK"},
+"C05":{"position":"I help the company's engineering leaders with moving critical legacy systems safely, in work where nightly processing cannot fail, shown by a 14-month billing migration with no missed nightly run.","proof":1,"stage":"A","share":"UUFUFUKF"},
+"C03":{"position":"I help payments teams with recovering failed card payments, in back-end systems where reliability matters, shown by the retry design I wrote myself and built about half of.","proof":1,"stage":"V","share":"UKFUUKKK"},
+"C04":{"position":"I help product teams with slow and awkward web pages, in customer-facing flows such as booking, shown by a booking form rebuild named in a public release note, with page load down from 4.8 to 2.1 seconds.","proof":2,"stage":"R","share":"UUKFFKUF"},
+"C06":{"position":"I help regulated device makers with setting a safe direction for software updates, in organisations with several engineering teams, shown by leading that direction across five teams, which a former manager will confirm.","proof":1,"stage":"C","share":"UKFUFKKU"},
+"C09":{"position":"I help product teams with slow release testing, in part-time, mostly remote test automation work, shown by about 600 automated tests I built for a hotel booking product.","proof":1,"stage":"T","share":"UFUKKKUF"},
+"C10":{"position":"I help companies abroad that hire contractors with building and looking after JavaScript code that many others depend on, in remote long-term work, shown by co-maintaining a public date library.","proof":1,"stage":"M","share":"UFUKKKFU"},
+"C02":{"position":"I help small and mid-sized teams with automating routine operational checks, in junior developer roles local or remote, shown by a late-arrival alert script that was live at three bus depots.","proof":1,"stage":"C","share":"UKUUFUKK"},
+"C08":{"position":"I help retailers with stale stock data, in operations where decisions depend on current stock levels, shown by taking a furniture retailer's feed from daily to every 15 minutes, signed off in writing.","proof":1,"stage":"V","share":"UFFUFFKU"}
+}

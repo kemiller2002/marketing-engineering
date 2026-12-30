@@ -442,7 +442,7 @@
   ],
   "before": "New",
   "after": "low",
-  "justification": "No test exists. It is the cheapest way for the method to fail early.",
+  "justification": "No test with people exists. In a simulation with AI raters and invented developers, the gain was 0.09 with a range of -0.03 to 0.21, below the 0.25 line. AI raters are not people, so the rating stays low rather than closed.",
   "applies": "Résumés and case studies for developers.",
   "unknowns": [
    "Everything about the size"

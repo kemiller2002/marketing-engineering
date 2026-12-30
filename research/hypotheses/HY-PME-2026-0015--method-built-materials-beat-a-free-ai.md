@@ -25,6 +25,15 @@ provenance:
         provider: anthropic
         model: unknown
         runtime: claude-code
+    EXE-20261228T225023742Z-3a23e2bc:
+      operations: [modified]
+      at: 2026-12-28T22:51:40.395Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
 ---
 
 # HY-PME-2026-0015: Method-built materials beat a free AI version
@@ -89,3 +98,12 @@ Each stream searched for negative results, and separate agents reviewed the conc
 ## Next experiment
 
 Step 1 of the validation plan, once authorized.
+
+## Update, cycle 4
+
+- **Statement:** Blinded people who hire rate materials built with this method at least 0.25 standard deviations above a free AI version made from the same facts.
+- **Confidence:** low
+- **Reason:** No test with people exists. In a simulation with AI raters and invented developers, the gain was 0.09 with a range of -0.03 to 0.21, below the 0.25 line. AI raters are not people, so the rating stays low rather than closed.
+- **Supporting keys:** none
+- **Contradicting keys:** P-13
+- **Next step:** Step 1 of the validation plan, once authorized.
