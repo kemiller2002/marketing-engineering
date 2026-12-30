@@ -82,4 +82,5 @@
 | WI-0077 | Run step 0 and step 1 once the owner approves | captured | pme,discovered,stream-P | high |
 | WI-0078 | Extract effects by coverage level from the published Crepon 2013 and Altmann 2026 main tables | captured | pme,discovered,stream-J | low |
 | WI-0079 | Simulate step 0 and step 1 with AI raters | complete |  | high |
-| WI-0080 | Simulate whether the evidence step helps from a messy start | captured |  | high |
+| WI-0080 | Simulate whether the evidence step helps from a messy start | complete |  | high |
+| WI-0081 | Simulate a merged version: ten questions, basics kept, and a source check for each claim | captured |  | high |

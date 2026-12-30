@@ -8,6 +8,7 @@ Status: public market research, 2026-12-28. This page has no Echelon plans, pric
 - **A small, eager group does exist.** Among people recruited beside a booking button, 12.2% bought at full price [R-01]. That is one product and a high-paid group.
 - **Do not enter as another résumé generator, tracker or auto-applier.** Cheap and free options are plentiful, and none we sampled shows independent proof that it gets people hired.
 - **The open space may be trust:** checkable results, user control and fair billing. That is a guess drawn from complaints, not a finding.
+- **Simulations point away from selling pages or one-time interviews.** With invented developers and AI raters, a free AI that asks ten questions first [scored higher](../cycle-5/evidence-step-report.md) than our own evidence step. Ours was more truthful, but not by enough to be sure.
 - **Price is not willingness to pay.** Every figure below is an advertised price.
 
 ## The market we could see

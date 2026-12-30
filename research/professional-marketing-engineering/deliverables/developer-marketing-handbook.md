@@ -86,6 +86,10 @@ Narrow what you *show*. Keep the wider skills underneath. Lead with a problem, a
 
 Read your contract first. This is general information, not legal advice. The [evidence-based marketing report](../reports/evidence-based-marketing.md) covers this in detail.
 
+### Let a free AI ask you questions first
+
+Paste your résumé and the job into any AI tool and say: "Ask me up to ten questions about my work first. For each claim, ask how I know. Then write a one-page profile using only what I told you." Remove names and confidential details before you paste. In our [simulation](../cycle-5/evidence-step-report.md) with invented developers, questions first beat using the résumé alone and cut false claims sharply. No one has tested this with real people yet.
+
 ### GitHub and AI
 
 Public code is supporting evidence, not a scoreboard. One 2016 change that made private work visible did help productive developers move [A-02], but AI coding tools may weaken the signal [A-06]. For one repository you want people to see, add: the problem, the main choices, how it was tested, and what AI did. Be ready to change the code live. In one code review experiment, showing the reasoning and checks raised a contribution's priority even when AI use was disclosed [A-36]. No one has tested this in hiring.

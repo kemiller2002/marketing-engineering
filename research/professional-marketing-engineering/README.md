@@ -19,7 +19,7 @@ Status: research cycles 1 to 3 complete, 2026-12-28. Not implementation, spendin
 | Business questions | [Commercial assessment](deliverables/commercial-opportunity-assessment.md), [competitors](reports/competitive-landscape.md), [institutions](reports/institutional-opportunities.md) |
 | How to test it | [Validation plan](deliverables/validation-plan.md), [full design](reports/experimental-validation.md) |
 | What is wrong with it | [Adversarial review](reviews/adversarial-review.md), [response](reviews/response-to-review.md), source checks [1](reviews/source-verification-1.md), [2](reviews/source-verification-2.md), [3](reviews/source-verification-3.md) and [4](reviews/source-verification-4.md) |
-| What later cycles added | [Cycle 2](cycle-2/README.md), [cycle 3](cycle-3/README.md), [cycle 4 simulations](cycle-4/README.md) |
+| What later cycles added | [Cycle 2](cycle-2/README.md), [cycle 3](cycle-3/README.md), [cycle 4 simulations](cycle-4/README.md), [cycle 5 evidence step](cycle-5/README.md) |
 | Tests ready to run | [Test kits](cycle-3/test-kits/README.md) |
 | What is left to do | [Open questions](open-questions.md), [Praxis index](praxis-index.md), [final handoff](final-handoff.md) |
 

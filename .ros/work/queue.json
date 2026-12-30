@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "marketing-engineering",
-  "nextSeq": 81,
+  "nextSeq": 82,
   "items": [
     {
       "id": "WI-0001",
@@ -1826,10 +1826,31 @@
       "description": "Why it matters: cycle 4 suggests the checked fact sheet, not the page writing, may do the work. Done when: pages from a messy resume are compared with and without the evidence step.",
       "tags": [],
       "priority": "high",
-      "status": "captured",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-28T22:51:20.000Z",
-      "updatedAt": "2026-12-28T22:51:20.000Z",
+      "updatedAt": "2026-12-30T15:34:11.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0081",
+      "title": "Simulate a merged version: ten questions, basics kept, and a source check for each claim",
+      "description": "Why it matters: a free AI that asks questions beat our evidence step. If a merged version only matches it, the method should be given away. Done when: the merged version is compared with free questions on new invented people.",
+      "tags": [],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-30T15:34:04.000Z",
+      "updatedAt": "2026-12-30T15:34:04.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
