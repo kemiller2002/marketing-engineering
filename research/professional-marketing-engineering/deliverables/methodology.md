@@ -51,7 +51,7 @@ In words: set a goal, gather proof, check demand, choose a position, make the fe
 - **Do:** list 5 to 15 pieces of real work. For each: the problem, your part, the team's part, the result and how it was measured, who can confirm it, and what may be shared. Write "unknown" where you do not know.
 - **Why:** everything later draws on this. The full format is in the [evidence repository design](../reports/evidence-repository-design.md).
 - **Keep the basics too:** years of experience, current role, and the tools you can really use. In our [simulation](../cycle-5/evidence-step-report.md), files that dropped these scored lower than a free AI's questions.
-- **Ask of every claim:** "How do you know?"
+- **Ask of every claim:** "How do you know?" If the only support is the person's word, find someone who can confirm it, or leave it out. Our [deciding simulation](../cycle-6/deciding-report.md) showed that asking alone misses claims people insist on.
 - **Output:** an evidence list, private by default.
 - **Move on when:** three items have a person or document that can confirm them. If none do, go and get a reference first.
 
